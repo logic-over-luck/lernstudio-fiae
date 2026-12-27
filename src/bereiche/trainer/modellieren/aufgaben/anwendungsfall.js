@@ -40,8 +40,6 @@ export const notation = {
   ],
 };
 
-const OPT_BEZ = ['«include»', '«extend»'];
-
 // Anwendungsfall mit Erweiterungspunkt: Ellipse, waagerechter Strich, darunter „EP: …"
 const fallEP = (id, x, y, w, text, ep) => {
   const h = 67;
@@ -54,10 +52,52 @@ const fallEP = (id, x, y, w, text, ep) => {
     kanten: [{ von: `${id}-l`, nach: `${id}-r`, typ: 'linie' }],
   };
 };
+
+// Eigene Fassung für AP1: Erweiterungspunkt in der Ellipse, Bedingung als Notiz am Pfeil – wie in der Notationshilfe der Prüfung
+const autoReservieren = fallEP('reservieren', 230, 40, 190, 'Auto reservieren', 'Kindersitz');
+const notationAP1Diagramm = {
+  breite: 780,
+  hoehe: 420,
+  rahmen: [{ typ: 'system', x: 190, y: 12, w: 575, h: 396, text: 'Autovermietung' }],
+  knoten: [
+    { id: 'kunde', typ: 'akteur', x: 70, y: 35, text: 'Kunde' },
+    { id: 'firma', typ: 'akteur', x: 70, y: 300, text: 'Firmenkunde' },
+    ...autoReservieren.knoten,
+    { id: 'pruefen', typ: 'anwendungsfall', x: 580, y: 47, w: 160, text: 'Führerschein prüfen' },
+    { id: 'sitz', typ: 'anwendungsfall', x: 235, y: 205, w: 180, text: 'Kindersitz mitbestellen' },
+    { id: 'rechnung', typ: 'anwendungsfall', x: 235, y: 315, w: 180, text: 'Sammelrechnung ansehen' },
+    { id: 'zettel', typ: 'datenobjekt', x: 385, y: 133, w: 215, h: 46 },
+    { id: 'zettel-t', typ: 'text', x: 396, y: 156, text: 'Condition: {Kind fährt mit}\nextension point: Kindersitz', klein: true },
+    { id: 'zettel-l', typ: 'text', x: 356, y: 155, anker: 'middle', text: '– – – – – – –', klein: true },
+  ],
+  kanten: [
+    ...autoReservieren.kanten,
+    { von: 'kunde', nach: 'reservieren', typ: 'assoziation' },
+    { von: 'reservieren', nach: 'pruefen', typ: 'abhaengigkeit', text: '«include»' },
+    { von: 'sitz', nach: 'reservieren', typ: 'abhaengigkeit', text: '«extend»', textSeite: -1 },
+    { von: 'firma', nach: 'kunde', typ: 'generalisierung', text: 'Generalisierung', textSeite: -1 },
+    { von: 'firma', nach: 'rechnung', typ: 'assoziation' },
+  ],
+};
+
+export const notationAP1 = {
+  text: 'So liest du das Diagramm: Der Kunde reserviert ein Auto. Dabei wird **immer** der Führerschein geprüft (include). Fährt ein Kind mit, **kann** er einen Kindersitz mitbestellen (extend). Ein Firmenkunde kann alles, was ein Kunde kann, und zusätzlich seine Sammelrechnung ansehen (Generalisierung).',
+  diagramm: notationAP1Diagramm,
+  punkte: [
+    '**include** – Pfeil zeigt auf den Fall, der immer mitläuft („Reservieren schließt Prüfen ein“).',
+    '**extend** – Pfeil zeigt auf den Basis-Fall, der erweitert wird („Kindersitz mitbestellen erweitert Reservieren“). Der Erweiterungspunkt steht in der Ellipse, eine Notiz mit der Bedingung ist möglich.',
+    '**Generalisierung** – das hohle Dreieck sitzt am **allgemeineren** Akteur. Der Firmenkunde erbt vom Kunden und hat nur zu dem eine eigene Linie, was er zusätzlich kann.',
+    'Die **Systemgrenze** umschließt nur Anwendungsfälle. Akteure stehen immer außerhalb.',
+    'Zwischen zwei Anwendungsfällen gibt es keine einfache Linie, zwischen zwei Akteuren auch nicht.',
+  ],
+};
+
+const OPT_BEZ = ['«include»', '«extend»'];
+
 // Auswahl für af-e3: für alle Lücken dieselbe Liste
 const OPT_HALLE = ['Buchungsanfrage stellen', 'Halle', 'Hausmeister', 'Miete berechnen', 'Mietvertrag abschließen', 'Übergabeprotokoll erstellen', 'Verein', 'Verwaltung'];
 const platzSuchen = fallEP('suchen', 300, 36, 180, 'Stellplatz suchen', 'ansehen');
-const paketAbholen = fallEP('abholen', 230, 60, 180, 'Paket abholen', 'Quittung');
+const paketAbholen = fallEP('abholen', 230, 60, 180, 'Paket abholen', 'Rücksendung');
 
 export const aufgaben = [
   {
@@ -67,7 +107,7 @@ export const aufgaben = [
     sp: 'AP1-11-2-1',
     k: ['K2', 'K3', 'K4'],
     titel: 'Online-Shop',
-    text: 'Beim Bestellen muss sich der Kunde **immer** anmelden. Hat er einen Gutschein, **kann** er ihn beim Bestellen einlösen. Ein Stammkunde kann alles, was ein Kunde kann. Ergänze die Beschriftungen [1] und [2] und beantworte die Frage.',
+    text: 'Beim Bestellen muss sich der Kunde **immer** anmelden. Hat er einen Gutschein, **kann** er ihn beim Bestellen einlösen. Ein Stammkunde kann alles, was ein Kunde kann, und zusätzlich seine Treuepunkte ansehen. Ergänze die Beschriftungen [1] und [2] und beantworte die Frage.',
     diagramm: {
       breite: 760,
       hoehe: 330,
@@ -77,14 +117,15 @@ export const aufgaben = [
         { id: 'stamm', typ: 'akteur', x: 70, y: 220, text: 'Stammkunde' },
         { id: 'bestellen', typ: 'anwendungsfall', x: 240, y: 60, w: 160, text: 'Ware bestellen' },
         { id: 'anmelden', typ: 'anwendungsfall', x: 540, y: 60, w: 160, text: 'Anmelden' },
-        { id: 'gutschein', typ: 'anwendungsfall', x: 240, y: 226, w: 160, text: 'Gutschein einlösen' },
+        { id: 'gutschein', typ: 'anwendungsfall', x: 540, y: 170, w: 160, text: 'Gutschein einlösen' },
+        { id: 'punkte', typ: 'anwendungsfall', x: 240, y: 226, w: 160, text: 'Treuepunkte ansehen' },
       ],
       kanten: [
         { von: 'kunde', nach: 'bestellen', typ: 'assoziation' },
         { von: 'bestellen', nach: 'anmelden', typ: 'abhaengigkeit', text: '{1}' },
         { von: 'gutschein', nach: 'bestellen', typ: 'abhaengigkeit', text: '{2}', textSeite: -1 },
         { von: 'stamm', nach: 'kunde', typ: 'generalisierung' },
-        { von: 'stamm', nach: 'gutschein', typ: 'assoziation' },
+        { von: 'stamm', nach: 'punkte', typ: 'assoziation' },
       ],
     },
     felder: [
@@ -100,7 +141,7 @@ export const aufgaben = [
     loesung: [
       '[1] Anmelden gehört **immer** zum Bestellen → «include». Der Pfeil zeigt vom Basis-Fall auf den eingeschlossenen Fall.',
       '[2] Den Gutschein gibt es nur **manchmal** → «extend». Der Pfeil zeigt vom erweiternden Fall auf den Basis-Fall.',
-      'Die Generalisierung zeigt zum allgemeineren Akteur: Der Stammkunde erbt alle Anwendungsfälle des Kunden – er darf also auch bestellen.',
+      'Die Generalisierung zeigt zum allgemeineren Akteur: Der Stammkunde erbt alle Anwendungsfälle des Kunden – er darf also auch bestellen und Gutscheine einlösen. Eine eigene Linie hat er nur zu dem, was er zusätzlich kann.',
     ],
   },
   {
@@ -112,18 +153,18 @@ export const aufgaben = [
     titel: 'Ticketsystem im IT-Support',
     text: 'Mitarbeiter erfassen Störungen als Ticket. Beim Erfassen wird **immer** geprüft, ob es schon ein gleiches Ticket gibt. Ist die Störung dringend, **kann** zusätzlich eine SMS an die Bereitschaft gehen. Ein Supporter kann Tickets bearbeiten; ein Admin kann alles, was ein Supporter kann, und zusätzlich Benutzer verwalten. Ordne die Lücken zu.',
     diagramm: {
-      breite: 800,
+      breite: 870,
       hoehe: 420,
-      rahmen: [{ typ: 'system', x: 190, y: 16, w: 430, h: 388, text: 'Ticketsystem' }],
+      rahmen: [{ typ: 'system', x: 190, y: 16, w: 500, h: 388, text: 'Ticketsystem' }],
       knoten: [
         { id: 'ma', typ: 'akteur', x: 70, y: 40, text: 'Mitarbeiter' },
-        { id: 'sup', typ: 'akteur', x: 700, y: 140, text: '{3}' },
-        { id: 'admin', typ: 'akteur', x: 700, y: 300, text: 'Admin' },
+        { id: 'sup', typ: 'akteur', x: 770, y: 140, text: '{3}' },
+        { id: 'admin', typ: 'akteur', x: 770, y: 300, text: 'Admin' },
         { id: 'erfassen', typ: 'anwendungsfall', x: 220, y: 50, w: 160, text: 'Ticket erfassen' },
-        { id: 'dublette', typ: 'anwendungsfall', x: 430, y: 50, w: 170, text: 'Doppelte Tickets prüfen' },
+        { id: 'dublette', typ: 'anwendungsfall', x: 500, y: 50, w: 170, text: 'Doppelte Tickets prüfen' },
         { id: 'sms', typ: 'anwendungsfall', x: 220, y: 190, w: 160, text: 'SMS an Bereitschaft senden' },
-        { id: 'bearbeiten', typ: 'anwendungsfall', x: 430, y: 160, w: 160, text: 'Ticket bearbeiten' },
-        { id: 'benutzer', typ: 'anwendungsfall', x: 430, y: 310, w: 160, text: '{4}' },
+        { id: 'bearbeiten', typ: 'anwendungsfall', x: 500, y: 160, w: 160, text: 'Ticket bearbeiten' },
+        { id: 'benutzer', typ: 'anwendungsfall', x: 500, y: 310, w: 160, text: '{4}' },
       ],
       kanten: [
         { von: 'ma', nach: 'erfassen', typ: 'assoziation' },
@@ -145,7 +186,7 @@ export const aufgaben = [
       '[2] Die SMS gibt es nur, wenn die Störung dringend ist → «extend» mit Bedingung.',
       '[3] Akteure sind Rollen außerhalb des Systems. Der Supporter bearbeitet Tickets.',
       '[4] Anwendungsfälle beschreiben eine Tätigkeit aus Sicht des Akteurs: Gegenstand + Verb – „Benutzer verwalten".',
-      'Weil der Admin zum Supporter generalisiert ist, darf er auch Tickets bearbeiten, ohne eigene Linie dorthin.',
+      'Der Supporter ist der allgemeinere Akteur, auf ihn zeigt das Dreieck. Der Admin erbt von ihm und darf deshalb auch Tickets bearbeiten, ohne eigene Linie dorthin.',
     ],
   },
   {
@@ -165,13 +206,13 @@ export const aufgaben = [
         { id: 'biblio', typ: 'akteur', x: 230, y: 240, text: 'Bibliothekar', marke: 2 },
         { id: 'ausleihen', typ: 'anwendungsfall', x: 230, y: 60, w: 150, text: 'Buch ausleihen' },
         { id: 'ausweis', typ: 'anwendungsfall', x: 560, y: 60, w: 160, text: 'Ausweis prüfen' },
-        { id: 'gebuehr', typ: 'anwendungsfall', x: 560, y: 230, w: 170, text: 'Mahngebühr erheben' },
-        { id: 'zurueck', typ: 'anwendungsfall', x: 380, y: 160, w: 150, text: 'Buch zurückgeben' },
+        { id: 'gebuehr', typ: 'anwendungsfall', x: 575, y: 195, w: 170, text: 'Mahngebühr erheben' },
+        { id: 'zurueck', typ: 'anwendungsfall', x: 310, y: 165, w: 150, text: 'Buch zurückgeben' },
       ],
       kanten: [
         { von: 'leser', nach: 'ausleihen', typ: 'assoziation' },
         { von: 'ausweis', nach: 'ausleihen', typ: 'abhaengigkeit', text: '«include»', marke: 1 },
-        { von: 'gebuehr', nach: 'zurueck', typ: 'abhaengigkeit', text: '«extend»\n[Buch überfällig]', textSeite: -1, textPos: 0.62, marke: 3 },
+        { von: 'gebuehr', nach: 'zurueck', typ: 'abhaengigkeit', text: '«extend»\n[Buch überfällig]', textSeite: -1, marke: 3 },
         { von: 'ausleihen', nach: 'zurueck', typ: 'assoziation', marke: 4 },
         { von: 'biblio', nach: 'zurueck', typ: 'assoziation' },
       ],
@@ -374,9 +415,9 @@ export const aufgaben = [
       'Anwendungsfälle **Kurs buchen**, **Mitgliedschaft prüfen**, **Auf Warteliste setzen**, **Kurs anlegen** innerhalb der Systemgrenze',
       'Assoziation Mitglied – Kurs buchen und Trainer – Kurs anlegen',
       '**«include»** gestrichelt von „Kurs buchen" **zu** „Mitgliedschaft prüfen"',
-      '**«extend»** gestrichelt von „Auf Warteliste setzen" **zu** „Kurs buchen", Bedingung [Kurs voll] angegeben',
+      '**«extend»** gestrichelt von „Auf Warteliste setzen" **zu** „Kurs buchen", nicht umgekehrt',
     ],
-    hinweise: 'Der Trainer braucht **keine** eigene Linie zu „Kurs buchen" – das erbt er über die Generalisierung.',
+    hinweise: 'Der Trainer braucht **keine** eigene Linie zu „Kurs buchen" – das erbt er über die Generalisierung. Die Bedingung am «extend»-Pfeil (als Notiz `Condition: {Kurs voll}`, hier kurz [Kurs voll]) und ein Erweiterungspunkt „EP: Warteliste" in der Ellipse „Kurs buchen" sind zusätzlich richtig, hier aber nicht verlangt.',
   },
   {
     id: 'af-z2',
@@ -554,7 +595,7 @@ export const aufgaben = [
     sp: 'AP1-11-2-1',
     k: ['K1', 'K3', 'K4', 'K5'],
     titel: 'Paketstation',
-    text: 'Für die Software einer **Paketstation** ist erst ein Akteur mit einem Anwendungsfall gezeichnet. Vervollständige das Diagramm. Zeichne auch die Systemgrenze mit dem Namen des Systems und den Erweiterungspunkt ein.\n- Der Empfänger kann ein Paket abholen. Dabei wird immer der Abholcode geprüft.\n- Falls gewünscht, kann er sich beim Abholen eine Quittung drucken lassen.\n- Der Zusteller kann ein Paket einlegen. Dazu muss immer ein freies Fach zugewiesen werden.',
+    text: 'Für die Software einer **Paketstation** ist erst ein Akteur mit einem Anwendungsfall gezeichnet. Vervollständige das Diagramm. Zeichne auch die Systemgrenze mit dem Namen des Systems und den Erweiterungspunkt ein.\n- Der Empfänger kann ein Paket abholen. Dabei wird immer der Abholcode geprüft.\n- Falls gewünscht, kann er beim Abholen gleich eine Rücksendung aufgeben.\n- Der Zusteller kann ein Paket einlegen. Dazu muss immer ein freies Fach zugewiesen werden.',
     vorlage: {
       breite: 480,
       hoehe: 170,
@@ -573,7 +614,7 @@ export const aufgaben = [
         { id: 'zust', typ: 'akteur', x: 70, y: 290, text: 'Zusteller', hervor: true },
         ...paketAbholen.knoten,
         { id: 'code', typ: 'anwendungsfall', x: 555, y: 67, w: 165, text: 'Abholcode prüfen', hervor: true },
-        { id: 'quittung', typ: 'anwendungsfall', x: 230, y: 200, w: 180, text: 'Quittung drucken', hervor: true },
+        { id: 'retoure', typ: 'anwendungsfall', x: 230, y: 200, w: 180, text: 'Rücksendung aufgeben', hervor: true },
         { id: 'einlegen', typ: 'anwendungsfall', x: 230, y: 305, w: 180, text: 'Paket einlegen', hervor: true },
         { id: 'fach', typ: 'anwendungsfall', x: 555, y: 305, w: 165, text: 'Fach zuweisen', hervor: true },
       ],
@@ -582,7 +623,7 @@ export const aufgaben = [
         { von: 'emp', nach: 'abholen', typ: 'assoziation' },
         { von: 'zust', nach: 'einlegen', typ: 'assoziation', hervor: true },
         { von: 'abholen', nach: 'code', typ: 'abhaengigkeit', text: '«include»', hervor: true },
-        { von: 'quittung', nach: 'abholen', typ: 'abhaengigkeit', text: '«extend»', hervor: true },
+        { von: 'retoure', nach: 'abholen', typ: 'abhaengigkeit', text: '«extend»', hervor: true },
         { von: 'einlegen', nach: 'fach', typ: 'abhaengigkeit', text: '«include»', hervor: true },
       ],
     },
@@ -591,12 +632,12 @@ export const aufgaben = [
       'Neuer Akteur **Zusteller** mit Linie zu „Paket einlegen"',
       '**«include»** gestrichelt von „Paket abholen" **zu** „Abholcode prüfen"',
       '**«include»** gestrichelt von „Paket einlegen" **zu** „Fach zuweisen"',
-      '**«extend»** gestrichelt von „Quittung drucken" **zu** „Paket abholen"',
-      'Erweiterungspunkt in der Ellipse „Paket abholen", mit einem Strich vom Namen getrennt, z. B. „EP: Quittung"',
+      '**«extend»** gestrichelt von „Rücksendung aufgeben" **zu** „Paket abholen"',
+      'Erweiterungspunkt in der Ellipse „Paket abholen", mit einem Strich vom Namen getrennt, z. B. „EP: Rücksendung"',
       'Keine Generalisierung zwischen Empfänger und Zusteller: Keiner kann alles, was der andere kann',
     ],
-    hinweise: 'Grün ist, was du ergänzen solltest, dazu der Rahmen und der Erweiterungspunkt. Eine Notiz mit der Bedingung am «extend»-Pfeil, z. B. „Condition: {Quittung gewünscht}", ist zusätzlich richtig, hier aber nicht verlangt.',
+    hinweise: 'Grün ist, was du ergänzen solltest, dazu der Rahmen und der Erweiterungspunkt. Eine Notiz mit der Bedingung am «extend»-Pfeil, z. B. „Condition: {Rücksendung gewünscht}", ist zusätzlich richtig, hier aber nicht verlangt.',
   },
 ];
 
-export default { spickzettel, notation, aufgaben };
+export default { spickzettel, notation, notationAP1, aufgaben };

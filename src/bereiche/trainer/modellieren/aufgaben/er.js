@@ -66,6 +66,18 @@ export const notation = {
   ],
 };
 
+// AP1: ohne die Beispielpaare aus den Übungen, dazu der Fremdschlüssel in der leeren Ellipse
+export const notationAP1 = {
+  text: notation.text,
+  diagramm: notationDiagramm,
+  punkte: [
+    ...notation.punkte.slice(0, 2),
+    '**1:1** – je eins auf beiden Seiten (Land – Hauptstadt). **1:n** – eins zu vielen (Regal – Buch). **n:m** – viele zu vielen (Autor – Buch).',
+    notation.punkte[3],
+    'Den Zusammenhang zweier Entitäten zeigt die Beziehung. Den Namen der anderen Entität trägst du nicht noch einmal ein. Ihre Nummer (Fremdschlüssel) trägst du nur ein, wenn die Vorlage dafür eine Ellipse frei lässt.',
+  ],
+};
+
 const KARD = ['1', 'n'];
 
 // ---------- Hardware-Verleih (Fehler + Muster) ----------
@@ -747,7 +759,7 @@ export const aufgaben = [
       'NameL und Telefon hängen am Lieferanten',
       '**Menge** hängt an der Raute zwischen Zutat und Rezept',
     ],
-    hinweise: 'Acht Häkchen, je ein Punkt. Die Menge an der Raute wird am leichtesten übersehen: Sie hängt vom Rezept **und** von der Zutat ab. Die Einheit dagegen ist bei einer Zutat immer dieselbe. Welche Seite n und welche m heißt, ist egal.',
+    hinweise: 'Acht Häkchen, je ein Punkt. Benenne auch die beiden Rauten, z. B. „steht in“ und „liefert“; einen eigenen Punkt gab es in vergleichbaren Aufgaben nicht immer dafür. Die Menge an der Raute wird am leichtesten übersehen: Sie hängt vom Rezept **und** von der Zutat ab. Die Einheit dagegen ist bei einer Zutat immer dieselbe. Welche Seite n und welche m heißt, ist egal.',
   },
   {
     id: 'er-z5',
@@ -885,4 +897,4 @@ export const aufgaben = [
   },
 ];
 
-export default { spickzettel, notation, aufgaben };
+export default { spickzettel, notation, notationAP1, aufgaben };

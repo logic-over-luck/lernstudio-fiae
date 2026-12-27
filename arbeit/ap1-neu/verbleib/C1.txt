@@ -1,0 +1,29 @@
+AP1-8-2-1-K1 -> K8
+AP1-8-2-1-K2 -> K5
+AP1-8-2-1-K3 -> K2 + nachschlagen | Die Mehrfachauswahl (switch) kam in keiner der elf Prüfungen vor; der Katalog nennt als Kontrollstrukturen nur Verzweigung und Schleife.
+AP1-8-2-1-K5 -> C2-K5
+AP1-8-2-1-K6 -> K4
+AP1-8-2-1-K7 -> K3 + nachschlagen | Modulo und NICHT kamen in keiner Code-Aufgabe der elf Prüfungen vor. Im Thema steht dazu nur noch eine Zeile.
+AP1-8-2-1-K8 -> nachschlagen | War in keiner der elf Prüfungen gefragt; der Katalog nennt als Kontrollstrukturen nur Verzweigung und Schleife.
+AP1-8-2-1-K9 -> K8
+AP1-8-2-1-K10 -> K2
+AP1-8-2-3-K1 -> K1
+AP1-8-2-3-K2 -> K4
+AP1-8-2-3-K3 -> K7 + nachschlagen | Ein Aufschlag in Prozent und die Python-Division mit // kamen in keiner Code-Aufgabe der elf Prüfungen vor.
+AP1-8-2-3-K4 -> K2
+AP1-8-2-3-K6 -> K5
+AP1-8-2-3-K7 -> K8
+AP1-8-2-3-K8 -> K8 + nachschlagen | range, // und % kamen im einzigen Python-Code der elf Prüfungen nicht vor.
+AP1-8-2-3-K9 -> K8 + nachschlagen | WHILE und REPEAT … UNTIL kamen im englischen Pseudocode der elf Prüfungen nicht vor. Die Schleifenarten selbst stehen im Thema „Code erklären, Fehler finden, Pseudocode schreiben“.
+AP1-8-2-3-K10 -> K6
+AP1-8-2-5-K2 -> nachschlagen | War in keiner der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datenstrukturen“.
+AP1-8-2-5-K4 -> nachschlagen | War in keiner der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datenstrukturen“.
+AP1-8-2-5-K5 -> K5 + nachschlagen | Dass Zeilen verschieden lang sein können, steht in K5. Der Rest wurde nie eigens gefragt.
+AP1-8-2-6-K1 -> nachschlagen | War in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs.
+AP1-8-2-6-K2 -> nachschlagen | War in keiner Code-Aufgabe der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datentypen“.
+AP1-8-2-6-K5 -> K1 + nachschlagen | Den Startwert brauchst du beim Durchspielen, die Begriffe Deklaration und Initialisierung waren aber nie gefragt.
+AP1-8-2-6-K6 -> nachschlagen | War in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs.
+AP1-8-2-6-K7 -> K7 + nachschlagen | Gebraucht wurde bisher nur Punkt vor Strich. Die Rangfolge von UND und ODER war nie gefragt.
+AP1-8-2-6-K8 -> K1
+AP1-8-2-6-K10 -> nachschlagen | War in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs.
+AP1-8-2-6-K11 -> nachschlagen | War in keiner der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datentypen“.

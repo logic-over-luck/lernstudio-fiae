@@ -44,6 +44,7 @@ Der Prozessor versteht nur **Maschinencode**. Die Frage ist, **wann** dein Quell
 - **Compiler:** übersetzt das ganze Programm **vorab** in Maschinencode. Deshalb läuft es danach schnell. Beispiele: C, C++.
 - **Interpreter:** liest den Quelltext erst **zur Laufzeit** und führt ihn Zeile für Zeile aus. Das ist meist langsamer, dafür kannst du jede Änderung sofort testen. Beispiele: Python, PHP.
 - **Linker:** verbindet die übersetzten Programmteile und die benötigten Bibliotheken zu **einem ausführbaren Programm**. Er kommt nach dem Compiler.
+Java geht einen Mittelweg: Der Compiler erzeugt Zwischencode, und eine **virtuelle Maschine** führt ihn aus. Deshalb läuft dasselbe Programm unter Windows und Linux.
 Typischer Fehler: nur „der Compiler ist schneller“ schreiben. Schreib zu **beiden** Seiten, wann übersetzt wird. Genau das nennt die Lösung zu 2024H, dazu die schnelle Ausführung beim Compiler.
 
 ### K2 – Skriptsprache, Bibliothek, Framework, IDE, Debugger (Stufe 2 Verstehen)
@@ -53,7 +54,7 @@ Erklärung:
 - **Skriptsprache:** meist interpretierte Sprache für kurze Programme, oft um Abläufe zu automatisieren, z. B. Bash (Shell-Skript) oder PowerShell.
 - **Bibliothek:** Sammlung fertiger Funktionen oder Klassen. **Dein Code ruft sie auf**, z. B. um eine PDF-Datei zu erzeugen.
 - **Framework:** fertiges Programmgerüst. Es gibt Aufbau und Ablauf vor und **ruft deinen Code auf**.
-- **IDE** (integrierte Entwicklungsumgebung): Editor, Compiler oder Interpreter und Debugger **in einer Oberfläche**. Viele Tippfehler zeigt sie sofort an.
+- **IDE** (integrierte Entwicklungsumgebung): Editor, Compiler oder Interpreter und Debugger **in einer Oberfläche**. Viele Tippfehler zeigt sie sofort an. Du wählst sie danach aus, ob sie deine Sprache und dein Betriebssystem unterstützt, was sie kostet und ob sie sich mit Plug-ins erweitern lässt.
 - **Debugger:** Werkzeug für die Fehlersuche (Debugging). Du setzt einen **Haltepunkt**, lässt das Programm ab dort Schritt für Schritt laufen und siehst die Werte der Variablen.
 Typischer Fehler: „Der Debugger behebt Fehler.“ Er macht nur sichtbar, was passiert. Den Fehler findest du selbst.
 Gefragt war das bisher nie, die Begriffe stehen aber im Prüfungskatalog.
@@ -78,7 +79,7 @@ Frag dich: **Wann entsteht der Inhalt?**
 - **Statisch:** Der Inhalt wurde **vorher** erstellt und liegt fertig auf dem Server. Er bleibt **unverändert**, jeder Besucher sieht dasselbe. Beispiel: das Impressum als feste HTML-Datei.
 - **Dynamisch:** Der Inhalt entsteht erst **zur Laufzeit**, also beim Aufruf. Er hängt davon ab, was der Benutzer tut, oder von anderen Angaben, z. B. aus einer Datenbank. Beispiel: die Trefferliste einer Shop-Suche.
 Schreib immer beide Seiten hin, denn gefragt ist der Unterschied.
-Typischer Fehler: „Dynamisch heißt, dass sich etwas bewegt.“ Eine Animation kann auch in einer festen Datei stecken. Es zählt nur, ob der Inhalt erst beim Aufruf erzeugt wird.
+Typischer Fehler: „Dynamisch heißt, dass sich etwas bewegt.“ Eine Animation kann auch in einer festen Datei stecken. Es zählt, ob der Inhalt erst zur Laufzeit entsteht, also beim Aufruf oder durch eine Eingabe des Benutzers.
 
 ### K5 – Programmiersprachen für dynamische Webinhalte (Stufe 1 Wiedergeben)
 Du kannst drei Programmiersprachen für dynamische Webinhalte nennen und sagen, warum HTML und CSS nicht dazugehören.
@@ -97,7 +98,7 @@ Du kannst Klasse, Objekt, Attribut, Methode und Sichtbarkeit erklären und an ei
 Erklärung:
 Beispiel: ein Programm für eine Bücherei.
 - **Klasse:** der Bauplan, z. B. `Buch`. Er legt fest, welche Attribute und Methoden es gibt.
-- **Objekt:** ein konkretes Exemplar nach diesem Bauplan, z. B. das Buch „Faust“. Aus einer Klasse entstehen beliebig viele Objekte.
+- **Objekt:** ein konkretes Exemplar nach diesem Bauplan, z. B. das Buch „Faust“. Aus einer Klasse entstehen beliebig viele Objekte. Im Pseudocode erzeugt man eines mit `NEU`, z. B. `b = NEU Buch()`.
 - **Attribut:** eine Eigenschaft, z. B. `titel`. Jedes Objekt hat dafür seinen eigenen Wert.
 - **Methode:** was ein Objekt tun kann, z. B. `ausleihen()`.
 - **Sichtbarkeit:** von wo aus der Zugriff erlaubt ist. `public` heißt: von überall. `private` heißt: nur innerhalb der eigenen Klasse.
@@ -110,7 +111,7 @@ Du kannst prozedurale und objektorientierte Programmierung unterscheiden und zwe
 Erklärung:
 - **Prozedural:** eine Folge von Anweisungen, aufgeteilt in Funktionen. **Daten und Funktionen sind getrennt.**
 - **Objektorientiert:** **Daten (Attribute) und Funktionen (Methoden) stecken zusammen in Objekten.**
-Zwei Vorteile waren in 2026F verlangt. Als Lösung zählen:
+Zwei Vorteile waren in 2026F verlangt. Als Lösung zählen zum Beispiel:
 - **Wiederverwendbar:** Eine Klasse lässt sich in mehreren Programmen nutzen.
 - **Leichter erweiterbar und besser wartbar:** Änderungen bleiben meist in einer Klasse.
 - **Vererbung:** Eine Klasse übernimmt Attribute und Methoden einer anderen.
@@ -141,14 +142,14 @@ Typischer Fehler: „läuft schneller“. Das ist kein Vorteil der Objektorienti
 - 2025F, 3 Punkte, „erläutern“, fünf Zeilen: Eine Website soll dynamisch werden, verlangt ist der Unterschied zu einer statischen. Lösung: dynamisch heißt zur Laufzeit erzeugt, abhängig von Benutzereingaben oder anderen Parametern; statisch heißt vorher erstellt und unverändert.
 - 2025F, 3 Punkte, „nennen“: drei Programmiersprachen für dynamische Webinhalte, je 1 Punkt. HTML und CSS sind ausdrücklich ausgeschlossen.
 - 2026F, 2 Punkte, „nennen“, vier Zeilen: Eine Software kann prozedural oder objektorientiert entstehen, verlangt sind zwei Vorteile der objektorientierten Sprachen. In der Lösung stehen nur Stichworte, auch Vererbung, Kapselung und Polymorphismus zählen als Vorteil.
-- Zu K2 und K6 gibt es keine echte Frage. Im Katalog stehen die Begriffe unter „kennen, einordnen und unterscheiden“. Eine passende Übung ist deshalb: Begriffe an einem kurzen Beispiel zuordnen oder zwei davon unterscheiden.
+- Zu K2 und K6 gibt es keine echte Frage. Im Katalog stehen die Begriffe unter „kennen, einordnen und unterscheiden“. Nur die IDE steht bei der Softwareauswahl, dort heißt es „vornehmen und begründen“. Eine passende Übung ist deshalb: Begriffe an einem kurzen Beispiel zuordnen oder zwei davon unterscheiden.
 
 **Fallen:**
 - Beim Unterschied nur eine Seite erklären.
 - Dem Linker eine Übersetzung zuschreiben. Er verbindet nur, was der Compiler geliefert hat.
 - Bibliothek und Framework nach der Größe unterscheiden statt danach, wer wen aufruft.
 - Debugger und Debugging verwechseln: Das eine ist das Werkzeug, das andere die Tätigkeit.
-- „Dynamisch“ mit „bewegt“ gleichsetzen oder nur „ändert sich“ schreiben, ohne „wird beim Aufruf erzeugt“.
+- „Dynamisch“ mit „bewegt“ gleichsetzen oder nur „ändert sich“ schreiben, ohne „wird zur Laufzeit erzeugt“.
 - Ein Kriterium für die Sprachwahl nennen, ohne es zu begründen.
 - Klasse und Objekt vertauschen oder einen Wert für ein Attribut halten.
 

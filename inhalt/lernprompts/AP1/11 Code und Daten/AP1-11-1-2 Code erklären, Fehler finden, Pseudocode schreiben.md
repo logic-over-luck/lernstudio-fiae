@@ -69,7 +69,7 @@ Spiel den Code mit einem kleinen Wert durch und vergleiche mit dem, was herausko
 Beispiel: Die Stunden aller Tage sollen addiert werden, in der Schleife steht aber `summe = stunden`. „Die Summe wird in jedem Durchlauf überschrieben. Am Ende steht nur der letzte Tag darin. Die Stunden müssen addiert werden.“ Berichtigt: `summe = summe + stunden`.
 Häufige Stellen:
 - **Rechenzeichen:** In 2025H begann die Summe bei 0 und wurde malgenommen. 0 mal irgendetwas bleibt 0.
-- **Vergleich vertauscht:** In 2021H stand `-gt` (größer) statt `-lt` (kleiner). Was die Zeichen heißen, stand im Material.
+- **Vergleich vertauscht:** In 2021H stand in einem PowerShell-Skript `-gt` (größer) statt `-lt` (kleiner). Was die Zeichen heißen, stand im Material. Das `$` vor einem Namen heißt dort nur: Das ist eine Variable.
 - **Faktor:** Teil durch Ganzes `* 100` ergibt Prozent, nicht `* 1000`.
 Schreib die ganze Zeile neu hin und ändere nur das Falsche. Sind zwei Fehler angekündigt, such nach dem ersten weiter.
 
@@ -114,6 +114,7 @@ Muss zweierlei gelten, damit es weitergeht, verbindest du es mit **UND**. „5 S
 `    anzahl = anzahl + 1`
 `    stopp = frageStopp()`
 `Ende Solange`
+In einer Bedingung ist `=` eine Frage: Ist stopp gleich falsch? Sonst ist es der Befehl zum Speichern. `==` in der Bedingung ist genauso richtig.
 Den Stopp musst du **in der Schleife neu abfragen**, sonst merkt sie ihn nie. In 2022H gab es dafür 2 der 7 Punkte, für die Bedingung auch 2.
 Vorgegebene Funktionen rufst du mit genau ihrem Namen auf, z. B. `setzeMass(m[0], m[1])`.
 

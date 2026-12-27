@@ -37,7 +37,7 @@ Ziel: Eine Eingabemaske mit passenden Bedienelementen skizzieren und dabei Softw
 Das muss ich können:
 
 ### K1 – Maske mit passenden Elementen skizzieren (Stufe 3 Anwenden)
-Du kannst aus einer Beschreibung eine Eingabemaske skizzieren und für jede Angabe das passende Bedienelement wählen.
+Du kannst aus einer Beschreibung eine Bildschirmmaske skizzieren und für jede Angabe das passende Bedienelement wählen.
 
 Erklärung:
 Schreib zuerst alle Angaben aus dem Text heraus. Dann wähle für jede das Element:
@@ -45,8 +45,10 @@ Schreib zuerst alle Angaben aus dem Text heraus. Dann wähle für jede das Eleme
 - genau eine von wenigen Möglichkeiten → **Optionsfelder** (Radiobuttons, kleine Kreise)
 - genau eine von vielen → **Auswahlliste** (Dropdown, Rechteck mit Pfeil nach unten), sie spart Platz und verhindert Tippfehler
 - ja/nein oder mehrere zugleich → **Kontrollkästchen** (Checkboxen, kleine Quadrate)
-- etwas auslösen → **Schaltfläche**, z. B. „Speichern“
-So zeichnest du: ein Rahmen, oben der Titel, darunter je Zeile links die Beschriftung und rechts das Feld, ganz unten die Schaltflächen.
+- Datum → Eingabefeld mit Format „TT.MM.JJJJ“ oder ein Kalender zum Anklicken
+- etwas auslösen → **Schaltfläche**, z. B. „Speichern“ oder „Abbrechen“
+- Daten nur anzeigen → Text mit Beschriftung, z. B. „Guthaben: 12 €“, bei mehreren Datensätzen eine **Tabelle** mit Spaltenüberschriften
+So zeichnest du: ein Rahmen, oben der Titel, darunter je Zeile links die Beschriftung und rechts das Feld, ganz unten die Schaltflächen. Bei Optionsfeldern und Kontrollkästchen steht der Text jeder Möglichkeit rechts neben dem Zeichen.
 Typischer Fehler: Kontrollkästchen, obwohl nur eine Möglichkeit gelten darf. Bei der Kleidergröße könnte man dann S und L zugleich ankreuzen.
 
 ### K2 – Regeln der Softwareergonomie (Stufe 3 Anwenden)
@@ -55,7 +57,7 @@ Du kannst Regeln der Softwareergonomie nennen und in deiner Skizze anwenden.
 Erklärung:
 Softwareergonomie heißt: Die Maske ist leicht und mit wenig Fehlern zu bedienen. Diese Regeln siehst du in einer Skizze:
 - **Gruppieren:** Was zusammengehört, steht zusammen, z. B. Straße, PLZ und Ort in einem Rahmen „Adresse“.
-- **Einheitlich anordnen:** Beschriftungen immer an derselben Stelle, Felder bündig, Schaltflächen gleich groß und immer am selben Platz.
+- **Einheitlich anordnen:** Beschriftungen immer an derselben Stelle, Felder bündig, Schaltflächen gleich groß und immer am selben Platz. Die wichtigste darf auffallen, z. B. durch Farbe.
 - **Verständlich beschriften:** ganze Wörter statt Abkürzungen. Pflichtfelder mit * und dem Hinweis „* Pflichtfeld“.
 - **Klare Fehlermeldungen:** Sie sagen, **was** falsch ist und **wie** es richtig geht. „Bitte eine Postleitzahl mit fünf Ziffern eingeben“ statt „Fehler 17“.
 Typischer Fehler: nur „übersichtlich“ schreiben. Sag, wodurch die Maske übersichtlich wird.
@@ -74,11 +76,11 @@ Du kannst Anforderungen der Barrierefreiheit an eine Maske nennen und sagen, wem
 
 Erklärung:
 Barrierefrei heißt: Auch Menschen mit einer Einschränkung können die Maske benutzen.
-- **Kontrast:** dunkle Schrift auf hellem Grund. Das hilft Menschen, die schlecht sehen.
+- **Kontrast:** Schrift und Hintergrund unterscheiden sich deutlich in der Helligkeit, z. B. dunkle Schrift auf hellem Grund. Das hilft Menschen, die schlecht sehen.
 - **Schrift vergrößerbar**, ohne dass Text abgeschnitten wird.
 - **Beschriftung an jedem Feld:** Ein Screenreader liest sie blinden Menschen vor.
 - **Tastatur:** Jedes Feld und jede Schaltfläche ist ohne Maus erreichbar, z. B. mit der Tab-Taste. Das hilft, wenn jemand keine Maus bedienen kann.
-- **Nicht nur Farbe:** Ein rotes Feld bekommt zusätzlich ein Zeichen oder einen Text. Manche Menschen unterscheiden Rot und Grün nicht.
+- **Nicht nur Farbe:** Ein rotes Feld bekommt zusätzlich ein Zeichen oder einen Text. Manche Menschen unterscheiden Rot und Grün nicht. Blinde Menschen sehen die Farbe gar nicht, und der Screenreader sagt sie meist nicht an.
 Typischer Fehler: „keine Farben benutzen“. Farbe ist erlaubt, sie darf nur nicht der einzige Hinweis sein.
 
 ## Lehrnotiz: Bildschirmmaske entwerfen

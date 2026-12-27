@@ -41,9 +41,10 @@ Du kannst Startknoten, Aktion, Entscheidung mit Bedingungen, Zusammenführung un
 
 Erklärung:
 - **Startknoten:** gefüllter Kreis. **Endknoten:** gefüllter Kreis mit Ring.
-- **Aktion:** Rechteck mit runden Ecken, darin eine Tätigkeit, z. B. „Gerät prüfen“.
+- **Aktion:** Rechteck mit runden Ecken, darin eine Tätigkeit, z. B. „Gerät prüfen“ oder kurz „Prüfung“.
 - **Entscheidung:** Raute, ein Pfeil hinein, mehrere hinaus. An **jedem** Ausgang steht eine Bedingung in eckigen Klammern, z. B. `[Garantie]` und `[keine Garantie]`.
 - **Zusammenführung:** auch eine Raute, aber mehrere Pfeile hinein und einer hinaus, ohne Bedingung.
+Die Notationshilfe in der Prüfung (z. B. 2025H) zeigt auch eine Raute, die beides zugleich ist. Die brauchst du nicht, zwei einzelne sind genauso richtig.
 Verbunden wird alles mit Pfeilen in Ablaufrichtung.
 Die Bedingungen müssen jeden Fall genau einmal abdecken: `[Kosten < 50 €]` und `[Kosten >= 50 €]`. Bei `<` und `>` fehlt der Fall „genau 50 €“.
 **Prüfen ist eine Aktion, das Ergebnis steht an der Raute dahinter.** In 2025H gab es für beides zusammen 2 Punkte.
@@ -60,7 +61,7 @@ Beispiel: Kaffee kochen und Tisch decken laufen gleichzeitig, danach wird gefrü
 **Raute oder Balken?**
 - Raute: Es wird nur **ein** Weg genommen (oder).
 - Balken: Es werden **alle** Wege genommen (und).
-An den Pfeilen eines Balkens stehen keine Bedingungen.
+An die Pfeile, die **aus** einem Balken kommen, schreibst du keine Bedingung, denn es werden ja alle Wege genommen. Kommt der Pfeil **in** den Balken von einer Entscheidung, trägt er deren Bedingung.
 Typischer Fehler: nach der Teilung mit einer Raute zusammenführen. Eine Raute wartet nicht auf die anderen Zweige.
 
 ### K3 – Ablauf aus einem Text vollständig zeichnen (Stufe 3 Anwenden)
@@ -72,12 +73,13 @@ Geh Zeile für Zeile und übersetze:
 - „Ist …“, „falls“, „sonst“ → Raute mit Bedingungen
 - „gleichzeitig“ → zwei Balken
 - „ist beendet“ → Pfeil zum Endknoten
-Für einen reinen Vergleich reicht die Raute ohne Aktion. In der Lösung zu 2025H steht die Frage, ob der Betrag mindestens 1.000 € ist, nur als Raute da, direkt hinter der vorigen.
-- „wird wiederholt“, „noch einmal“ → Pfeil **zurück** vor die Aktion, die noch einmal kommt (war noch nie dran, ist aber schnell gelernt)
+- „wird wiederholt“, „noch einmal“ → Pfeil **zurück** vor die Aktion, die noch einmal kommt (war noch nie dran)
+Für einen reinen Vergleich reicht die Raute ohne Aktion, so wie in der Lösung zu 2025H beim Vergleich mit 1.000 €.
 **Hier laufen Wege zusammen, setz eine Raute davor:**
-- Derselbe Schritt kommt im Text zweimal vor, z. B. „Gerät zurückschicken“ nach zwei Prüfungen. Zeichne ihn einmal.
+- Derselbe Schritt kommt zweimal vor, z. B. „Gerät zurückschicken“ nach zwei Prüfungen. Zeichne ihn einmal.
 - Der Text sagt „oder“: „Ist es günstig **oder** stimmt der Kunde zu, wird repariert.“
 - Ein Pfeil kommt von weiter unten zurück.
+- Mehrere Wege führen zum selben Endknoten.
 **Zum Schluss prüfen:** Hat jeder Ausgang einer Entscheidung eine Bedingung? Kommt jeder Weg an einem Endknoten an? Es dürfen auch zwei sein.
 Punkte in 2025H (9): zwei Prüfungen mit Entscheidung je 2, die beiden gleichzeitigen Aktionen, die Balken, die Ablehnung und der Endknoten je 1.
 
@@ -96,7 +98,7 @@ Beispiel: Während ein Paket gepackt wird, druckt ein zweiter Zweig nur ein Etik
 Du kannst an den Symbolen erkennen, ob ein Ablauf als EPK, in BPMN oder als Aktivitätsdiagramm dargestellt ist.
 
 Erklärung:
-Abläufe kann man auch anders darstellen. Du musst EPK und BPMN nur **erkennen**. Schau auf die Form, die es nur dort gibt:
+Abläufe kann man auch anders darstellen. Der Katalog zeigt EPK und BPMN nur im Anhang, deshalb reicht es, sie zu **erkennen**. Schau auf die Form, die es nur dort gibt:
 - **EPK** (ereignisgesteuerte Prozesskette): **Sechsecke**. Darin steht ein Ereignis, also ein Zustand, der eingetreten ist, z. B. „Gerät ist geprüft“. Dazwischen liegen Tätigkeiten in Rechtecken mit runden Ecken. Verzweigt wird an **Kreisen** mit ∧, ∨ oder XOR.
 - **BPMN** (Business Process Modeling Notation): **Rauten mit einem Zeichen darin** (X, Kreis oder Plus). Ereignisse sind Kreise, am Start mit dünnem und am Ende mit dickem Rand. Oft liegt alles in einem Rahmen mit Bahnen, dem **Pool**.
 - **Aktivitätsdiagramm:** gefüllter Startkreis, **leere** Rauten, dicke Balken.
@@ -113,7 +115,7 @@ Typischer Fehler: auf das Rechteck mit runden Ecken schauen. Das gibt es in alle
 **Schon geprüft:** In 1 von 11 Prüfungen: 2025H 9 Punkte (K1, K2, K3). K4 und K5 waren noch nie dran. Schwimmbahnen, Ablaufende und Konnektor standen aber in der Notationshilfe von 2025H.
 
 **Kerngedanken:**
-- Raute und Balken gibt es je zweimal, zum Öffnen und zum Schließen. Was eine Entscheidung trennt, führt eine Raute zusammen. Was eine Teilung trennt, führt ein Balken zusammen.
+- Raute und Balken gibt es je zweimal, zum Öffnen und zum Schließen. Was eine Entscheidung trennt, führt eine Raute zusammen. Was eine Teilung trennt, führt ein Balken zusammen. Die Notationshilfe zeigt auch Zeichen, die beides zugleich sind. Nötig sind sie nie.
 - Warum die Raute vor einer Aktion mit zwei Zugängen: Zwei Pfeile direkt in eine Aktion bedeuten in UML „auf beide warten“. Es kommt aber nur einer an.
 - Der Unterschied zum Anwendungsfalldiagramm: Dort steht, wer was tun kann. Hier steht, was nacheinander passiert.
 - Das Zeichen `[…]` heißt Bedingung. Die beiden Texte müssen nicht wörtlich Gegenteile sein, aber zusammen alles abdecken.

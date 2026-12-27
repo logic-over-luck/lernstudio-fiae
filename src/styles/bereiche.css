@@ -789,6 +789,20 @@ mark.treffer {
   font-size: var(--t-s);
   white-space: nowrap;
 }
+/* Handy: Punkteangabe unter den Titel, sonst läuft die Zeile aus dem Kasten */
+@media (max-width: 640px) {
+  .wichtigkeit__liste--nummern .wichtigkeit__sp {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+  .wichtigkeit__liste--nummern .wichtigkeit__sp-titel {
+    flex: 1 0 calc(100% - 80px);
+    overflow-wrap: anywhere;
+  }
+  .wichtigkeit__liste--nummern .wichtigkeit__sp svg {
+    display: none;
+  }
+}
 .wichtigkeit__leer {
   padding: 0 var(--s-3) var(--s-3) calc(150px + var(--s-6));
 }
@@ -1633,6 +1647,9 @@ mark.treffer {
 .palette__eintrag[aria-selected='true'] {
   background: var(--akzent-weich);
   color: var(--akzent);
+}
+.palette__eintrag > svg {
+  flex: none;
 }
 .palette__text {
   display: flex;
@@ -2780,6 +2797,7 @@ body {
   }
 }
 .wichtigkeit__neu {
+  margin-bottom: var(--s-4);
   display: flex;
   flex-direction: column;
   gap: var(--s-3);

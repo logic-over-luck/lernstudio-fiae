@@ -90,7 +90,7 @@ function WichtigkeitKlassen({ raum }) {
                     <span class="gedaempft tabellenziffern">{x.wichtig.rang}.</span> {x.titel}
                   </span>
                   <ZustandMarke stand={stand} id={x.id} />
-                  <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${x.wichtig.x} von ${x.wichtig.n} · ${zahl(x.wichtig.punkte)} P.` : 'noch nie dran'}</span>
+                  <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${zahl(x.punkteNeu)} P. seit 2025 · ${zahl(x.wichtig.punkte)} insgesamt` : 'noch nie dran'}</span>
                   <Icon name="arrow-right" groesse={13} />
                 </a>
               </li>

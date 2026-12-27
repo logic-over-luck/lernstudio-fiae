@@ -1,0 +1,9 @@
+AP1-8-4-1-K1 -> K1
+AP1-8-4-1-K2 -> K2
+AP1-8-4-1-K3 -> K3
+AP1-8-4-1-K4 -> K4
+AP1-8-4-1-K5 -> K2 + K6
+AP1-8-4-1-K6 -> K6
+AP1-8-4-1-K7 -> K5
+AP1-8-4-1-K8 -> nachschlagen | War in keiner der sechs ER-Aufgaben gefragt und steht nicht im AP1-Teil des Katalogs.
+AP1-8-4-1-K9 -> nachschlagen | War in keiner der sechs ER-Aufgaben gefragt; in der Prüfung steht meist einfach „Entität“.

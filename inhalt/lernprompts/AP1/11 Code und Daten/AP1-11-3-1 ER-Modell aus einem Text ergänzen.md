@@ -40,6 +40,7 @@ Das muss ich können:
 Du kannst Entitäten als Rechteck, Beziehungen als Raute, Attribute als Ellipse und den Primärschlüssel unterstrichen zeichnen.
 
 Erklärung:
+Ein **ER-Modell** (Entity-Relationship-Modell) ist eine Zeichnung. Sie zeigt, worüber Daten gespeichert werden und wie das zusammenhängt. In der Prüfung heißt es auch ERM, ERD, ER-Diagramm oder Datenmodell.
 Das sind die Zeichen der Chen-Notation:
 - **Rechteck = Entität:** ein Ding, über das Daten gespeichert werden, z. B. Kunde oder Gerät.
 - **Raute = Beziehung:** steht zwischen zwei Rechtecken. Darin steht ein Verb, z. B. „leiht“.
@@ -55,7 +56,7 @@ Geh den Text Satz für Satz durch:
 - Ding oder Person, über die mehrere Angaben gespeichert werden → **Rechteck**
 - Eigenschaft davon → **Ellipse**
 - Verb, das zwei Dinge verbindet → **Raute**
-Prüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert.
+Prüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert. Verlangt die Aufgabe ein Modell ohne doppelte Daten („redundanzfrei“, 2024H), ist genau das gemeint.
 
 ### K3 – Primärschlüssel, notfalls selbst anlegen (Stufe 3 Anwenden)
 Du kannst für jede Entität einen Primärschlüssel festlegen und unterstreichen, auch wenn der Text keinen nennt.
@@ -71,7 +72,7 @@ Der **Primärschlüssel** kennzeichnet jeden Datensatz eindeutig, z. B. die Kund
 Du kannst aus dem Text die Kardinalität 1:1, 1:n oder n:m bestimmen und an die richtige Seite schreiben.
 
 Erklärung:
-Stell immer **zwei** Fragen. Beispiel Regal und Buch:
+Die **Kardinalität** sagt, wie viele von der einen Seite zu einem von der anderen gehören: 1 oder viele (n, m). Stell immer **zwei** Fragen. Beispiel Regal und Buch:
 - Wie viele Bücher stehen in einem Regal? Viele → **n beim Buch**.
 - In wie vielen Regalen steht ein Buch? In einem → **1 beim Regal**.
 Ergebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.
@@ -79,7 +80,7 @@ Ergebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.
 - Zweimal „eins“ → **1:1**, z. B. Land und Hauptstadt.
 n und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.
 **Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.
-**Mehrzahl heißt nicht immer „viele“.** 2023H schrieb „Tätigkeiten, welche durch Mitarbeiter durchgeführt werden“. Gemeint war: Jede Tätigkeit macht ein Mitarbeiter, also 1:n. Einen Hinweis gab die Vorlage: Bei den Tätigkeiten war genau eine Ellipse für die Mitarbeiternummer frei.
+**Mehrzahl heißt nicht immer „viele“.** 2023H schrieb „Tätigkeiten, welche durch Mitarbeiter … durchgeführt werden“. Gemeint war: Jede Tätigkeit macht ein Mitarbeiter, also 1:n. Einen Hinweis gab die Vorlage: An den Tätigkeiten waren drei Ellipsen leer. Zwei brauchte man für Start und Ende, die dritte für die Nummer des Mitarbeiters. Eine einzige Nummer reicht nur, wenn jede Tätigkeit genau einen Mitarbeiter hat.
 Typischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.
 
 ### K5 – Attribut an der Beziehung (Stufe 3 Anwenden)

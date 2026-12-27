@@ -44,7 +44,7 @@ export function heuteImFokus(stand, index, raumId) {
       sp,
       block,
       etikett: 'Nächstes Thema',
-      grund: `Nummer ${sp.wichtig.rang} deiner Lernreihenfolge: ${pruefungenText(sp.wichtig)}${sp.wichtig.punkte ? `, ${punkteText(sp.wichtig)}` : ''}.`,
+      grund: `Nummer ${sp.wichtig.rang} deiner Lernreihenfolge. ${pruefungenText(sp.wichtig)}${sp.wichtig.punkte ? `, ${punkteText(sp.wichtig)}${sp.punkteNeu ? `, davon ${sp.punkteNeu} seit 2025` : ''}` : ''}.`,
     }));
     return { haupt: vorschlaege[0] ?? null, weitere: vorschlaege.slice(1, 4), ...rest };
   }

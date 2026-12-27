@@ -7,6 +7,8 @@ const RAUM = ['AP1'];
 const OPT_SPALTEN = ['Titel', 'KursNr', 'Name', 'Telefon', 'LehrerNr', 'Raum'];
 const OPT_TYP = ['INTEGER', 'VARCHAR(50)', 'DATE', 'DECIMAL(8,2)'];
 
+const OPT_SCHRITT = ['als Erstes', 'als Zweites', 'als Drittes', 'als Viertes', 'als Fünftes', 'als Sechstes'];
+
 export default [
   {
     id: 'c8-1',
@@ -184,17 +186,17 @@ export default [
     sp: SP,
     k: ['K1', 'K3'],
     titel: 'Eine Tabelle oder zwei für den Campingplatz?',
-    text: 'Ein Campingplatz speichert jede Buchung in einer Tabelle, zusammen mit Name, Anschrift und Kennzeichen des Gastes. Viele Gäste kommen jedes Jahr wieder. Sie schlagen vor, zwei verknüpfte Tabellen anzulegen: **Gast** und **Buchung**.\na) Beschreiben Sie den Vorteil Ihres Vorschlags gegenüber der einen großen Tabelle.\nb) Geben Sie für beide Tabellen einen geeigneten Primärschlüssel an.\nc) Beschreiben Sie, wie die beiden Tabellen verknüpft werden.',
-    musterText: 'a) Name, Anschrift und Kennzeichen eines Gastes werden nur noch einmal gespeichert, egal wie oft er bucht. Das verringert die Redundanz. Zieht ein Gast um, wird die Anschrift nur an einer Stelle geändert, und die Daten bleiben widerspruchsfrei.\nb) Tabelle Gast: GastNr. Tabelle Buchung: BuchungsNr.\nc) Die Tabelle Buchung bekommt zusätzlich die Spalte GastNr als Fremdschlüssel. Er verweist auf den Primärschlüssel GastNr in der Tabelle Gast. So gehört jede Buchung zu genau einem Gast.',
+    text: 'Ein Campingplatz speichert jede Buchung in einer Tabelle, zusammen mit Name, Anschrift und Telefonnummer des Gastes. Viele Gäste kommen jedes Jahr wieder. Sie schlagen vor, zwei verknüpfte Tabellen anzulegen: **Gast** und **Buchung**.\na) Beschreiben Sie den Vorteil Ihres Vorschlags gegenüber der einen großen Tabelle.\nb) Geben Sie für beide Tabellen einen geeigneten Primärschlüssel an.\nc) Beschreiben Sie, wie die beiden Tabellen verknüpft werden.',
+    musterText: 'a) Name, Anschrift und Telefonnummer eines Gastes werden nur noch einmal gespeichert, egal wie oft er bucht. Das verringert die Redundanz. Zieht ein Gast um, wird die Anschrift nur an einer Stelle geändert, und die Daten bleiben widerspruchsfrei.\nb) Tabelle Gast: GastNr. Tabelle Buchung: BuchungsNr.\nc) Die Tabelle Buchung bekommt zusätzlich die Spalte GastNr als Fremdschlüssel. Er verweist auf den Primärschlüssel GastNr in der Tabelle Gast. So gehört jede Buchung zu genau einem Gast.',
     pruefliste: [
       'a) Gästedaten stehen **nur einmal** da, also weniger Redundanz',
       'a) Eine **Folge** genannt, z. B. Änderung an nur einer Stelle oder keine Widersprüche',
-      'b) Für **Gast** eine eindeutige Nummer gewählt, nicht den Namen',
+      'b) Für **Gast** eine eindeutige Nummer gewählt, nicht den Namen oder die Telefonnummer',
       'b) Für **Buchung** eine eigene eindeutige Nummer gewählt',
       'c) **Fremdschlüssel in der Tabelle Buchung**, nicht in der Tabelle Gast',
       'c) Er **verweist auf den Primärschlüssel** der Tabelle Gast',
     ],
-    hinweise: 'Der Fremdschlüssel steht in Buchung, weil es zu einem Gast viele Buchungen geben kann. In der Tabelle Gast wäre nur Platz für eine einzige BuchungsNr. Wie du die Nummern nennst, ist egal.',
+    hinweise: 'Der Fremdschlüssel steht in Buchung, weil es zu einem Gast viele Buchungen geben kann. In der Tabelle Gast wäre nur Platz für eine einzige BuchungsNr. Die Telefonnummer taugt nicht als Primärschlüssel: Zwei Gäste aus einem Haushalt können dieselbe haben, und sie kann sich ändern. Wie du die Nummern nennst, ist egal.',
   },
   {
     id: 'c8-6',
@@ -268,11 +270,11 @@ export default [
       ],
     },
     pruefliste: [
-      'GueltigBis: **DATE**',
+      'GueltigBis: **DATE** (DATETIME geht auch, die Uhrzeit wird hier nur nicht gebraucht)',
       'GueltigBis: Begründung mit **Datum vergleichen, berechnen oder sortieren**',
       'KartenNr: ein **Texttyp** (CHAR oder VARCHAR), keine Zahl',
       'KartenNr: Begründung mit den **führenden Nullen**',
-      'Preis: **DECIMAL** mit zwei Nachkommastellen',
+      'Preis: **DECIMAL**, z. B. DECIMAL(6,2)',
       'Preis: Begründung mit **genauem Geldbetrag** (keine Rundungsfehler)',
       'AnzahlBesuche: **INTEGER**',
       'AnzahlBesuche: Begründung mit **ganzer Zahl** oder **zählen und rechnen**',
@@ -325,6 +327,30 @@ export default [
       'Mit **DATE** weiß die Datenbank, dass es ein Datum ist, und sortiert nach der Zeit.',
       '**DOUBLE** speichert viele Kommazahlen nur angenähert. Beim Summieren können Rundungsfehler entstehen. **DECIMAL** ist auf den Cent genau.',
       'Rechnen kann man nur mit Zahlen. Die Einheit „Tage“ gehört in den Spaltennamen, z. B. LagerdauerTage. **DATE** wäre ein bestimmter Kalendertag, keine Dauer.',
+    ],
+  },
+  {
+    id: 'c8-9',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K5'],
+    titel: 'Datenbank für ein Tierheim: Was kommt wann?',
+    text: 'Ein Tierheim bekommt eine Datenbank. Mit der Leitung ist schon geklärt, welche Daten gebraucht werden. Im Projektplan stehen die übrigen Arbeiten durcheinander. An welcher Stelle kommt jede dran?',
+    felder: [
+      { id: 'a', label: 'Aus dem ER-Modell die Tabellen Tier, Rasse und Vermittlung mit ihren Schlüsseln ableiten', optionen: OPT_SCHRITT, erwartet: 'als Zweites' },
+      { id: 'b', label: 'Die Datenbank auf dem Server anlegen', optionen: OPT_SCHRITT, erwartet: 'als Viertes' },
+      { id: 'c', label: 'Ein ER-Modell mit Tieren, Rassen und Vermittlungen zeichnen', optionen: OPT_SCHRITT, erwartet: 'als Erstes' },
+      { id: 'd', label: 'Mit Beispieldaten prüfen, ob alle Anforderungen erfüllt sind', optionen: OPT_SCHRITT, erwartet: 'als Fünftes' },
+      { id: 'e', label: 'Die Datenbank im Alltag nutzen und pflegen', optionen: OPT_SCHRITT, erwartet: 'als Sechstes' },
+      { id: 'f', label: 'Festlegen, welche Daten im Tierheim und welche in der Außenstelle liegen', optionen: OPT_SCHRITT, erwartet: 'als Drittes' },
+    ],
+    loesung: [
+      'Zuerst das Bild ohne Technik: das ER-Modell (**konzeptioneller Entwurf**).',
+      'Dann werden daraus Tabellen mit Schlüsseln (**logischer Entwurf**).',
+      'Danach steht fest, wo die Daten liegen (**Verteilung im Netz**).',
+      'Erst jetzt wird die Datenbank wirklich angelegt (**physischer Entwurf, Implementierung**).',
+      'Zum Schluss kommen **Test und Validation**, dann **Anwendung und Wartung**.',
     ],
   },
 ];

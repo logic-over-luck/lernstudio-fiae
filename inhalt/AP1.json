@@ -464,6 +464,7 @@
       "gewicht": 4.1,
       "klasse": "A",
       "punkte": 38,
+      "punkteNeu": 32,
       "rang": 1,
       "pruef": [
         [
@@ -518,7 +519,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Beim Schreibtischtest bist du der Computer: Du führst Zeile für Zeile aus, was dasteht, nicht was gemeint sein könnte.\n- Lege eine Tabelle an: je Variable eine Spalte, je Durchlauf eine Zeile.\n- `x = x + 3` ist ein Befehl: erst rechts mit dem alten Wert rechnen, dann links speichern.\n- Was vor der Schleife steht, passiert einmal. Was in der Schleife steht, passiert in jedem Durchlauf neu.\nBeispiel:\n`summe = 10`\n`Für i von 1 bis 3`\n`    summe = summe + i`\n`Ende Für`\ni = 1 → 11, i = 2 → 13, i = 3 → 16. Ergebnis: 16.\nTypischer Fehler: den Startwert 10 vergessen oder im Kopf rechnen und dabei einen Durchlauf auslassen.",
+            "erklaerung": "Beim Schreibtischtest bist du der Computer: Du führst Zeile für Zeile aus, was dasteht, nicht was gemeint sein könnte.\n- Eine **Variable** ist ein Name, unter dem ein Wert gespeichert ist. Der Wert kann sich ändern.\n- Lege eine Tabelle an: je Variable eine Spalte, je Durchlauf eine Zeile.\n- `x = x + 3` ist ein Befehl: erst rechts mit dem alten Wert rechnen, dann links speichern.\n- Was vor der Schleife steht, passiert einmal. Was in der Schleife steht, passiert in jedem Durchlauf neu.\n- `Solange Bedingung … Ende Solange`: Vor **jedem** Durchlauf prüfst du die Bedingung neu. Ist sie falsch, geht es hinter der Schleife weiter.\nBeispiel:\n`summe = 10`\n`Für i von 1 bis 3`\n`    summe = summe + i`\n`Ende Für`\ni = 1 → 11, i = 2 → 13, i = 3 → 16. Ergebnis: 16.\nTypischer Fehler: den Startwert 10 vergessen oder im Kopf rechnen und dabei einen Durchlauf auslassen.",
             "karten": 1,
             "neu": null
           },
@@ -563,7 +564,7 @@
               "beleg:2026F-A4-bb"
             ],
             "vorgegeben": null,
-            "erklaerung": "Der Aufruf übergibt seine Werte **der Reihe nach**: der erste Wert geht in den ersten Parameter, der zweite in den zweiten. Schreib sie zuerst an den Kopf der Funktion.\n`def kasse(anzahl, preis):`\n`    summe = anzahl * preis`\n`    return (summe, summe + 5)`\n`kasse(4, 3)` → anzahl = 4, preis = 3. Zurück kommen zwei Werte in dieser Reihenfolge: 12 und 17.\n- `return` (Rückgabe) **beendet die Funktion sofort**, auch mitten in einer Schleife. Ein `Rückgabe False` am Ende zählt nur, wenn vorher nichts zurückkam.\n- `PRINT` zeigt nur etwas an, die Funktion läuft weiter.\n- Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert.\n**Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. „Kein Durchlauf erfüllt beide Bedingungen, also kommt False zurück.“",
+            "erklaerung": "Der Aufruf übergibt seine Werte **der Reihe nach**: der erste Wert geht in den ersten Parameter, der zweite in den zweiten. Schreib sie zuerst an den Kopf der Funktion.\n`def kasse(anzahl, preis):`\n`    summe = anzahl * preis`\n`    return (summe, summe + 5)`\n`kasse(4, 3)` → anzahl = 4, preis = 3. Zurück kommen zwei Werte in dieser Reihenfolge: 12 und 17.\n- `return` (Rückgabe) **beendet die Funktion sofort**, auch mitten in einer Schleife. Ein `Rückgabe False` am Ende zählt nur, wenn vorher nichts zurückkam.\n- `PRINT` zeigt nur etwas an, die Funktion läuft weiter.\n- Gibt eine Funktion gar nichts zurück, heißt sie **Prozedur**. In C# und Java steht dann `void` davor.\n- Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert.\n**Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. in 2024H: „In der Zeile von Mitarbeiter 3 steht Raum 236 nicht, also kommt False zurück.“ Nenne die Werte aus dem Aufruf, nicht nur „kein Treffer“.",
             "karten": 1,
             "neu": null
           },
@@ -619,7 +620,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Der Ablauf ist überall gleich, nur die Zeichen sind anders. Frag zuerst: Woran sehe ich, was zusammengehört?\n- **Python:** nur an der **Einrückung**. `def` beginnt eine Funktion.\n- **C-artig** (C#, Java): an `{ }`. Vor den Namen steht der Datentyp: `int` ganze Zahl, `bool` wahr oder falsch, `int[]` Array. `==` heißt gleich, `&&` UND, `||` ODER.\n- **Englischer Pseudocode:** am Ende-Wort, z. B. `IF … THEN … ELSE … END IF`, `FOR EACH … END FOR`.\n`for (int i = 0; i < a.Length; i++)` hat drei Teile: Start bei 0, weiter solange i kleiner als die Anzahl ist, nach jedem Durchlauf i um 1 erhöhen. Bei 5 Werten läuft i von 0 bis 4.\nSteht hinter `if (…)` keine Klammer `{`, gehört nur die **eine** nächste Anweisung dazu. So war es in 2026H.\nText hinter `//` ist ein Kommentar und wird nicht ausgeführt.\n**Zur Sicherheit** (kam noch nie vor, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2.",
+            "erklaerung": "Der Ablauf ist überall gleich, nur die Zeichen sind anders. Frag zuerst: Woran sehe ich, was zusammengehört?\n- **Python:** nur an der **Einrückung**. `def` beginnt eine Funktion.\n- **C-artig** (C#, Java): an `{ }`. Vor den Namen steht der Datentyp: `int` ganze Zahl, `double` Kommazahl, `string` Text, `bool` wahr oder falsch, `int[]` Array. In Java heißt es `String` statt `string` und `boolean` statt `bool`. `==` heißt gleich, `&&` UND, `||` ODER.\n- **Pseudocode** (deutsch oder englisch): an der Einrückung, oft zusätzlich an einem Ende-Wort wie `END IF` oder `Ende Für`. In 2025H gab es kein `END IF`, da zählte nur die Einrückung.\n`for (int i = 0; i < a.Length; i++)` hat drei Teile: Start bei 0, weiter solange i kleiner als die Anzahl ist, nach jedem Durchlauf i um 1 erhöhen. Bei 5 Werten läuft i von 0 bis 4.\nSteht hinter `if (…)` keine Klammer `{`, gehört nur die **eine** nächste Anweisung dazu. So war es in 2026H.\nIn C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und wird nicht ausgeführt. In Python beginnt ein Kommentar mit `#`. Dort ist `//` eine Division ohne Nachkommastellen: `17 // 5` ist 3.\n**Zur Sicherheit** (musstest du bisher in keiner Prüfung auswerten, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2.",
             "karten": 3,
             "neu": null
           }
@@ -694,6 +695,7 @@
       "gewicht": 1.7,
       "klasse": "A",
       "punkte": 19,
+      "punkteNeu": 11,
       "rang": 4,
       "pruef": [
         [
@@ -766,7 +768,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Spiel den Code mit einem kleinen Wert durch und vergleiche mit dem, was herauskommen soll. Dann schreibst du drei Dinge: was die Zeile tut, was deshalb herauskommt, was sie tun müsste.\nBeispiel: Die Stunden aller Tage sollen addiert werden, in der Schleife steht aber `summe = stunden`. „Die Summe wird in jedem Durchlauf überschrieben. Am Ende steht nur der letzte Tag darin. Die Stunden müssen addiert werden.“ Berichtigt: `summe = summe + stunden`.\nHäufige Stellen:\n- **Rechenzeichen:** In 2025H begann die Summe bei 0 und wurde malgenommen. 0 mal irgendetwas bleibt 0.\n- **Vergleich vertauscht:** In 2021H stand `-gt` (größer) statt `-lt` (kleiner). Was die Zeichen heißen, stand im Material.\n- **Faktor:** Teil durch Ganzes `* 100` ergibt Prozent, nicht `* 1000`.\nSchreib die ganze Zeile neu hin und ändere nur das Falsche. Sind zwei Fehler angekündigt, such nach dem ersten weiter.",
+            "erklaerung": "Spiel den Code mit einem kleinen Wert durch und vergleiche mit dem, was herauskommen soll. Dann schreibst du drei Dinge: was die Zeile tut, was deshalb herauskommt, was sie tun müsste.\nBeispiel: Die Stunden aller Tage sollen addiert werden, in der Schleife steht aber `summe = stunden`. „Die Summe wird in jedem Durchlauf überschrieben. Am Ende steht nur der letzte Tag darin. Die Stunden müssen addiert werden.“ Berichtigt: `summe = summe + stunden`.\nHäufige Stellen:\n- **Rechenzeichen:** In 2025H begann die Summe bei 0 und wurde malgenommen. 0 mal irgendetwas bleibt 0.\n- **Vergleich vertauscht:** In 2021H stand in einem PowerShell-Skript `-gt` (größer) statt `-lt` (kleiner). Was die Zeichen heißen, stand im Material. Das `$` vor einem Namen heißt dort nur: Das ist eine Variable.\n- **Faktor:** Teil durch Ganzes `* 100` ergibt Prozent, nicht `* 1000`.\nSchreib die ganze Zeile neu hin und ändere nur das Falsche. Sind zwei Fehler angekündigt, such nach dem ersten weiter.",
             "karten": 2,
             "neu": null
           },
@@ -804,7 +806,7 @@
               "beleg:2022H-A4-b"
             ],
             "vorgegeben": null,
-            "erklaerung": "Übersetze den Text Stück für Stück und rücke ein, was dazugehört:\n- „für jede Rechnung“ → `Für jede rechnung in rechnungen` … `Ende Für`\n- „falls …, sonst …“ → `Wenn … dann` … `Sonst` … `Ende Wenn`\nEine Solange-Schleife mit Zähler braucht drei Dinge: **Startwert** davor, **Bedingung** im Kopf, **Zähler erhöhen** in der Schleife.\nMuss zweierlei gelten, damit es weitergeht, verbindest du es mit **UND**. „5 Stück gießen, aber nur ohne Stopp“:\n`anzahl = 0`\n`stopp = frageStopp()`\n`Solange anzahl < 5 UND stopp = falsch`\n`    giesse()`\n`    anzahl = anzahl + 1`\n`    stopp = frageStopp()`\n`Ende Solange`\nDen Stopp musst du **in der Schleife neu abfragen**, sonst merkt sie ihn nie. In 2022H gab es dafür 2 der 7 Punkte, für die Bedingung auch 2.\nVorgegebene Funktionen rufst du mit genau ihrem Namen auf, z. B. `setzeMass(m[0], m[1])`.",
+            "erklaerung": "Übersetze den Text Stück für Stück und rücke ein, was dazugehört:\n- „für jede Rechnung“ → `Für jede rechnung in rechnungen` … `Ende Für`\n- „falls …, sonst …“ → `Wenn … dann` … `Sonst` … `Ende Wenn`\nEine Solange-Schleife mit Zähler braucht drei Dinge: **Startwert** davor, **Bedingung** im Kopf, **Zähler erhöhen** in der Schleife.\nMuss zweierlei gelten, damit es weitergeht, verbindest du es mit **UND**. „5 Stück gießen, aber nur ohne Stopp“:\n`anzahl = 0`\n`stopp = frageStopp()`\n`Solange anzahl < 5 UND stopp = falsch`\n`    giesse()`\n`    anzahl = anzahl + 1`\n`    stopp = frageStopp()`\n`Ende Solange`\nIn einer Bedingung ist `=` eine Frage: Ist stopp gleich falsch? Sonst ist es der Befehl zum Speichern. `==` in der Bedingung ist genauso richtig.\nDen Stopp musst du **in der Schleife neu abfragen**, sonst merkt sie ihn nie. In 2022H gab es dafür 2 der 7 Punkte, für die Bedingung auch 2.\nVorgegebene Funktionen rufst du mit genau ihrem Namen auf, z. B. `setzeMass(m[0], m[1])`.",
             "karten": 1,
             "neu": null
           },
@@ -889,6 +891,7 @@
       "gewicht": 1.6,
       "klasse": "B",
       "punkte": 14,
+      "punkteNeu": 8,
       "rang": 6,
       "pruef": [
         [
@@ -931,10 +934,11 @@
             "stufe": 2,
             "herkunft": [
               "beleg:2024H-A2-c",
-              "katalog:AP1.04.06"
+              "katalog:AP1.04.06",
+              "katalog:AP1.03.01"
             ],
             "vorgegeben": null,
-            "erklaerung": "Der Prozessor versteht nur **Maschinencode**. Die Frage ist, **wann** dein Quelltext übersetzt wird:\n- **Compiler:** übersetzt das ganze Programm **vorab** in Maschinencode. Deshalb läuft es danach schnell. Beispiele: C, C++.\n- **Interpreter:** liest den Quelltext erst **zur Laufzeit** und führt ihn Zeile für Zeile aus. Das ist meist langsamer, dafür kannst du jede Änderung sofort testen. Beispiele: Python, PHP.\n- **Linker:** verbindet die übersetzten Programmteile und die benötigten Bibliotheken zu **einem ausführbaren Programm**. Er kommt nach dem Compiler.\nTypischer Fehler: nur „der Compiler ist schneller“ schreiben. Schreib zu **beiden** Seiten, wann übersetzt wird. Genau das nennt die Lösung zu 2024H, dazu die schnelle Ausführung beim Compiler.",
+            "erklaerung": "Der Prozessor versteht nur **Maschinencode**. Die Frage ist, **wann** dein Quelltext übersetzt wird:\n- **Compiler:** übersetzt das ganze Programm **vorab** in Maschinencode. Deshalb läuft es danach schnell. Beispiele: C, C++.\n- **Interpreter:** liest den Quelltext erst **zur Laufzeit** und führt ihn Zeile für Zeile aus. Das ist meist langsamer, dafür kannst du jede Änderung sofort testen. Beispiele: Python, PHP.\n- **Linker:** verbindet die übersetzten Programmteile und die benötigten Bibliotheken zu **einem ausführbaren Programm**. Er kommt nach dem Compiler.\nJava geht einen Mittelweg: Der Compiler erzeugt Zwischencode, und eine **virtuelle Maschine** führt ihn aus. Deshalb läuft dasselbe Programm unter Windows und Linux.\nTypischer Fehler: nur „der Compiler ist schneller“ schreiben. Schreib zu **beiden** Seiten, wann übersetzt wird. Genau das nennt die Lösung zu 2024H, dazu die schnelle Ausführung beim Compiler.",
             "karten": 3,
             "neu": null
           },
@@ -947,7 +951,7 @@
               "katalog:AP1.04.03"
             ],
             "vorgegeben": null,
-            "erklaerung": "- **Skriptsprache:** meist interpretierte Sprache für kurze Programme, oft um Abläufe zu automatisieren, z. B. Bash (Shell-Skript) oder PowerShell.\n- **Bibliothek:** Sammlung fertiger Funktionen oder Klassen. **Dein Code ruft sie auf**, z. B. um eine PDF-Datei zu erzeugen.\n- **Framework:** fertiges Programmgerüst. Es gibt Aufbau und Ablauf vor und **ruft deinen Code auf**.\n- **IDE** (integrierte Entwicklungsumgebung): Editor, Compiler oder Interpreter und Debugger **in einer Oberfläche**. Viele Tippfehler zeigt sie sofort an.\n- **Debugger:** Werkzeug für die Fehlersuche (Debugging). Du setzt einen **Haltepunkt**, lässt das Programm ab dort Schritt für Schritt laufen und siehst die Werte der Variablen.\nTypischer Fehler: „Der Debugger behebt Fehler.“ Er macht nur sichtbar, was passiert. Den Fehler findest du selbst.\nGefragt war das bisher nie, die Begriffe stehen aber im Prüfungskatalog.",
+            "erklaerung": "- **Skriptsprache:** meist interpretierte Sprache für kurze Programme, oft um Abläufe zu automatisieren, z. B. Bash (Shell-Skript) oder PowerShell.\n- **Bibliothek:** Sammlung fertiger Funktionen oder Klassen. **Dein Code ruft sie auf**, z. B. um eine PDF-Datei zu erzeugen.\n- **Framework:** fertiges Programmgerüst. Es gibt Aufbau und Ablauf vor und **ruft deinen Code auf**.\n- **IDE** (integrierte Entwicklungsumgebung): Editor, Compiler oder Interpreter und Debugger **in einer Oberfläche**. Viele Tippfehler zeigt sie sofort an. Du wählst sie danach aus, ob sie deine Sprache und dein Betriebssystem unterstützt, was sie kostet und ob sie sich mit Plug-ins erweitern lässt.\n- **Debugger:** Werkzeug für die Fehlersuche (Debugging). Du setzt einen **Haltepunkt**, lässt das Programm ab dort Schritt für Schritt laufen und siehst die Werte der Variablen.\nTypischer Fehler: „Der Debugger behebt Fehler.“ Er macht nur sichtbar, was passiert. Den Fehler findest du selbst.\nGefragt war das bisher nie, die Begriffe stehen aber im Prüfungskatalog.",
             "karten": 4,
             "neu": null
           },
@@ -972,7 +976,7 @@
               "beleg:2025F-A3-b"
             ],
             "vorgegeben": null,
-            "erklaerung": "Frag dich: **Wann entsteht der Inhalt?**\n- **Statisch:** Der Inhalt wurde **vorher** erstellt und liegt fertig auf dem Server. Er bleibt **unverändert**, jeder Besucher sieht dasselbe. Beispiel: das Impressum als feste HTML-Datei.\n- **Dynamisch:** Der Inhalt entsteht erst **zur Laufzeit**, also beim Aufruf. Er hängt davon ab, was der Benutzer tut, oder von anderen Angaben, z. B. aus einer Datenbank. Beispiel: die Trefferliste einer Shop-Suche.\nSchreib immer beide Seiten hin, denn gefragt ist der Unterschied.\nTypischer Fehler: „Dynamisch heißt, dass sich etwas bewegt.“ Eine Animation kann auch in einer festen Datei stecken. Es zählt nur, ob der Inhalt erst beim Aufruf erzeugt wird.",
+            "erklaerung": "Frag dich: **Wann entsteht der Inhalt?**\n- **Statisch:** Der Inhalt wurde **vorher** erstellt und liegt fertig auf dem Server. Er bleibt **unverändert**, jeder Besucher sieht dasselbe. Beispiel: das Impressum als feste HTML-Datei.\n- **Dynamisch:** Der Inhalt entsteht erst **zur Laufzeit**, also beim Aufruf. Er hängt davon ab, was der Benutzer tut, oder von anderen Angaben, z. B. aus einer Datenbank. Beispiel: die Trefferliste einer Shop-Suche.\nSchreib immer beide Seiten hin, denn gefragt ist der Unterschied.\nTypischer Fehler: „Dynamisch heißt, dass sich etwas bewegt.“ Eine Animation kann auch in einer festen Datei stecken. Es zählt, ob der Inhalt erst zur Laufzeit entsteht, also beim Aufruf oder durch eine Eingabe des Benutzers.",
             "karten": 1,
             "neu": null
           },
@@ -996,7 +1000,7 @@
               "katalog:AP1.04.06"
             ],
             "vorgegeben": null,
-            "erklaerung": "Beispiel: ein Programm für eine Bücherei.\n- **Klasse:** der Bauplan, z. B. `Buch`. Er legt fest, welche Attribute und Methoden es gibt.\n- **Objekt:** ein konkretes Exemplar nach diesem Bauplan, z. B. das Buch „Faust“. Aus einer Klasse entstehen beliebig viele Objekte.\n- **Attribut:** eine Eigenschaft, z. B. `titel`. Jedes Objekt hat dafür seinen eigenen Wert.\n- **Methode:** was ein Objekt tun kann, z. B. `ausleihen()`.\n- **Sichtbarkeit:** von wo aus der Zugriff erlaubt ist. `public` heißt: von überall. `private` heißt: nur innerhalb der eigenen Klasse.\nAttribute sind meist `private`. Von außen liest und ändert man sie über Methoden, z. B. `getTitel()` und `setTitel()`.\nTypischer Fehler: „Faust“ als Attribut nennen. Das Attribut ist `titel`, „Faust“ ist nur sein Wert.",
+            "erklaerung": "Beispiel: ein Programm für eine Bücherei.\n- **Klasse:** der Bauplan, z. B. `Buch`. Er legt fest, welche Attribute und Methoden es gibt.\n- **Objekt:** ein konkretes Exemplar nach diesem Bauplan, z. B. das Buch „Faust“. Aus einer Klasse entstehen beliebig viele Objekte. Im Pseudocode erzeugt man eines mit `NEU`, z. B. `b = NEU Buch()`.\n- **Attribut:** eine Eigenschaft, z. B. `titel`. Jedes Objekt hat dafür seinen eigenen Wert.\n- **Methode:** was ein Objekt tun kann, z. B. `ausleihen()`.\n- **Sichtbarkeit:** von wo aus der Zugriff erlaubt ist. `public` heißt: von überall. `private` heißt: nur innerhalb der eigenen Klasse.\nAttribute sind meist `private`. Von außen liest und ändert man sie über Methoden, z. B. `getTitel()` und `setTitel()`.\nTypischer Fehler: „Faust“ als Attribut nennen. Das Attribut ist `titel`, „Faust“ ist nur sein Wert.",
             "karten": 3,
             "neu": null
           },
@@ -1009,7 +1013,7 @@
               "katalog:AP1.04.06"
             ],
             "vorgegeben": null,
-            "erklaerung": "- **Prozedural:** eine Folge von Anweisungen, aufgeteilt in Funktionen. **Daten und Funktionen sind getrennt.**\n- **Objektorientiert:** **Daten (Attribute) und Funktionen (Methoden) stecken zusammen in Objekten.**\nZwei Vorteile waren in 2026F verlangt. Als Lösung zählen:\n- **Wiederverwendbar:** Eine Klasse lässt sich in mehreren Programmen nutzen.\n- **Leichter erweiterbar und besser wartbar:** Änderungen bleiben meist in einer Klasse.\n- **Vererbung:** Eine Klasse übernimmt Attribute und Methoden einer anderen.\n- **Kapselung:** Attribute sind von außen geschützt. Eine Methode kann prüfen, ob ein neuer Wert erlaubt ist.\n- **Polymorphismus:** Derselbe Aufruf, z. B. `zeichnen()`, wirkt je nach Objekt anders, etwa bei Kreis und Quadrat.\nTypischer Fehler: „läuft schneller“. Das ist kein Vorteil der Objektorientierung.",
+            "erklaerung": "- **Prozedural:** eine Folge von Anweisungen, aufgeteilt in Funktionen. **Daten und Funktionen sind getrennt.**\n- **Objektorientiert:** **Daten (Attribute) und Funktionen (Methoden) stecken zusammen in Objekten.**\nZwei Vorteile waren in 2026F verlangt. Als Lösung zählen zum Beispiel:\n- **Wiederverwendbar:** Eine Klasse lässt sich in mehreren Programmen nutzen.\n- **Leichter erweiterbar und besser wartbar:** Änderungen bleiben meist in einer Klasse.\n- **Vererbung:** Eine Klasse übernimmt Attribute und Methoden einer anderen.\n- **Kapselung:** Attribute sind von außen geschützt. Eine Methode kann prüfen, ob ein neuer Wert erlaubt ist.\n- **Polymorphismus:** Derselbe Aufruf, z. B. `zeichnen()`, wirkt je nach Objekt anders, etwa bei Kreis und Quadrat.\nTypischer Fehler: „läuft schneller“. Das ist kein Vorteil der Objektorientierung.",
             "karten": 2,
             "neu": null
           }
@@ -1078,6 +1082,7 @@
       "gewicht": 2.2,
       "klasse": "A",
       "punkte": 18,
+      "punkteNeu": 7,
       "rang": 7,
       "pruef": [
         [
@@ -1162,7 +1167,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Signal im Text: **„falls gewünscht“**, „bei Bedarf“, „nur wenn“.\n- Zeichen: gestrichelter Pfeil mit der Aufschrift «extend»\n- Richtung: von der Zugabe **zum Basisfall**, also genau andersherum als bei include\n- **Erweiterungspunkt (EP):** steht in der Ellipse des Basisfalls unter einem Strich. Er sagt, an welcher Stelle etwas dazukommen kann.\nBeispiel: Beim Geldabheben kann man sich einen Beleg drucken lassen. Der Pfeil geht von „Beleg drucken“ zu „Geld abheben“, und dort steht „EP: Beleg“.\n**Probe:** Klappt der Basisfall auch ohne die Zugabe? Ja → extend. Nein → include.\nAchtung: „Kunden können Geld abheben“ ist noch kein extend, sondern ein normaler Anwendungsfall. Erst die Zugabe zu einem anderen Fall ist eines.\nAm Pfeil darf noch eine Notiz mit der Bedingung hängen, z. B. `Condition: {Beleg gewünscht}`.",
+            "erklaerung": "Signal im Text: **„falls gewünscht“**, „bei Bedarf“, „nur wenn“.\n- Zeichen: gestrichelter Pfeil mit der Aufschrift «extend»\n- Richtung: von der Zugabe **zum Basisfall**, also genau andersherum als bei include\n- **Erweiterungspunkt (EP):** steht in der Ellipse des Basisfalls unter einem Strich. Er sagt, an welcher Stelle etwas dazukommen kann.\nBeispiel: Beim Geldabheben kann man sich einen Beleg drucken lassen. Der Pfeil geht von „Beleg drucken“ zu „Geld abheben“, und dort steht „EP: Beleg“.\n**Probe:** Klappt der Basisfall auch ohne die Zugabe? Ja → extend. Nein → include.\n„Beleg drucken“ bekommt keine eigene Linie zum Akteur, so zeigt es auch unsere Lösung zu 2026H (eine amtliche gibt es nicht).\nAchtung: „Kunden können Geld abheben“ ist noch kein extend, sondern ein normaler Anwendungsfall.\nAm Pfeil darf noch eine Notiz mit der Bedingung hängen, z. B. `Condition: {Beleg gewünscht}`.",
             "karten": 2,
             "neu": null
           },
@@ -1176,7 +1181,7 @@
               "beleg:2023H-A1-a"
             ],
             "vorgegeben": null,
-            "erklaerung": "1. Im Text markieren: Rollen, Tätigkeiten und Signalwörter (kann alles, immer, falls gewünscht).\n2. Fehlende Akteure neben den Rahmen zeichnen, bei Bedarf mit Generalisierung.\n3. Für jede Tätigkeit eine Ellipse in den Rahmen, dazu die Linie zum Akteur.\n4. «include» und «extend» einzeichnen und beschriften.\n5. Jeden Satz im Text abhaken. Prüf auch, was schon dasteht: In 2026H fehlte „Artikel suchen“ noch die Linie zum Benutzer.\n**Sind nur leere Ellipsen zu beschriften** wie in 2023H, lies die Linien: Eine Linie zum Akteur heißt, er tut das selbst. Ein «include»-Pfeil zeigt auf das, was immer dabei ist.\nÜbernimm die Wörter der Vorlage: Der Text in 2026H sagt „Besucher“, das Diagramm „Benutzer“. Gemeint ist dasselbe.\nSo wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei Anwendungsfälle je 0,5, drei «include» je 0,5.",
+            "erklaerung": "1. Im Text markieren: Rollen, Tätigkeiten und Signalwörter (kann alles, immer, falls gewünscht).\n2. Fehlende Akteure neben den Rahmen zeichnen, bei Bedarf mit Generalisierung.\n3. Für jede Tätigkeit eine Ellipse in den Rahmen. Eine Linie zum Akteur bekommt nur, was er selbst startet.\n4. «include» und «extend» einzeichnen und beschriften.\n5. Jeden Satz im Text abhaken. Prüf auch, was schon dasteht: In 2026H fehlte „Artikel suchen“ noch die Linie zum Benutzer.\n**Sind nur leere Ellipsen zu beschriften** wie in 2023H, lies die Linien: Eine Linie zum Akteur heißt, er tut das selbst. Ein «include»-Pfeil zeigt auf das, was immer dabei ist.\nÜbernimm die Wörter der Vorlage: Der Text in 2026H sagt „Besucher“, das Diagramm „Benutzer“. Gemeint ist dasselbe.\nSo wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei Anwendungsfälle je 0,5, drei «include» je 0,5.",
             "karten": 0,
             "neu": null
           }
@@ -1226,6 +1231,7 @@
       "gewicht": 1.6,
       "klasse": "A",
       "punkte": 13,
+      "punkteNeu": 5,
       "rang": 8,
       "pruef": [
         [
@@ -1264,7 +1270,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Eine Klasse ist ein Rechteck mit zwei waagerechten Strichen. So entstehen drei Abschnitte:\n- **oben der Name**, z. B. `Konto`\n- **in der Mitte die Attribute**, also was sie speichert, z. B. `kontostand`\n- **unten die Methoden**, also was sie tun kann, z. B. `einzahlen()`\nMethoden erkennst du an den **Klammern**: Ein Name mit `()` gehört nach unten.\nSchreib alle Namen genau so ab, wie sie in der Aufgabe stehen, auch die englischen und auch Groß- und Kleinschreibung.\nIn 2026F war der leere Kasten vorgedruckt. Der richtige Klassenname allein gab 1 Punkt. In 2023F musstest du die Kästen selbst auf eine freie Fläche zeichnen.\nTypischer Fehler: Du trägst alle Attribute ein und vergisst den Klassennamen.",
+            "erklaerung": "Eine Klasse ist ein Rechteck mit zwei waagerechten Strichen. So entstehen drei Abschnitte:\n- **oben der Name**, z. B. `Konto`\n- **in der Mitte die Attribute**, also was sie speichert, z. B. `kontostand`\n- **unten die Methoden**, also was sie tun kann, z. B. `einzahlen()`\nMethoden erkennst du an den **Klammern**: Ein Name mit `()` gehört nach unten.\nSchreib alle Namen genau so ab, wie sie in der Aufgabe stehen, auch die englischen und auch Groß- und Kleinschreibung.\nIn 2026F war der Kasten vorgedruckt, nur die Methode stand schon drin. Der richtige Klassenname allein gab 1 Punkt. In 2023F musstest du die Kästen selbst auf eine freie Fläche zeichnen.\nTypischer Fehler: Du trägst alle Attribute ein und vergisst den Klassennamen.",
             "karten": 1,
             "neu": null
           },
@@ -1290,7 +1296,7 @@
               "beleg:2023F-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Geh die Beschreibung durch und ordne zu:\n- Ding oder Person mit eigenen Eigenschaften → **Klasse**\n- Eigenschaft davon → **Attribut**\n- Tätigkeit → **Methode**\nBeispiel: „Ein Aufzug hat eine Nummer und eine Traglast. Er kann in eine Etage fahren.“ Das wird die Klasse `Aufzug` mit den Attributen `nummer` und `traglast` und der Methode `fahren()`.\nStreich im Text durch, was du eingetragen hast. So fehlt am Ende nichts.\n**Lies genau, was verlangt ist.** In 2023F waren Zugriffsmodifikatoren, Konstruktoren und zusätzliche Methoden ausdrücklich nicht nötig, und die Lösung zeigt nur Namen ohne Datentypen. In 2026F waren Datentyp und private Pflicht.\nTypischer Fehler: Aus einer bloßen Eigenschaft wie der Traglast eine eigene Klasse machen.",
+            "erklaerung": "Geh die Beschreibung durch und ordne zu:\n- Ding oder Person mit eigenen Eigenschaften → **Klasse**\n- Eigenschaft davon → **Attribut**\n- Tätigkeit → **Methode**\nBeispiel: „Ein Aufzug hat eine Nummer und eine Traglast. Er kann anhalten.“ Das wird die Klasse `Aufzug` mit den Attributen `nummer` und `traglast` und der Methode `anhalten()`.\nStreich im Text durch, was du eingetragen hast. So fehlt am Ende nichts.\n**Lies genau, was verlangt ist.** In 2023F waren Zugriffsmodifikatoren, Konstruktoren und zusätzliche Methoden ausdrücklich nicht nötig, und die Lösung zeigt nur Namen ohne Datentypen. In 2026F waren Datentyp und private Pflicht.\nTypischer Fehler: Aus einer bloßen Eigenschaft wie der Traglast eine eigene Klasse machen.",
             "karten": 0,
             "neu": null
           },
@@ -1372,6 +1378,7 @@
       "gewicht": 1,
       "klasse": "A",
       "punkte": 9,
+      "punkteNeu": 9,
       "rang": 5,
       "pruef": [
         [
@@ -1402,7 +1409,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "- **Startknoten:** gefüllter Kreis. **Endknoten:** gefüllter Kreis mit Ring.\n- **Aktion:** Rechteck mit runden Ecken, darin eine Tätigkeit, z. B. „Gerät prüfen“.\n- **Entscheidung:** Raute, ein Pfeil hinein, mehrere hinaus. An **jedem** Ausgang steht eine Bedingung in eckigen Klammern, z. B. `[Garantie]` und `[keine Garantie]`.\n- **Zusammenführung:** auch eine Raute, aber mehrere Pfeile hinein und einer hinaus, ohne Bedingung.\nVerbunden wird alles mit Pfeilen in Ablaufrichtung.\nDie Bedingungen müssen jeden Fall genau einmal abdecken: `[Kosten < 50 €]` und `[Kosten >= 50 €]`. Bei `<` und `>` fehlt der Fall „genau 50 €“.\n**Prüfen ist eine Aktion, das Ergebnis steht an der Raute dahinter.** In 2025H gab es für beides zusammen 2 Punkte.\nTypischer Fehler: die Raute ohne Bedingungen lassen.",
+            "erklaerung": "- **Startknoten:** gefüllter Kreis. **Endknoten:** gefüllter Kreis mit Ring.\n- **Aktion:** Rechteck mit runden Ecken, darin eine Tätigkeit, z. B. „Gerät prüfen“ oder kurz „Prüfung“.\n- **Entscheidung:** Raute, ein Pfeil hinein, mehrere hinaus. An **jedem** Ausgang steht eine Bedingung in eckigen Klammern, z. B. `[Garantie]` und `[keine Garantie]`.\n- **Zusammenführung:** auch eine Raute, aber mehrere Pfeile hinein und einer hinaus, ohne Bedingung.\nDie Notationshilfe in der Prüfung (z. B. 2025H) zeigt auch eine Raute, die beides zugleich ist. Die brauchst du nicht, zwei einzelne sind genauso richtig.\nVerbunden wird alles mit Pfeilen in Ablaufrichtung.\nDie Bedingungen müssen jeden Fall genau einmal abdecken: `[Kosten < 50 €]` und `[Kosten >= 50 €]`. Bei `<` und `>` fehlt der Fall „genau 50 €“.\n**Prüfen ist eine Aktion, das Ergebnis steht an der Raute dahinter.** In 2025H gab es für beides zusammen 2 Punkte.\nTypischer Fehler: die Raute ohne Bedingungen lassen.",
             "karten": 2,
             "neu": null
           },
@@ -1415,7 +1422,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Signal im Text: **„gleichzeitig“** oder „parallel“. Dann brauchst du zwei dicke Balken:\n- **Teilung:** ein Pfeil hinein, mehrere hinaus. Ab hier laufen alle Zweige gleichzeitig.\n- **Synchronisation:** mehrere Pfeile hinein, einer hinaus. Hier wird gewartet, bis **alle** Zweige fertig sind.\nBeispiel: Kaffee kochen und Tisch decken laufen gleichzeitig, danach wird gefrühstückt. Also Balken, darunter beide Aktionen nebeneinander, dann wieder ein Balken, dann „Frühstücken“.\n**Raute oder Balken?**\n- Raute: Es wird nur **ein** Weg genommen (oder).\n- Balken: Es werden **alle** Wege genommen (und).\nAn den Pfeilen eines Balkens stehen keine Bedingungen.\nTypischer Fehler: nach der Teilung mit einer Raute zusammenführen. Eine Raute wartet nicht auf die anderen Zweige.",
+            "erklaerung": "Signal im Text: **„gleichzeitig“** oder „parallel“. Dann brauchst du zwei dicke Balken:\n- **Teilung:** ein Pfeil hinein, mehrere hinaus. Ab hier laufen alle Zweige gleichzeitig.\n- **Synchronisation:** mehrere Pfeile hinein, einer hinaus. Hier wird gewartet, bis **alle** Zweige fertig sind.\nBeispiel: Kaffee kochen und Tisch decken laufen gleichzeitig, danach wird gefrühstückt. Also Balken, darunter beide Aktionen nebeneinander, dann wieder ein Balken, dann „Frühstücken“.\n**Raute oder Balken?**\n- Raute: Es wird nur **ein** Weg genommen (oder).\n- Balken: Es werden **alle** Wege genommen (und).\nAn die Pfeile, die **aus** einem Balken kommen, schreibst du keine Bedingung, denn es werden ja alle Wege genommen. Kommt der Pfeil **in** den Balken von einer Entscheidung, trägt er deren Bedingung.\nTypischer Fehler: nach der Teilung mit einer Raute zusammenführen. Eine Raute wartet nicht auf die anderen Zweige.",
             "karten": 1,
             "neu": null
           },
@@ -1427,7 +1434,7 @@
               "beleg:2025H-A2-ba"
             ],
             "vorgegeben": null,
-            "erklaerung": "Geh Zeile für Zeile und übersetze:\n- Tätigkeit → Aktion\n- „Ist …“, „falls“, „sonst“ → Raute mit Bedingungen\n- „gleichzeitig“ → zwei Balken\n- „ist beendet“ → Pfeil zum Endknoten\nFür einen reinen Vergleich reicht die Raute ohne Aktion. In der Lösung zu 2025H steht die Frage, ob der Betrag mindestens 1.000 € ist, nur als Raute da, direkt hinter der vorigen.\n- „wird wiederholt“, „noch einmal“ → Pfeil **zurück** vor die Aktion, die noch einmal kommt (war noch nie dran, ist aber schnell gelernt)\n**Hier laufen Wege zusammen, setz eine Raute davor:**\n- Derselbe Schritt kommt im Text zweimal vor, z. B. „Gerät zurückschicken“ nach zwei Prüfungen. Zeichne ihn einmal.\n- Der Text sagt „oder“: „Ist es günstig **oder** stimmt der Kunde zu, wird repariert.“\n- Ein Pfeil kommt von weiter unten zurück.\n**Zum Schluss prüfen:** Hat jeder Ausgang einer Entscheidung eine Bedingung? Kommt jeder Weg an einem Endknoten an? Es dürfen auch zwei sein.\nPunkte in 2025H (9): zwei Prüfungen mit Entscheidung je 2, die beiden gleichzeitigen Aktionen, die Balken, die Ablehnung und der Endknoten je 1.",
+            "erklaerung": "Geh Zeile für Zeile und übersetze:\n- Tätigkeit → Aktion\n- „Ist …“, „falls“, „sonst“ → Raute mit Bedingungen\n- „gleichzeitig“ → zwei Balken\n- „ist beendet“ → Pfeil zum Endknoten\n- „wird wiederholt“, „noch einmal“ → Pfeil **zurück** vor die Aktion, die noch einmal kommt (war noch nie dran)\nFür einen reinen Vergleich reicht die Raute ohne Aktion, so wie in der Lösung zu 2025H beim Vergleich mit 1.000 €.\n**Hier laufen Wege zusammen, setz eine Raute davor:**\n- Derselbe Schritt kommt zweimal vor, z. B. „Gerät zurückschicken“ nach zwei Prüfungen. Zeichne ihn einmal.\n- Der Text sagt „oder“: „Ist es günstig **oder** stimmt der Kunde zu, wird repariert.“\n- Ein Pfeil kommt von weiter unten zurück.\n- Mehrere Wege führen zum selben Endknoten.\n**Zum Schluss prüfen:** Hat jeder Ausgang einer Entscheidung eine Bedingung? Kommt jeder Weg an einem Endknoten an? Es dürfen auch zwei sein.\nPunkte in 2025H (9): zwei Prüfungen mit Entscheidung je 2, die beiden gleichzeitigen Aktionen, die Balken, die Ablehnung und der Endknoten je 1.",
             "karten": 0,
             "neu": null
           },
@@ -1448,10 +1455,11 @@
             "kurz": "EPK und BPMN erkennen",
             "stufe": 1,
             "herkunft": [
-              "katalog:AP1.04.07"
+              "katalog:ANH.notationen",
+              "katalog:ANH.bpm-notation-business-process-modeling-notation"
             ],
             "vorgegeben": null,
-            "erklaerung": "Abläufe kann man auch anders darstellen. Du musst EPK und BPMN nur **erkennen**. Schau auf die Form, die es nur dort gibt:\n- **EPK** (ereignisgesteuerte Prozesskette): **Sechsecke**. Darin steht ein Ereignis, also ein Zustand, der eingetreten ist, z. B. „Gerät ist geprüft“. Dazwischen liegen Tätigkeiten in Rechtecken mit runden Ecken. Verzweigt wird an **Kreisen** mit ∧, ∨ oder XOR.\n- **BPMN** (Business Process Modeling Notation): **Rauten mit einem Zeichen darin** (X, Kreis oder Plus). Ereignisse sind Kreise, am Start mit dünnem und am Ende mit dickem Rand. Oft liegt alles in einem Rahmen mit Bahnen, dem **Pool**.\n- **Aktivitätsdiagramm:** gefüllter Startkreis, **leere** Rauten, dicke Balken.\nTypischer Fehler: auf das Rechteck mit runden Ecken schauen. Das gibt es in allen drei.",
+            "erklaerung": "Abläufe kann man auch anders darstellen. Der Katalog zeigt EPK und BPMN nur im Anhang, deshalb reicht es, sie zu **erkennen**. Schau auf die Form, die es nur dort gibt:\n- **EPK** (ereignisgesteuerte Prozesskette): **Sechsecke**. Darin steht ein Ereignis, also ein Zustand, der eingetreten ist, z. B. „Gerät ist geprüft“. Dazwischen liegen Tätigkeiten in Rechtecken mit runden Ecken. Verzweigt wird an **Kreisen** mit ∧, ∨ oder XOR.\n- **BPMN** (Business Process Modeling Notation): **Rauten mit einem Zeichen darin** (X, Kreis oder Plus). Ereignisse sind Kreise, am Start mit dünnem und am Ende mit dickem Rand. Oft liegt alles in einem Rahmen mit Bahnen, dem **Pool**.\n- **Aktivitätsdiagramm:** gefüllter Startkreis, **leere** Rauten, dicke Balken.\nTypischer Fehler: auf das Rechteck mit runden Ecken schauen. Das gibt es in allen drei.",
             "karten": 1,
             "neu": null
           }
@@ -1515,6 +1523,7 @@
       "gewicht": 4.3,
       "klasse": "A",
       "punkte": 42,
+      "punkteNeu": 25,
       "rang": 2,
       "pruef": [
         [
@@ -1558,7 +1567,7 @@
       "neu": {
         "ziel": "Ein begonnenes ER-Modell nach einem Text ergänzen: Entitäten, Attribute, Primärschlüssel, Beziehungen und Kardinalitäten.",
         "hinweis": null,
-        "kurz": "**Ein Kunde beschreibt, welche Daten er speichern will. Du machst daraus ein ER-Modell.** In den Prüfungen ist es meist angefangen und du ergänzt den Rest. Hier lernst du, wie du aus dem Text jeden Punkt holst.",
+        "kurz": "**Ein Kunde beschreibt, welche Daten er speichern will. Du machst daraus ein ER-Modell.** In den Prüfungen war es bisher jedes Mal angefangen, und du ergänzt den Rest. Hier lernst du, wie du aus dem Text jeden Punkt holst.",
         "bautAuf": [],
         "koennen": [
           {
@@ -1572,7 +1581,7 @@
               "katalog:AP1.04.08"
             ],
             "vorgegeben": null,
-            "erklaerung": "Das sind die Zeichen der Chen-Notation:\n- **Rechteck = Entität:** ein Ding, über das Daten gespeichert werden, z. B. Kunde oder Gerät.\n- **Raute = Beziehung:** steht zwischen zwei Rechtecken. Darin steht ein Verb, z. B. „leiht“.\n- **Ellipse = Attribut:** eine Eigenschaft, z. B. Name. Sie hängt mit einer Linie an ihrer Entität.\n- **Unterstrichen = Primärschlüssel.**\nZwei Rechtecke verbindest du nie direkt, dazwischen steht immer eine Raute.",
+            "erklaerung": "Ein **ER-Modell** (Entity-Relationship-Modell) ist eine Zeichnung. Sie zeigt, worüber Daten gespeichert werden und wie das zusammenhängt. In der Prüfung heißt es auch ERM, ERD, ER-Diagramm oder Datenmodell.\nDas sind die Zeichen der Chen-Notation:\n- **Rechteck = Entität:** ein Ding, über das Daten gespeichert werden, z. B. Kunde oder Gerät.\n- **Raute = Beziehung:** steht zwischen zwei Rechtecken. Darin steht ein Verb, z. B. „leiht“.\n- **Ellipse = Attribut:** eine Eigenschaft, z. B. Name. Sie hängt mit einer Linie an ihrer Entität.\n- **Unterstrichen = Primärschlüssel.**\nZwei Rechtecke verbindest du nie direkt, dazwischen steht immer eine Raute.",
             "karten": 1,
             "neu": null
           },
@@ -1582,12 +1591,14 @@
             "stufe": 3,
             "herkunft": [
               "beleg:2025H-A4-b",
+              "beleg:2026F-A4-c",
+              "beleg:2026H-A3-ca",
               "beleg:2024H-A4-b",
               "beleg:2023H-A4-ca",
               "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Geh den Text Satz für Satz durch:\n- Ding oder Person, über die mehrere Angaben gespeichert werden → **Rechteck**\n- Eigenschaft davon → **Ellipse**\n- Verb, das zwei Dinge verbindet → **Raute**\nPrüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert.",
+            "erklaerung": "Geh den Text Satz für Satz durch:\n- Ding oder Person, über die mehrere Angaben gespeichert werden → **Rechteck**\n- Eigenschaft davon → **Ellipse**\n- Verb, das zwei Dinge verbindet → **Raute**\nPrüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert. Verlangt die Aufgabe ein Modell ohne doppelte Daten („redundanzfrei“, 2024H), ist genau das gemeint.",
             "karten": 1,
             "neu": null
           },
@@ -1620,7 +1631,7 @@
               "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Stell immer **zwei** Fragen. Beispiel Regal und Buch:\n- Wie viele Bücher stehen in einem Regal? Viele → **n beim Buch**.\n- In wie vielen Regalen steht ein Buch? In einem → **1 beim Regal**.\nErgebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.\n- Zweimal „viele“ → **n:m**, z. B. Autor und Buch.\n- Zweimal „eins“ → **1:1**, z. B. Land und Hauptstadt.\nn und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.\n**Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.\n**Mehrzahl heißt nicht immer „viele“.** 2023H schrieb „Tätigkeiten, welche durch Mitarbeiter durchgeführt werden“. Gemeint war: Jede Tätigkeit macht ein Mitarbeiter, also 1:n. Einen Hinweis gab die Vorlage: Bei den Tätigkeiten war genau eine Ellipse für die Mitarbeiternummer frei.\nTypischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.",
+            "erklaerung": "Die **Kardinalität** sagt, wie viele von der einen Seite zu einem von der anderen gehören: 1 oder viele (n, m). Stell immer **zwei** Fragen. Beispiel Regal und Buch:\n- Wie viele Bücher stehen in einem Regal? Viele → **n beim Buch**.\n- In wie vielen Regalen steht ein Buch? In einem → **1 beim Regal**.\nErgebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.\n- Zweimal „viele“ → **n:m**, z. B. Autor und Buch.\n- Zweimal „eins“ → **1:1**, z. B. Land und Hauptstadt.\nn und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.\n**Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.\n**Mehrzahl heißt nicht immer „viele“.** 2023H schrieb „Tätigkeiten, welche durch Mitarbeiter … durchgeführt werden“. Gemeint war: Jede Tätigkeit macht ein Mitarbeiter, also 1:n. Einen Hinweis gab die Vorlage: An den Tätigkeiten waren drei Ellipsen leer. Zwei brauchte man für Start und Ende, die dritte für die Nummer des Mitarbeiters. Eine einzige Nummer reicht nur, wenn jede Tätigkeit genau einen Mitarbeiter hat.\nTypischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.",
             "karten": 2,
             "neu": null
           },
@@ -1691,13 +1702,22 @@
         [
           "AP1-11-3-2-K4",
           "Du kannst für ein Attribut den passenden Datentyp wählen und die Wahl mit einem Satz begründen."
+        ],
+        [
+          "AP1-11-3-2-K5",
+          "Du kannst die Schritte eines Datenbankentwurfs in die richtige Reihenfolge bringen."
         ]
       ],
       "gewicht": 2,
       "klasse": "B",
-      "punkte": 13,
+      "punkte": 16,
+      "punkteNeu": 13,
       "rang": 3,
       "pruef": [
+        [
+          "2023H",
+          0.6
+        ],
         [
           "2025F",
           1
@@ -1712,6 +1732,7 @@
         ]
       ],
       "ta": [
+        "2023H-A4-ab",
         "2025F-A4-fa",
         "2025F-A4-fb",
         "2025H-A4-aa",
@@ -1726,9 +1747,9 @@
       ],
       "aufgabenWdh": true,
       "neu": {
-        "ziel": "Primär- und Fremdschlüssel, Redundanz und den Vorteil verknüpfter Tabellen beschreiben und für Attribute den passenden Datentyp mit Begründung wählen.",
+        "ziel": "Primär- und Fremdschlüssel, Redundanz und den Vorteil verknüpfter Tabellen beschreiben, für Attribute den passenden Datentyp mit Begründung wählen und die Schritte des Datenbankentwurfs ordnen.",
         "hinweis": null,
-        "kurz": "**Vier kurze Themen, die in drei der letzten vier Prüfungen drankamen.** Was macht ein Schlüssel? Was ist an doppelten Daten schlimm? Warum verknüpft man Tabellen? Und warum ist eine Postleitzahl keine Zahl? SQL-Befehle brauchst du für die AP1 nicht mehr.",
+        "kurz": "**Kurze Wissensfragen, die in drei der letzten vier Prüfungen drankamen.** Was macht ein Schlüssel? Was ist an doppelten Daten schlimm? Warum verknüpft man Tabellen? Und warum ist eine Postleitzahl keine Zahl? SQL-Befehle brauchst du für die AP1 nicht mehr.",
         "bautAuf": [],
         "koennen": [
           {
@@ -1741,7 +1762,7 @@
               "katalog:AP1.04.08"
             ],
             "vorgegeben": null,
-            "erklaerung": "In einer Tabelle ist jede Zeile ein **Datensatz** und jede Spalte ein **Attribut**.\n- **Primärschlüssel:** kennzeichnet **jeden Datensatz einer Tabelle eindeutig**. Sein Wert kommt dort nur einmal vor und ist nie leer.\n- **Fremdschlüssel:** verweist auf den **Primärschlüssel einer anderen Tabelle** und verknüpft so beide Tabellen.\nBeispiel Bücherei: In der Tabelle Buch ist `BuchNr` der Primärschlüssel. In der Tabelle Ausleihe steht `BuchNr` als Fremdschlüssel. So weiß man, welches Buch ausgeliehen ist. Dort darf dieselbe Nummer oft vorkommen, denn ein Buch wird viele Male ausgeliehen.\nIn 2025H stand das Wissen in einem englischen Text, die Antwort musste deutsch sein: primary key = Primärschlüssel, foreign key = Fremdschlüssel, unique = eindeutig, record = Datensatz.\nTypischer Fehler: beim Fremdschlüssel nur „verbindet Tabellen“ schreiben. Sag auch, **worauf** er verweist.",
+            "erklaerung": "In einer Tabelle ist jede Zeile ein **Datensatz** und jede Spalte ein **Attribut**.\n- **Primärschlüssel:** kennzeichnet **jeden Datensatz einer Tabelle eindeutig**. Sein Wert kommt dort nur einmal vor und ist nie leer. Gibt es keine passende Spalte, legst du eine Nummer an, z. B. `KundenNr`.\n- **Fremdschlüssel:** verweist auf den **Primärschlüssel einer anderen Tabelle** und verknüpft so beide Tabellen.\nBeispiel Bücherei: In der Tabelle Buch ist `BuchNr` der Primärschlüssel. In der Tabelle Ausleihe steht `BuchNr` als Fremdschlüssel. So weiß man, welches Buch ausgeliehen ist. Dort darf dieselbe Nummer oft vorkommen, denn ein Buch wird viele Male ausgeliehen.\nIn 2025H stand das Wissen in einem englischen Text, die Antwort musste deutsch sein: primary key = Primärschlüssel, foreign key = Fremdschlüssel, unique = eindeutig, record = Datensatz.\nTypischer Fehler: beim Fremdschlüssel nur „verbindet Tabellen“ schreiben. Sag auch, **worauf** er verweist.",
             "karten": 2,
             "neu": null
           },
@@ -1782,6 +1803,18 @@
             "erklaerung": "Frag dich: **Was soll mit dem Wert passieren?**\n- **INTEGER** (ganze Zahl): zählen und rechnen, z. B. Dauer in Minuten.\n- **DECIMAL(8,2)** (8 Ziffern, davon 2 nach dem Komma): Geldbeträge, genau auf den Cent. DOUBLE kann beim Rechnen kleine Rundungsfehler machen.\n- **DATE** (Datum): lässt nur gültige Tage zu, sortiert richtig, Zeiträume lassen sich berechnen. Mit Uhrzeit: DATETIME.\n- **VARCHAR(50)** (Text bis 50 Zeichen): Namen, Orte. **CHAR(5)** ist Text mit genau 5 Zeichen.\n- **BOOLEAN:** ja oder nein.\n**Nur Ziffern heißt nicht Zahl.** Die Postleitzahl 07973 ist Text, also VARCHAR(5) oder CHAR(5). Als INTEGER würde 7973 daraus, die führende Null ginge verloren. Außerdem rechnet niemand mit einer Postleitzahl.\nIn 2026H waren Datum, Postleitzahl und Minuten gefragt, je mit Typ und Begründung. Eine amtliche Lösung gibt es nicht.\nTypischer Fehler: den Typ ohne Begründung hinschreiben.",
             "karten": 4,
             "neu": null
+          },
+          {
+            "id": "AP1-11-3-2-K5",
+            "kurz": "Schritte des Datenbankentwurfs ordnen",
+            "stufe": 1,
+            "herkunft": [
+              "beleg:2023H-A4-ab"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Es geht vom Groben zum Genauen, wie beim Hausbau: erst Wünsche, dann Skizze, dann Bauplan, dann bauen.\n1. **Anforderungsanalyse:** fragen, was gespeichert werden soll\n2. **Konzeptioneller Entwurf:** ER-Modell zeichnen, noch ohne Technik\n3. **Logischer Entwurf:** daraus Tabellen mit Schlüsseln machen\n4. **Verteilung im Netz:** festlegen, auf welchen Servern die Daten liegen\n5. **Physischer Entwurf und Implementierung:** die Datenbank wirklich anlegen\n6. **Test und Validation:** prüfen, ob sie tut, was verlangt war\n7. **Anwendung und Wartung:** nutzen und pflegen\nMerkhilfe für die Mitte: **K-L-V-P**, also Konzept, Logik, Verteilung, Physik.\nDas kam einmal dran (2023H, 3 Punkte, je Feld ein halber), noch nach dem alten Katalog. Ob es wiederkommt, ist unsicher.\nTypischer Fehler: logisch vor konzeptionell setzen. Erst das Bild, dann die Tabellen.",
+            "karten": 1,
+            "neu": null
           }
         ],
         "kuer": [],
@@ -1821,7 +1854,7 @@
       "koennen": [
         [
           "AP1-11-3-3-K1",
-          "Du kannst aus einer Beschreibung eine Eingabemaske skizzieren und für jede Angabe das passende Bedienelement wählen."
+          "Du kannst aus einer Beschreibung eine Bildschirmmaske skizzieren und für jede Angabe das passende Bedienelement wählen."
         ],
         [
           "AP1-11-3-3-K2",
@@ -1839,6 +1872,7 @@
       "gewicht": 0.5,
       "klasse": "A",
       "punkte": 0,
+      "punkteNeu": 0,
       "rang": 9,
       "pruef": [],
       "ta": [],
@@ -1862,7 +1896,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Schreib zuerst alle Angaben aus dem Text heraus. Dann wähle für jede das Element:\n- freie Eingabe, z. B. ein Name → **Eingabefeld** (leeres Rechteck, für lange Texte höher)\n- genau eine von wenigen Möglichkeiten → **Optionsfelder** (Radiobuttons, kleine Kreise)\n- genau eine von vielen → **Auswahlliste** (Dropdown, Rechteck mit Pfeil nach unten), sie spart Platz und verhindert Tippfehler\n- ja/nein oder mehrere zugleich → **Kontrollkästchen** (Checkboxen, kleine Quadrate)\n- etwas auslösen → **Schaltfläche**, z. B. „Speichern“\nSo zeichnest du: ein Rahmen, oben der Titel, darunter je Zeile links die Beschriftung und rechts das Feld, ganz unten die Schaltflächen.\nTypischer Fehler: Kontrollkästchen, obwohl nur eine Möglichkeit gelten darf. Bei der Kleidergröße könnte man dann S und L zugleich ankreuzen.",
+            "erklaerung": "Schreib zuerst alle Angaben aus dem Text heraus. Dann wähle für jede das Element:\n- freie Eingabe, z. B. ein Name → **Eingabefeld** (leeres Rechteck, für lange Texte höher)\n- genau eine von wenigen Möglichkeiten → **Optionsfelder** (Radiobuttons, kleine Kreise)\n- genau eine von vielen → **Auswahlliste** (Dropdown, Rechteck mit Pfeil nach unten), sie spart Platz und verhindert Tippfehler\n- ja/nein oder mehrere zugleich → **Kontrollkästchen** (Checkboxen, kleine Quadrate)\n- Datum → Eingabefeld mit Format „TT.MM.JJJJ“ oder ein Kalender zum Anklicken\n- etwas auslösen → **Schaltfläche**, z. B. „Speichern“ oder „Abbrechen“\n- Daten nur anzeigen → Text mit Beschriftung, z. B. „Guthaben: 12 €“, bei mehreren Datensätzen eine **Tabelle** mit Spaltenüberschriften\nSo zeichnest du: ein Rahmen, oben der Titel, darunter je Zeile links die Beschriftung und rechts das Feld, ganz unten die Schaltflächen. Bei Optionsfeldern und Kontrollkästchen steht der Text jeder Möglichkeit rechts neben dem Zeichen.\nTypischer Fehler: Kontrollkästchen, obwohl nur eine Möglichkeit gelten darf. Bei der Kleidergröße könnte man dann S und L zugleich ankreuzen.",
             "karten": 1,
             "neu": null
           },
@@ -1874,7 +1908,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Softwareergonomie heißt: Die Maske ist leicht und mit wenig Fehlern zu bedienen. Diese Regeln siehst du in einer Skizze:\n- **Gruppieren:** Was zusammengehört, steht zusammen, z. B. Straße, PLZ und Ort in einem Rahmen „Adresse“.\n- **Einheitlich anordnen:** Beschriftungen immer an derselben Stelle, Felder bündig, Schaltflächen gleich groß und immer am selben Platz.\n- **Verständlich beschriften:** ganze Wörter statt Abkürzungen. Pflichtfelder mit * und dem Hinweis „* Pflichtfeld“.\n- **Klare Fehlermeldungen:** Sie sagen, **was** falsch ist und **wie** es richtig geht. „Bitte eine Postleitzahl mit fünf Ziffern eingeben“ statt „Fehler 17“.\nTypischer Fehler: nur „übersichtlich“ schreiben. Sag, wodurch die Maske übersichtlich wird.",
+            "erklaerung": "Softwareergonomie heißt: Die Maske ist leicht und mit wenig Fehlern zu bedienen. Diese Regeln siehst du in einer Skizze:\n- **Gruppieren:** Was zusammengehört, steht zusammen, z. B. Straße, PLZ und Ort in einem Rahmen „Adresse“.\n- **Einheitlich anordnen:** Beschriftungen immer an derselben Stelle, Felder bündig, Schaltflächen gleich groß und immer am selben Platz. Die wichtigste darf auffallen, z. B. durch Farbe.\n- **Verständlich beschriften:** ganze Wörter statt Abkürzungen. Pflichtfelder mit * und dem Hinweis „* Pflichtfeld“.\n- **Klare Fehlermeldungen:** Sie sagen, **was** falsch ist und **wie** es richtig geht. „Bitte eine Postleitzahl mit fünf Ziffern eingeben“ statt „Fehler 17“.\nTypischer Fehler: nur „übersichtlich“ schreiben. Sag, wodurch die Maske übersichtlich wird.",
             "karten": 2,
             "neu": null
           },
@@ -1898,7 +1932,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Barrierefrei heißt: Auch Menschen mit einer Einschränkung können die Maske benutzen.\n- **Kontrast:** dunkle Schrift auf hellem Grund. Das hilft Menschen, die schlecht sehen.\n- **Schrift vergrößerbar**, ohne dass Text abgeschnitten wird.\n- **Beschriftung an jedem Feld:** Ein Screenreader liest sie blinden Menschen vor.\n- **Tastatur:** Jedes Feld und jede Schaltfläche ist ohne Maus erreichbar, z. B. mit der Tab-Taste. Das hilft, wenn jemand keine Maus bedienen kann.\n- **Nicht nur Farbe:** Ein rotes Feld bekommt zusätzlich ein Zeichen oder einen Text. Manche Menschen unterscheiden Rot und Grün nicht.\nTypischer Fehler: „keine Farben benutzen“. Farbe ist erlaubt, sie darf nur nicht der einzige Hinweis sein.",
+            "erklaerung": "Barrierefrei heißt: Auch Menschen mit einer Einschränkung können die Maske benutzen.\n- **Kontrast:** Schrift und Hintergrund unterscheiden sich deutlich in der Helligkeit, z. B. dunkle Schrift auf hellem Grund. Das hilft Menschen, die schlecht sehen.\n- **Schrift vergrößerbar**, ohne dass Text abgeschnitten wird.\n- **Beschriftung an jedem Feld:** Ein Screenreader liest sie blinden Menschen vor.\n- **Tastatur:** Jedes Feld und jede Schaltfläche ist ohne Maus erreichbar, z. B. mit der Tab-Taste. Das hilft, wenn jemand keine Maus bedienen kann.\n- **Nicht nur Farbe:** Ein rotes Feld bekommt zusätzlich ein Zeichen oder einen Text. Manche Menschen unterscheiden Rot und Grün nicht. Blinde Menschen sehen die Farbe gar nicht, und der Screenreader sagt sie meist nicht an.\nTypischer Fehler: „keine Farben benutzen“. Farbe ist erlaubt, sie darf nur nicht der einzige Hinweis sein.",
             "karten": 2,
             "neu": null
           }
@@ -22247,8 +22281,8 @@
       "id": "AP1-11-1-1-K8-2",
       "sp": "AP1-11-1-1",
       "k": "AP1-11-1-1-K8",
-      "v": "Woran erkennst du in Python, in C# und in englischem Pseudocode, welche Zeilen zu einem `if` gehören?",
-      "h": "- Python: an der Einrückung\n- C#: an `{ }`, ohne Klammern nur die nächste Anweisung\n- Pseudocode: sie stehen vor `ELSE` oder `END IF`"
+      "v": "Woran erkennst du in Python, in C# und in Pseudocode, welche Zeilen zu einem `if` gehören?",
+      "h": "- Python: an der Einrückung\n- C#: an `{ }`, ohne Klammern nur die nächste Anweisung\n- Pseudocode: an der Einrückung, oft auch am Ende-Wort, z. B. `END IF`"
     },
     {
       "id": "AP1-11-1-1-K8-3",
@@ -22374,7 +22408,7 @@
       "sp": "AP1-11-1-3",
       "k": "AP1-11-1-3-K3",
       "v": "Nenne drei Kriterien für die Wahl einer Programmiersprache.",
-      "h": "Drei davon:\n- passt zu den Anforderungen des Projekts\n- Entwickler kennen die Sprache schon\n- passende Werkzeuge und Frameworks vorhanden\n- Sprache wird weiter gepflegt"
+      "h": "Drei davon:\n- passt zu den Anforderungen des Projekts\n- Entwickler kennen die Sprache schon\n- passende Werkzeuge und Frameworks vorhanden\n- Sprache wird weiter gepflegt\n\nAuch richtig sind Kosten, Geschwindigkeit und das Betriebssystem der Anwender."
     },
     {
       "id": "AP1-11-1-3-K4-1",
@@ -22423,7 +22457,7 @@
       "sp": "AP1-11-1-3",
       "k": "AP1-11-1-3-K7",
       "v": "Nenne zwei Vorteile der objektorientierten gegenüber der prozeduralen Programmierung.",
-      "h": "Zwei davon:\n- bessere Wiederverwendbarkeit\n- leichtere Erweiterbarkeit\n- bessere Wartbarkeit\n- Vererbung, Kapselung oder Polymorphismus"
+      "h": "Zwei davon:\n- bessere Wiederverwendbarkeit\n- leichtere Erweiterbarkeit\n- bessere Wartbarkeit\n- Vererbung\n- Kapselung\n- Polymorphismus\n\nAuch richtig ist die Nähe zur realen Welt: Objekte sind z. B. Kunde oder Rechnung."
     },
     {
       "id": "AP1-11-2-1-K1-1",
@@ -22506,7 +22540,7 @@
       "id": "AP1-11-2-3-K1-1",
       "sp": "AP1-11-2-3",
       "k": "AP1-11-2-3-K1",
-      "v": "Im Aktivitätsdiagramm gibt es zwei Arten von Rauten. Wie heißen sie, und woran unterscheidest du sie?",
+      "v": "Eine Raute im Aktivitätsdiagramm kann zwei Aufgaben haben. Wie heißen sie, und woran erkennst du sie?",
       "h": "- Entscheidung: ein Pfeil hinein, mehrere hinaus, mit Bedingungen\n- Zusammenführung: mehrere Pfeile hinein, einer hinaus, ohne Bedingung"
     },
     {
@@ -22657,6 +22691,13 @@
       "h": "DECIMAL speichert den Betrag genau. DOUBLE speichert viele Kommazahlen nur angenähert, dabei entstehen Rundungsfehler."
     },
     {
+      "id": "AP1-11-3-2-K5-1",
+      "sp": "AP1-11-3-2",
+      "k": "AP1-11-3-2-K5",
+      "v": "Auf die Anforderungsanalyse folgen beim Datenbankentwurf vier Entwurfsschritte, danach wird getestet. Nenne die vier in der richtigen Reihenfolge.",
+      "h": "1. konzeptioneller Entwurf\n2. logischer Entwurf\n3. Entwurf der Verteilung im Netz\n4. physischer Entwurf (Implementierung)"
+    },
+    {
       "id": "AP1-11-3-3-K1-1",
       "sp": "AP1-11-3-3",
       "k": "AP1-11-3-3-K1",
@@ -22668,7 +22709,7 @@
       "sp": "AP1-11-3-3",
       "k": "AP1-11-3-3-K2",
       "v": "Nenne vier Regeln der Softwareergonomie für eine Eingabemaske.",
-      "h": "- Zusammengehöriges gruppieren\n- einheitlich anordnen\n- verständlich beschriften\n- klare Fehlermeldungen"
+      "h": "Zum Beispiel:\n- Zusammengehöriges gruppieren\n- einheitlich anordnen\n- verständlich beschriften\n- klare Fehlermeldungen\n\nAuch richtig: Pflichtfelder kennzeichnen."
     },
     {
       "id": "AP1-11-3-3-K2-2",
@@ -22689,14 +22730,14 @@
       "sp": "AP1-11-3-3",
       "k": "AP1-11-3-3-K4",
       "v": "Nenne drei Anforderungen der Barrierefreiheit an eine Bildschirmmaske.",
-      "h": "Drei davon:\n- guter Kontrast und vergrößerbare Schrift\n- Beschriftung an jedem Feld\n- Bedienung mit der Tastatur\n- Information nicht nur über Farbe"
+      "h": "Drei davon:\n- guter Kontrast\n- vergrößerbare Schrift\n- Beschriftung an jedem Feld\n- Bedienung mit der Tastatur\n- Information nicht nur über Farbe"
     },
     {
       "id": "AP1-11-3-3-K4-2",
       "sp": "AP1-11-3-3",
       "k": "AP1-11-3-3-K4",
       "v": "Pflichtfelder sind in einer Maske nur rot markiert. Wen benachteiligt das, und was ergänzt du?",
-      "h": "Menschen, die Rot schlecht erkennen. Zusätzlich ein Zeichen oder einen Text, z. B. * mit dem Hinweis „* Pflichtfeld“."
+      "h": "Menschen, die Rot schlecht erkennen, und blinde Menschen. Zusätzlich ein Zeichen oder einen Text, z. B. * mit dem Hinweis „* Pflichtfeld“."
     },
     {
       "id": "AP1-1-1-1-K1-1",
@@ -34874,12 +34915,12 @@
     "AP1-8-1-1": "AP1-11-1-3",
     "AP1-8-1-1-K1": "AP1-11-1-3-K1",
     "AP1-8-1-1-K2": "AP1-11-1-3-K1",
-    "AP1-8-1-1-K4": "AP1-11-1-3",
+    "AP1-8-1-1-K4": "AP1-11-1-3-K1",
     "AP1-8-1-1-K5": "AP1-11-1-3-K1",
     "AP1-8-1-1-K6": "AP1-11-1-3-K3",
     "AP1-8-1-1-K7": "AP1-11-1-3-K2",
     "AP1-8-1-1-K8": "AP1-11-1-3",
-    "AP1-8-1-1-K9": "AP1-11-1-3",
+    "AP1-8-1-1-K9": "AP1-11-1-3-K2",
     "AP1-8-1-1-K10": "AP1-11-1-3",
     "AP1-8-1-1-K11": "AP1-11-1-3",
     "AP1-8-1-2": "AP1-11-1-3",
@@ -34949,10 +34990,10 @@
     "AP1-8-4-5-K1": "AP1-11-3-2-K1",
     "AP1-8-4-5-K2": "AP1-11-3-2-K1",
     "AP1-8-4-5-K3": "AP1-11-3-2-K3",
-    "AP1-8-4-5-K4": "AP1-11-3-2",
+    "AP1-8-4-5-K4": "AP1-11-3-2-K5",
     "AP1-8-4-5-K5": "AP1-11-3-2-K1",
     "AP1-8-4-5-K7": "AP1-11-3-2-K1",
-    "AP1-8-4-5-K8": "AP1-11-3-2",
+    "AP1-8-4-5-K8": "AP1-11-3-2-K1",
     "AP1-8-4-3": "AP1-11-3-3",
     "AP1-8-4-3-K1": "AP1-11-3-3-K1",
     "AP1-8-4-3-K2": "AP1-11-3-3-K2",

@@ -1,0 +1,7 @@
+AP1-8-3-1-K1 -> K1
+AP1-8-3-1-K2 -> K1
+AP1-8-3-1-K3 -> K2 + nachschlagen | Die Generalisierung zwischen Anwendungsfällen war in keiner der drei Aufgaben zu zeichnen, nur die zwischen Akteuren.
+AP1-8-3-1-K4 -> K3
+AP1-8-3-1-K5 -> K4
+AP1-8-3-1-K6 -> K1
+AP1-8-3-1-K7 -> nachschlagen | War in keiner der drei Aufgaben verlangt. Der Katalog zeigt als Akteur nur das Strichmännchen.

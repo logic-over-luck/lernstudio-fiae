@@ -8,6 +8,8 @@ import { Icon, Kbd } from '../../ui/bausteine.jsx';
 import { seitenName } from '../../daten/wichtigkeit.js';
 import { kiErgebnisOeffnen } from '../lernen/KiErgebnis.jsx';
 
+const ohneMarkup = (t) => t.replace(/\*\*|`|^- /gm, '').replace(/\s+/g, ' ');
+
 function eintraegeFuer(raum) {
   const liste = [];
   const r = inhalt.raeume.get(raum);
@@ -37,7 +39,7 @@ function eintraegeFuer(raum) {
   for (const g of inhalt.glossar)
     if (g.sp.some((id) => inhalt.raumVon(id) === raum)) liste.push({ art: 'Glossar', icon: 'book-open', titel: g.b, zusatz: g.l ?? g.e, ziel: link(raum, 'glossar', null, { begriff: g.b }) });
   // Gestrichener Stoff: findbar, aber hinter den Treffern aus dem Lernplan
-  for (const e of inhalt.nachschlagen) if (e.raum === raum) liste.push({ art: 'Nachschlagen', icon: 'file-text', titel: e.titel, zusatz: e.text, ziel: link(raum, 'nachschlagewerk', null, { eintrag: e.id }), hinten: true });
+  for (const e of inhalt.nachschlagen) if (e.raum === raum) liste.push({ art: 'Nachschlagen', icon: 'file-text', titel: e.titel, zusatz: ohneMarkup(e.text), ziel: link(raum, 'nachschlagewerk', null, { eintrag: e.id }), hinten: true });
   return liste;
 }
 

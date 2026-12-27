@@ -46,7 +46,7 @@ Eine Klasse ist ein Rechteck mit zwei waagerechten Strichen. So entstehen drei A
 - **unten die Methoden**, also was sie tun kann, z. B. `einzahlen()`
 Methoden erkennst du an den **Klammern**: Ein Name mit `()` gehört nach unten.
 Schreib alle Namen genau so ab, wie sie in der Aufgabe stehen, auch die englischen und auch Groß- und Kleinschreibung.
-In 2026F war der leere Kasten vorgedruckt. Der richtige Klassenname allein gab 1 Punkt. In 2023F musstest du die Kästen selbst auf eine freie Fläche zeichnen.
+In 2026F war der Kasten vorgedruckt, nur die Methode stand schon drin. Der richtige Klassenname allein gab 1 Punkt. In 2023F musstest du die Kästen selbst auf eine freie Fläche zeichnen.
 Typischer Fehler: Du trägst alle Attribute ein und vergisst den Klassennamen.
 
 ### K2 – Attribut und Methode richtig schreiben (Stufe 3 Anwenden)
@@ -73,7 +73,7 @@ Geh die Beschreibung durch und ordne zu:
 - Ding oder Person mit eigenen Eigenschaften → **Klasse**
 - Eigenschaft davon → **Attribut**
 - Tätigkeit → **Methode**
-Beispiel: „Ein Aufzug hat eine Nummer und eine Traglast. Er kann in eine Etage fahren.“ Das wird die Klasse `Aufzug` mit den Attributen `nummer` und `traglast` und der Methode `fahren()`.
+Beispiel: „Ein Aufzug hat eine Nummer und eine Traglast. Er kann anhalten.“ Das wird die Klasse `Aufzug` mit den Attributen `nummer` und `traglast` und der Methode `anhalten()`.
 Streich im Text durch, was du eingetragen hast. So fehlt am Ende nichts.
 **Lies genau, was verlangt ist.** In 2023F waren Zugriffsmodifikatoren, Konstruktoren und zusätzliche Methoden ausdrücklich nicht nötig, und die Lösung zeigt nur Namen ohne Datentypen. In 2026F waren Datentyp und private Pflicht.
 Typischer Fehler: Aus einer bloßen Eigenschaft wie der Traglast eine eigene Klasse machen.
@@ -117,7 +117,7 @@ Typischer Fehler: die Zahl am eigenen Ende lesen. Dann hätte ein Mitarbeiter vi
 **Kerngedanken:**
 - Was Klasse, Objekt, Attribut, Methode und Sichtbarkeit bedeuten, ist Stoff eines anderen Themas. Hier kurz abfragen, dann zeichnen.
 - Private in der Oberklasse und Vererbung vertragen sich: Das Objekt der Unterklasse hat das Attribut, nur dürfen die Methoden der Unterklasse nicht direkt darauf zugreifen. Im Diagramm ändert das nichts.
-- Dieselbe Methode in der Oberklasse und anders gerechnet in den Unterklassen heißt Polymorphie. Das Wort steht in der Lösung zu 2023F, verlangt war es nicht.
+- Steht eine Methode in der Oberklasse und wird unten neu geschrieben, heißt das Überschreiben. Die Folge ist Polymorphismus: Derselbe Aufruf wirkt je nach Objekt anders. Die Lösung zu 2023F nennt es „Polymorphie“, verlangt war das Wort nicht.
 - Aggregation, Komposition, Schnittstelle und gerichtete Assoziation stehen in der Notationsübersicht, waren aber nie gefragt. Nur auf Nachfrage erklären.
 
 **So fragt die IHK:**

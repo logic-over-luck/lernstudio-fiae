@@ -1,6 +1,6 @@
 # Offene Punkte
 
-Stand 26.11.2026. Alles Ältere (Protokolle, Pläne, die frühere lange Fassung dieser Datei) liegt außerhalb des Repos
+Stand 27.12.2026. Alles Ältere (Protokolle, Pläne, die frühere lange Fassung dieser Datei) liegt außerhalb des Repos
 in `Desktop\lernstudio_archiv\2026-11-12\`.
 
 ## 1. Offene Stoff-Meldungen zu PB1 und WiSo (vor der AP2)
@@ -61,3 +61,15 @@ Protokoll lässt sich nichts vergleichen. Modell und Stufe gleich lassen (Opus 5
 - **Nebensätze im Stoff:** In rund vier von fünf Stichpunkten nennt eine Erklärung Begriffe, die Lernziel eines
   anderen Stichpunkts sind. Wird daraus in einer Sitzung eine Aufgabe (wie die Bauform bei AP1-4-1-2-K3 oder der
   „echte Takt“ bei K2), den Halbsatz in dieser einen Datei mit einem Verweis versehen, nicht den Regelblock ändern.
+
+## 6. Umbau der AP1: Etappe 1 „Code und Daten“ wird erprobt (Branch `ap1-neu`)
+
+Die übrigen acht Bereiche (50 Themen, `arbeit/ap1-neu/soll.txt`) erst nach Sebastians Rückmeldung bauen, `main` erst nach
+seinem Ja ändern. Beim Lernen beobachten:
+
+- **Umfang:** Fehlt in einer Übung oder KI-Sitzung etwas, das der Stoff nicht erklärt? Dann Thema und Aussage notieren.
+- **Aufgaben-Wiederholung:** Passen die Abstände (2, 8, 21, 45, 75 Tage) und die Grenze von 80 %? Ist die Selbstbewertung bei
+  Zeichenaufgaben ehrlich machbar?
+- **KI-Zeilen:** Gibt die KI am Ende wirklich je Aussage eine Zeile aus, und wie streng ist sie bei „wackelt“?
+- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der neun neuen Lernprompts.
+- **Buchstellen** der neun Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.

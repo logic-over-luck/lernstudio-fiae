@@ -1,0 +1,26 @@
+AP1-8-1-1-K1 -> K1
+AP1-8-1-1-K2 -> K1
+AP1-8-1-1-K4 -> K1
+AP1-8-1-1-K5 -> K1
+AP1-8-1-1-K6 -> K3 + nachschlagen | Als Kriterium „Anforderungen des Projekts“ übernommen. Der ausführliche Vergleich an Beispielen war nie gefragt.
+AP1-8-1-1-K7 -> K2
+AP1-8-1-1-K8 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren.
+AP1-8-1-1-K9 -> K2 + nachschlagen | Wonach du eine IDE auswählst, steht in einem Satz in K2. Der ausführliche Vergleich war nie gefragt.
+AP1-8-1-1-K10 -> nachschlagen | War in keiner der elf Prüfungen verlangt. In 2024H reichten der Zeitpunkt der Übersetzung und das Tempo.
+AP1-8-1-1-K11 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren.
+AP1-8-1-2-K1 -> K7
+AP1-8-1-2-K2 -> K6
+AP1-8-1-2-K3 -> K6
+AP1-8-1-2-K4 -> K6
+AP1-8-1-2-K5 -> K6 + K7
+AP1-8-1-2-K6 -> K7
+AP1-8-1-2-K7 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren.
+AP1-8-1-2-K8 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren.
+AP1-8-1-3-K1 -> K2
+AP1-8-1-3-K2 -> K2
+AP1-8-1-3-K3 -> K4
+AP1-8-1-3-K4 -> K5
+AP1-8-1-3-K5 -> K3
+AP1-8-1-3-K6 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren.
+AP1-8-1-3-K7 -> nachschlagen | War in keiner der elf Prüfungen verlangt. In 2025F reichte es, statisch und dynamisch zu unterscheiden.
+AP1-8-1-3-K8 -> nachschlagen | Der Katalog nennt nur Bibliotheken als Stichwort. Wie man sie einbindet, war nie gefragt.

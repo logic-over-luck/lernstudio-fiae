@@ -17,7 +17,7 @@ const notiz = (id, x, y, text, anker = 'start') => ({ id, typ: 'text', x, y, tex
 const f = (von, nach, extra) => ({ von, nach, typ: 'fluss', ...extra });
 
 export const spickzettel = `- **Startknoten** (gefüllter Kreis) beginnt den Ablauf, **Endknoten** (Kreis mit Punkt) beendet die **ganze** Aktivität
-- **Aktion** (Rechteck mit runden Ecken): Gegenstand + Verb, z. B. „Rechnung prüfen"
+- **Aktion** (Rechteck mit runden Ecken): eine Tätigkeit, am besten Gegenstand + Verb, z. B. „Rechnung prüfen"
 - **Entscheidung** (Raute): ein Pfeil rein, mehrere raus – jeder mit **[Bedingung]**, zusammen lückenlos und ohne Überschneidung
 - **Zusammenführung** (Raute): mehrere alternative Pfeile rein, einer raus – wartet **nicht**
 - **Teilung** (Balken): alle Zweige laufen gleichzeitig los; **Synchronisation** (Balken) wartet, bis **alle** Zweige angekommen sind
@@ -34,7 +34,7 @@ const notationAblauf = {
     raute('m1', 400, 80),
     akt('pruefen', 400, 140, 'Bestellung prüfen'),
     raute('d1', 400, 205),
-    akt('nachfragen', 620, 205, 'Kunden nachfragen', 140),
+    akt('nachfragen', 620, 205, 'Beim Kunden nachfragen', 140),
     quer('teil', 400, 265, 480),
     akt('packen', 200, 325, 'Ware verpacken'),
     akt('rechnung', 400, 325, 'Rechnung erstellen'),
@@ -156,7 +156,7 @@ export const aufgaben = [
     loesung: [
       '[1] Jeder Pfeil aus einer Entscheidung braucht eine Bedingung. Die beiden Bedingungen müssen sich ergänzen: [telefonisch lösbar] und [nicht telefonisch lösbar] decken jeden Fall genau einmal ab.',
       '[2] Die untere Raute hat zwei Pfeile hinein und einen hinaus. Sie führt die beiden **alternativen** Wege wieder zusammen – das ist eine Zusammenführung.',
-      '[3] Laut Text wird zum Schluss in beiden Fällen das Ticket geschlossen. „Störung aufnehmen" und „Techniker beauftragen" stehen schon weiter oben im Ablauf. „Ticketsystem" ist ein Gegenstand ohne Tätigkeit, also keine Aktion – Aktionen benennst du mit Gegenstand + Verb.',
+      '[3] Laut Text wird zum Schluss in beiden Fällen das Ticket geschlossen. „Störung aufnehmen" und „Techniker beauftragen" stehen schon weiter oben im Ablauf. „Ticketsystem" ist ein Gegenstand ohne Tätigkeit, also keine Aktion. Jede Aktion nennt eine Tätigkeit, z. B. „Ticket schließen" oder „Ticketabschluss".',
     ],
   },
   {
@@ -264,7 +264,7 @@ export const aufgaben = [
       '[1] Die Bedingungen einer Entscheidung müssen sich gegenseitig ausschließen und alle Fälle abdecken. Geprüft ist der Antrag in **beiden** Fällen – Gegenstück zu [abgelehnt] ist [genehmigt].',
       '[2] Eine Aktion gehört in die Bahn dessen, der sie **ausführt**. Den Mitarbeiter informiert der Vorgesetzte – also Bahn „Vorgesetzter".',
       '[3] Richtig: Ein Diagramm darf mehrere Endknoten haben. Hier endet jeder der beiden Wege für sich.',
-      '[4] Der Kontrollfluss zeigt in Ablaufrichtung: Erst wird der Antrag gestellt, dann geprüft. Der Pfeil muss also auf „Antrag prüfen" zeigen.',
+      '[4] Die Pfeile zeigen in Ablaufrichtung: Erst wird der Antrag gestellt, dann geprüft. Der Pfeil muss also auf „Antrag prüfen" zeigen.',
     ],
     muster: {
       breite: 700,
@@ -329,8 +329,8 @@ export const aufgaben = [
       {
         id: 'e',
         label: 'Wie benennst du eine Aktion?',
-        optionen: ['nur mit einem Substantiv, z. B. „Rechnung"', 'mit Gegenstand + Verb, z. B. „Rechnung prüfen"', 'mit dem Beteiligten, z. B. „Buchhaltung"', 'mit einer Bedingung, z. B. „[Rechnung ok]"'],
-        erwartet: 'mit Gegenstand + Verb, z. B. „Rechnung prüfen"',
+        optionen: ['nur mit dem Gegenstand, z. B. „Rechnung"', 'mit einer Tätigkeit, z. B. „Rechnung prüfen"', 'mit dem Beteiligten, z. B. „Buchhaltung"', 'mit einer Bedingung, z. B. „[Rechnung ok]"'],
+        erwartet: 'mit einer Tätigkeit, z. B. „Rechnung prüfen"',
       },
     ],
     loesung: [
@@ -338,7 +338,7 @@ export const aufgaben = [
       '(b) Führt ein Pfeil zurück vor eine frühere Aktion, wird dieser Teil erneut durchlaufen – eine Schleife.',
       '(c) Ein Balken mit mehreren Ausgängen ist eine Teilung: Alle Zweige starten gleichzeitig. Bei einer Raute würde nur **ein** Zweig genommen.',
       '(d) Nach einer Entscheidung kommt nur **ein** Zweig an. Ein Synchronisationsbalken würde auf alle warten und nie weiterlaufen – deshalb die Zusammenführungsraute.',
-      '(e) Eine Aktion ist eine Tätigkeit: Gegenstand + Verb. Wer sie ausführt, zeigt die Schwimmbahn; Bedingungen stehen an den Pfeilen.',
+      '(e) Jede Aktion nennt eine Tätigkeit, z. B. „Rechnung prüfen" oder „Rechnungsprüfung". „Rechnung" allein sagt nicht, was getan wird. Wer sie ausführt, zeigt die Schwimmbahn; Bedingungen stehen an den Pfeilen.',
     ],
   },
   {
@@ -800,7 +800,7 @@ export const aufgaben = [
       '**Teilungsbalken** vor „Kaufpreis erstatten" und „Ware einlagern", **Synchronisationsbalken** danach',
       '**Zusammenführung** (Raute) vor „Kunden informieren" – beide Fälle laufen dort zusammen',
       '**Endknoten** nach „Kunden informieren"',
-      'Alle Kanten als Pfeile in Ablaufrichtung, Aktionen als Gegenstand + Verb',
+      'Alle Pfeile in Ablaufrichtung, jede Aktion nennt eine Tätigkeit, z. B. „Ware prüfen" oder „Warenprüfung"',
     ],
     hinweise: 'Führe die beiden Fälle **nicht** direkt in „Kunden informieren": Zwei eingehende Pfeile an einer Aktion bedeuten in UML, dass auf **beide** gewartet wird – es kommt aber nur einer. Ein Synchronisationsbalken an dieser Stelle wäre aus demselben Grund falsch.',
   },
@@ -1063,7 +1063,7 @@ export const aufgaben = [
       'Beide Wege laufen in einer Raute **vor** „Notebook übergeben" zusammen',
       'Jeder Weg kommt an einem **Endknoten** an, alle Linien haben Pfeilspitzen',
     ],
-    hinweise: 'Der Weg [kein Homeoffice] hat keine eigene Aktion. Das ist erlaubt, er braucht trotzdem seine Bedingung. Zwei Endknoten sind auch richtig.',
+    hinweise: 'Der Weg [kein Homeoffice] hat keine eigene Aktion. Das ist erlaubt, er braucht trotzdem seine Bedingung. Für die Frage nach dem Homeoffice reicht die Raute, eine eigene Aktion davor ist aber auch richtig. Zwei Endknoten sind auch richtig.',
   },
   {
     id: 'ak-z6',

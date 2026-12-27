@@ -41,9 +41,11 @@ Du kannst eine Variablentabelle führen und eine Schleife Durchlauf für Durchla
 
 Erklärung:
 Beim Schreibtischtest bist du der Computer: Du führst Zeile für Zeile aus, was dasteht, nicht was gemeint sein könnte.
+- Eine **Variable** ist ein Name, unter dem ein Wert gespeichert ist. Der Wert kann sich ändern.
 - Lege eine Tabelle an: je Variable eine Spalte, je Durchlauf eine Zeile.
 - `x = x + 3` ist ein Befehl: erst rechts mit dem alten Wert rechnen, dann links speichern.
 - Was vor der Schleife steht, passiert einmal. Was in der Schleife steht, passiert in jedem Durchlauf neu.
+- `Solange Bedingung … Ende Solange`: Vor **jedem** Durchlauf prüfst du die Bedingung neu. Ist sie falsch, geht es hinter der Schleife weiter.
 Beispiel:
 `summe = 10`
 `Für i von 1 bis 3`
@@ -88,8 +90,9 @@ Der Aufruf übergibt seine Werte **der Reihe nach**: der erste Wert geht in den 
 `kasse(4, 3)` → anzahl = 4, preis = 3. Zurück kommen zwei Werte in dieser Reihenfolge: 12 und 17.
 - `return` (Rückgabe) **beendet die Funktion sofort**, auch mitten in einer Schleife. Ein `Rückgabe False` am Ende zählt nur, wenn vorher nichts zurückkam.
 - `PRINT` zeigt nur etwas an, die Funktion läuft weiter.
+- Gibt eine Funktion gar nichts zurück, heißt sie **Prozedur**. In C# und Java steht dann `void` davor.
 - Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert.
-**Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. „Kein Durchlauf erfüllt beide Bedingungen, also kommt False zurück.“
+**Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. in 2024H: „In der Zeile von Mitarbeiter 3 steht Raum 236 nicht, also kommt False zurück.“ Nenne die Werte aus dem Aufruf, nicht nur „kein Treffer“.
 
 ### K5 – Array und Tabelle mit Index ab 0 (Stufe 3 Anwenden)
 Du kannst Werte aus einem Array und aus einem zweidimensionalen Array lesen, wenn der Index bei 0 beginnt.
@@ -132,12 +135,12 @@ Du kannst denselben Ablauf in Python, in C-artiger Schreibweise und in englische
 Erklärung:
 Der Ablauf ist überall gleich, nur die Zeichen sind anders. Frag zuerst: Woran sehe ich, was zusammengehört?
 - **Python:** nur an der **Einrückung**. `def` beginnt eine Funktion.
-- **C-artig** (C#, Java): an `{ }`. Vor den Namen steht der Datentyp: `int` ganze Zahl, `bool` wahr oder falsch, `int[]` Array. `==` heißt gleich, `&&` UND, `||` ODER.
-- **Englischer Pseudocode:** am Ende-Wort, z. B. `IF … THEN … ELSE … END IF`, `FOR EACH … END FOR`.
+- **C-artig** (C#, Java): an `{ }`. Vor den Namen steht der Datentyp: `int` ganze Zahl, `double` Kommazahl, `string` Text, `bool` wahr oder falsch, `int[]` Array. In Java heißt es `String` statt `string` und `boolean` statt `bool`. `==` heißt gleich, `&&` UND, `||` ODER.
+- **Pseudocode** (deutsch oder englisch): an der Einrückung, oft zusätzlich an einem Ende-Wort wie `END IF` oder `Ende Für`. In 2025H gab es kein `END IF`, da zählte nur die Einrückung.
 `for (int i = 0; i < a.Length; i++)` hat drei Teile: Start bei 0, weiter solange i kleiner als die Anzahl ist, nach jedem Durchlauf i um 1 erhöhen. Bei 5 Werten läuft i von 0 bis 4.
 Steht hinter `if (…)` keine Klammer `{`, gehört nur die **eine** nächste Anweisung dazu. So war es in 2026H.
-Text hinter `//` ist ein Kommentar und wird nicht ausgeführt.
-**Zur Sicherheit** (kam noch nie vor, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2.
+In C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und wird nicht ausgeführt. In Python beginnt ein Kommentar mit `#`. Dort ist `//` eine Division ohne Nachkommastellen: `17 // 5` ist 3.
+**Zur Sicherheit** (musstest du bisher in keiner Prüfung auswerten, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2.
 
 ## Lehrnotiz: Code lesen: Schreibtischtest
 
@@ -147,7 +150,7 @@ Text hinter `//` ist ein Kommentar und wird nicht ausgeführt.
 - Rechnen und Schreibweisen: K7, K8
 - Zum Schluss eine ganze Aufgabe wie 2026F oder 2026H mit neuem Fall
 
-**Schon geprüft:** In 5 von 11 Prüfungen, seit 2024H jedes Mal: 2024H 6 Punkte, 2025F 14 Punkte (zwei Aufgaben), 2025H 2 Punkte, 2026F 10 Punkte, 2026H 6 Punkte. Zusammen 32 Punkte seit 2025, mehr als jedes andere Thema. Alle Aussagen kamen vor, nur ODER noch nie.
+**Schon geprüft:** In 5 von 11 Prüfungen, seit 2024H jedes Mal: 2024H 6 Punkte, 2025F 14 Punkte (zwei Aufgaben), 2025H 2 Punkte, 2026F 10 Punkte, 2026H 6 Punkte. Zusammen 32 Punkte seit 2025, mehr als jedes andere Thema. Alle Aussagen kamen vor. Noch nie dabei waren diese Teile: ODER, `Solange`, das Wort Prozedur, `//` als Division in Python und die Zeile „Zur Sicherheit“ in K8.
 
 **Kerngedanken:**
 - Es zählt, was dasteht. Wer rät, was der Code wohl soll, übersieht den Grenzfall.
@@ -156,7 +159,7 @@ Text hinter `//` ist ein Kommentar und wird nicht ausgeführt.
 - Ein zweidimensionales Array liest man in zwei Zügen: erst die Zeile holen, dann darin die Spalte.
 - `p["gewicht"]` und `p.gewicht` sind im Pseudocode gleichwertig. In echtem Python geht bei einem Dictionary nur die Klammer; das ist für die AP1 nicht wichtig.
 - Schleifenarten, Fehlerarten und die Frage, bei welchen Daten ein Code abbricht, gehören zum Thema „Code erklären, Fehler finden, Pseudocode schreiben“.
-- Kamen in keiner der elf Prüfungen in einer Code-Aufgabe vor: Modulo `%`, ungleich, NICHT, Kurzformen wie `+=`. Dazu steht in K8 nur eine Zeile, mehr als eine kurze Aufgabe braucht es nicht. `range` und `//` in Python stehen nur im Nachschlagewerk.
+- Mussten bisher in keiner der elf Prüfungen ausgewertet werden: Modulo `%`, ungleich, NICHT, Kurzformen wie `+=`. Dazu steht in K8 nur eine Zeile, mehr als eine kurze Aufgabe braucht es nicht. `range` in Python steht nur im Nachschlagewerk.
 
 **So fragt die IHK:**
 - Operatoren: berechnen, angeben, ermitteln und begründen, Schreibtischtest durchführen. Der Code ist immer abgedruckt, die Werte auch. Verlangt ist fast immer nur das Ergebnis.

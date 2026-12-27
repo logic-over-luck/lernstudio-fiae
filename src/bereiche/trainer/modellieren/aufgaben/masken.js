@@ -98,7 +98,9 @@ export const notationAP1 = {
   punkte: [
     notation.punkte[0],
     '**Datumsauswahl** (Kalender) statt freier Eingabe – so entstehen keine Formatfehler.',
-    ...notation.punkte.slice(2, 6),
+    '**Softwareergonomie:** gruppieren, einheitlich anordnen, verständlich beschriften, Pflichtfelder kennzeichnen, klare Fehlermeldungen (was ist falsch, wie geht es richtig).',
+    notation.punkte[3],
+    '**Barrierefreiheit:** deutlicher Kontrast zwischen Schrift und Hintergrund, Schrift vergrößerbar, jedes Feld beschriftet, Bedienung mit Tab und Enter, Zustände zusätzlich als Text oder Symbol statt nur rot/grün.',
   ],
 };
 
@@ -136,9 +138,9 @@ export const aufgaben = [
         PUNKT('restM', 514, 62, { marke: 1 }),
         kb('gZeit', 'rahmen', 32, 110, 528, 70, 'Zeitraum', { marke: 5 }),
         tx('lVon', 48, 132, 40, 'Von'),
-        kb('fVon', 'feld', 96, 132, 160, 28, 'TT.MM.JJJJ', { farbe: ROSA }),
+        kb('fVon', 'feld', 96, 132, 160, 28, 'TT.MM.JJJJ', { farbe: ROSA, textFarbe: '#5a3b3b' }),
         tx('lBis', 290, 132, 34, 'Bis'),
-        kb('fBis', 'feld', 344, 132, 160, 28, 'TT.MM.JJJJ', { farbe: ROSA, marke: 2 }),
+        kb('fBis', 'feld', 344, 132, 160, 28, 'TT.MM.JJJJ', { farbe: ROSA, textFarbe: '#5a3b3b', marke: 2 }),
         tx('lArt', 40, 200, 100, 'Urlaubsart'),
         kb('aArt', 'auswahl', 150, 200, 240, 28, 'Erholungsurlaub', { farbe: ROSA }),
         kb('aOhne', 'auswahl', 150, 240, 240, 28, 'Bitte wählen …', { marke: 3 }),
@@ -269,7 +271,7 @@ export const aufgaben = [
     sp: 'AP1-11-3-3',
     k: ['K2', 'K3', 'K4'],
     titel: 'Ergonomie, CI oder Barrierefreiheit?',
-    text: 'Für die neue Kundenmaske einer Versicherung wurden Vorgaben gesammelt. Ordne jede Vorgabe dem Gesichtspunkt zu, zu dem sie gehört.',
+    text: 'Für die neue Kundenmaske einer Versicherung wurden Vorgaben gesammelt. Ordne jede Vorgabe dem Gesichtspunkt zu, zu dem sie **in erster Linie** gehört.',
     felder: [
       { id: 'a', label: 'Logo und Hausfarbe stehen in jeder Maske an derselben Stelle.', optionen: OPT_BEREICH, erwartet: 'Corporate Identity' },
       { id: 'b', label: 'Die Schrift lässt sich auf 200 % vergrößern, ohne dass Inhalte abgeschnitten werden.', optionen: OPT_BEREICH, erwartet: 'Barrierefreiheit' },
@@ -332,7 +334,7 @@ export const aufgaben = [
     loesung: [
       'Eine gute Fehlermeldung ist **verständlich** (keine Codes), **konkret** (welches Feld) und **hilft weiter** (wie es richtig geht, mit Beispiel).',
       'Tastaturbedienung brauchen Menschen, die keine Maus benutzen können – und sie macht geübte Nutzer schneller. Wichtig ist eine **sinnvolle Tab-Reihenfolge**.',
-      'Kontrast heißt: Schrift und Hintergrund unterscheiden sich deutlich in der Helligkeit – dunkle Schrift auf hellem Grund.',
+      'Kontrast heißt: Schrift und Hintergrund unterscheiden sich deutlich in der Helligkeit, z. B. dunkle Schrift auf hellem Grund.',
       'Ein roter Rahmen allein reicht nicht, weil manche Menschen Rot nicht erkennen. Ein **Symbol** und ein **Text** tragen dieselbe Information ohne Farbe.',
       'Einheitlich angeordnete Beschriftungen findet man schneller. Ein Platzhalter allein verschwindet beim Tippen – dann weiß niemand mehr, was ins Feld gehört.',
     ],
@@ -340,8 +342,8 @@ export const aufgaben = [
   {
     id: 'mk-q3',
     art: 'fragen',
-    raum: ['AP1', 'AP2'],
-    sp: 'AP1-11-3-3',
+    raum: ['AP2'],
+    sp: 'PB1-8-1-3',
     titel: 'Grundsätze der Dialoggestaltung',
     text: 'Die Norm DIN EN ISO 9241-110 beschreibt Grundsätze für die Gestaltung von Dialogen. Ordne jede Eigenschaft eines Bestellportals dem Grundsatz zu, der hier im Vordergrund steht.',
     felder: [
@@ -371,12 +373,12 @@ export const aufgaben = [
     titel: 'Bedienelemente für die Kletterhalle',
     text: 'Eine Kletterhalle lässt eine Maske für die Anmeldung zu ihren Kursen entwerfen. Wähle für jede Angabe das Bedienelement, das am besten passt.',
     felder: [
-      { id: 'a', label: '**Kurs:** genau einer von 40 Kursen, die Liste soll wenig Platz brauchen', optionen: OPT_ELEMENT, erwartet: 'Auswahlliste' },
-      { id: 'b', label: '**Nachname** des Teilnehmers', optionen: OPT_ELEMENT, erwartet: 'Eingabefeld' },
-      { id: 'c', label: '**Leihausrüstung:** Schuhe, Gurt, Helm – beliebig viele davon', optionen: OPT_ELEMENT, erwartet: 'Kontrollkästchen' },
-      { id: 'd', label: '**Vorkenntnisse:** keine, wenige oder viele – genau eine Angabe, alle drei sollen sofort sichtbar sein', optionen: OPT_ELEMENT, erwartet: 'Optionsfelder' },
-      { id: 'e', label: '**Newsletter** gewünscht: ja oder nein', optionen: OPT_ELEMENT.filter((o) => o !== 'Optionsfelder' && o !== 'Auswahlliste'), erwartet: 'Kontrollkästchen' },
-      { id: 'f', label: 'die fertige Anmeldung **abschicken**', optionen: OPT_ELEMENT, erwartet: 'Schaltfläche' },
+      { id: 'a', label: 'Kurs: genau einer von 40 Kursen, die Liste soll wenig Platz brauchen', optionen: OPT_ELEMENT, erwartet: 'Auswahlliste' },
+      { id: 'b', label: 'Nachname des Teilnehmers', optionen: OPT_ELEMENT, erwartet: 'Eingabefeld' },
+      { id: 'c', label: 'Leihausrüstung: Schuhe, Gurt, Helm – beliebig viele davon', optionen: OPT_ELEMENT, erwartet: 'Kontrollkästchen' },
+      { id: 'd', label: 'Vorkenntnisse: keine, wenige oder viele – genau eine Angabe, alle drei sollen sofort sichtbar sein', optionen: OPT_ELEMENT, erwartet: 'Optionsfelder' },
+      { id: 'e', label: 'Newsletter gewünscht: ja oder nein', optionen: OPT_ELEMENT.filter((o) => o !== 'Optionsfelder' && o !== 'Auswahlliste'), erwartet: 'Kontrollkästchen' },
+      { id: 'f', label: 'die fertige Anmeldung abschicken', optionen: OPT_ELEMENT, erwartet: 'Schaltfläche' },
       {
         id: 'g',
         label: 'Ein Kollege nimmt für die Vorkenntnisse drei Kontrollkästchen. Was ist daran falsch?',
@@ -617,14 +619,15 @@ export const aufgaben = [
     sp: 'AP1-11-3-3',
     k: ['K1', 'K2', 'K3', 'K4'],
     titel: 'Maske „Störung melden" skizzieren',
-    text: 'Skizziere für das IT-Service-Portal der Nordlicht GmbH (Hausfarbe Dunkelblau, Logo) eine Maske „Störung melden". Erfasst werden:\n- **Name** und **Abteilung** (aus einer festen Liste) der meldenden Person\n- **Art** der Störung: Hardware, Software oder Netzwerk (genau eine)\n- eine **Beschreibung** der Störung\n- ob die Störung **dringend** ist\nAlle Angaben außer „dringend" sind Pflicht. Achte auf Softwareergonomie, Corporate Identity und Barrierefreiheit.',
+    text: 'Skizziere für das IT-Service-Portal der Nordlicht GmbH (Hausfarbe Dunkelblau, Logo immer oben links) eine Maske „Störung melden". Erfasst werden:\n- **Name** und **Abteilung** (aus einer festen Liste) der meldenden Person\n- **Art** der Störung: Hardware, Software oder Netzwerk (genau eine, alle sofort sichtbar)\n- eine **Beschreibung** der Störung\n- ob die Störung **dringend** ist\nDazu kommen Schaltflächen zum **Absenden** und **Abbrechen**. Alle Angaben außer „dringend" sind Pflicht. Achte auf Softwareergonomie, Corporate Identity und Barrierefreiheit.',
     muster: {
       breite: 600,
       hoehe: 500,
       rahmen: [{ typ: 'maske', x: 16, y: 16, w: 560, h: 470, text: 'Störung melden' }],
       knoten: [
-        kb('leiste', 'leiste', 16, 46, 560, 36, 'Nordlicht GmbH – IT-Service'),
-        kb('logo', 'bild', 500, 52, 64, 24, 'Logo'),
+        kb('leiste0', 'leiste', 16, 46, 84, 36, ''),
+        kb('leiste', 'leiste', 100, 46, 476, 36, 'Nordlicht GmbH – IT-Service'),
+        kb('logo', 'bild', 26, 52, 64, 24, 'Logo'),
         kb('gWer', 'rahmen', 32, 100, 528, 90, 'Wer meldet?'),
         tx('lName', 48, 116, 110, 'Name *'),
         kb('fName', 'feld', 170, 116, 370, 28, 'Vor- und Nachname'),
@@ -644,14 +647,15 @@ export const aufgaben = [
       ],
     },
     pruefliste: [
-      '**Kopfbereich** mit Logo und Firmenname in der Hausfarbe (Corporate Identity)',
+      '**Kopfbereich** mit Logo links und **Hausfarbe**, in der Skizze benannt (Corporate Identity)',
+      'Die Maske hat einen **Titel**, z. B. „Störung melden“',
       'Felder **gruppiert** (z. B. „Wer meldet?" und „Störung"), Gruppen mit Titel',
       'Jedes Feld hat eine **Beschriftung**, alle Beschriftungen stehen **einheitlich** (z. B. links, bündig)',
       '**Name** als Eingabefeld, **Abteilung** als Auswahlliste',
       '**Art** als drei Optionsfelder (genau eine Wahl), **dringend** als Kontrollkästchen',
       '**Beschreibung** als mehrzeiliges Eingabefeld',
       'Pflichtfelder mit Stern * und Hinweis „* Pflichtfeld" – nicht nur farbig markiert',
-      '**Schaltflächen** gleich groß, an fester Stelle (unten rechts), Hauptaktion „Absenden" hervorgehoben',
+      '**Schaltflächen** zum Absenden und Abbrechen, gleich groß nebeneinander unten',
     ],
     hinweise: 'Beschriftungen über den Feldern sind genauso richtig wie links davor – wichtig ist, dass es überall gleich ist. Statt „dringend" als Kontrollkästchen ist auch eine Auswahl „Priorität" (niedrig/mittel/hoch) vertretbar.',
   },
@@ -662,7 +666,7 @@ export const aufgaben = [
     sp: 'AP1-11-3-3',
     k: ['K1', 'K2', 'K3', 'K4'],
     titel: 'Maske „Tisch reservieren“ skizzieren',
-    text: 'Das Gasthaus Linde (Hausfarbe Dunkelgrün, eigenes Logo) will Reservierungen auf seiner Website annehmen. Skizzieren Sie die Maske „Tisch reservieren“. Erfasst werden:\n- **Name** und **Telefonnummer** des Gastes\n- **Datum**\n- **Uhrzeit**: 18, 19 oder 20 Uhr (genau eine, alle sofort sichtbar)\n- **Anzahl der Personen**: 1 bis 20\n- **Extras**: Kinderstuhl, Rollstuhlplatz, Hund kommt mit (mehrere möglich)\nAlle Angaben außer den Extras sind Pflicht. Beachten Sie Softwareergonomie, Corporate Identity und Barrierefreiheit.',
+    text: 'Das Gasthaus Linde (Hausfarbe Dunkelgrün, eigenes Logo) will Reservierungen auf seiner Website annehmen. Skizzieren Sie die Maske „Tisch reservieren“. Erfasst werden:\n- **Name** und **Telefonnummer** des Gastes\n- **Datum**\n- **Uhrzeit**: 18, 19 oder 20 Uhr (genau eine, alle sofort sichtbar)\n- **Anzahl der Personen**: 1 bis 20\n- **Extras**: Kinderstuhl, Rollstuhlplatz, Hund kommt mit (mehrere möglich)\nDazu kommen Schaltflächen zum **Absenden** und **Abbrechen**. Alle Angaben außer den Extras sind Pflicht. Beachten Sie Softwareergonomie, Corporate Identity und Barrierefreiheit.',
     muster: {
       breite: 600,
       hoehe: 480,
@@ -694,6 +698,7 @@ export const aufgaben = [
       ],
     },
     pruefliste: [
+      'Oben steht der **Titel** der Maske',
       '**Alle sechs Angaben** aus dem Text sind da, jede mit einer **Beschriftung**',
       'Name und Telefonnummer als **Eingabefeld**, Datum mit vorgegebenem Format oder als Kalender',
       'Uhrzeit als **Optionsfelder**, Personen als **Auswahlliste**',
@@ -756,7 +761,7 @@ export const aufgaben = [
     pruefliste: [
       'a) Art als **Auswahlliste**, Fundort als **Eingabefeld**',
       'a) Zustand als **Optionsfelder**, Tresor als **Kontrollkästchen**',
-      'a) Jedes neue Feld hat eine **Beschriftung** an derselben Stelle wie „Name“ in der Vorlage',
+      'a) Jedes neue Feld hat eine **Beschriftung** an derselben Stelle wie „Name“ in der Vorlage (beim Kontrollkästchen genügt der Text rechts daneben)',
       'a) Die neuen Felder stehen in einer **eigenen Gruppe**, z. B. „Fundsache“',
       'a) Pflichtfelder mit * und einer **Erklärung**, was der Stern bedeutet',
       'a) Zwei **Schaltflächen** nebeneinander unten: Speichern und Abbrechen',

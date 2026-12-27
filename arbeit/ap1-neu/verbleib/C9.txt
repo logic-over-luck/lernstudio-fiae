@@ -1,0 +1,7 @@
+AP1-8-4-3-K1 -> K1
+AP1-8-4-3-K2 -> K2
+AP1-8-4-3-K3 -> K3
+AP1-8-4-3-K4 -> K4
+AP1-8-4-3-K5 -> K1 + nachschlagen | Optionsfelder, Auswahlliste und Kontrollkästchen stehen in K1. Nur das Listenfeld fehlt dort, denn gefragt war das alles noch nie.
+AP1-8-4-3-K6 -> nachschlagen | Beim Entwurf von Masken nennt der Katalog nur das Stichwort Barrierefreiheit, keine Richtlinien. Zu Masken war das nie gefragt.
+AP1-8-4-3-K7 -> nachschlagen | Beim Entwurf von Masken nennt der Katalog nur das Stichwort Barrierefreiheit. Die vier Prinzipien waren dazu nie gefragt.

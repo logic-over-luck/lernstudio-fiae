@@ -1,0 +1,12 @@
+AP1-8-4-2-K2 -> K2
+AP1-8-4-2-K3 -> K4
+AP1-8-4-2-K5 -> K2 + nachschlagen | Die drei Fachnamen waren nie verlangt. Die Lösung zu 2025F nennt nur „ungewollte Nebeneffekte beim Einfügen, Löschen oder Ändern“, das steht in K2.
+AP1-8-4-2-K6 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zu Datenbanken.
+AP1-8-4-2-K7 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zu Datenbanken.
+AP1-8-4-5-K1 -> K1
+AP1-8-4-5-K2 -> K1
+AP1-8-4-5-K3 -> K3
+AP1-8-4-5-K4 -> K5
+AP1-8-4-5-K5 -> K1
+AP1-8-4-5-K7 -> K1 + nachschlagen | Eindeutig und nie leer steht in K1. Dass ein Primärschlüssel minimal und unveränderlich sein soll, war nie gefragt.
+AP1-8-4-5-K8 -> K1 + nachschlagen | Dass du notfalls eine Nummer anlegst, steht in K1. Warum sprechende Schlüssel schaden, war in keiner der elf Prüfungen verlangt.

@@ -31,6 +31,17 @@ const kl = (id, x, y, name, attribute, methoden, mehr = {}) => ({
   ...mehr,
 });
 
+// Vererbungslinie: von der Mitte der Unterklasse hoch auf Höhe y, dann zur Mitte der Oberklasse (Dreieck dort)
+const erbt = (unter, ober, y, mehr = {}) => ({
+  von: unter.id,
+  nach: ober.id,
+  typ: 'generalisierung',
+  vonSeite: 'oben',
+  via: [[unter.x + unter.w / 2, y], [ober.x + ober.w / 2, y]],
+  nachSeite: 'unten',
+  ...mehr,
+});
+
 // Multiplizität als freier Text – neben Rauten, wo die Endbeschriftung die Raute berühren würde
 const mult = (id, x, y, text) => ({ id, typ: 'text', x, y, text, klein: true });
 
@@ -97,18 +108,16 @@ const notationAP1Diagramm = {
   kanten: [{ von: 'kunde', nach: 'bestellung', typ: 'assoziation', vonSeite: 'rechts', nachSeite: 'links', text: 'gibt auf ▸', textVon: '1', textNach: '*' }],
 };
 
+const KONTO = {
+  ober: kl('konto', 150, 10, 'Konto', ['- kontoNr : String', '- saldo : double'], ['+ einzahlen(betrag : double) : void']),
+  giro: kl('giro', 60, 180, 'Girokonto', ['- dispo : double'], []),
+  spar: kl('spar', 350, 180, 'Sparkonto', ['- zinssatz : double'], []),
+};
 const vererbungAP1Diagramm = {
   breite: 560,
-  hoehe: 290,
-  knoten: [
-    kl('konto', 180, 10, 'Konto', ['- kontoNr : String', '- saldo : double'], ['+ einzahlen(betrag : double) : void']),
-    kl('giro', 40, 195, 'Girokonto', ['- dispo : double'], []),
-    kl('spar', 370, 195, 'Sparkonto', ['- zinssatz : double'], []),
-  ],
-  kanten: [
-    { von: 'giro', nach: 'konto', typ: 'generalisierung', vonSeite: 'oben', nachSeite: 'unten:-50' },
-    { von: 'spar', nach: 'konto', typ: 'generalisierung', vonSeite: 'oben', nachSeite: 'unten:50' },
-  ],
+  hoehe: 275,
+  knoten: [KONTO.ober, KONTO.giro, KONTO.spar],
+  kanten: [erbt(KONTO.giro, KONTO.ober, 145), erbt(KONTO.spar, KONTO.ober, 145)],
 };
 
 export const notationAP1 = {
@@ -132,16 +141,6 @@ const OPT_MULT = ['1', '0..1', '1..*', '*'];
 const OPT_SICHT = ['+', '#', '-', '~'];
 const OPT_GANZES = ['Aggregation', 'Komposition'];
 
-// Vererbungslinie: von der Mitte der Unterklasse hoch auf Höhe y, dann zur Mitte der Oberklasse (Dreieck dort)
-const erbt = (unter, ober, y, mehr = {}) => ({
-  von: unter.id,
-  nach: ober.id,
-  typ: 'generalisierung',
-  vonSeite: 'oben',
-  via: [[unter.x + unter.w / 2, y], [ober.x + ober.w / 2, y]],
-  nachSeite: 'unten',
-  ...mehr,
-});
 const LOHN = {
   ober: kl('ma', 252, 15, 'Mitarbeiter', ['Personalnummer', 'Name', 'Eintrittsdatum'], ['krankMelden()']),
   ang: kl('ang', 90, 200, 'Angestellter', ['Monatsgehalt', 'Urlaubstage'], ['lohnBerechnen()']),
@@ -643,7 +642,7 @@ export const aufgaben = [
     sp: 'AP1-11-2-2',
     k: ['K1', 'K2', 'K3', 'K5'],
     titel: 'Ticketsystem im IT-Support',
-    text: 'Ein IT-Dienstleister verwaltet Supporttickets. Zeichne ein Klassendiagramm mit zwei Klassen und ihrer Beziehung:\n- Ein **Ticket** hat eine Nummer (ganze Zahl), einen Betreff, ein Erstelldatum und die Angabe, ob es erledigt ist (ja/nein).\n- Ein Ticket kann **geschlossen** werden (keine Rückgabe), und man kann seinen **Betreff abfragen**.\n- Ein **Mitarbeiter** hat eine Personalnummer (ganze Zahl), einen Namen und eine E-Mail-Adresse.\n- Einem Mitarbeiter kann man ein Ticket **zuweisen**; außerdem liefert er die **Anzahl seiner offenen Tickets**.\n- Jedes Ticket wird von **genau einem** Mitarbeiter bearbeitet, ein Mitarbeiter bearbeitet **beliebig viele** Tickets.\n- Attribute sind privat, Methoden öffentlich.',
+    text: 'Ein IT-Dienstleister verwaltet Supporttickets. Zeichne ein Klassendiagramm mit zwei Klassen und ihrer Beziehung:\n- Ein **Ticket** hat eine Nummer (ganze Zahl), einen Betreff, ein Erstelldatum und die Angabe, ob es erledigt ist (ja/nein).\n- Ein Ticket kann **geschlossen** werden (keine Rückgabe), und man kann seinen **Betreff abfragen**.\n- Ein **Mitarbeiter** hat eine Personalnummer (ganze Zahl), einen Namen und eine E-Mail-Adresse.\n- Einem Mitarbeiter kann man ein Ticket **zuweisen** (übergeben wird das Ticket, keine Rückgabe); außerdem liefert er die **Anzahl seiner offenen Tickets**.\n- Jedes Ticket wird von **genau einem** Mitarbeiter bearbeitet, ein Mitarbeiter bearbeitet **beliebig viele** Tickets.\n- Attribute sind privat, Methoden öffentlich.',
     muster: {
       breite: 700,
       hoehe: 190,
@@ -659,7 +658,7 @@ export const aufgaben = [
       'Passende Typen: Nummern `int`, Texte `String`, Erstelldatum `Date`, erledigt `boolean`',
       'Alle Methoden mit `+`, Klammern und Rückgabetyp hinten, z. B. `+ schliessen() : void`',
       '`ticketZuweisen` hat einen Parameter vom Typ `Ticket` und gibt `void` zurück; die Anzahl kommt als `int` zurück',
-      'Getter für den Betreff liefert `String`',
+      'Die Methode, die den Betreff liefert, hat den Rückgabetyp `String`',
       'Assoziation zwischen beiden Klassen: **1** am Mitarbeiter, `*` am Ticket',
     ],
     hinweise: 'Namen dürfen abweichen (z. B. `nummer` statt `ticketNr`). Statt `Date` ist auch `LocalDate` richtig. Ein Name an der Linie („bearbeitet") ist gut, aber nicht Pflicht.',

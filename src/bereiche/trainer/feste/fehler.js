@@ -31,7 +31,7 @@ export default [
     pruefliste: [
       'Zeile 3: Bei mir steht, dass **jeder** Sensor einzeln an die Reihe kommt.',
       'Zeile 4: Bei mir steht, dass die Temperatur mit dem Höchstwert verglichen wird.',
-      'Zeile 4: Ich schreibe „über“ oder „größer als“, nicht „mindestens“.',
+      'Zeile 4: Bei mir steht sinngemäß „über“ (auch: höher als, überschreitet), nicht „mindestens“.',
       'Zeile 5: Bei mir steht, dass eine Warnung mit dem Raum ausgegeben wird, und wann das passiert.',
       'Zeile 6: Bei mir steht, dass die Alarme gezählt werden (um 1 erhöht).',
       'Ich habe ganze Sätze geschrieben und Wörter aus dem Fall benutzt (Sensor, Temperatur, Raum).',
@@ -339,7 +339,7 @@ export default [
       'Die Rückgabe steht **hinter** der Schleife und nicht in ihr.',
       'An der Einrückung sieht man, was in der Schleife und was in den Zweigen steht.',
     ],
-    hinweise: 'Es zählt die Logik, nicht die Schreibweise. `FOR EACH`, `for` oder „Für jedes“ sind gleich gut, Klammern und Doppelpunkte sind egal. Auch eine Schleife mit Index von 0 bis Länge − 1 ist richtig.',
+    hinweise: 'Es zählt die Logik, nicht die Schreibweise. `FOR EACH`, `for` oder „Für jedes“ sind gleich gut, Klammern und Doppelpunkte sind egal. Auch eine Schleife mit Index von 0 bis Länge − 1 ist richtig, ebenso erst auf `<= 12` zu prüfen und die beiden Zweige zu tauschen. Hak die Punkte dann sinngemäß ab.',
   },
   {
     id: 'c2-10',
@@ -360,7 +360,7 @@ export default [
       'In der Schleife wird der Papierstau **neu abgefragt**.',
       'In der Schleife wird i um 1 erhöht.',
     ],
-    hinweise: 'Es zählt die Logik, nicht die Schreibweise. Die drei Zeilen in der Schleife dürfen in anderer Reihenfolge stehen. Fragst du `hatPapierstau()` direkt in der Bedingung ab, ist das auch richtig, dann entfällt die neue Abfrage in der Schleife.',
+    hinweise: 'Es zählt die Logik, nicht die Schreibweise. Am sichersten ist die Reihenfolge der Musterlösung: erst drucken, dann neu abfragen. Eine andere Reihenfolge der drei Zeilen ließ die IHK bei einer ähnlichen Aufgabe gelten. Auch richtig: `Für i von 0 bis auftrag[2] − 1`, wenn du darin vor jedem Druck den Stau prüfst und dann abbrichst; hak die Punkte dann sinngemäß ab. Fragst du `hatPapierstau()` direkt in der Bedingung ab, ist das auch richtig, dann entfällt die neue Abfrage in der Schleife.',
   },
   {
     id: 'c2-11',

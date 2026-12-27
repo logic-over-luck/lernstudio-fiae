@@ -495,7 +495,7 @@ export default [
     sp: SP,
     k: ['K1', 'K5', 'K7', 'K8'],
     titel: 'Besucher je Filiale',
-    text: 'Eine Kette wertet die Besucher ihrer Filialen aus. Jede Zeile des zweidimensionalen Arrays ist eine Filiale, jede Spalte ein Tag. `visitors[i].Length` ist die Anzahl der Werte in Zeile i. Führe einen Schreibtischtest durch.',
+    text: 'Eine Kette wertet die Besucher ihrer Filialen aus. Jede Zeile des zweidimensionalen Arrays ist eine Filiale, jede Spalte ein Tag. `visitors.Length` ist die Anzahl der Zeilen, `visitors[i].Length` die Anzahl der Werte in Zeile i. Führe einen Schreibtischtest durch.',
     code: zeilen(
       'int countBusyDays(int[][] visitors, int limit)',
       '{',
@@ -721,7 +721,7 @@ export default [
     sp: SP,
     k: ['K1', 'K7', 'K8'],
     titel: 'Dosen in Kartons packen',
-    text: 'Ein Großhändler packt Dosen in Kartons zu je 6 Stück. Die Methode bekommt je Bestellung die Zahl der Dosen. Führe einen Schreibtischtest durch und gib die drei Werte an, die am Ende ausgegeben werden.',
+    text: 'Ein Großhändler packt Dosen in Kartons zu je 6 Stück. Das Array `orders` enthält je Bestellung die Zahl der Dosen. Führe einen Schreibtischtest durch und gib die drei Werte an, die am Ende ausgegeben werden.',
     code: zeilen(
       'int[] orders = { 18, 25, 6, 40 };',
       'int boxes = 0;',

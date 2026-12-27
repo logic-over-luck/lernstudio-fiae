@@ -1,0 +1,11 @@
+AP1-8-3-3-K1 -> K1 + K4
+AP1-8-3-3-K2 -> K3
+AP1-8-3-3-K3 -> K3
+AP1-8-3-3-K4 -> K2
+AP1-8-3-3-K5 -> K4
+AP1-8-3-3-K6 -> K4
+AP1-8-3-3-K7 -> K2
+AP1-8-4-4-K1 -> K5 + nachschlagen | War in keiner der elf Prüfungen gefragt. Der Katalog zeigt die EPK nur als Symboltabelle im Anhang, deshalb reicht Erkennen.
+AP1-8-4-4-K2 -> nachschlagen | War in keiner der elf Prüfungen gefragt. Zum Erkennen einer EPK brauchst du die Regel nicht.
+AP1-8-4-4-K3 -> K5 + nachschlagen | War in keiner der elf Prüfungen gefragt. Der Katalog zeigt BPMN nur als Symbolübersicht im Anhang, deshalb reicht Erkennen.
+AP1-8-4-4-K4 -> nachschlagen | War in keiner der elf Prüfungen gefragt. Einen Ablauf mit Zuständigen liest du jetzt am Aktivitätsdiagramm.

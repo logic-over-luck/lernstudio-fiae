@@ -162,7 +162,7 @@ export default [
       },
     ],
     loesung: [
-      'Die Frage ist immer: **Entsteht der Inhalt erst beim Aufruf?**',
+      'Die Frage ist immer: **Entsteht der Inhalt erst zur Laufzeit?**',
       '„Anfahrt“ und „Geschichte des Hauses“ liegen fertig auf dem Server und sind für alle gleich → statisch. Die Animation ändert daran nichts, denn sie steckt in der festen Datei.',
       '„Freie Plätze“ und „Mein Konto“ hängen von der Datenbank und vom angemeldeten Gast ab → dynamisch.',
       'HTML und CSS sind keine Programmiersprachen. Deshalb fallen alle Zeilen weg, in denen eins von beiden steht.',

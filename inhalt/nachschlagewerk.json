@@ -1,14 +1,5 @@
 [
   {
-    "id": "AP1-8-2-1-K1",
-    "raum": "AP1",
-    "titel": "Variable und grundlegende Datentypen",
-    "text": "Eine **Variable** ist ein benannter Speicherplatz für einen Wert, der sich ändern kann. Der **Datentyp** legt fest, welche Werte darin stehen dürfen:\n- **Ganzzahl** (Integer, `int`): z. B. Anzahl Mitarbeiter: 12\n- **Kommazahl** (Gleitkommazahl, `float`/`double`): z. B. Gewicht: 72.5\n- **Wahrheitswert** (Boolean, `bool`): wahr oder falsch\n- **Text** (String): z. B. \"Meier\"",
-    "thema": "AP1-11-1-1",
-    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
-    "grund": "Zum Lesen der Prüfungscodes reichten int, bool und Array. Kommazahl- und Texttyp im Code hat keine der elf Prüfungen gefragt; im Katalog steht nur „Variablen, Datentypen und -strukturen“."
-  },
-  {
     "id": "AP1-8-2-1-K3",
     "raum": "AP1",
     "titel": "Verzweigung, Schleife und Mehrfachauswahl",
@@ -16,15 +7,6 @@
     "thema": "AP1-11-1-1",
     "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
     "grund": "Die Mehrfachauswahl (switch) kam in keiner der elf Prüfungen vor; der Katalog nennt als Kontrollstrukturen nur Verzweigung und Schleife."
-  },
-  {
-    "id": "AP1-8-2-1-K6",
-    "raum": "AP1",
-    "titel": "Funktion und Prozedur",
-    "text": "- **Funktion:** ein benannter Codeblock, der Werte über **Parameter** bekommt und einen **Rückgabewert** liefert. Beispiel: `brutto(netto)` gibt `netto * 1.19` zurück.\n- **Prozedur:** wie eine Funktion, aber **ohne Rückgabewert** (`void`) – sie tut etwas, z. B. eine Meldung ausgeben.",
-    "thema": "AP1-11-1-1",
-    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
-    "grund": "Der Unterschied zwischen Funktion und Prozedur war nie gefragt; im Katalog steht nur das Stichwort „Prozeduren, Funktionen“."
   },
   {
     "id": "AP1-8-2-1-K7",
@@ -105,7 +87,7 @@
     "text": "Ein zweidimensionales Array ist ein **Array, dessen Elemente selbst Arrays sind**.\n- `tabelle[i]` ist die ganze Zeile i, `tabelle[i][j]` das Element in Zeile i, Spalte j.\n- `LÄNGE(tabelle)` = Anzahl der **Zeilen**, `LÄNGE(tabelle[i])` = Anzahl der Elemente **in Zeile i**.\n- Weil jede Zeile eigenständig ist, können Zeilen **unterschiedlich lang** sein.\nBeim Durchlaufen geht die äußere Schleife über die Zeilen, die innere bis `LÄNGE(tabelle[i]) - 1`. Wer stattdessen die Länge der ersten Zeile für alle nimmt, greift bei kürzeren Zeilen über das Ende hinaus – ein Laufzeitfehler.\nBeispiel: Umsätze je Filiale (Zeile) und Monat (Spalte); eine neue Filiale hat erst 3 Monatswerte.",
     "thema": "AP1-11-1-1",
     "aus": "Datenstrukturen: Array, zweidimensionales Array, dynamische Liste",
-    "grund": "Die Länge einzelner Zeilen eines zweidimensionalen Arrays war nie gefragt; für den Schreibtischtest reicht es, Zeile und Spalte richtig zu lesen."
+    "grund": "Dass Zeilen verschieden lang sein können, steht in K5. Der Rest wurde nie eigens gefragt."
   },
   {
     "id": "AP1-8-2-5-Z1",
@@ -240,16 +222,7 @@
     "text": "Skripte für **PowerShell** (Windows) und **Bash** (Linux) sehen anders aus als Pseudocode:\n- **Variablen** beginnen beim Lesen mit `$` (`$prozent`). In der Bash wird ohne `$` zugewiesen (`anzahl=10`), in der PowerShell mit (`$anzahl = 10`).\n- **Vergleiche** schreibt man mit Buchstaben: `-eq` gleich, `-ne` ungleich, `-gt` größer, `-ge` größer oder gleich, `-lt` kleiner, `-le` kleiner oder gleich. `>` ist in der PowerShell eine Umleitung in eine Datei, kein Vergleich.\n- **Verzweigung:** PowerShell `if ($x -lt 15) { … } else { … }`, Bash `if [ $x -lt 15 ]; then … else … fi`.\n- **Ausgabe:** `Write-Host` (PowerShell), `echo` (Bash).\nTypische Fehler beim Korrigieren: vertauschter Vergleich (`-gt` statt `-lt`) oder falscher Faktor (`* 1000` statt `* 100`).",
     "thema": "AP1-11-1-2",
     "aus": "Fehler im Quellcode finden: Debugging, formale und inhaltliche Fehler",
-    "grund": "Ein Skript kam nur in 2021H vor, und die Vergleichszeichen standen dort im Material. Bash kam in keiner der elf Prüfungen vor."
-  },
-  {
-    "id": "AP1-8-1-1-K4",
-    "raum": "AP1",
-    "titel": "Virtuelle Maschine bei Sprachen wie Java",
-    "text": "Bei Java erzeugt der Compiler keinen Maschinencode, sondern **Zwischencode** (Bytecode).\nDiesen führt die **virtuelle Maschine** (JVM) aus – und die gibt es für Windows, Linux und macOS.\nVorteil: Dasselbe übersetzte Programm läuft auf **verschiedenen Betriebssystemen**, ohne es für jedes neu zu übersetzen.",
-    "thema": "AP1-11-1-3",
-    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
-    "grund": "Steht im Katalog nur als Stichwort, war nie gefragt."
+    "grund": "Ein Skript kam nur in 2021H vor, und die Vergleichszeichen standen dort im Material. Was eine Skriptsprache ist, steht im Thema „Programmiersprachen, Objektorientierung, Web“."
   },
   {
     "id": "AP1-8-1-1-K6",
@@ -276,7 +249,7 @@
     "text": "Viele IDEs können ähnliches; entschieden wird nach Kriterien, die zum Team und zum Projekt passen.\n- **Lizenz und Kosten:** freie IDE oder kommerzielle mit Lizenzgebühr pro Entwickler.\n- **Betriebssysteme:** Läuft die IDE auf allen Rechnern im Team (Windows, Linux, macOS)?\n- **Erweiterbarkeit:** Lassen sich über **Plug-ins** weitere Sprachen, ein GUI-Designer oder eine Versionsverwaltung ergänzen?\n- **Einsatzzweck:** Für die Ausbildung reicht eine schlanke IDE, für große Unternehmensanwendungen braucht man z. B. Datenbank- und Server-Werkzeuge.\nBeispiel: Ein kleines Team mit Linux- und Windows-Rechnern wählt eine freie, plattformübergreifende IDE mit Plug-in für die eigene Sprache.",
     "thema": "AP1-11-1-3",
     "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
-    "grund": "Der Katalog nennt die Entwicklungsumgebung nur als Stichwort bei der Softwareauswahl. Gefragt war das nie."
+    "grund": "Wonach du eine IDE auswählst, steht in einem Satz in K2. Der ausführliche Vergleich war nie gefragt."
   },
   {
     "id": "AP1-8-1-1-K10",
@@ -495,15 +468,6 @@
     "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zu Datenbanken."
   },
   {
-    "id": "AP1-8-4-5-K4",
-    "raum": "AP1",
-    "titel": "Phasen des Datenbankentwurfs",
-    "text": "Die Phasen in der richtigen Reihenfolge:\n- **Anforderungsanalyse** – was soll gespeichert werden?\n- **Konzeptioneller Entwurf** – z. B. ER-Modell\n- **Logischer Entwurf** – Tabellen mit Schlüsseln\n- **Entwurf der Verteilung im Netz** – auf welchen Rechnern oder Standorten liegen die Daten, wer greift zu?\n- **Physischer Entwurf/Implementierung** – Umsetzung im konkreten Datenbanksystem\n- **Test und Validation**\n- **Anwendung und Wartung**\nLogik: vom Allgemeinen (was?) zum Konkreten (wie genau?).",
-    "thema": "AP1-11-3-2",
-    "aus": "Relationale Tabellen: Primär- und Fremdschlüssel",
-    "grund": "War nur einmal dran (2023H, 3 Punkte). Der heutige Katalog nennt bei Datenbanken für die AP1 nur noch einfache ER-Modelle."
-  },
-  {
     "id": "AP1-8-4-5-K7",
     "raum": "AP1",
     "titel": "Anforderungen an einen Primärschlüssel",
@@ -519,7 +483,7 @@
     "text": "- **Natürlicher Schlüssel:** ein Merkmal aus der realen Welt, z. B. Name oder Name + Geburtsdatum. Oft **nicht eindeutig** (zwei Personen namens Thomas Müller) oder **veränderlich** (Nachname nach Heirat).\n- **Sprechender Schlüssel:** eine Nummer, die Bedeutung trägt, z. B. `53111-0042` mit Postleitzahl. Zieht der Kunde um, stimmt der Schlüssel nicht mehr – ändern darf man ihn aber nicht, weil Rechnungen und Aufträge darauf verweisen.\n- **Künstlicher Schlüssel:** eine laufende Nummer oder ID **ohne Bedeutung**, z. B. Kundennummer 10023. Sie ist eindeutig, bleibt für immer gleich und wird oft vom DBMS automatisch vergeben.\nDeshalb ist der künstliche Schlüssel in der Praxis der Normalfall.",
     "thema": "AP1-11-3-2",
     "aus": "Relationale Tabellen: Primär- und Fremdschlüssel",
-    "grund": "War in keiner der elf Prüfungen verlangt. Dass du notfalls selbst eine Nummer als Schlüssel anlegst, lernst du beim ER-Modell."
+    "grund": "Dass du notfalls eine Nummer anlegst, steht in K1. Warum sprechende Schlüssel schaden, war in keiner der elf Prüfungen verlangt."
   },
   {
     "id": "AP1-8-4-5-Z1",

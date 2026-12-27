@@ -81,7 +81,8 @@ Signal im Text: **„falls gewünscht“**, „bei Bedarf“, „nur wenn“.
 - **Erweiterungspunkt (EP):** steht in der Ellipse des Basisfalls unter einem Strich. Er sagt, an welcher Stelle etwas dazukommen kann.
 Beispiel: Beim Geldabheben kann man sich einen Beleg drucken lassen. Der Pfeil geht von „Beleg drucken“ zu „Geld abheben“, und dort steht „EP: Beleg“.
 **Probe:** Klappt der Basisfall auch ohne die Zugabe? Ja → extend. Nein → include.
-Achtung: „Kunden können Geld abheben“ ist noch kein extend, sondern ein normaler Anwendungsfall. Erst die Zugabe zu einem anderen Fall ist eines.
+„Beleg drucken“ bekommt keine eigene Linie zum Akteur, so zeigt es auch unsere Lösung zu 2026H (eine amtliche gibt es nicht).
+Achtung: „Kunden können Geld abheben“ ist noch kein extend, sondern ein normaler Anwendungsfall.
 Am Pfeil darf noch eine Notiz mit der Bedingung hängen, z. B. `Condition: {Beleg gewünscht}`.
 
 ### K5 – Begonnenes Diagramm vollständig ergänzen (Stufe 3 Anwenden)
@@ -90,7 +91,7 @@ Du kannst ein begonnenes Diagramm nach dem Text vollständig ergänzen und vor d
 Erklärung:
 1. Im Text markieren: Rollen, Tätigkeiten und Signalwörter (kann alles, immer, falls gewünscht).
 2. Fehlende Akteure neben den Rahmen zeichnen, bei Bedarf mit Generalisierung.
-3. Für jede Tätigkeit eine Ellipse in den Rahmen, dazu die Linie zum Akteur.
+3. Für jede Tätigkeit eine Ellipse in den Rahmen. Eine Linie zum Akteur bekommt nur, was er selbst startet.
 4. «include» und «extend» einzeichnen und beschriften.
 5. Jeden Satz im Text abhaken. Prüf auch, was schon dasteht: In 2026H fehlte „Artikel suchen“ noch die Linie zum Benutzer.
 **Sind nur leere Ellipsen zu beschriften** wie in 2023H, lies die Linien: Eine Linie zum Akteur heißt, er tut das selbst. Ein «include»-Pfeil zeigt auf das, was immer dabei ist.
@@ -115,7 +116,7 @@ So wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei 
 
 **So fragt die IHK:**
 - Es gab jedes Mal ein begonnenes Diagramm und wenige Sätze Text. Operatoren: ergänzen (2023H, 2024H), erweitern (2026H).
-- 2026H, 7 Punkte: Vorgegeben sind der Akteur Benutzer, darunter der nicht registrierte Benutzer mit Generalisierung, dessen Fall „registrieren“ und der Fall „Artikel suchen“ mit dem Feld „EP: betrachten“, aber ohne jede Linie. Drei Sätze nennen, wer was kann. Zu ergänzen sind der registrierte Benutzer mit Generalisierung zum Benutzer, die Linie Benutzer – Artikel suchen, ein extend zu „Artikel suchen“, der Fall „Artikel anfragen“ mit Linie und ein include zu „anmelden“. Eine Notationshilfe lag bei. Dafür gibt es keine amtliche Lösung und keine Punkteverteilung.
+- 2026H, 7 Punkte: Vorgegeben sind der Akteur Benutzer, darunter der nicht registrierte Benutzer mit Generalisierung, dessen Fall „registrieren“ und der Fall „Artikel suchen“ mit dem Feld „EP: betrachten“, aber ohne jede Linie. Drei Sätze nennen, wer was kann. Zu ergänzen sind der registrierte Benutzer mit Generalisierung zum Benutzer, die Linie Benutzer – Artikel suchen, der Fall „Beschreibung und Bilder betrachten“ mit extend zu „Artikel suchen“, der Fall „Artikel anfragen“ mit Linie und ein include zu „anmelden“. Eine Notationshilfe lag bei. Dafür gibt es keine amtliche Lösung und keine Punkteverteilung.
 - 2024H, 5 Punkte: Vorgegeben sind nur der Rahmen, ein Akteur, ein Fall und die Linie dazwischen. Zwei Stichpunkte mit den Signalen „immer“ und „kann alles, was … kann“. Bewertung: neuer Akteur 1, Generalisierung oder einzelne Linien 1, drei Anwendungsfälle je 0,5, drei include je 0,5.
 - 2023H, 6 Punkte: Alle Linien und include-Pfeile sind gezeichnet. Leer sind vier Ellipsen und zwei Akteurnamen. Der Text besteht aus vier Stichpunkten zu einem Arbeitsablauf, das Signalwort ist „beinhaltet immer“. Je Eintrag 1 Punkt.
 
@@ -124,7 +125,8 @@ So wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei 
 - Das Dreieck der Generalisierung an den Akteur setzen, der mehr kann.
 - Einen Fall, den beide Akteure können, an beide speziellen Akteure hängen statt an den allgemeinen.
 - Jedes „kann“ für ein extend halten.
-- Den eingebundenen Fall mehrmals zeichnen oder mit dem Akteur verbinden.
+- Den eingebundenen Fall mehrmals zeichnen.
+- Den eingebundenen oder den erweiternden Fall mit dem Akteur verbinden.
 - Einen Pfeil ohne «include» oder «extend» lassen.
 
 **Zeichnung bewerten:**

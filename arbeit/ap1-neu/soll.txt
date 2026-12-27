@@ -398,6 +398,7 @@ Primärschlüssel und Fremdschlüssel: Funktion | 25HA4aa 25HA4ab | 2
 Vorteil verknüpfter Tabellen | 25HA4ac | 1
 Redundanz erklären und Folge beschreiben | 25FA4fa 25FA4fb | 2
 Datentyp wählen und begründen: DATE, INTEGER, DECIMAL, VARCHAR; PLZ als Text | 26HA3cb k04.06 | 4
+Phasen des Datenbankentwurfs ordnen (nach der Prüfung vom 27.12.2026 wieder aufgenommen) | 23HA4ab | 1
 ## C9
 Maske mit passenden Elementen skizzieren | k04.07 | 1
 Regeln der Softwareergonomie nennen | k04.07 | 2

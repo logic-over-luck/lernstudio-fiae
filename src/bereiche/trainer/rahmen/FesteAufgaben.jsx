@@ -250,6 +250,7 @@ export function Galerie({ aufgaben, notation }) {
               ))}
             </ul>
           )}
+          {a.hinweise && <Rich text={a.hinweise} class="text-2" />}
         </section>
       ))}
     </div>

@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Datenbank-Grundlagen: Schlüssel, Redundanz, Datentypen
 
-Ziel: Primär- und Fremdschlüssel, Redundanz und den Vorteil verknüpfter Tabellen beschreiben und für Attribute den passenden Datentyp mit Begründung wählen.
+Ziel: Primär- und Fremdschlüssel, Redundanz und den Vorteil verknüpfter Tabellen beschreiben, für Attribute den passenden Datentyp mit Begründung wählen und die Schritte des Datenbankentwurfs ordnen.
 
 Das muss ich können:
 
@@ -41,7 +41,7 @@ Du kannst die Funktion eines Primärschlüssels und den Zweck eines Fremdschlüs
 
 Erklärung:
 In einer Tabelle ist jede Zeile ein **Datensatz** und jede Spalte ein **Attribut**.
-- **Primärschlüssel:** kennzeichnet **jeden Datensatz einer Tabelle eindeutig**. Sein Wert kommt dort nur einmal vor und ist nie leer.
+- **Primärschlüssel:** kennzeichnet **jeden Datensatz einer Tabelle eindeutig**. Sein Wert kommt dort nur einmal vor und ist nie leer. Gibt es keine passende Spalte, legst du eine Nummer an, z. B. `KundenNr`.
 - **Fremdschlüssel:** verweist auf den **Primärschlüssel einer anderen Tabelle** und verknüpft so beide Tabellen.
 Beispiel Bücherei: In der Tabelle Buch ist `BuchNr` der Primärschlüssel. In der Tabelle Ausleihe steht `BuchNr` als Fremdschlüssel. So weiß man, welches Buch ausgeliehen ist. Dort darf dieselbe Nummer oft vorkommen, denn ein Buch wird viele Male ausgeliehen.
 In 2025H stand das Wissen in einem englischen Text, die Antwort musste deutsch sein: primary key = Primärschlüssel, foreign key = Fremdschlüssel, unique = eindeutig, record = Datensatz.
@@ -87,13 +87,30 @@ Frag dich: **Was soll mit dem Wert passieren?**
 In 2026H waren Datum, Postleitzahl und Minuten gefragt, je mit Typ und Begründung. Eine amtliche Lösung gibt es nicht.
 Typischer Fehler: den Typ ohne Begründung hinschreiben.
 
+### K5 – Schritte des Datenbankentwurfs ordnen (Stufe 1 Wiedergeben)
+Du kannst die Schritte eines Datenbankentwurfs in die richtige Reihenfolge bringen.
+
+Erklärung:
+Es geht vom Groben zum Genauen, wie beim Hausbau: erst Wünsche, dann Skizze, dann Bauplan, dann bauen.
+1. **Anforderungsanalyse:** fragen, was gespeichert werden soll
+2. **Konzeptioneller Entwurf:** ER-Modell zeichnen, noch ohne Technik
+3. **Logischer Entwurf:** daraus Tabellen mit Schlüsseln machen
+4. **Verteilung im Netz:** festlegen, auf welchen Servern die Daten liegen
+5. **Physischer Entwurf und Implementierung:** die Datenbank wirklich anlegen
+6. **Test und Validation:** prüfen, ob sie tut, was verlangt war
+7. **Anwendung und Wartung:** nutzen und pflegen
+Merkhilfe für die Mitte: **K-L-V-P**, also Konzept, Logik, Verteilung, Physik.
+Das kam einmal dran (2023H, 3 Punkte, je Feld ein halber), noch nach dem alten Katalog. Ob es wiederkommt, ist unsicher.
+Typischer Fehler: logisch vor konzeptionell setzen. Erst das Bild, dann die Tabellen.
+
 ## Lehrnotiz: Datenbank-Grundlagen: Schlüssel, Redundanz, Datentypen
 
 **Aufteilung:**
 - Schlüssel, Redundanz und warum man Tabellen verknüpft: K1, K2, K3 – die drei hängen zusammen, danach ist eine Pause möglich
 - Datentypen: K4
+- Schritte des Datenbankentwurfs: K5, kurz zum Schluss
 
-**Schon geprüft:** In 3 von 11 Prüfungen, alle ab 2025: 2025F (K2, 4 Punkte), 2025H (K1 mit 4 und K3 mit 2 Punkten), 2026H (K4, 3 Punkte).
+**Schon geprüft:** In 4 von 11 Prüfungen: 2023H (K5, 3 Punkte), 2025F (K2, 4 Punkte), 2025H (K1 mit 4 und K3 mit 2 Punkten), 2026H (K4, 3 Punkte). K5 stammt aus der Zeit vor dem neuen Katalog; ob es wiederkommt, ist unsicher.
 
 **Kerngedanken:**
 - Redundanz ist das Problem, verknüpfte Tabellen sind die Lösung, der Fremdschlüssel ist das Werkzeug dafür.
@@ -106,6 +123,7 @@ Typischer Fehler: den Typ ohne Begründung hinschreiben.
 - 2025F, 4 Punkte, zwei Fragen zu je 2 Punkten, je vier Zeilen: Ein übernommener Datenbestand enthält Redundanzen. Erst den Begriff erklären, dann ein Problem beschreiben, das dadurch entstehen kann. Für den Begriff reicht laut Lösung „Mehrfachspeicherungen von Daten“. Beim Problem zählen: Änderungen an mehreren Stellen und Inkonsistenz, wenn eine übersehen wird, mehr Zeitaufwand, ungewollte Nebeneffekte beim Einfügen, Löschen oder Ändern. Andere passende Antworten gelten auch.
 - 2025H, 6 Punkte, drei Fragen zu je 2 Punkten, je vier Zeilen: Ein englischer Fachtext aus sieben Sätzen erklärt Primär- und Fremdschlüssel und das Verknüpfen. Auf Deutsch zu beschreiben sind die Funktion des Primärschlüssels, der Zweck von Fremdschlüsseln und der Vorteil des Verknüpfens. Alle Antworten stehen im Text. Lösung: eindeutiger Bezeichner für jeden Datensatz; Tabellen verknüpfen durch Verweis auf den Primärschlüssel einer anderen Tabelle; effiziente Datenorganisation und weniger Redundanz.
 - 2026H, 3 Punkte, „bestimmen“: Eine Tabelle nennt drei Attribute mit Beispielwert (ein Datum, eine Postleitzahl mit führender Null, eine Dauer in Minuten), einzutragen sind Datentyp und Begründung. Eine amtliche Lösung gibt es nicht. Gut begründet sind DATE oder DATETIME, VARCHAR(5) oder CHAR(5) und INTEGER oder SMALLINT.
+- 2023H, 3 Punkte, „in die richtige Reihenfolge bringen“: Sechs nummerierte Schritte des Datenbankentwurfs, die Anforderungsanalyse steht als erstes Feld schon da. Einzutragen sind sechs Ziffern, je Feld ein halber Punkt.
 
 **Fallen:**
 - Primärschlüssel mit „der wichtigste Wert“ erklären, ohne das Wort eindeutig.
@@ -117,5 +135,5 @@ Typischer Fehler: den Typ ohne Begründung hinschreiben.
 
 **Antwort bewerten:**
 - Bei Fragen zu 2 Punkten verlange einen ganzen Satz mit dem Kern: „eindeutig“ beim Primärschlüssel, „verweist auf den Primärschlüssel einer anderen Tabelle“ beim Fremdschlüssel, „mehrfach“ bei der Redundanz.
-- Beim Datentyp zählt eine andere Wahl auch, wenn die Begründung sie trägt, z. B. CHAR statt VARCHAR oder DATETIME, wenn die Uhrzeit gebraucht wird. Eine Postleitzahl als INTEGER ist falsch.
+- Beim Datentyp zählt eine andere Wahl auch, wenn die Begründung sie trägt, z. B. CHAR statt VARCHAR oder DATETIME statt DATE. Eine Postleitzahl als INTEGER ist falsch.
 - Die Schreibweise der Typen ist je nach Datenbank verschieden: INT und INTEGER, TEXT und VARCHAR, NUMERIC und DECIMAL.
