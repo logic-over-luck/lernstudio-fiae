@@ -183,20 +183,25 @@ test('Lernreihenfolge: Hand-Beispiel', () => {
   assert.deepEqual([...ws].sort((a, b) => b - a), ws);
 });
 
-test('Lernreihenfolge AP1: A = Rechnen/Zeichnen + Grundlagen, B geprüft, C nie geprüft, Rang lückenlos', () => {
-  const sps = spIn('AP1');
+test('Lernreihenfolge AP1: neu gebaute Themen vorn, dahinter A, B, C wie bisher, Rang lückenlos', () => {
+  const alleSps = spIn('AP1');
+  const neue = alleSps.filter((s) => s.aufgabenWdh);
+  const sps = alleSps.filter((s) => !s.aufgabenWdh);
+  assert.equal(neue.length, 9);
+  assert.ok(neue.every((s) => s.rang <= neue.length));
+  // in den neuen Themen jede Voraussetzung vor ihrem Thema, und nach Punkten: das stärkste Thema zuerst
+  for (const s of neue) for (const v of s.neu.bautAuf) if (index.sp.get(v).raum === 'AP1') assert.ok(index.sp.get(v).rang < s.rang, `${v} vor ${s.id}`);
   for (const s of sps) {
     if (['Rechnen', 'Zeichnen'].includes(s.art)) assert.equal(s.klasse, 'A', s.id);
     if (s.klasse === 'B') assert.ok(s.punkte > 0, s.id);
     if (s.klasse === 'C') assert.equal(s.punkte, 0, s.id);
   }
-  assert.deepEqual(sps.map((s) => s.rang).sort((a, b) => a - b), sps.map((_, i) => i + 1));
+  assert.deepEqual(alleSps.map((s) => s.rang).sort((a, b) => a - b), alleSps.map((_, i) => i + 1));
   // A vor B vor C, und in A jede Voraussetzung vor ihrem Thema
   const max = (k) => Math.max(...sps.filter((s) => s.klasse === k).map((s) => s.rang));
   const min = (k) => Math.min(...sps.filter((s) => s.klasse === k).map((s) => s.rang));
   assert.ok(max('A') < min('B') && max('B') < min('C'));
   const rang = (titel) => sps.find((s) => s.titel.startsWith(titel)).rang;
-  assert.ok(rang('Pseudocode') < rang('Schreibtischtest'));
   assert.ok(rang('Kostenarten') < rang('Kosten über die Nutzungsdauer'));
   assert.ok(rang('IPv4-Konfiguration') < rang('IPv4-Subnetting'));
   assert.ok(rang('Zahlensysteme') < rang('Datenmengen'));

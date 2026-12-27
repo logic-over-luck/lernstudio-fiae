@@ -2651,3 +2651,141 @@ body {
   color: var(--text-3);
   font-style: italic;
 }
+
+/* ================= Aufgaben-Wiederholung, KI-Ergebnis, Nachschlagewerk ================= */
+.wdh {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+.wdh .seitenkopf,
+.wdh .sitzung-kopf {
+  margin-bottom: 0;
+}
+.wdh__heute {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-4);
+}
+.wdh__zahl {
+  font-size: var(--t-2xl);
+  font-weight: 650;
+  line-height: 1.1;
+}
+.wdh__liste h2 {
+  margin-bottom: var(--s-2);
+}
+.wdh__liste ul {
+  list-style: none;
+  margin: 0;
+  padding: var(--s-2) 0;
+}
+.wdh__zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2) var(--s-4);
+  font-size: var(--t-m);
+}
+.wdh__zeile + .wdh__zeile {
+  border-top: 1px solid var(--linie);
+}
+.wdh__zeile a {
+  color: var(--text);
+  text-decoration: none;
+  min-width: 0;
+}
+.wdh__zeile a:hover {
+  text-decoration: underline;
+}
+.wdh__urteil {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-4);
+}
+.wdh__urteil--gut {
+  border-color: color-mix(in srgb, var(--gut) 45%, var(--linie));
+}
+.wdh__urteil--gut > svg {
+  color: var(--gut);
+}
+.wdh__urteil--schlecht {
+  border-color: color-mix(in srgb, var(--warn) 45%, var(--linie));
+}
+.wdh__urteil--schlecht > svg {
+  color: var(--warn);
+}
+.wdh__urteil .wachsen {
+  flex: 1 1 260px;
+}
+.sp-detail__plan {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3);
+  font-size: var(--t-s);
+  color: var(--text-2);
+}
+.sp-detail__nachschlagen {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: var(--t-s);
+  color: var(--text-3);
+}
+.ki-feld {
+  width: 100%;
+  margin: var(--s-3) 0;
+  font-size: var(--t-s);
+}
+.ki-thema {
+  margin-top: var(--s-3);
+}
+.ki-thema ul {
+  list-style: none;
+  margin: var(--s-2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-1);
+}
+.ki-thema li {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: var(--t-s);
+}
+.ki-haken {
+  margin-top: var(--s-4);
+}
+.nachschlagen__gruppe {
+  padding: var(--s-4) var(--s-5);
+  margin-top: var(--s-4);
+}
+.nachschlagen__gruppe h2 {
+  margin-bottom: var(--s-2);
+}
+@media (max-width: 560px) {
+  .wdh__heute .knopf,
+  .wdh__urteil .knopf {
+    width: 100%;
+    justify-content: center;
+  }
+  .wdh__zeile {
+    padding: var(--s-2) var(--s-3);
+    gap: var(--s-2);
+  }
+}
+.wichtigkeit__neu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.wichtigkeit__liste--nummern {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}

@@ -1,5 +1,8 @@
 // „Heute im Fokus": eine nachvollziehbare Regel statt Zufall.
 //
+// Räume mit fester Lernreihenfolge (Feld `rang`, AP1): das nächste offene Thema dieser Reihenfolge – genau das, was auf
+// der Seite „Lernreihenfolge“ oben steht. Wer ein Thema überspringt, bekommt es wieder angeboten, bis es abgehakt ist.
+// Räume ohne feste Reihenfolge (PB1, PB2, WiSo):
 // 1. Angefangene Blöcke – die weiter fortgeschrittenen zuerst, damit etwas fertig wird.
 // 2. Offene Blöcke – nach dem wichtigsten offenen Stichpunkt (Reihenfolge-Wert: Klasse bzw. wie oft geprüft, plus was
 //    darauf aufbaut; src/daten/wichtigkeit.js), dann Reihenfolge im Lernplan.
@@ -7,8 +10,8 @@
 // Wiederholt wird nur noch mit Lernkarten: offene und fällige Karten stehen daneben (`offen`, `karten`).
 // Jede Empfehlung trägt einen Grund, der in der Oberfläche steht.
 
-import { blockZustand, kartenZustand, offeneKarten } from './ableiten.js';
-import { blockWert, blockVergleich, reihenfolgeWert, grundText } from '../daten/wichtigkeit.js';
+import { blockZustand, kartenZustand, offeneKarten, faelligeAufgaben } from './ableiten.js';
+import { blockWert, blockVergleich, reihenfolgeWert, grundText, pruefungenText, punkteText } from '../daten/wichtigkeit.js';
 import { tageZwischen, tagPlus } from './zeit.js';
 import { KARTE_SICHER_AB } from './regeln.js';
 
@@ -31,6 +34,21 @@ export function heuteImFokus(stand, index, raumId) {
   const offen = (id) => !stand.spErledigt.has(id);
   const liste = raum.bloeckeListe.map((b) => ({ block: b, z: blockZustand(stand, b), wert: blockWert(b, index, offen) }));
 
+  const karten = kartenZustand(stand, index.kartenJeRaum.get(raumId) ?? []);
+  const rest = { offen: offeneKarten(stand, index, raumId).length, karten, aufgaben: faelligeAufgaben(stand, index, raumId), allesErledigt: liste.every((x) => x.z.fertig) };
+  if (raum.wichtig.system === 'klassen') {
+    const themen = raum.bloeckeListe.flatMap((b) => b.sp.filter(offen).map((id) => ({ sp: index.sp.get(id), block: b })));
+    themen.sort((a, b) => a.sp.wichtig.rang - b.sp.wichtig.rang);
+    const vorschlaege = themen.map(({ sp, block }) => ({
+      art: 'neu',
+      sp,
+      block,
+      etikett: 'Nächstes Thema',
+      grund: `Nummer ${sp.wichtig.rang} deiner Lernreihenfolge: ${pruefungenText(sp.wichtig)}${sp.wichtig.punkte ? `, ${punkteText(sp.wichtig)}` : ''}.`,
+    }));
+    return { haupt: vorschlaege[0] ?? null, weitere: vorschlaege.slice(1, 4), ...rest };
+  }
+
   const angefangen = liste.filter((x) => x.z.angefangen).sort((a, b) => b.z.anteil - a.z.anteil || blockVergleich(a.wert, b.wert));
   const neu = liste.filter((x) => x.z.erledigt === 0).sort((a, b) => blockVergleich(a.wert, b.wert));
 
@@ -47,14 +65,7 @@ export function heuteImFokus(stand, index, raumId) {
   for (const x of neu) {
     vorschlaege.push({ art: 'neu', block: x.block, zustand: x.z, etikett: 'Neues Thema', grund: grundNeu(x.block, index, offen) });
   }
-  const karten = kartenZustand(stand, index.kartenJeRaum.get(raumId) ?? []);
-  return {
-    haupt: vorschlaege[0] ?? null,
-    weitere: vorschlaege.slice(1, 4),
-    offen: offeneKarten(stand, index, raumId).length,
-    karten,
-    allesErledigt: liste.every((x) => x.z.fertig),
-  };
+  return { haupt: vorschlaege[0] ?? null, weitere: vorschlaege.slice(1, 4), ...rest };
 }
 
 // Stärken und Schwächen je Block aus Lernkarten und Trainer-Aufgaben.

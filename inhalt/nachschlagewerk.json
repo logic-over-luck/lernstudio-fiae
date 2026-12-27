@@ -1,0 +1,560 @@
+[
+  {
+    "id": "AP1-8-2-1-K1",
+    "raum": "AP1",
+    "titel": "Variable und grundlegende Datentypen",
+    "text": "Eine **Variable** ist ein benannter Speicherplatz für einen Wert, der sich ändern kann. Der **Datentyp** legt fest, welche Werte darin stehen dürfen:\n- **Ganzzahl** (Integer, `int`): z. B. Anzahl Mitarbeiter: 12\n- **Kommazahl** (Gleitkommazahl, `float`/`double`): z. B. Gewicht: 72.5\n- **Wahrheitswert** (Boolean, `bool`): wahr oder falsch\n- **Text** (String): z. B. \"Meier\"",
+    "thema": "AP1-11-1-1",
+    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
+    "grund": "Zum Lesen der Prüfungscodes reichten int, bool und Array. Kommazahl- und Texttyp im Code hat keine der elf Prüfungen gefragt; im Katalog steht nur „Variablen, Datentypen und -strukturen“."
+  },
+  {
+    "id": "AP1-8-2-1-K3",
+    "raum": "AP1",
+    "titel": "Verzweigung, Schleife und Mehrfachauswahl",
+    "text": "- **Verzweigung:** führt je nach Bedingung **einen** Zweig **einmal** aus – `if`/`else` bzw. Wenn/Sonst.\n- **Mehrfachauswahl:** wählt aus mehreren Fällen anhand eines Werts – `switch`/`case`. Sie ist keine eigene Grundstruktur, sondern eine Form der Verzweigung.\n- **Schleife:** **wiederholt** einen Block – `for`, `while`, `do … while` bzw. Für, Solange, Wiederhole.\nErkennungsmerkmal: Geht der Ablauf nach dem Block zurück nach oben? Dann ist es eine Schleife.",
+    "thema": "AP1-11-1-1",
+    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
+    "grund": "Die Mehrfachauswahl (switch) kam in keiner der elf Prüfungen vor; der Katalog nennt als Kontrollstrukturen nur Verzweigung und Schleife."
+  },
+  {
+    "id": "AP1-8-2-1-K6",
+    "raum": "AP1",
+    "titel": "Funktion und Prozedur",
+    "text": "- **Funktion:** ein benannter Codeblock, der Werte über **Parameter** bekommt und einen **Rückgabewert** liefert. Beispiel: `brutto(netto)` gibt `netto * 1.19` zurück.\n- **Prozedur:** wie eine Funktion, aber **ohne Rückgabewert** (`void`) – sie tut etwas, z. B. eine Meldung ausgeben.",
+    "thema": "AP1-11-1-1",
+    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
+    "grund": "Der Unterschied zwischen Funktion und Prozedur war nie gefragt; im Katalog steht nur das Stichwort „Prozeduren, Funktionen“."
+  },
+  {
+    "id": "AP1-8-2-1-K7",
+    "raum": "AP1",
+    "titel": "Vergleichs-, logische und Modulo-Operatoren",
+    "text": "**Vergleich:** `==` gleich, `!=` ungleich, `<` kleiner, `>` größer, `<=` und `>=`. Im Pseudocode der Prüfung steht für „gleich“ auch ein einfaches `=` oder das Wort „gleich“ – in einer Bedingung ist das ein Vergleich, keine Zuweisung.\n**Logisch:**\n- **UND:** wahr, wenn **beide** Teile wahr sind\n- **ODER:** wahr, wenn **mindestens einer** wahr ist\n- **NICHT:** kehrt um\n**Modulo** `%`: der **Rest** einer ganzzahligen Division.\n- `17 % 5` = 2 (17 = 3 × 5 + 2)\n- Gerade Zahl prüfen: `x % 2 == 0`",
+    "thema": "AP1-11-1-1",
+    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
+    "grund": "Modulo und NICHT kamen in keiner Code-Aufgabe der elf Prüfungen vor. Im Thema steht dazu nur noch eine Zeile."
+  },
+  {
+    "id": "AP1-8-2-1-K8",
+    "raum": "AP1",
+    "titel": "Sequenz als dritte Grundstruktur",
+    "text": "Jedes Programm besteht aus drei Grundstrukturen.\n- **Sequenz:** Anweisungen wie Zuweisung, Berechnung, Ein- und Ausgabe stehen hintereinander und werden **der Reihe nach je einmal** ausgeführt.\n- **Verzweigung:** Eine Bedingung entscheidet, welcher Zweig läuft.\n- **Schleife:** Anweisungen werden wiederholt, solange eine Bedingung gilt.\nDie Strukturen werden ineinander geschachtelt: Im Zweig einer Verzweigung steht wieder eine Sequenz, darin vielleicht eine Schleife.\nBeispiel Sequenz: `netto = EINGABE()` – `brutto = netto * 1.19` – `AUSGABE(brutto)`.",
+    "thema": "AP1-11-1-1",
+    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
+    "grund": "War in keiner der elf Prüfungen gefragt; der Katalog nennt als Kontrollstrukturen nur Verzweigung und Schleife."
+  },
+  {
+    "id": "AP1-8-2-1-Z1",
+    "raum": "AP1",
+    "titel": "Parameterübergabe als Wert oder Verweis",
+    "text": "Parameterübergabe als Wert oder als Verweis (Call by Value, Call by Reference).",
+    "thema": "AP1-11-1-1",
+    "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-2-3-K3",
+    "raum": "AP1",
+    "titel": "Prozentwerte und ganzzahlige Division",
+    "text": "- **Ganzzahldivision:** Bei ganzen Zahlen fällt der Rest weg. `7 / 2` ergibt bei `int` **3** (in Python `7 // 2` = 3, `7 / 2` = 3.5).\n- **Modulo:** `7 % 2` = 1 – der Rest.\n- **Prozent:** +20 % → × 1,2; −20 % → × 0,8; 20 % davon → × 0,2.\n- **Punkt vor Strich**, Klammern zuerst.",
+    "thema": "AP1-11-1-1",
+    "aus": "Schreibtischtest",
+    "grund": "Ein Aufschlag in Prozent und die Python-Division mit // kamen in keiner Code-Aufgabe der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-2-3-K8",
+    "raum": "AP1",
+    "titel": "Python-Code im Schreibtischtest",
+    "text": "**Python** liest sich fast wie Pseudocode:\n- `def name(parameter):` beginnt eine Funktion. **Blöcke** erkennst du nur an der **Einrückung**, es gibt kein `{ }` und kein ENDE.\n- `for x in liste:` – x nimmt nacheinander jedes Element an. `for i in range(n):` zählt von **0 bis n − 1**, `range(1, 4)` liefert 1, 2, 3.\n- `return a, b` gibt mehrere Werte zusammen als **Tupel** `(a, b)` zurück.\n- **Division:** `/` liefert immer eine Kommazahl (`7 / 2` = 3.5), `//` ganzzahlig (`7 // 2` = 3), `%` den Rest (`7 % 2` = 1).\n- `True`/`False`, `and`/`or`/`not` sind die Wahrheitswerte und logischen Operatoren.",
+    "thema": "AP1-11-1-1",
+    "aus": "Schreibtischtest",
+    "grund": "range, // und % kamen im einzigen Python-Code der elf Prüfungen nicht vor."
+  },
+  {
+    "id": "AP1-8-2-3-K9",
+    "raum": "AP1",
+    "titel": "Englischer Pseudocode im Schreibtischtest",
+    "text": "**Englischer Pseudocode** nutzt dieselben Kontrollstrukturen wie der deutsche, nur mit anderen Wörtern:\n- `FUNCTION … END FUNCTION` – Funktion\n- `IF … THEN … ELSE … END IF` – Wenn … dann … sonst\n- `WHILE … END WHILE` – kopfgesteuerte Schleife; `REPEAT … UNTIL` – fußgesteuert, läuft, **bis** die Bedingung hinter `UNTIL` wahr wird (umgekehrt zu `WHILE`)\n- `FOR EACH x IN liste … END FOR` – x nimmt nacheinander jedes Element an\n- `RETURN` – Rückgabe, beendet die Funktion; `PRINT` – nur Ausgabe auf dem Bildschirm\nGeh den Code wie jeden Schreibtischtest durch: Variablentabelle anlegen, Durchlauf für Durchlauf eintragen.",
+    "thema": "AP1-11-1-1",
+    "aus": "Schreibtischtest",
+    "grund": "WHILE und REPEAT … UNTIL kamen im englischen Pseudocode der elf Prüfungen nicht vor. Die Schleifenarten selbst stehen im Thema „Code erklären, Fehler finden, Pseudocode schreiben“."
+  },
+  {
+    "id": "AP1-8-2-5-K2",
+    "raum": "AP1",
+    "titel": "Eignung: Speicherbedarf und Geschwindigkeit",
+    "text": "Jede Datenstruktur ist ein Kompromiss. Gemessen wird ihre **Effizienz** an zwei Größen:\n- **Speicherbedarf:** Wie viel Platz braucht sie für die Daten und für Verwaltungsangaben?\n- **Geschwindigkeit je Operation:** Wie schnell geht Zugriff, Einfügen, Löschen, Suchen?\nKeine Struktur ist überall die beste:\n- **Array:** Zugriff über den Index sehr schnell, feste Größe, Einfügen in der Mitte aufwendig.\n- **Dynamische Liste:** wächst und schrumpft zur Laufzeit; dafür braucht sie meist mehr Speicher je Element, und der Zugriff auf eine bestimmte Position ist meist langsamer.\nMan wählt also nach den Operationen, die das Programm **am häufigsten** ausführt.",
+    "thema": "AP1-11-1-1",
+    "aus": "Datenstrukturen: Array, zweidimensionales Array, dynamische Liste",
+    "grund": "War in keiner der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datenstrukturen“."
+  },
+  {
+    "id": "AP1-8-2-5-K4",
+    "raum": "AP1",
+    "titel": "Array gegenüber dynamischer Liste",
+    "text": "**Array – Stärken:** sehr schneller Lese- und Schreibzugriff über den Index; einfach aufgebaut, alle Elemente vom selben Typ.\n**Array – Schwächen:**\n- **feste Größe**, die beim Anlegen bekannt sein muss; man kann Elemente nur überschreiben, nicht anfügen oder entfernen\n- großzügig angelegt (1000 Plätze für meist 30 Einträge) **verschwendet** es Speicher\n- Einfügen in der Mitte heißt: alle folgenden Elemente verschieben bzw. ein neues Array anlegen\n- Suche nach einem Wert muss im schlechtesten Fall alle Elemente durchgehen\n**Dynamische Liste:** wächst beim Anfügen und schrumpft beim Entfernen zur Laufzeit – passend, wenn die Anzahl vorher unbekannt ist. Achtung: Je Element braucht eine verkettete Liste sogar mehr Speicher (bei ihr ist jedes Element mit dem nächsten verkettet, es speichert also zusätzlich einen Verweis darauf); sparsam ist sie nur, weil nichts auf Vorrat angelegt wird.",
+    "thema": "AP1-11-1-1",
+    "aus": "Datenstrukturen: Array, zweidimensionales Array, dynamische Liste",
+    "grund": "War in keiner der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datenstrukturen“."
+  },
+  {
+    "id": "AP1-8-2-5-K5",
+    "raum": "AP1",
+    "titel": "Zweidimensionales Array als Array von Zeilen",
+    "text": "Ein zweidimensionales Array ist ein **Array, dessen Elemente selbst Arrays sind**.\n- `tabelle[i]` ist die ganze Zeile i, `tabelle[i][j]` das Element in Zeile i, Spalte j.\n- `LÄNGE(tabelle)` = Anzahl der **Zeilen**, `LÄNGE(tabelle[i])` = Anzahl der Elemente **in Zeile i**.\n- Weil jede Zeile eigenständig ist, können Zeilen **unterschiedlich lang** sein.\nBeim Durchlaufen geht die äußere Schleife über die Zeilen, die innere bis `LÄNGE(tabelle[i]) - 1`. Wer stattdessen die Länge der ersten Zeile für alle nimmt, greift bei kürzeren Zeilen über das Ende hinaus – ein Laufzeitfehler.\nBeispiel: Umsätze je Filiale (Zeile) und Monat (Spalte); eine neue Filiale hat erst 3 Monatswerte.",
+    "thema": "AP1-11-1-1",
+    "aus": "Datenstrukturen: Array, zweidimensionales Array, dynamische Liste",
+    "grund": "Die Länge einzelner Zeilen eines zweidimensionalen Arrays war nie gefragt; für den Schreibtischtest reicht es, Zeile und Spalte richtig zu lesen."
+  },
+  {
+    "id": "AP1-8-2-5-Z1",
+    "raum": "AP1",
+    "titel": "Python: Liste, Tupel, Set, Dictionary",
+    "text": "Python bringt Liste (geordnet, veränderbar), Tupel (unveränderlich), Set (ohne Duplikate) und Dictionary (Schlüssel-Wert-Paare) mit; eine Zuweisung an einen neuen Schlüssel fügt ein Paar hinzu, an einen vorhandenen überschreibt sie den Wert.",
+    "thema": "AP1-11-1-1",
+    "aus": "Datenstrukturen: Array, zweidimensionales Array, dynamische Liste",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-2-6-K1",
+    "raum": "AP1",
+    "titel": "Gültigkeitsbereich: global und lokal",
+    "text": "Jeder Name gilt nur in einem bestimmten Bereich des Programms, seinem **Gültigkeitsbereich**.\n- **Global:** außerhalb aller Funktionen angelegt, überall lesbar. Für Konstanten wie einen Steuersatz praktisch.\n- **Lokal:** in einer Funktion oder einem Block angelegt; außerhalb unbekannt und nach dem Ende der Funktion verschwunden.\n- Zwei Funktionen dürfen je eine lokale Variable `summe` haben, ohne sich zu stören.\nGlobale **Variablen** sparsam einsetzen: Wenn jede Funktion sie ändern kann, ist ein Fehler schwer zu finden.\nBeispiel: Wird `i` als Schleifenzähler in einer Funktion angelegt, führt ein Zugriff auf `i` im Hauptprogramm zu einem Fehler.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-8-2-6-K2",
+    "raum": "AP1",
+    "titel": "Datentyp: Wertebereich, Speicher, Operationen",
+    "text": "Eine Variable ist ein benannter Speicherplatz. Ihr **Datentyp** bestimmt drei Dinge:\n- **Wertebereich:** z. B. nur ganze Zahlen, nur wahr/falsch, beliebiger Text.\n- **Speicherbedarf:** Ein großer Zahlentyp belegt mehr Bytes als ein kleiner.\n- **Erlaubte Operationen:** Mit Zahlen rechnest du, Texte verkettest du, Wahrheitswerte verknüpfst du mit UND/ODER.\nDeshalb liefert `\"3\" + \"4\"` bei Text `\"34\"`, bei Ganzzahlen `3 + 4` dagegen `7`.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War in keiner Code-Aufgabe der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datentypen“."
+  },
+  {
+    "id": "AP1-8-2-6-K5",
+    "raum": "AP1",
+    "titel": "Deklaration und Initialisierung",
+    "text": "- **Deklaration:** Name und Datentyp werden festgelegt, der Speicherplatz wird reserviert. Beispiel: `GANZZAHL anzahl`.\n- **Initialisierung:** die erste Wertzuweisung. Beispiel: `anzahl = 0`.\n- **Beides zusammen:** `GANZZAHL anzahl = 0`.\nWer eine deklarierte, aber nicht initialisierte Variable liest, bekommt je nach Sprache einen Fehler oder einen zufälligen Wert.\nTypischer Fehler im Schreibtischtest: Eine Summenvariable wird nicht mit 0 initialisiert, die Summe stimmt nicht.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "Den Startwert brauchst du beim Durchspielen, die Begriffe Deklaration und Initialisierung waren aber nie gefragt."
+  },
+  {
+    "id": "AP1-8-2-6-K6",
+    "raum": "AP1",
+    "titel": "Konstante gegenüber Variable",
+    "text": "- **Variable:** Ihr Wert darf sich während des Programms beliebig oft ändern.\n- **Konstante:** Ihr Wert wird **einmal** festgelegt; ein späterer Änderungsversuch ist ein Fehler. Manche Sprachen kennen keine echten Konstanten, dann gilt nur die Namenskonvention.\n- **Namenskonvention:** Großbuchstaben, Wörter mit Unterstrich: `MWST_SATZ`, `MAX_VERSUCHE`.\n**Warum benannte Konstanten?** Der Code wird lesbarer (`MWST_SATZ` statt `0.19`), und bei einer Änderung passt man nur eine Stelle an statt jede Zahl im Code.\nBeispiel: `KONSTANTE MAX_VERSUCHE = 3` begrenzt die Anmeldeversuche.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-8-2-6-K7",
+    "raum": "AP1",
+    "titel": "Rangfolge der Operatoren",
+    "text": "Ohne Klammern legt die **Rangfolge** fest, was zuerst ausgewertet wird:\n- 1. **Klammern**\n- 2. **Punktrechnung:** `*`, `/`, Modulo `%`, dann **Strichrechnung:** `+`, `-`\n- 3. **Vergleiche:** `<`, `>`, `==`, `!=` …\n- 4. **logisch:** UND vor ODER\nWie stark **NICHT** bindet, hängt von der Sprache ab: In Java oder C bindet `!` stärker als Rechen- und Vergleichszeichen, in Python bindet `not` schwächer als Vergleiche. Darum setzt man bei NICHT Klammern, z. B. `NICHT (a > 5)`.\nBeispiel: `a = 2`, `b = 3`: `a + b * 2 > 7 UND a == 2` → `2 + 6 = 8`, `8 > 7` wahr, `a == 2` wahr → **wahr**.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "Gebraucht wurde bisher nur Punkt vor Strich. Die Rangfolge von UND und ODER war nie gefragt."
+  },
+  {
+    "id": "AP1-8-2-6-K10",
+    "raum": "AP1",
+    "titel": "Regeln für gültige Bezeichner",
+    "text": "Ein **Bezeichner** ist der Name einer Variablen, Funktion oder Klasse. Fast alle Sprachen verlangen:\n- nur Buchstaben, Ziffern und den Unterstrich `_`, also keine Leerzeichen, Bindestriche oder Sonderzeichen,\n- am Anfang keine Ziffer,\n- kein **Schlüsselwort** der Sprache wie `if`, `while` oder `class`.\nIn vielen Sprachen (Java, Python, C) sind `summe` und `Summe` zwei verschiedene Namen.\nBeispiel: `anzahl_kunden` und `wert2` sind gültig; `2wert`, `anzahl-kunden` und `class` nicht.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-8-2-6-K11",
+    "raum": "AP1",
+    "titel": "Benutzereingabe in Zahl umwandeln",
+    "text": "Eine Benutzereingabe kommt als Text an und muss vor dem Rechnen ausdrücklich in eine Ganz- oder Gleitkommazahl umgewandelt werden; ist der Text keine Zahl, scheitert die Umwandlung zur Laufzeit – das Programm startet also ohne Fehler und bricht erst ab, wenn es diese Eingabe umwandeln will.\nBeispiel: Die Eingaben \"12\" und \"5\" ergeben ohne Umwandlung zusammengefügt \"125\" statt 17; die Umwandlung von \"zwölf\" in eine Zahl scheitert zur Laufzeit.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War in keiner der elf Prüfungen gefragt; im Katalog steht nur das Stichwort „Datentypen“."
+  },
+  {
+    "id": "AP1-8-2-6-Z1",
+    "raum": "AP1",
+    "titel": "Ganzzahltypen: Speicherbedarf und Wertebereich",
+    "text": "Ganzzahltypen unterscheiden sich in Speicherbedarf und Wertebereich: mit 1, 2, 4 oder 8 Byte reicht der Bereich bis etwa ±127, ±32 000, ±2,1 Milliarden bzw. ±9,2 · 10^18.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-2-6-Z2",
+    "raum": "AP1",
+    "titel": "Schreibweisen von Literalen",
+    "text": "Literale sind direkt notierte Werte wie 42, 0x2A (hexadezimal), 0b101010 (binär), 6.645E2 (Gleitkomma mit Exponent, = 664,5), \"Text\" oder True.",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-2-6-Z3",
+    "raum": "AP1",
+    "titel": "Zeichen gegenüber Zeichenkette",
+    "text": "Der Datentyp Zeichen speichert genau ein Zeichen (in vielen Sprachen in einfachen Hochkommas wie 'A'), die Zeichenkette Text beliebiger Länge (in Anführungszeichen wie \"Anna\").",
+    "thema": "AP1-11-1-1",
+    "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-2-2-K7",
+    "raum": "AP1",
+    "titel": "Algorithmus gegenüber Programm",
+    "text": "- **Algorithmus:** die **Lösungsidee** als Schrittfolge. Sie ist **endlich** (kommt zum Ende) und **eindeutig** (jeder Schritt ist klar festgelegt).\n- **Programm:** dieselbe Schrittfolge in der Syntax **einer bestimmten Sprache**, sodass der Rechner sie ausführen kann.\nWeil der Algorithmus nicht an eine Sprache gebunden ist, beschreibt man ihn in **Pseudocode** oder im Aktivitätsdiagramm. Daraus lassen sich Programme in verschiedenen Sprachen schreiben.\nBeispiel: „Größten Wert einer Liste finden: ersten Wert merken, jeden weiteren vergleichen, größeren merken“ ist der Algorithmus; die Umsetzung in Java oder Python ist je ein Programm.",
+    "thema": "AP1-11-1-2",
+    "aus": "Pseudocode: Kontrollstrukturen abbilden",
+    "grund": "War in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-8-2-4-K5",
+    "raum": "AP1",
+    "titel": "Fehlerquellen wie Schleifengrenze und Division durch null",
+    "text": "- **Falsche Schleifengrenze:** eine Runde zu viel oder zu wenig (`<=` statt `<`).\n- **Vertauschter Vergleichsoperator:** `>` statt `<`.\n- **Nicht initialisierte Variable:** `summe` hat keinen Startwert → vorher `summe = 0`.\n- **Division durch null:** vorher prüfen, ob der Teiler ungleich 0 ist.\n**Debugging** heißt, solche Fehler systematisch zu suchen und zu beheben.",
+    "thema": "AP1-11-1-2",
+    "aus": "Fehler im Quellcode finden: Debugging, formale und inhaltliche Fehler",
+    "grund": "Eine Liste von Fehlerquellen war nie gefragt; verlangt wurde immer, den Fehler im gegebenen Code zu finden."
+  },
+  {
+    "id": "AP1-8-2-4-K6",
+    "raum": "AP1",
+    "titel": "Typische formale Fehler wie fehlendes Semikolon",
+    "text": "Formale Fehler verstoßen gegen die Regeln der Sprache; der Übersetzer meldet sie, das Programm startet nicht. Typische Fälle:\n- **Groß-/Kleinschreibung:** In vielen Sprachen sind `summe` und `Summe` zwei verschiedene Namen; `Print` statt `print` ist unbekannt.\n- **Anweisungsende:** In Sprachen wie Java oder C# endet jede Anweisung mit `;`; in Python endet sie mit der Zeile.\n- **Klammern:** Jede geöffnete Block- oder Ausdrucksklammer braucht ihr Gegenstück.\n- **Ungültige Namen:** Ein Schlüsselwort (`while`, `if`) oder ein Leer- bzw. Sonderzeichen (`netto preis`, `preis-neu`) als Variablenname ist nicht erlaubt; ein Name beginnt nicht mit einer Ziffer.\nBeispiel: `int 2anzahl = 5` → Name darf nicht mit einer Ziffer beginnen, z. B. `anzahl2`.",
+    "thema": "AP1-11-1-2",
+    "aus": "Fehler im Quellcode finden: Debugging, formale und inhaltliche Fehler",
+    "grund": "Formale Fehler zu berichtigen hat keine der elf Prüfungen verlangt; im Katalog steht nur das Stichwort „formale und inhaltliche Fehler“."
+  },
+  {
+    "id": "AP1-8-2-4-K7",
+    "raum": "AP1",
+    "titel": "PowerShell- und Bash-Skripte lesen",
+    "text": "Skripte für **PowerShell** (Windows) und **Bash** (Linux) sehen anders aus als Pseudocode:\n- **Variablen** beginnen beim Lesen mit `$` (`$prozent`). In der Bash wird ohne `$` zugewiesen (`anzahl=10`), in der PowerShell mit (`$anzahl = 10`).\n- **Vergleiche** schreibt man mit Buchstaben: `-eq` gleich, `-ne` ungleich, `-gt` größer, `-ge` größer oder gleich, `-lt` kleiner, `-le` kleiner oder gleich. `>` ist in der PowerShell eine Umleitung in eine Datei, kein Vergleich.\n- **Verzweigung:** PowerShell `if ($x -lt 15) { … } else { … }`, Bash `if [ $x -lt 15 ]; then … else … fi`.\n- **Ausgabe:** `Write-Host` (PowerShell), `echo` (Bash).\nTypische Fehler beim Korrigieren: vertauschter Vergleich (`-gt` statt `-lt`) oder falscher Faktor (`* 1000` statt `* 100`).",
+    "thema": "AP1-11-1-2",
+    "aus": "Fehler im Quellcode finden: Debugging, formale und inhaltliche Fehler",
+    "grund": "Ein Skript kam nur in 2021H vor, und die Vergleichszeichen standen dort im Material. Bash kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-1-1-K4",
+    "raum": "AP1",
+    "titel": "Virtuelle Maschine bei Sprachen wie Java",
+    "text": "Bei Java erzeugt der Compiler keinen Maschinencode, sondern **Zwischencode** (Bytecode).\nDiesen führt die **virtuelle Maschine** (JVM) aus – und die gibt es für Windows, Linux und macOS.\nVorteil: Dasselbe übersetzte Programm läuft auf **verschiedenen Betriebssystemen**, ohne es für jedes neu zu übersetzen.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "Steht im Katalog nur als Stichwort, war nie gefragt."
+  },
+  {
+    "id": "AP1-8-1-1-K6",
+    "raum": "AP1",
+    "titel": "Eignung eines Entwicklungssystems für den Einsatz",
+    "text": "Frag: Wie wichtig ist die Geschwindigkeit, und wie oft wird geändert?\n- **Kleines Automatisierungsskript**, z. B. nachts Dateien sichern – Tempo unwichtig, schnell geändert → **interpretierte Sprache genügt** (z. B. Python, PowerShell).\n- **Rechenintensiv**, Geschwindigkeit entscheidend, z. B. Bildverarbeitung → **kompiliertes Programm**.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "Als Kriterium „Anforderungen des Projekts“ übernommen. Der ausführliche Vergleich an Beispielen war nie gefragt."
+  },
+  {
+    "id": "AP1-8-1-1-K8",
+    "raum": "AP1",
+    "titel": "Entwicklungs- und Laufzeitumgebung",
+    "text": "Bei Sprachen mit virtueller Maschine gibt es zwei Pakete, weil Entwickler und Anwender Verschiedenes brauchen.\n- **Entwicklungsumgebung:** Compiler, Debugger und weitere Werkzeuge, um Quelltext in Zwischencode zu übersetzen und zu testen.\n- **Laufzeitumgebung:** die **virtuelle Maschine**, die den Zwischencode ausführt, und die **Standardbibliothek**, die das Programm aufruft.\nDer Anwender will das Programm nur starten – er braucht also nur die Laufzeitumgebung.\nBeispiel Java: Der Entwickler installiert das **JDK** (enthält auch eine Laufzeitumgebung), auf dem Büro-PC des Anwenders reicht die **JRE**. Heute liefern viele Java-Programme ihre Laufzeitumgebung gleich mit; als Prüfungsantwort bleibt JDK/JRE richtig.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren."
+  },
+  {
+    "id": "AP1-8-1-1-K9",
+    "raum": "AP1",
+    "titel": "Auswahlkriterien für eine IDE",
+    "text": "Viele IDEs können ähnliches; entschieden wird nach Kriterien, die zum Team und zum Projekt passen.\n- **Lizenz und Kosten:** freie IDE oder kommerzielle mit Lizenzgebühr pro Entwickler.\n- **Betriebssysteme:** Läuft die IDE auf allen Rechnern im Team (Windows, Linux, macOS)?\n- **Erweiterbarkeit:** Lassen sich über **Plug-ins** weitere Sprachen, ein GUI-Designer oder eine Versionsverwaltung ergänzen?\n- **Einsatzzweck:** Für die Ausbildung reicht eine schlanke IDE, für große Unternehmensanwendungen braucht man z. B. Datenbank- und Server-Werkzeuge.\nBeispiel: Ein kleines Team mit Linux- und Windows-Rechnern wählt eine freie, plattformübergreifende IDE mit Plug-in für die eigene Sprache.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "Der Katalog nennt die Entwicklungsumgebung nur als Stichwort bei der Softwareauswahl. Gefragt war das nie."
+  },
+  {
+    "id": "AP1-8-1-1-K10",
+    "raum": "AP1",
+    "titel": "Weitergabe kompilierter und interpretierter Programme",
+    "text": "Der Unterschied zeigt sich, wenn das Programm auf andere Rechner soll.\n- **Kompiliert:** Der Compiler erzeugt Maschinencode für **einen** Prozessor und **ein** Betriebssystem. Das Programm startet schnell und braucht keinen Compiler – für eine andere Plattform muss man aber neu übersetzen.\n- **Interpretiert:** Weitergegeben wird der Quelltext. Er läuft überall, wo der **Interpreter** installiert ist, der ihn bei jeder Ausführung neu abarbeitet – das kostet etwas Zeit.\nBeispiel: Ein Skript läuft unverändert unter Windows und Linux, wenn dort der Interpreter vorhanden ist; ein übersetztes Windows-Programm startet unter Linux nicht.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "War in keiner der elf Prüfungen verlangt. In 2024H reichten der Zeitpunkt der Übersetzung und das Tempo."
+  },
+  {
+    "id": "AP1-8-1-1-K11",
+    "raum": "AP1",
+    "titel": "Programme interaktiv oder als Datei ausführen",
+    "text": "Interpretierte Sprachen bieten oft einen interaktiven Modus: eine Anweisung eingeben und sofort das Ergebnis sehen – praktisch zum Ausprobieren; größere Programme speichert man als Datei und startet sie über die Konsole oder die IDE.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren."
+  },
+  {
+    "id": "AP1-8-1-1-Z1",
+    "raum": "AP1",
+    "titel": "Sprachhöhen von Maschinensprache bis Hochsprache",
+    "text": "Sprachhöhen: Maschinensprache, Assembler, Hochsprache.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-1-1-Z2",
+    "raum": "AP1",
+    "titel": "Sprachgenerationen bis zu deklarativen Sprachen",
+    "text": "Sprachgenerationen: Maschinensprache (1.), Assembler (2.), höhere prozedurale Sprachen (3.) und deklarative Sprachen wie SQL (4.); die Einteilung spielt heute kaum noch eine Rolle.",
+    "thema": "AP1-11-1-3",
+    "aus": "Compiler, Linker, Interpreter und Entwicklungswerkzeuge",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-1-2-K7",
+    "raum": "AP1",
+    "titel": "Abstraktion beim Bilden einer Klasse",
+    "text": "Ein reales Ding hat unzählige Merkmale. Eine Klasse bildet davon nur ab, was das Programm braucht – das ist **Abstraktion**.\n- Man betrachtet **gleichartige Objekte** und sucht die **gemeinsamen** Eigenschaften und Tätigkeiten.\n- Man übernimmt nur, was für den **Zweck** wichtig ist; alles andere bleibt weg.\nBeispiel Mitarbeiter: In der Lohnabrechnung braucht die Klasse Steuerklasse, Bankverbindung und eine Methode `gehaltBerechnen()`; im Kantinensystem genügen Name, Personalnummer und Guthaben.",
+    "thema": "AP1-11-1-3",
+    "aus": "Prozedurale und objektorientierte Programmierung: Klassen, Objekte, Attribute, Methoden, Sichtbarkeit",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren."
+  },
+  {
+    "id": "AP1-8-1-2-K8",
+    "raum": "AP1",
+    "titel": "Konstruktor beim Erzeugen eines Objekts",
+    "text": "Ein neues Objekt soll gleich in einem gültigen Zustand sein. Dafür sorgt der **Konstruktor**.\n- Er läuft **automatisch** beim Erzeugen, man ruft ihn nicht eigens auf.\n- Er belegt die **Attribute mit Anfangswerten**, oft aus den übergebenen Parametern.\n- In vielen Sprachen trägt er den **Namen der Klasse** und hat **keinen Rückgabetyp**; andere Sprachen haben einen festen Namen dafür, Python z. B. `__init__`.\nBeispiel: `k = NEU Kunde(\"Anna Berg\", 4711)` erzeugt ein Kundenobjekt, dessen Name und Kundennummer der Konstruktor sofort setzt.",
+    "thema": "AP1-11-1-3",
+    "aus": "Prozedurale und objektorientierte Programmierung: Klassen, Objekte, Attribute, Methoden, Sichtbarkeit",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren."
+  },
+  {
+    "id": "AP1-8-1-3-K6",
+    "raum": "AP1",
+    "titel": "Programmierschnittstelle (API): Zweck und Nutzen",
+    "text": "Eine Bibliothek will genutzt werden, ohne dass jeder ihren Code lesen muss. Dafür legt sie eine **API** fest.\n- Die API beschreibt, **welche Funktionen und Klassen** es gibt, welche **Parameter** sie erwarten und was sie **zurückgeben**.\n- Wie die Bibliothek intern arbeitet, bleibt verborgen und kann sich ändern, solange die API gleich bleibt.\n- Jede Bibliothek und jedes Framework hat eine solche Schnittstelle; auch Webdienste bieten APIs an.\nBeispiel: Du rufst `datumFormatieren(heute, \"TT.MM.JJJJ\")` aus einer Bibliothek auf und bekommst \"16.10.2026\" zurück – wie die Umrechnung intern geschieht, musst du nicht wissen.",
+    "thema": "AP1-11-1-3",
+    "aus": "Skriptsprachen, Bibliotheken und Frameworks; Programmiersprache auswählen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zum Programmieren."
+  },
+  {
+    "id": "AP1-8-1-3-K7",
+    "raum": "AP1",
+    "titel": "Clientseitige und serverseitige Skripte",
+    "text": "Dynamische Webseiten entstehen an zwei Orten.\n- **Serverseitig:** Das Skript läuft auf dem **Webserver**, holt z. B. Daten aus einer Datenbank und erzeugt daraus HTML. Der Browser sieht nur das Ergebnis, nie den Skriptcode. Typisch: PHP, auch Python; Grundlage vieler CMS und Webshops.\n- **Clientseitig:** Das Skript wird mit der Seite ausgeliefert und läuft **im Browser** des Nutzers, ohne vorher übersetzt zu werden. Typisch: JavaScript, z. B. um eine Eingabe sofort zu prüfen oder ein Menü aufzuklappen.\nBeispiel Webshop: Die Artikelliste erzeugt der Server, die Prüfung „Menge muss größer als 0 sein“ beim Tippen übernimmt der Browser.",
+    "thema": "AP1-11-1-3",
+    "aus": "Skriptsprachen, Bibliotheken und Frameworks; Programmiersprache auswählen",
+    "grund": "War in keiner der elf Prüfungen verlangt. In 2025F reichte es, statisch und dynamisch zu unterscheiden."
+  },
+  {
+    "id": "AP1-8-1-3-K8",
+    "raum": "AP1",
+    "titel": "Import von Bibliotheksmodulen",
+    "text": "Funktionen aus Bibliotheksmodulen werden vor der Nutzung importiert, meist am Anfang der Datei, und dann über den Modulnamen aufgerufen (z. B. math.sin(x)); eingebaute Funktionen wie print oder len stehen ohne Import bereit.",
+    "thema": "AP1-11-1-3",
+    "aus": "Skriptsprachen, Bibliotheken und Frameworks; Programmiersprache auswählen",
+    "grund": "Der Katalog nennt nur Bibliotheken als Stichwort. Wie man sie einbindet, war nie gefragt."
+  },
+  {
+    "id": "AP1-8-1-3-Z1",
+    "raum": "AP1",
+    "titel": "HTML, CSS und JavaScript im Zusammenspiel",
+    "text": "Webseiten bestehen aus HTML, das den Inhalt als verschachtelte Elemente gliedert (Grundgerüst mit head und body, Überschriften, Absätze, Listen, Tabellen, Links, Bilder mit Alternativtext, Formulare), aus CSS für das Aussehen – am besten in einer externen Datei, die viele Seiten teilen – und aus JavaScript, einer eigenständigen, im Browser laufenden Sprache, die auf Ereignisse wie Klicks reagiert und Eingaben sofort prüfen kann. Diese Prüfung ersetzt die auf dem Server nicht, weil sich der Browser umgehen lässt, und weil Browser HTML und CSS unterschiedlich umsetzen, testet man eine Seite in mehreren Browsern.",
+    "thema": "AP1-11-1-3",
+    "aus": "Skriptsprachen, Bibliotheken und Frameworks; Programmiersprache auswählen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-3-1-K3",
+    "raum": "AP1",
+    "titel": "Generalisierung von Akteuren und Anwendungsfällen",
+    "text": "Eine Generalisierung ist eine **durchgezogene Linie mit nicht ausgefüllter Dreiecksspitze**, die vom **Spezielleren zum Allgemeinen** zeigt.\nBedeutung: Das Speziellere kann alles, was das Allgemeine kann, und mehr.\n- Bei Akteuren: `Teamleiter` → `Mitarbeiter` – der Teamleiter darf alles, was ein Mitarbeiter darf, und zusätzlich z. B. Urlaub genehmigen.\n- Bei Anwendungsfällen: `Per Karte bezahlen` → `Bezahlen`.",
+    "thema": "AP1-11-2-1",
+    "aus": "Anwendungsfalldiagramm",
+    "grund": "Die Generalisierung zwischen Anwendungsfällen war in keiner der drei Aufgaben zu zeichnen, nur die zwischen Akteuren."
+  },
+  {
+    "id": "AP1-8-3-1-K7",
+    "raum": "AP1",
+    "titel": "Externes System als Akteur",
+    "text": "Ein **Akteur** ist alles, was von außen mit dem System zusammenarbeitet – nicht nur ein Mensch.\n- **Person oder Rolle:** Strichmännchen, z. B. Kunde, Sachbearbeiter.\n- **Externes System:** Rechteck mit dem Schlüsselwort **«actor»** und dem Namen, z. B. Zahlungsdienst, Bank, Lagerverwaltung.\n- Beide stehen **außerhalb der Systemgrenze** und sind über eine Assoziation mit ihren Anwendungsfällen verbunden.\nBeispiel Webshop: Der Anwendungsfall „Bestellung bezahlen“ ist mit dem Akteur Kunde und mit dem externen System «actor» Zahlungsdienst verbunden.",
+    "thema": "AP1-11-2-1",
+    "aus": "Anwendungsfalldiagramm",
+    "grund": "War in keiner der drei Aufgaben verlangt. Der Katalog zeigt als Akteur nur das Strichmännchen."
+  },
+  {
+    "id": "AP1-8-3-2-K4",
+    "raum": "AP1",
+    "titel": "Assoziation mit Multiplizitäten und Navigierbarkeit",
+    "text": "Eine **Assoziation** ist eine **durchgezogene Linie** zwischen zwei Klassen. Die **Multiplizität** steht am Linienende **bei der Klasse, deren Anzahl sie angibt**:\n- `1` genau eins, `*` beliebig viele, auch keins (gleich `0..*`), `0..1` keins oder eins, `1..*` mindestens eins, `1..20` eins bis zwanzig\nBeispiel: `Kunde 1 —— * Bestellung`: Ein Kunde hat beliebig viele Bestellungen, jede Bestellung gehört zu genau einem Kunden.\n**Einzeichnen:** Frag für jede Seite „Wie viele B gehören zu einem A?“ und schreib die Antwort an das Ende bei B.\n**Gerichtete Assoziation:** Eine offene Pfeilspitze (zwei Striche, kein Dreieck wie bei der Vererbung) zeigt die **Navigierbarkeit** – die Klasse am Anfang kennt die an der Spitze, aber nicht umgekehrt.",
+    "thema": "AP1-11-2-2",
+    "aus": "Klassendiagramm",
+    "grund": "Die gerichtete Assoziation und Angaben wie 0..1 oder 1..* waren in keiner der elf Prüfungen gefragt."
+  },
+  {
+    "id": "AP1-8-3-2-K6",
+    "raum": "AP1",
+    "titel": "Aggregation gegenüber Komposition",
+    "text": "Beide beschreiben eine Teil-Ganzes-Beziehung. Die Raute sitzt immer **am Ganzen**.\n- **Aggregation** – **leere Raute:** Das Teil kann **auch ohne das Ganze** bestehen. Beispiel: Mannschaft – Spieler; löst sich die Mannschaft auf, gibt es die Spieler noch.\n- **Komposition** – **ausgefüllte Raute:** Das Teil kann **nicht ohne das Ganze** bestehen. Beispiel: Gebäude – Raum; wird das Gebäude abgerissen, sind die Räume weg.",
+    "thema": "AP1-11-2-2",
+    "aus": "Klassendiagramm",
+    "grund": "War in keiner der beiden Klassendiagramm-Aufgaben verlangt. Steht nur in der Notationsübersicht im Anhang des Katalogs."
+  },
+  {
+    "id": "AP1-8-4-4-K1",
+    "raum": "AP1",
+    "titel": "Sinnbilder der EPK",
+    "text": "**EPK** (ereignisgesteuerte Prozesskette):\n- **Ereignis:** **Sechseck** – ein Zustand, z. B. „Bestellung ist eingegangen“.\n- **Funktion:** **Rechteck mit abgerundeten Ecken** – eine Tätigkeit, z. B. „Bestellung prüfen“.\n- **Organisationseinheit:** **Ellipse mit senkrechtem Strich** links – wer die Funktion ausführt.\n- **(Informations-)Objekt:** **Rechteck** – z. B. ein Dokument oder eine Datenbank.\n**Konnektoren** (Kreise):\n- **Und** (∧): alle Zweige\n- **Exklusives Oder** (XOR): genau ein Zweig\n- **Offenes Oder** (∨): mindestens einer, auch mehrere\nEin Konnektor teilt den Ablauf oder führt ihn wieder zusammen; den Wechsel von Ereignis und Funktion unterbricht er nicht. Nach einem Ereignis darf nur mit Und geteilt werden, nicht mit XOR oder Oder – ein Ereignis entscheidet nichts.\n**Verbindungen:**\n- **Kontrollfluss** (Pfeil): Reihenfolge von Ereignissen, Funktionen und Konnektoren\n- **Informations-** bzw. **Materialfluss** (im Katalog-Anhang zwei gegenläufige Pfeile zwischen Funktion und Objekt): Daten lesen/schreiben bzw. Material verbrauchen\n- **Zuordnung** (Linie): welche Organisationseinheit oder welches Objekt zur Funktion gehört",
+    "thema": "AP1-11-2-3",
+    "aus": "Prozessdarstellungen lesen: EPK und BPMN",
+    "grund": "War in keiner der elf Prüfungen gefragt. Der Katalog zeigt die EPK nur als Symboltabelle im Anhang, deshalb reicht Erkennen."
+  },
+  {
+    "id": "AP1-8-4-4-K2",
+    "raum": "AP1",
+    "titel": "Grundregel der EPK",
+    "text": "- **Ereignisse und Funktionen wechseln sich ab:** Auf ein Ereignis folgt eine Funktion, auf eine Funktion ein Ereignis.\n- Der Ablauf **beginnt und endet mit einem Ereignis**.\nBeispiel: „Bestellung ist eingegangen“ (Ereignis) → „Bestellung prüfen“ (Funktion) → „Bestellung ist geprüft“ (Ereignis).",
+    "thema": "AP1-11-2-3",
+    "aus": "Prozessdarstellungen lesen: EPK und BPMN",
+    "grund": "War in keiner der elf Prüfungen gefragt. Zum Erkennen einer EPK brauchst du die Regel nicht."
+  },
+  {
+    "id": "AP1-8-4-4-K3",
+    "raum": "AP1",
+    "titel": "Sinnbilder der BPM-Notation",
+    "text": "**BPMN** (Business Process Model and Notation):\n- **Aufgabe:** Rechteck mit abgerundeten Ecken.\n- **Startereignis:** Kreis mit dünnem Rand; **Zwischenereignis:** doppelter Rand; **Endereignis:** dicker Rand.\n- **Ereignistypen** im Kreis: **Briefumschlag** = Nachricht (Message), **Uhr** = Zeit (Timer), **Blitz** = Fehler (Exception).\n- **Datenobjekt:** Dokument-Rechteck mit umgeknickter Ecke – Daten, die eine Aufgabe liest oder erzeugt.\n- **Sequenzfluss:** durchgezogene Linie mit ausgefüllter Spitze – Reihenfolge innerhalb eines Pools.\n- **Nachrichtenfluss:** gestrichelt, **kleiner offener Kreis am Anfang**, offene Spitze – zwischen Pools.\n- **Gateways** (Rauten): **exklusiv** (× oder leer) – genau ein Weg; **inklusiv** (○) – ein oder mehrere; **parallel** (+) – alle gleichzeitig.\n- **Pool:** Rahmen für einen Beteiligten (z. B. ein Unternehmen); **Lane:** Bahn darin für eine Rolle oder Abteilung.",
+    "thema": "AP1-11-2-3",
+    "aus": "Prozessdarstellungen lesen: EPK und BPMN",
+    "grund": "War in keiner der elf Prüfungen gefragt. Der Katalog zeigt BPMN nur als Symbolübersicht im Anhang, deshalb reicht Erkennen."
+  },
+  {
+    "id": "AP1-8-4-4-K4",
+    "raum": "AP1",
+    "titel": "Ablauf und Zuständigkeiten im Prozessdiagramm",
+    "text": "- Folge den Pfeilen **der Reihe nach** vom Start bis zum Ende.\n- Beschreibe bei jeder Verzweigung, **welche Bedingung** zu welchem Weg führt.\n- Nenne, **wer** den Schritt ausführt: in der EPK die mit der Funktion verbundene **Organisationseinheit**, in BPMN die **Lane** bzw. der **Pool**, in dem die Aufgabe steht.\nBeispiel: „Der Vertrieb prüft die Bestellung. Ist sie vollständig, packt das Lager die Ware, sonst fragt der Vertrieb beim Kunden nach.“",
+    "thema": "AP1-11-2-3",
+    "aus": "Prozessdarstellungen lesen: EPK und BPMN",
+    "grund": "War in keiner der elf Prüfungen gefragt. Einen Ablauf mit Zuständigen liest du jetzt am Aktivitätsdiagramm."
+  },
+  {
+    "id": "AP1-8-4-1-K8",
+    "raum": "AP1",
+    "titel": "Zweck eines ER-Modells",
+    "text": "Das **ER-Modell** (Entity-Relationship-Modell) entsteht in der **Planungsphase**, im konzeptionellen Entwurf.\n- Es zeigt, **welche Dinge** gespeichert werden (Entitätstypen), **welche Merkmale** sie haben (Attribute) und **wie sie zusammenhängen** (Beziehungen mit Kardinalitäten).\n- Es ist **unabhängig** von der späteren Datenbanksoftware.\n- Als Grafik verstehen es auch Fachleute ohne Datenbankwissen: Fehler im Verständnis fallen auf, **bevor** Tabellen angelegt sind.\nBeispiel: Die Leiterin der Werkstatt sieht im Modell, dass ein Auftrag nur einem Fahrzeug zugeordnet ist, und merkt an, dass Sammelaufträge vorkommen.",
+    "thema": "AP1-11-3-1",
+    "aus": "Einfache ER-Modelle",
+    "grund": "War in keiner der sechs ER-Aufgaben gefragt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-8-4-1-K9",
+    "raum": "AP1",
+    "titel": "Entität gegenüber Entitätstyp",
+    "text": "- **Entität:** ein bestimmtes, unterscheidbares Ding der realen Welt – die Kundin Anna Berg, der Laptop mit Inventarnummer L-0815.\n- **Entitätstyp:** die Zusammenfassung aller gleichartigen Entitäten mit denselben Attributen – Kunde, Gerät.\nIm ER-Diagramm wird der **Entitätstyp** als Rechteck gezeichnet, nicht jede einzelne Entität.\nIn der späteren Tabelle wird der Entitätstyp zur **Tabelle**, jede Entität zu einem **Datensatz** (Zeile).\nVergleich mit der Objektorientierung: Entitätstyp ≈ Klasse, Entität ≈ Objekt.",
+    "thema": "AP1-11-3-1",
+    "aus": "Einfache ER-Modelle",
+    "grund": "War in keiner der sechs ER-Aufgaben gefragt; in der Prüfung steht meist einfach „Entität“."
+  },
+  {
+    "id": "AP1-8-4-1-Z1",
+    "raum": "AP1",
+    "titel": "Sonderformen der Chen-Notation",
+    "text": "Sonderformen der Chen-Notation: schwache Entität, mehrwertiges und abgeleitetes Attribut, Teilnahmegrad.",
+    "thema": "AP1-11-3-1",
+    "aus": "Einfache ER-Modelle",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-4-2-K5",
+    "raum": "AP1",
+    "titel": "Einfüge-, Änderungs- und Löschanomalie",
+    "text": "Alle drei entstehen durch Redundanz:\n- **Einfügeanomalie:** Ein Datensatz lässt sich nicht anlegen, weil andere Angaben fehlen. Beispiel: Ein neuer Kunde kann nicht gespeichert werden, solange er nichts bestellt hat.\n- **Änderungsanomalie:** Eine mehrfach gespeicherte Angabe wird **nicht überall** geändert – die Daten widersprechen sich.\n- **Löschanomalie:** Beim Löschen gehen **ungewollt andere Informationen** verloren. Beispiel: Die einzige Bestellung eines Kunden wird gelöscht – damit ist auch seine Adresse weg.",
+    "thema": "AP1-11-3-2",
+    "aus": "Redundanz erkennen und Datentypen wählen",
+    "grund": "Die drei Fachnamen waren nie verlangt. Die Lösung zu 2025F nennt nur „ungewollte Nebeneffekte beim Einfügen, Löschen oder Ändern“, das steht in K2."
+  },
+  {
+    "id": "AP1-8-4-2-K6",
+    "raum": "AP1",
+    "titel": "Errechenbare Werte nicht speichern",
+    "text": "Redundanz heißt nicht nur, dass ein Wert zweimal dasteht. **Versteckt** ist sie, wenn ein Wert **aus anderen Werten folgt**.\n- Beispiel: Spalten Einzelpreis 20 €, Menge 3, Gesamtpreis 60 €. Der Gesamtpreis steckt schon in den beiden anderen Spalten.\n- Wird die Menge auf 4 geändert und der Gesamtpreis vergessen, stehen 60 € neben 4 × 20 € – die Daten **widersprechen sich** (Inkonsistenz).\n- Das ist das Hauptproblem; die paar Bytes Speicher fallen kaum ins Gewicht.\nLösung: Rechenwerte nicht speichern, sondern bei Bedarf berechnen (z. B. in der Abfrage oder im Programm).",
+    "thema": "AP1-11-3-2",
+    "aus": "Redundanz erkennen und Datentypen wählen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zu Datenbanken."
+  },
+  {
+    "id": "AP1-8-4-2-K7",
+    "raum": "AP1",
+    "titel": "Stammdaten, Bewegungsdaten und Rechendaten",
+    "text": "Stammdaten ändern sich selten (Kundenname, Artikelbezeichnung), Bewegungsdaten entstehen laufend mit jedem Vorgang (Bestellmenge), Rechendaten berechnet das Programm (Gesamtpreis) und speichert sie deshalb meist nicht.\nAchtung: Der Einzelpreis ist ein Stammdatum des Artikels, auch wenn er in jeder Bestellzeile auftaucht; die Bestellmenge ist das Bewegungsdatum.",
+    "thema": "AP1-11-3-2",
+    "aus": "Redundanz erkennen und Datentypen wählen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im Katalogteil zu Datenbanken."
+  },
+  {
+    "id": "AP1-8-4-5-K4",
+    "raum": "AP1",
+    "titel": "Phasen des Datenbankentwurfs",
+    "text": "Die Phasen in der richtigen Reihenfolge:\n- **Anforderungsanalyse** – was soll gespeichert werden?\n- **Konzeptioneller Entwurf** – z. B. ER-Modell\n- **Logischer Entwurf** – Tabellen mit Schlüsseln\n- **Entwurf der Verteilung im Netz** – auf welchen Rechnern oder Standorten liegen die Daten, wer greift zu?\n- **Physischer Entwurf/Implementierung** – Umsetzung im konkreten Datenbanksystem\n- **Test und Validation**\n- **Anwendung und Wartung**\nLogik: vom Allgemeinen (was?) zum Konkreten (wie genau?).",
+    "thema": "AP1-11-3-2",
+    "aus": "Relationale Tabellen: Primär- und Fremdschlüssel",
+    "grund": "War nur einmal dran (2023H, 3 Punkte). Der heutige Katalog nennt bei Datenbanken für die AP1 nur noch einfache ER-Modelle."
+  },
+  {
+    "id": "AP1-8-4-5-K7",
+    "raum": "AP1",
+    "titel": "Anforderungen an einen Primärschlüssel",
+    "text": "- **Eindeutig:** Kein Wert kommt zweimal vor, und er ist nie leer.\n- **Minimal:** Er enthält nur so viele Spalten, wie für die Eindeutigkeit nötig sind. Reicht die Kundennummer, gehört der Name nicht dazu.\n- **Unveränderlich:** Andere Tabellen verweisen über Fremdschlüssel auf ihn; ändert er sich, müssten alle Verweise mitgeändert werden.\n- **Genau einer je Tabelle** – er kann aber aus mehreren Spalten zusammengesetzt sein.\nBeispiel: Die E-Mail-Adresse ist zwar eindeutig, aber nicht unveränderlich – als Primärschlüssel ungeeignet.",
+    "thema": "AP1-11-3-2",
+    "aus": "Relationale Tabellen: Primär- und Fremdschlüssel",
+    "grund": "Eindeutig und nie leer steht in K1. Dass ein Primärschlüssel minimal und unveränderlich sein soll, war nie gefragt."
+  },
+  {
+    "id": "AP1-8-4-5-K8",
+    "raum": "AP1",
+    "titel": "Künstlicher statt natürlicher Primärschlüssel",
+    "text": "- **Natürlicher Schlüssel:** ein Merkmal aus der realen Welt, z. B. Name oder Name + Geburtsdatum. Oft **nicht eindeutig** (zwei Personen namens Thomas Müller) oder **veränderlich** (Nachname nach Heirat).\n- **Sprechender Schlüssel:** eine Nummer, die Bedeutung trägt, z. B. `53111-0042` mit Postleitzahl. Zieht der Kunde um, stimmt der Schlüssel nicht mehr – ändern darf man ihn aber nicht, weil Rechnungen und Aufträge darauf verweisen.\n- **Künstlicher Schlüssel:** eine laufende Nummer oder ID **ohne Bedeutung**, z. B. Kundennummer 10023. Sie ist eindeutig, bleibt für immer gleich und wird oft vom DBMS automatisch vergeben.\nDeshalb ist der künstliche Schlüssel in der Praxis der Normalfall.",
+    "thema": "AP1-11-3-2",
+    "aus": "Relationale Tabellen: Primär- und Fremdschlüssel",
+    "grund": "War in keiner der elf Prüfungen verlangt. Dass du notfalls selbst eine Nummer als Schlüssel anlegst, lernst du beim ER-Modell."
+  },
+  {
+    "id": "AP1-8-4-5-Z1",
+    "raum": "AP1",
+    "titel": "Ergebnisse der Entwurfsphasen",
+    "text": "Ergebnisse der Entwurfsphasen: Anforderungsanalyse – informelle Beschreibung, konzeptioneller Entwurf – ER-Modell, logischer Entwurf – normalisiertes relationales Modell, physischer Entwurf – mit SQL angelegtes, noch leeres Datenbankschema.",
+    "thema": "AP1-11-3-2",
+    "aus": "Relationale Tabellen: Primär- und Fremdschlüssel",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-8-4-3-K5",
+    "raum": "AP1",
+    "titel": "Passendes Steuerelement für eine Auswahl",
+    "text": "Das Steuerelement soll schon zeigen, **wie viele** Möglichkeiten man wählen darf.\n- **Optionsfelder (Radiobuttons):** genau **eine** aus wenigen, alle sichtbar – z. B. Zahlungsart Rechnung/Lastschrift/Kreditkarte.\n- **Kombinationsfeld (Combobox, Dropdown):** genau **eine** aus vielen, **platzsparend** aufgeklappt – z. B. Land.\n- **Kontrollkästchen (Checkboxen):** jede Möglichkeit unabhängig an/aus, also **mehrere** – z. B. Extras zu einer Bestellung, Zustimmung zu den AGB.\n- **Listenfeld (Listbox):** sichtbare Liste, je nach Einstellung **eine oder mehrere** Einträge wählbar – z. B. mehrere Kategorien.\nFalsch gewählt (z. B. Checkboxen für die Zahlungsart) erlaubt die Maske ungültige Eingaben.\nIn der Skizze: Optionsfeld als kleiner Kreis, Kontrollkästchen als kleines Quadrat, Kombinationsfeld als Feld mit Pfeil nach unten, Listenfeld als Kasten mit mehreren Zeilen.",
+    "thema": "AP1-11-3-3",
+    "aus": "Bildschirmmasken entwerfen: Softwareergonomie, Corporate Identity, Barrierefreiheit",
+    "grund": "Optionsfelder, Auswahlliste und Kontrollkästchen stehen in K1. Nur das Listenfeld fehlt dort, denn gefragt war das alles noch nie."
+  },
+  {
+    "id": "AP1-8-4-3-K6",
+    "raum": "AP1",
+    "titel": "Richtlinien wie WCAG und BITV 2.0",
+    "text": "- **WCAG 2.1:** internationale Richtlinien für barrierefreie Webinhalte (inzwischen gibt es die Fassung 2.2)\n- **BITV 2.0:** deutsche Verordnung für barrierefreie IT öffentlicher Stellen\n- **EN 301 549:** europäische Norm mit den technischen Anforderungen\n- seit 28.6.2025 verpflichtet das **Barrierefreiheitsstärkungsgesetz** auch viele private Anbieter, zum Beispiel Onlineshops\n- **Arbeitsstättenverordnung:** verlangt barrierefreie Bildschirmarbeitsplätze, wenn Menschen mit Behinderung beschäftigt werden",
+    "thema": "AP1-11-3-3",
+    "aus": "Bildschirmmasken entwerfen: Softwareergonomie, Corporate Identity, Barrierefreiheit",
+    "grund": "Beim Entwurf von Masken nennt der Katalog nur das Stichwort Barrierefreiheit, keine Richtlinien. Zu Masken war das nie gefragt."
+  },
+  {
+    "id": "AP1-8-4-3-K7",
+    "raum": "AP1",
+    "titel": "Vier Grundprinzipien der Barrierefreiheit",
+    "text": "Vier Grundprinzipien der Barrierefreiheit:\n- **Wahrnehmbar:** Inhalte lassen sich mit mehr als einem Sinn erfassen, z. B. Alternativtext für Bilder, Fehler nicht nur durch Farbe anzeigen.\n- **Bedienbar:** alles lässt sich auch ohne Maus bedienen, z. B. per Tastatur.\n- **Verständlich:** klare Sprache, verständliche Fehlermeldungen, gleichbleibende Bedienung.\n- **Robust:** technisch sauber umgesetzt, sodass die Maske mit verschiedenen Browsern, Geräten und Hilfsmitteln wie Screenreadern funktioniert; ein fehlender Alternativtext gehört dagegen zu „wahrnehmbar“.",
+    "thema": "AP1-11-3-3",
+    "aus": "Bildschirmmasken entwerfen: Softwareergonomie, Corporate Identity, Barrierefreiheit",
+    "grund": "Beim Entwurf von Masken nennt der Katalog nur das Stichwort Barrierefreiheit. Die vier Prinzipien waren dazu nie gefragt."
+  }
+]

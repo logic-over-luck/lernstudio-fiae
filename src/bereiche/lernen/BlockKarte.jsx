@@ -12,6 +12,10 @@ import { pruefungenText, punkteText, terminName } from '../../daten/wichtigkeit.
 import { melde, bestaetige } from '../../ui/dialog.jsx';
 import { uebungenFuer, uebungenFuerBlock } from '../trainer/verzeichnis.js';
 import { kopiere } from './lernprompt.js';
+import { ZustandMarke } from '../aufgaben/Zustand.jsx';
+import { poolFuer } from '../trainer/wiederholung.js';
+import { kiErgebnisOeffnen } from './KiErgebnis.jsx';
+import { relativ } from '../../lernstand/zeit.js';
 import { promptStichpunkt, promptBlock, hatFesteBlockPrompts } from './lernprompt-neu.js';
 
 export const ART_ICON = { Wissen: 'book-open', Rechnen: 'calculator', Zeichnen: 'shapes', Schreiben: 'code-xml' };
@@ -138,7 +142,8 @@ function SpZeile({ sp, an, gewaehlt, onWahl, suche, treffer, stand }) {
         onWechsel={(neu) => {
           erfasse({ e: 'sp', id: sp.id, an: neu });
           const offen = (inhalt.kartenJeSp.get(sp.id) ?? []).filter((k) => !stand.karten.has(k)).length;
-          if (neu && offen) melde(`${offen} Lernkarten sind jetzt offen.`, { icon: 'layers' });
+          const erste = sp.aufgabenWdh ? ' Die erste Aufgabe dazu kommt in ein paar Tagen.' : '';
+          if (neu && (offen || erste)) melde(`${offen ? `${offen} Lernkarten sind jetzt offen.` : ''}${erste}`.trim(), { icon: 'layers' });
         }}
         label={`${sp.titel} abhaken`}
       />
@@ -148,6 +153,7 @@ function SpZeile({ sp, an, gewaehlt, onWahl, suche, treffer, stand }) {
         </span>
         <span class="sp__info">
           {notiz && <Icon name="notebook-pen" groesse={13} />}
+          <ZustandMarke stand={stand} id={sp.id} nurSitzt />
           <StufenMarke w={sp.wichtig} />
           {/* fester Platz, auch ohne Symbol – so stehen die Abzeichen aller Zeilen genau untereinander */}
           <span class="sp__art" data-tip={sp.art !== 'Wissen' ? sp.art : undefined}>
@@ -168,6 +174,9 @@ function SpDetail({ sp, stand, raum }) {
   const uebungen = uebungenFuer(sp.id);
   const gegen = sp.gegen.map((id) => inhalt.sp.get(id)).filter(Boolean);
   const aufgaben = stand.aufgaben.get(sp.id);
+  const plan = stand.plan.get(sp.id);
+  const wackelt = sp.koennen.filter(([k]) => stand.wackelt.has(k)).length;
+  const nachschlagen = inhalt.nachschlagenJeSp.get(sp.id) ?? [];
 
   return (
     <div class="sp-detail erscheinen">
@@ -199,14 +208,32 @@ function SpDetail({ sp, stand, raum }) {
           </Knopf>
         ))}
         <Knopf groesse="s" variante="geist" icon="copy" onClick={() => promptKopieren(promptStichpunkt(sp, inhalt, stand))}>
-          Lernprompt
+          {sp.aufgabenWdh && stand.spErledigt.has(sp.id) ? 'Wiederholungs-Prompt' : 'Lernprompt'}
         </Knopf>
+        {sp.aufgabenWdh && (
+          <Knopf groesse="s" variante="geist" icon="sparkles" onClick={() => kiErgebnisOeffnen(sp.id)}>
+            KI-Ergebnis einfügen
+          </Knopf>
+        )}
         <Knopf groesse="s" variante="geist" icon="notebook-pen" onClick={() => setNotizOffen(!notizOffen)} aria-pressed={notizOffen}>
           Notiz
         </Knopf>
       </div>
 
-      {(kz.antworten > 0 || aufgaben) && (
+      {plan && (
+        <div class="sp-detail__plan">
+          <ZustandMarke stand={stand} id={sp.id} />
+          <span class="wachsen">
+            Nächste Aufgabe <strong>{relativ(plan.faellig, stand.heute)}</strong>
+          </span>
+          {poolFuer(sp.id).length > 0 && (
+            <Knopf groesse="s" icon="target" onClick={() => geheZu(raum, 'aufgaben', 'runde', { sp: sp.id, n: Date.now() })}>
+              Jetzt machen
+            </Knopf>
+          )}
+        </div>
+      )}
+      {(kz.antworten > 0 || aufgaben || wackelt > 0) && (
         <div class="sp-detail__stand">
           {kz.antworten > 0 && (
             <span>
@@ -219,12 +246,23 @@ function SpDetail({ sp, stand, raum }) {
               Aufgaben: <strong>{aufgaben.ok}</strong>/{aufgaben.n} richtig
             </span>
           )}
+          {wackelt > 0 && (
+            <span class="text-warn">
+              {wackelt} {wackelt === 1 ? 'Aussage wackelt' : 'Aussagen wackeln'}
+            </span>
+          )}
         </div>
       )}
 
       {notizOffen && <Notiz sp={sp} text={stand.notizen.get(sp.id) ?? ''} />}
 
       <NeuerRahmen sp={sp} stand={stand} />
+
+      {nachschlagen.length > 0 && (
+        <a class="sp-detail__nachschlagen" href={link(raum, 'nachschlagewerk', null, { eintrag: nachschlagen[0].id })}>
+          <Icon name="book-open" groesse={13} /> {nachschlagen.length} {nachschlagen.length === 1 ? 'gestrichener Punkt' : 'gestrichene Punkte'} im Nachschlagewerk
+        </a>
+      )}
 
       {gegen.length > 0 && (
         <div class="gegen">
@@ -288,7 +326,7 @@ function buchText(wert) {
 
 function herkunftText(h) {
   const [art, wert] = h.split(':');
-  return art === 'katalog' ? `Katalog ${wert}` : art === 'beleg' ? `Prüfung ${wert}` : art === 'regel' ? `Puffer-Regel ${wert}` : art === 'buch' ? buchText(wert) : h;
+  return art === 'vermutung' ? 'ohne Fundstelle, Vermutung' : art === 'katalog' ? `Katalog ${wert}` : art === 'beleg' ? `Prüfung ${wert}` : art === 'regel' ? `Puffer-Regel ${wert}` : art === 'buch' ? buchText(wert) : h;
 }
 
 // „Im Buch“: wo der Stoff des Themas im Lehrbuch steht (neu.buch), sonst was in keinem Buch steht (neu.nichtImBuch)
@@ -399,10 +437,10 @@ function Zeile({ kurz, offen, onUmschalten, marken, children }) {
   );
 }
 
-function KoennenZeile({ k, text, offen, onUmschalten }) {
+function KoennenZeile({ k, text, offen, onUmschalten, marken }) {
   return (
     <>
-      <Zeile kurz={k.kurz ?? text} offen={offen} onUmschalten={onUmschalten}>
+      <Zeile kurz={k.kurz ?? text} offen={offen} onUmschalten={onUmschalten} marken={marken}>
         <p class="np-zeile__satz">{text}</p>
         {k.neu && <NeuText neu={k.neu} />}
         {k.erklaerung && <Rich class="np-erkl__text" text={k.erklaerung} />}
@@ -449,7 +487,7 @@ function NeuerRahmen({ sp, stand }) {
         <Aufklapp offen={offen}>
           <ol class="koennen np-zeilen">
             {koennen.map((k) => (
-              <KoennenZeile key={k.id} k={k} text={texte.get(k.id)} offen={auf === k.id} onUmschalten={umschalten(k.id)} />
+              <KoennenZeile key={k.id} k={k} text={texte.get(k.id)} offen={auf === k.id} onUmschalten={umschalten(k.id)} marken={stand.wackelt.has(k.id) ? <Marke ton="warn" tip="In der letzten KI-Sitzung noch unsicher">wackelt</Marke> : null} />
             ))}
           </ol>
         </Aufklapp>

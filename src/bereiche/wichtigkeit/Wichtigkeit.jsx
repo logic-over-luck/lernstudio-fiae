@@ -7,6 +7,7 @@ import { useLernstand } from '../../lernstand/store.js';
 import { STUFEN, KLASSEN, LAMBDA, terminName, wichtigkeitText, zahl } from '../../daten/wichtigkeit.js';
 import { link } from '../../router.js';
 import { Icon, StufenMarke, Aufklapp } from '../../ui/bausteine.jsx';
+import { ZustandMarke } from '../aufgaben/Zustand.jsx';
 
 
 // Grenze einer Stufe in Prüfungen, für diesen Raum
@@ -55,7 +56,10 @@ function WichtigkeitKlassen({ raum }) {
   const r = inhalt.raeume.get(raum);
   const w = r.wichtig;
   const sps = r.bloeckeListe.flatMap((b) => b.sp.map((id) => inhalt.sp.get(id)).filter(Boolean));
-  const jeKlasse = KLASSEN.map((k) => sps.filter((x) => x.wichtig.stufe === k.nr).sort((a, b) => a.wichtig.rang - b.wichtig.rang));
+  // Neu gebaute Themen stehen in einer einzigen Reihenfolge vorn; die übrigen noch nach A, B, C
+  const neue = sps.filter((x) => x.aufgabenWdh).sort((a, b) => a.wichtig.rang - b.wichtig.rang);
+  const alte = sps.filter((x) => !x.aufgabenWdh);
+  const jeKlasse = KLASSEN.map((k) => alte.filter((x) => x.wichtig.stufe === k.nr).sort((a, b) => a.wichtig.rang - b.wichtig.rang));
   const [offen, setOffen] = useState(1);
   const tabelle = r.lernreihenfolge?.tabelle ?? [];
   const aufwand = (liste) => liste.reduce((a, x) => a + x.koennen.length, 0);
@@ -68,11 +72,33 @@ function WichtigkeitKlassen({ raum }) {
           <div class="ueberschrift-klein ueberschrift-klein--akzent">Nachschlagen</div>
           <h1 class="seitenkopf__titel">Lernreihenfolge</h1>
           <p class="seitenkopf__text">
-            In welcher Reihenfolge du {r.name} lernst: erst A, dann B, dann C. Die Reihenfolge sagt, was zuerst kommt – nicht, was du weglassen kannst.{' '}
-            <strong>Für eine gute Note brauchst du alle drei.</strong>
+            In welcher Reihenfolge du {r.name} lernst. „Dein nächster Schritt“ folgt genau dieser Liste. Sie sagt, was zuerst kommt – nicht, was du weglassen
+            kannst.
           </p>
         </div>
       </header>
+
+      {neue.length > 0 && (
+        <section class="flaeche flaeche--gross wichtigkeit__neu" aria-label="Neu gebaute Themen">
+          <h2 class="hilfe-abschnitt__titel">Zuerst: die neu gebauten Themen</h2>
+          <p class="gedaempft">Geordnet nach den Punkten in den Prüfungen seit Frühjahr 2025. Was ein Thema voraussetzt, steht davor.</p>
+          <ol class="wichtigkeit__liste wichtigkeit__liste--nummern">
+            {neue.map((x) => (
+              <li key={x.id}>
+                <a class={`wichtigkeit__sp ${stand.spErledigt.has(x.id) ? 'wichtigkeit__sp--erledigt' : ''}`} href={link(raum, 'lernen', null, { sp: x.id })}>
+                  <span class="wichtigkeit__sp-titel">
+                    <span class="gedaempft tabellenziffern">{x.wichtig.rang}.</span> {x.titel}
+                  </span>
+                  <ZustandMarke stand={stand} id={x.id} />
+                  <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${x.wichtig.x} von ${x.wichtig.n} · ${zahl(x.wichtig.punkte)} P.` : 'noch nie dran'}</span>
+                  <Icon name="arrow-right" groesse={13} />
+                </a>
+              </li>
+            ))}
+          </ol>
+          <p class="gedaempft">Danach kommen die Bereiche, die noch den alten Stand haben, in der bisherigen Reihenfolge A, B, C.</p>
+        </section>
+      )}
 
       <section class="flaeche flaeche--gross wichtigkeit__stufen" aria-label="Die drei Stufen">
         {KLASSEN.map((k, i) => (
@@ -166,7 +192,7 @@ function WichtigkeitKlassen({ raum }) {
           </table>
           </div>
           <p class="gedaempft">
-            A nach heutiger Einteilung; B und C jeweils nur aus den Prüfungen davor – so, wie du es damals gewusst hättest.
+            Gerechnet mit dem alten Zuschnitt vor dem Umbau. A nach damaliger Einteilung; B und C jeweils nur aus den Prüfungen davor – so, wie du es damals gewusst hättest.
             {tabelle.some((z) => z.erfasst < 100) &&
               ` * nicht alle Aufgaben erfasst (${tabelle
                 .filter((z) => z.erfasst < 100)
@@ -182,8 +208,8 @@ function WichtigkeitKlassen({ raum }) {
             direkt vor dem Thema, das sie braucht. C folgt dem Lernplan.
           </p>
           <p>
-            „Dein nächster Schritt“ geht blockweise vor: Ein angefangener Block wird zuerst fertig gelernt, danach kommt der Block, dessen
-            bester offener Stichpunkt hier am weitesten oben steht. Der Lernplan selbst bleibt nach Themenbereichen sortiert.
+            „Dein nächster Schritt“ nimmt immer das oberste offene Thema: erst die neu gebauten, dann A, B und C. Der Lernplan selbst bleibt nach
+            Themenbereichen sortiert.
           </p>
         </Abschnitt>
 

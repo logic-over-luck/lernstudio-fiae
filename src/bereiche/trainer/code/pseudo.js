@@ -722,10 +722,10 @@ export function messreihe(ergebnis, zeile, namen, ereignisse = ['nach', 'schleif
 const KW =
   /\b(WENN|DANN|SONST|ENDE|F(?:Ü|UE)R|JEDE[SNMR]?|IN|BIS|SCHRITT|VON|SOLANGE|TUE|WIEDERHOLE|FUNKTION|PROZEDUR|METHODE|R(?:Ü|UE)CKGABE|AUSGABE|UND|ODER|NICHT|DIV|MOD|ABBRUCH|KLASSE|NEU|GIB|ZUR(?:Ü|UE)CK)\b/gi;
 
-export function hervorheben(zeile) {
-  // liefert [{ art, text }]
+export function hervorheben(zeile, python = false) {
+  // liefert [{ art, text }]; in Python ist // die ganzzahlige Division und # leitet den Kommentar ein
   const teile = [];
-  const kommentar = zeile.indexOf('//');
+  const kommentar = zeile.indexOf(python ? '#' : '//');
   const code = kommentar >= 0 ? zeile.slice(0, kommentar) : zeile;
   const re = new RegExp(`("[^"]*"|„[^“"]*[“"]|'[^']*')|(\\b\\d+(?:\\.\\d+)?\\b)|(${KW.source})|(\\b(?:${TYPEN})\\b(?:\\[\\])?)|(\\b(?:WAHR|FALSCH|NULL|TRUE|FALSE)\\b)`, 'gi');
   let letzte = 0;

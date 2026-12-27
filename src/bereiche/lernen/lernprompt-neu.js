@@ -6,6 +6,7 @@
 // für die Wiederholung statt für das Lernen. Stichpunkte ohne feste Datei: der erzeugte Prompt aus lernprompt.js.
 
 import { lernpromptStichpunkt, lernpromptBlock, blockAuswahl } from './lernprompt.js';
+import { abschnittFuerApp } from './ki-ergebnis.js';
 
 export const festerPrompt = (sp, index) => index.daten?.lernprompts?.[sp.id] ?? null;
 
@@ -58,16 +59,33 @@ export function wiederholRegeln(raum, mehrere, anzahl = mehrere ? 2 : 1) {
   ].join('\n');
 }
 
+// Neu gebaute Themen: Vor dem Stoff steht der Auftrag, am Ende je Aussage eine Zeile „sitzt / wackelt“ für die App
+// auszugeben. Er kommt erst beim Kopieren dazu; die Dateien und der eingefrorene Regelblock bleiben, wie sie sind.
+const mitApp = (sps, text) => {
+  const neue = sps.filter((s) => s.aufgabenWdh);
+  if (!neue.length) return text;
+  const i = text.search(/^(# Stichpunkt 1 von |## Stoff: )/m);
+  return i < 0 ? text : `${text.slice(0, i)}${abschnittFuerApp(neue)}\n\n${text.slice(i)}`;
+};
+
+// Was zuletzt gewackelt hat, soll in der Wiederholung zuerst drankommen
+const wackelZeile = (sps, stand) => {
+  const ks = sps.flatMap((s) => s.koennen.map(([k]) => k).filter((k) => stand.wackelt?.has(k)));
+  return ks.length ? `- Zuletzt gewackelt ${ks.length === 1 ? 'hat' : 'haben'}: ${ks.join(', ')}. Fang damit an.` : null;
+};
+const mitWackelZeile = (regeln, zeile) => (zeile ? regeln.replace('\n- „Pause“ heißt:', `\n${zeile}\n- „Pause“ heißt:`) : regeln);
+
 const mitNotiz = (text, notiz) => (notiz ? `${text.trimEnd()}\n\n## Meine eigene Notiz dazu\n\n${notiz}\n` : text);
 
 export function promptStichpunkt(sp, index, stand) {
   const fest = festerPrompt(sp, index);
   if (!fest) return lernpromptStichpunkt(sp, index, stand);
   const notiz = stand.notizen.get(sp.id);
-  if (!stand.spErledigt.has(sp.id)) return mitNotiz(fest, notiz);
+  if (!stand.spErledigt.has(sp.id)) return mitNotiz(mitApp([sp], fest), notiz);
   const t = zerlege(fest);
   if (!t) return lernpromptStichpunkt(sp, index, stand);
-  return mitNotiz([t.kopf, '', wiederholRegeln(sp.raum, false), '', t.stoff, '', t.notiz, ''].join('\n'), notiz);
+  const regeln = mitWackelZeile(wiederholRegeln(sp.raum, false), wackelZeile([sp], stand));
+  return mitNotiz(mitApp([sp], [t.kopf, '', regeln, '', t.stoff, '', t.notiz, ''].join('\n')), notiz);
 }
 
 // Alle Stichpunkte des Blocks abgehakt: ein Prompt mit Stoff und Lehrnotiz aller Stichpunkte; null, wenn eine Datei fehlt
@@ -81,7 +99,8 @@ function wiederholBlock(block, ids, index, stand) {
     const notiz = stand.notizen.get(sp.id);
     return [`# Stichpunkt ${i + 1} von ${sps.length}: ${sp.titel}`, '', teile[i].stoff, '', teile[i].notiz, notiz ? `\n## Meine eigene Notiz dazu\n\n${notiz}` : null].filter((z) => z !== null).join('\n');
   });
-  return [kopf, '', wiederholRegeln(block.raum, sps.length > 1, sps.length), '', abschnitte.join('\n\n'), ''].join('\n');
+  const regeln = mitWackelZeile(wiederholRegeln(block.raum, sps.length > 1, sps.length), wackelZeile(sps, stand));
+  return mitApp(sps, [kopf, '', regeln, '', abschnitte.join('\n\n'), ''].join('\n'));
 }
 
 // { text, was } – `was` ist der Name für die Meldung nach dem Kopieren

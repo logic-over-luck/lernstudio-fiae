@@ -20,6 +20,8 @@ const ordner = new Set();
 
 // Gliederung: jeder Stichpunkt steht in genau einem Block, Raum/Ordner/Block passen zusammen
 const imBlock = new Map();
+// Alte ID eines umgebauten Themas → neue (src/daten/umleitung.js schreibt beim Laden genauso um)
+const ziel = (id) => d.umleitung[id] ?? id;
 for (const r of d.raeume) {
   if (!RAEUME.includes(r.id)) f(`Raum ${r.id} unbekannt`);
   for (const o of r.ordner) {
@@ -76,27 +78,35 @@ for (const r of RAEUME) {
     if (!Number.isInteger(s.rang)) f(`${s.id}: rang fehlt`);
     // A = Rechnen/Zeichnen und ihre Grundlagen; B = schon geprüft; C = nie geprüft
     if (s.klasse !== 'A' && ['Rechnen', 'Zeichnen'].includes(s.art)) f(`${s.id}: ${s.art}, aber nicht in A`);
+    if (s.aufgabenWdh) continue; // neu gebaut: feste Reihenfolge nach Punkten, siehe unten
     if (s.klasse === 'B' && !(s.punkte > 0)) f(`${s.id}: B ohne Prüfungspunkte`);
     if (s.klasse === 'C' && s.punkte > 0) f(`${s.id}: C, hat aber Prüfungspunkte`);
   }
-  // Rang: 1 … n, lückenlos; A vor B vor C; Voraussetzungen eines A-Stichpunkts stehen davor und ebenfalls in A
+  // Rang: 1 … n, lückenlos. Neu gebaute Themen (aufgabenWdh) stehen in einer einzigen Reihenfolge vorn, Voraussetzungen
+  // davor. Für die übrigen gilt weiter: A vor B vor C; Voraussetzungen eines A-Stichpunkts stehen davor und ebenfalls in A
   const raenge = mit.map((s) => s.rang).sort((a, b) => a - b);
   if (raenge.some((x, i) => x !== i + 1)) f(`${r}: rang ist nicht lückenlos 1 bis ${mit.length}`);
   const ord = { A: 0, B: 1, C: 2 };
-  for (const s of mit)
-    for (const t of mit) if (ord[s.klasse] < ord[t.klasse] && s.rang > t.rang) f(`${r}: ${s.id} (${s.klasse}) steht hinter ${t.id} (${t.klasse})`);
-  for (const s of mit.filter((x) => x.klasse === 'A'))
+  const neue = mit.filter((s) => s.aufgabenWdh);
+  const alte = mit.filter((s) => !s.aufgabenWdh);
+  for (const s of neue) {
+    if (s.rang > neue.length) f(`${s.id}: neu gebaut, steht aber nicht vorn (rang ${s.rang})`);
+    for (const v of s.neu?.bautAuf ?? []) if (sp.get(v)?.raum === r && sp.get(v).rang > s.rang) f(`${s.id}: Voraussetzung ${v} muss davor stehen`);
+  }
+  for (const s of alte)
+    for (const t of alte) if (ord[s.klasse] < ord[t.klasse] && s.rang > t.rang) f(`${r}: ${s.id} (${s.klasse}) steht hinter ${t.id} (${t.klasse})`);
+  for (const s of alte.filter((x) => x.klasse === 'A'))
     for (const v of s.neu?.bautAuf ?? []) {
-      const vs = sp.get(v);
-      if (vs && vs.raum === r && (vs.klasse !== 'A' || vs.rang > s.rang)) f(`${s.id}: Voraussetzung ${v} muss in A und davor stehen`);
+      const vs = sp.get(ziel(v));
+      if (vs && vs.raum === r && !vs.aufgabenWdh && (vs.klasse !== 'A' || vs.rang > s.rang)) f(`${s.id}: Voraussetzung ${v} muss in A und davor stehen`);
     }
 }
 
 // Verweise zwischen Stichpunkten
 for (const [id, s] of sp) {
-  for (const g of s.gegen ?? []) if (!sp.has(g)) f(`${id}: Gegenstück ${g} gibt es nicht`);
-  for (const g of s.neu?.bautAuf ?? []) if (!sp.has(g)) f(`${id}: baut auf ${g} auf, den gibt es nicht`);
-  for (const k of s.neu?.koennen ?? []) for (const g of k.neu?.gegenueber ?? []) if (!sp.has(g)) f(`${k.id}: Grundlage ${g} gibt es nicht`);
+  for (const g of s.gegen ?? []) if (!sp.has(ziel(g))) f(`${id}: Gegenstück ${g} gibt es nicht`);
+  for (const g of s.neu?.bautAuf ?? []) if (!sp.has(ziel(g))) f(`${id}: baut auf ${g} auf, den gibt es nicht`);
+  for (const k of s.neu?.koennen ?? []) for (const g of k.neu?.gegenueber ?? []) if (!sp.has(ziel(g))) f(`${k.id}: Grundlage ${g} gibt es nicht`);
   // Buchstellen (neu.buch): Buch 1–3, Abschnitt wie „3.4.5“, Druckseiten von ≤ bis, höchstens 3 Stellen
   const buch = s.neu?.buch ?? [];
   if (buch.length > 3) f(`${id}: mehr als 3 Buchstellen`);
@@ -106,14 +116,28 @@ for (const [id, s] of sp) {
   for (const k of s.neu?.koennen ?? [])
     for (const h of k.herkunft ?? []) if (h.startsWith('buch:') && !/^buch:(GS|FS2|FS)-[\d.]+(-S\d+(-\d+)?)?$/.test(h)) f(`${k.id}: Buchverweis ungültig ${h}`);
 }
+// Umleitung: führt von einer ID, die es nicht mehr gibt, zu einer, die es gibt
+for (const [alt, neu] of Object.entries(d.umleitung)) {
+  if (sp.has(alt) || koennen.has(alt)) f(`Umleitung ${alt}: die ID gibt es noch`);
+  if (!sp.has(neu) && !koennen.has(neu)) f(`Umleitung ${alt} → ${neu}: das Ziel gibt es nicht`);
+}
+// Nachschlagewerk: gestrichener Stoff mit Grund, hängt an einem Thema, trägt die alte ID
+const nachIds = new Set();
+for (const e of d.nachschlagen) {
+  if (nachIds.has(e.id)) f(`Nachschlagewerk ${e.id} doppelt`);
+  nachIds.add(e.id);
+  if (!e.titel || !e.text || !e.grund) f(`Nachschlagewerk ${e.id}: Titel, Text oder Grund fehlt`);
+  if (!sp.has(e.thema)) f(`Nachschlagewerk ${e.id}: Thema ${e.thema} gibt es nicht`);
+  if (koennen.has(e.id)) f(`Nachschlagewerk ${e.id}: die Aussage steht noch im Lernplan`);
+}
 for (const b of d.glossar) {
   if (!b.b || !b.e) f(`Glossar: Eintrag ohne Begriff oder Erklärung`);
-  for (const id of b.sp ?? []) if (!sp.has(id)) f(`Glossar „${b.b}“: Stichpunkt ${id} gibt es nicht`);
+  for (const id of b.sp ?? []) if (!sp.has(ziel(id))) f(`Glossar „${b.b}“: Stichpunkt ${id} gibt es nicht`);
 }
 
 // Jede ID im Text muss es geben (fängt Verweise ins Leere ab)
 const ID = /(?<![\w-])((?:AP1|AP2|PB1|PB2|WISO)-\d+(?:-\d+){1,3}(?:-K\d+)?)(?![\w-])/g;
-const bekannt = (x) => sp.has(x) || koennen.has(x) || bloecke.has(x) || ordner.has(x);
+const bekannt = (x) => sp.has(x) || koennen.has(x) || bloecke.has(x) || ordner.has(x) || x in d.umleitung;
 for (const [id, s] of sp)
   for (const x of JSON.stringify(s.neu).matchAll(ID)) if (!bekannt(x[1])) f(`${id}: Text verweist auf ${x[1]}, das gibt es nicht`);
 
@@ -173,7 +197,7 @@ for (const e of pruefeHinweis(wurzel)) {
 
 const zahl = (n, wort) => `${n} ${wort}`;
 console.log(
-  [zahl(d.raeume.length, 'Prüfungsteile'), zahl(sp.size, 'Stichpunkte'), zahl(koennen.size, 'Können-Aussagen'), zahl(d.karten.length, 'Karten'), zahl(d.glossar.length, 'Glossarbegriffe'), zahl(Object.keys(prompts).length, 'feste Lernprompts')].join(' · '),
+  [zahl(d.raeume.length, 'Prüfungsteile'), zahl(sp.size, 'Stichpunkte'), zahl(koennen.size, 'Können-Aussagen'), zahl(d.karten.length, 'Karten'), zahl(d.glossar.length, 'Glossarbegriffe'), zahl(Object.keys(prompts).length, 'feste Lernprompts'), zahl(d.nachschlagen.length, 'Einträge im Nachschlagewerk')].join(' · '),
 );
 if (fehler.length) {
   console.log(`\n${fehler.length} Fehler:`);

@@ -1,4 +1,4 @@
-// Pseudocode-Trainer: Grundlagen, Visualizer, Schreibtischtest, Puzzle, Fehlersuche, Sortieren.
+// Code-Trainer: feste Aufgaben im Stil der AP1 (../feste/), Grundlagen, Visualizer, Schreibtischtest, Puzzle, Fehlersuche, Sortieren.
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { TrainerSeite, Uebung, Tabelle } from '../rahmen/Uebung.jsx';
@@ -8,6 +8,9 @@ import { ERZEUGER, imRaum } from './aufgaben.js';
 import { PROGRAMME } from './programme.js';
 import { GRUNDLAGEN } from './grundlagen.js';
 import { passtRaum } from '../rahmen/raum.js';
+import { CodeBlock } from '../rahmen/CodeBlock.jsx';
+import { FesteAufgaben, Galerie } from '../rahmen/FesteAufgaben.jsx';
+import { FESTE } from '../feste/index.js';
 
 const SPICKZETTEL = {
   schreibtisch: '- Startwerte in die erste Zeile, dann Zeile für Zeile\n- BIS ist einschließlich\n- DIV: ganzzahlig, MOD: Rest\n- Listen als 1, 2, 3 eintragen; Kommazahlen mit Komma oder Punkt',
@@ -22,6 +25,11 @@ export function CodeTrainer({ raum, trainer, modi, params }) {
       {(m) => {
         if (m.id === 'grundlagen') return <Grundlagen raum={raum} />;
         if (m.id === 'visualizer') return <Visualizer raum={raum} start={params.programm} />;
+        if (FESTE[m.id]) {
+          const aufgaben = FESTE[m.id].filter((a) => passtRaum(a.raum, raum));
+          if (params.galerie) return <Galerie key={m.id} aufgaben={aufgaben} />;
+          return <FesteAufgaben key={m.id} trainerId="code" modus={m} aufgaben={aufgaben} ansicht={params.ansicht} />;
+        }
         return <CUebung key={m.id} raum={raum} modus={m} />;
       }}
     </TrainerSeite>
@@ -32,38 +40,6 @@ function CUebung({ raum, modus }) {
   const erzeuge = useCallback((rng) => ERZEUGER[modus.id](rng, raum), [modus.id, raum]);
   const ansicht = { schreibtisch: SchreibtischBild, puzzle: PuzzleBild, fehler: FehlerBild }[modus.id];
   return <Uebung erzeuge={erzeuge} trainerId="code" modusId={modus.id} spIds={modus.sp} spickzettel={SPICKZETTEL[modus.id]} ansicht={ansicht} notizen={modus.id !== 'puzzle'} />;
-}
-
-// ---------- Code-Anzeige mit Zeilennummern und Hervorhebung ----------
-
-export function CodeBlock({ code, aktiv, markiere = [], fehler, klickbar, onZeile, gewaehlt }) {
-  const zeilen = code.split('\n');
-  return (
-    <pre class="codeblock" aria-label="Pseudocode">
-      {zeilen.map((z, i) => {
-        const nr = i + 1;
-        const Tag = klickbar ? 'button' : 'div';
-        return (
-          <Tag
-            key={i}
-            type={klickbar ? 'button' : undefined}
-            class={`codezeile ${aktiv === nr ? 'codezeile--aktiv' : ''} ${markiere.includes(nr) ? 'codezeile--markiert' : ''} ${fehler === nr ? 'codezeile--fehler' : ''} ${gewaehlt === nr ? 'codezeile--gewaehlt' : ''}`}
-            onClick={klickbar ? () => onZeile(nr) : undefined}
-          >
-            <span class="codezeile__nr">{nr}</span>
-            <span class="codezeile__text">
-              {hervorheben(z).map((t, j) => (
-                <span key={j} class={`hl-${t.art}`}>
-                  {t.text}
-                </span>
-              ))}
-              {z === '' ? ' ' : null}
-            </span>
-          </Tag>
-        );
-      })}
-    </pre>
-  );
 }
 
 // ---------- Grundlagen ----------

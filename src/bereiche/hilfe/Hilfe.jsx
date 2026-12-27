@@ -1,7 +1,7 @@
 // Hilfe: wie das Lernstudio funktioniert. Liest die Regeln aus regeln.js, damit Text und
 // Verhalten übereinstimmen.
 
-import { KARTEN_ABSTAND, KARTE_SICHER_AB, PRUEFUNG_FENSTER, PRUEFUNG_PUFFER, RUECKSTAU_AB, PROBLEM_AB, XP, RAENGE } from '../../lernstand/regeln.js';
+import { AUFGABEN_ABSTAND, AUFGABE_GESCHAFFT_AB, SITZT_NACH, KARTEN_ABSTAND, KARTE_SICHER_AB, PRUEFUNG_FENSTER, PRUEFUNG_PUFFER, RUECKSTAU_AB, PROBLEM_AB, XP, RAENGE } from '../../lernstand/regeln.js';
 import { Icon, Kbd, Knopf, StufenMarke } from '../../ui/bausteine.jsx';
 import { link } from '../../router.js';
 import { inhalt } from '../../daten/inhalt.js';
@@ -23,6 +23,7 @@ function Abschnitt({ icon, titel, children }) {
 
 export function Hilfe({ raum }) {
   const karten = inhalt.karten.size;
+  const mitAufgaben = inhalt.raeume.get(raum)?.bloeckeListe.some((b) => b.sp.some((id) => inhalt.sp.get(id).aufgabenWdh));
   return (
     <div class="hilfe">
       <header class="seitenkopf">
@@ -60,7 +61,7 @@ export function Hilfe({ raum }) {
             <p>
               Jeder Stichpunkt zeigt, wann du ihn am besten lernst:{' '}
               {KLASSEN.map((k) => [<StufenMarke key={k.nr} nr={k.nr} system="klassen" />, ' '])}
-              Erst A, dann B, dann C – für eine gute Note brauchst du alle drei. Fahr mit der Maus darüber, dann siehst du, wie oft das Thema dran war. Ein
+              Zuerst die neu gebauten Themen, dann A, B und C. Fahr mit der Maus darüber, dann siehst du, wie oft das Thema dran war. Ein
               Block zeigt seine früheste Stufe.
             </p>
           ) : (
@@ -76,6 +77,31 @@ export function Hilfe({ raum }) {
           </p>
         </Abschnitt>
 
+        {mitAufgaben && (
+          <Abschnitt icon="target" titel="Gelernt und sitzt">
+            <p>
+              Neu gebaute Themen (zurzeit „Code und Daten“) wiederholst du nicht nur mit Karten, sondern auch mit <strong>Aufgaben</strong> wie in der Prüfung.
+            </p>
+            <ul>
+              <li>
+                <strong>Gelernt</strong> ist ein Thema, sobald du es abhakst. Die erste Aufgabe kommt {AUFGABEN_ABSTAND[0]} Tage später, dann nach{' '}
+                {AUFGABEN_ABSTAND.slice(1).join(', ')} Tagen.
+              </li>
+              <li>
+                <strong>Sitzt</strong> gibt es für eine geschaffte Aufgabe, die mindestens {SITZT_NACH} Tage nach dem Abhaken oder dem letzten Fehlversuch liegt.
+                Geschafft heißt: mindestens {Math.round(AUFGABE_GESCHAFFT_AB * 100)} % der Punkte im ersten Versuch.
+              </li>
+              <li>Geht eine Aufgabe daneben, kommt die nächste nach {AUFGABEN_ABSTAND[0]} Tagen, und „sitzt“ fällt weg.</li>
+              <li>In den letzten {PRUEFUNG_FENSTER / 7} Wochen vor dem eingetragenen Prüfungstermin kommt jedes Thema noch einmal mit einer Aufgabe dran.</li>
+            </ul>
+            <p>
+              <strong>KI-Ergebnis einfügen:</strong> Am Ende einer KI-Sitzung gibt die KI je Aussage eine Zeile aus, „sitzt“ oder „wackelt“. Kopier sie und füg
+              sie am Thema ein. Was wackelt, kommt früher wieder: die Karten dazu und die nächste Aufgabe schon morgen, und die Wiederholung mit der KI
+              fängt damit an.
+            </p>
+          </Abschnitt>
+        )}
+
         <Abschnitt icon="refresh-cw" titel="Wiederholen">
           <p>
             Wiederholt wird mit den Lernkarten. Hakst du einen Stichpunkt ab, werden seine Karten <strong>offen</strong>: Sie stehen unter „Offene Karten“
@@ -89,12 +115,20 @@ export function Hilfe({ raum }) {
         </Abschnitt>
 
         <Abschnitt icon="sparkles" titel="Heute im Fokus">
+          {inhalt.raeume.get(raum)?.wichtig?.system === 'klassen' ? (
+            <p>
+              Vorgeschlagen wird immer das oberste offene Thema der <a href={link(raum, 'wichtigkeit')}>Lernreihenfolge</a>.
+            </p>
+          ) : (
+            <>
           <p>Die Empfehlung folgt einer festen Reihenfolge:</p>
           <ol>
             <li>angefangene Blöcke (die fast fertigen zuerst)</li>
             <li>offene Blöcke nach ihrem wichtigsten offenen Stichpunkt: oft geprüft zuerst; Grundlagen, auf denen oft geprüfte Themen aufbauen, rücken nach vorn</li>
             <li>wenn alles erledigt ist: fällige Lernkarten</li>
           </ol>
+            </>
+          )}
           <p>Offene und fällige Lernkarten stehen daneben als eigene Knöpfe.</p>
           <p>„Hier lohnt sich Wiederholen" zeigt Blöcke, deren Karten du zuletzt nicht wusstest oder deren Trainer-Aufgaben danebengingen.</p>
         </Abschnitt>
@@ -183,6 +217,15 @@ export function Hilfe({ raum }) {
             </li>
           </ul>
         </Abschnitt>
+
+        {inhalt.nachschlagen.some((e) => e.raum === raum) && (
+          <Abschnitt icon="file-text" titel="Nachschlagewerk">
+            <p>
+              Was beim Umbau aus dem Lernplan geflogen ist, steht im <a href={link(raum, 'nachschlagewerk')}>Nachschlagewerk</a>, mit dem Grund dazu. Du findest
+              es auch über die Suche. Lernen musst du es nicht: Es hat keine Karten und zählt nicht zum Fortschritt.
+            </p>
+          </Abschnitt>
+        )}
 
         <Abschnitt icon="info" titel="Über die Inhalte">
           <p>

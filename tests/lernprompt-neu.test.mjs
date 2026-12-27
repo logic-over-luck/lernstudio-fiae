@@ -10,9 +10,13 @@ import { baueIndex } from '../src/daten/index.js';
 import { promptStichpunkt, promptBlock, festerPrompt, hatFesteBlockPrompts } from '../src/bereiche/lernen/lernprompt-neu.js';
 import { lernpromptStichpunkt, lernpromptBlock } from '../src/bereiche/lernen/lernprompt.js';
 import { terminText } from '../src/daten/wichtigkeit.js';
+import { textUmleiten } from '../src/daten/umleitung.js';
+import { abschnittFuerApp } from '../src/bereiche/lernen/ki-ergebnis.js';
 
 const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const index = baueIndex(ladeDaten(wurzel));
+const daten = ladeDaten(wurzel);
+const { umleitung } = daten;
+const index = baueIndex(daten);
 const { prompts } = ladeLernprompts(wurzel);
 const stand = (erledigt = [], notizen = {}) => ({ spErledigt: new Map(erledigt.map((id) => [id, 1])), notizen: new Map(Object.entries(notizen)) });
 const alle = [...index.sp.values()];
@@ -22,7 +26,7 @@ const mitFest = ['AP1', 'PB1', 'PB2', 'WISO'].filter((r) => alle.some((s) => s.r
 const ohneFest = ['PB1', 'PB2', 'WISO'].filter((r) => !mitFest.includes(r));
 
 test('Jeder Stichpunkt eines Raums mit festen Prompts hat genau seinen Prompt, Wort für Wort wie die Datei', () => {
-  assert.equal(ap1.length, 124);
+  assert.equal(ap1.length, 116);
   assert.ok(mitFest.includes('AP1'));
   for (const r of mitFest) {
     for (const sp of alle.filter((s) => s.raum === r)) {
@@ -30,7 +34,10 @@ test('Jeder Stichpunkt eines Raums mit festen Prompts hat genau seinen Prompt, W
       assert.ok(datei, sp.id);
       const roh = fs.readFileSync(path.join(wurzel, datei.datei), 'utf8');
       // angezeigt und kopiert wird der Text mit ausgeschriebenen Prüfungsterminen (2024F wird zu Frühjahr 2024)
-      assert.equal(promptStichpunkt(sp, index, stand()), terminText(roh), sp.id);
+      // und mit den neuen IDs umgebauter AP1-Themen; bei diesen steht vor dem Stoff zusätzlich der Auftrag für die App-Zeilen
+      const soll = terminText(textUmleiten(roh, umleitung));
+      const app = sp.aufgabenWdh ? `${abschnittFuerApp([sp])}\n\n` : '';
+      assert.equal(promptStichpunkt(sp, index, stand()), soll.replace('\n## Stoff: ', () => `\n${app}## Stoff: `), sp.id);
       assert.ok(roh.includes(`› ${sp.titel}\n`), sp.id);
       assert.ok(roh.includes('## So läuft unsere Sitzung'), sp.id);
     }

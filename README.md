@@ -18,14 +18,16 @@ die Prüfungen meiner Umschulung. Öffentlich ist es, weil die App über GitHub 
 
 ## Was die App kann
 
-- **Lernplan** je Prüfungsteil: 293 Stichpunkte mit Ziel, Kurzfassung, 1.849 Können-Aussagen mit Erklärung und
-  Buchstellen
+- **Lernplan** je Prüfungsteil: 285 Stichpunkte mit Ziel, Kurzfassung, Können-Aussagen mit Erklärung und Buchstellen
 - **Lernprompts:** zu jedem Stichpunkt ein fertiger Auftrag für einen KI-Chat (Regeln, Stoff, Lehrnotiz); die KI
   erklärt, fragt nach und stellt am Ende eine Aufgabe im Stil der Prüfung
-- **Lernkarten:** 4.231 Karten mit Wiederholung in festen Abständen (Gewusst / Unsicher / Nicht gewusst) und einer
+- **Lernkarten:** rund 4.000 Karten mit Wiederholung in festen Abständen (Gewusst / Unsicher / Nicht gewusst) und einer
   Prüfungsrunde in den letzten sechs Wochen vor dem eingetragenen Termin
+- **Wiederholung über Aufgaben** (AP1, umgebaute Themen): Abgehakt heißt gelernt, „sitzt“ erst nach einer geschafften
+  Aufgabe mindestens eine Woche später; Ergebnisse einer KI-Sitzung lassen sich einfügen
+- **Nachschlagewerk** (AP1): gestrichener Stoff, findbar über die Suche, ohne Karten
 - **Lernreihenfolge** (AP1) und **Wichtigkeit** (PB1, PB2, WiSo): was zuerst gelernt wird und warum
-- **Trainer:** Zahlen und IT-Rechnen, Subnetze, Kaufmännisch, Netzplan, Pseudocode, SQL-Labor, Modellieren (UML, ER,
+- **Trainer:** Zahlen und IT-Rechnen, Subnetze, Kaufmännisch, Netzplan, Code, SQL-Labor, Modellieren (UML, ER,
   Normalisierung, EPK/BPMN, Masken)
 - **Probeprüfungen** je Prüfungsteil und ein **Glossar**
 
@@ -42,7 +44,7 @@ Die ganze App ist eine einzige HTML-Datei, gebaut mit Preact und esbuild; das SQ
 
 | Ordner | Inhalt |
 |---|---|
-| `inhalt/` | Alle Lerninhalte: `AP1.json`, `PB1.json`, `PB2.json`, `WISO.json` (Gliederung, Stichpunkte, Karten), `glossar.json` und in `lernprompts/<Prüfungsteil>/` ein Lernprompt je Stichpunkt |
+| `inhalt/` | Alle Lerninhalte: `AP1.json`, `PB1.json`, `PB2.json`, `WISO.json` (Gliederung, Stichpunkte, Karten), `glossar.json`, `nachschlagewerk.json` und in `lernprompts/<Prüfungsteil>/` ein Lernprompt je Stichpunkt |
 | `src/` | Die App. Trainer-Aufgaben und Probeprüfungen liegen unter `src/bereiche/` |
 | `tools/` | Build und Prüfwerkzeuge |
 | `tests/` | Tests |

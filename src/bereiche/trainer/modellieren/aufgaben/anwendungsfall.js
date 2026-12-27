@@ -42,12 +42,30 @@ export const notation = {
 
 const OPT_BEZ = ['«include»', '«extend»'];
 
+// Anwendungsfall mit Erweiterungspunkt: Ellipse, waagerechter Strich, darunter „EP: …"
+const fallEP = (id, x, y, w, text, ep) => {
+  const h = 67;
+  return {
+    knoten: [
+      { id, typ: 'anwendungsfall', x, y, w, h, text: `${text}\n\nEP: ${ep}` },
+      { id: `${id}-l`, typ: 'text', x, y: y + h / 2, text: '' },
+      { id: `${id}-r`, typ: 'text', x: x + w, y: y + h / 2, text: '' },
+    ],
+    kanten: [{ von: `${id}-l`, nach: `${id}-r`, typ: 'linie' }],
+  };
+};
+// Auswahl für af-e3: für alle Lücken dieselbe Liste
+const OPT_HALLE = ['Buchungsanfrage stellen', 'Halle', 'Hausmeister', 'Miete berechnen', 'Mietvertrag abschließen', 'Übergabeprotokoll erstellen', 'Verein', 'Verwaltung'];
+const platzSuchen = fallEP('suchen', 300, 36, 180, 'Stellplatz suchen', 'ansehen');
+const paketAbholen = fallEP('abholen', 230, 60, 180, 'Paket abholen', 'Quittung');
+
 export const aufgaben = [
   {
     id: 'af-e1',
     art: 'ergaenzen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-1',
+    sp: 'AP1-11-2-1',
+    k: ['K2', 'K3', 'K4'],
     titel: 'Online-Shop',
     text: 'Beim Bestellen muss sich der Kunde **immer** anmelden. Hat er einen Gutschein, **kann** er ihn beim Bestellen einlösen. Ein Stammkunde kann alles, was ein Kunde kann. Ergänze die Beschriftungen [1] und [2] und beantworte die Frage.',
     diagramm: {
@@ -89,7 +107,8 @@ export const aufgaben = [
     id: 'af-e2',
     art: 'ergaenzen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-1',
+    sp: 'AP1-11-2-1',
+    k: ['K1', 'K3', 'K4'],
     titel: 'Ticketsystem im IT-Support',
     text: 'Mitarbeiter erfassen Störungen als Ticket. Beim Erfassen wird **immer** geprüft, ob es schon ein gleiches Ticket gibt. Ist die Störung dringend, **kann** zusätzlich eine SMS an die Bereitschaft gehen. Ein Supporter kann Tickets bearbeiten; ein Admin kann alles, was ein Supporter kann, und zusätzlich Benutzer verwalten. Ordne die Lücken zu.',
     diagramm: {
@@ -133,7 +152,8 @@ export const aufgaben = [
     id: 'af-f1',
     art: 'fehler',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-1',
+    sp: 'AP1-11-2-1',
+    k: ['K1', 'K3', 'K4'],
     titel: 'Fehler im Bibliothekssystem',
     text: 'Ein Kollege hat das Diagramm für die Ausleihe gezeichnet: Beim Ausleihen wird **immer** der Ausweis geprüft; ist ein Buch überfällig, **kann** eine Mahngebühr erhoben werden. Prüfe die markierten Stellen 1–4.',
     diagramm: {
@@ -151,7 +171,7 @@ export const aufgaben = [
       kanten: [
         { von: 'leser', nach: 'ausleihen', typ: 'assoziation' },
         { von: 'ausweis', nach: 'ausleihen', typ: 'abhaengigkeit', text: '«include»', marke: 1 },
-        { von: 'gebuehr', nach: 'zurueck', typ: 'abhaengigkeit', text: '«extend»\n[Buch überfällig]', textSeite: -1, marke: 3 },
+        { von: 'gebuehr', nach: 'zurueck', typ: 'abhaengigkeit', text: '«extend»\n[Buch überfällig]', textSeite: -1, textPos: 0.62, marke: 3 },
         { von: 'ausleihen', nach: 'zurueck', typ: 'assoziation', marke: 4 },
         { von: 'biblio', nach: 'zurueck', typ: 'assoziation' },
       ],
@@ -258,12 +278,62 @@ export const aufgaben = [
     ],
   },
 
+  {
+    id: 'af-e3',
+    art: 'ergaenzen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-1',
+    k: ['K1', 'K3', 'K5'],
+    titel: 'Vermietung der Stadthalle',
+    text: 'Eine Stadt vermietet ihre Halle an Vereine. Du weißt über den Ablauf:\n- Vereine stellen Buchungsanfragen.\n- Die Buchungsanfragen werden von der Verwaltung geprüft.\n- Die Verwaltung schließt den Mietvertrag ab. Dazu gehört auch immer, die Miete zu berechnen.\n- Der Hausmeister übergibt die Halle. Das beinhaltet immer ein Übergabeprotokoll.\n\nErgänze im begonnenen Diagramm die fehlenden Akteure und Anwendungsfälle.',
+    diagramm: {
+      breite: 840,
+      hoehe: 340,
+      rahmen: [{ typ: 'system', x: 130, y: 12, w: 580, h: 316, text: '' }],
+      knoten: [
+        { id: 'links', typ: 'akteur', x: 46, y: 130, text: '{1}' },
+        { id: 'rechts', typ: 'akteur', x: 758, y: 70, text: '{2}' },
+        { id: 'hm', typ: 'akteur', x: 758, y: 225, text: 'Hausmeister' },
+        { id: 'ol', typ: 'anwendungsfall', x: 150, y: 40, w: 220, text: '{3}' },
+        { id: 'or', typ: 'anwendungsfall', x: 480, y: 40, w: 200, text: '{4}' },
+        { id: 'ml', typ: 'anwendungsfall', x: 150, y: 140, w: 220, text: '{5}' },
+        { id: 'mr', typ: 'anwendungsfall', x: 480, y: 140, w: 200, text: 'Buchungsanfrage prüfen' },
+        { id: 'ul', typ: 'anwendungsfall', x: 150, y: 245, w: 220, text: '{6}' },
+        { id: 'ur', typ: 'anwendungsfall', x: 480, y: 245, w: 200, text: 'Halle übergeben' },
+      ],
+      kanten: [
+        { von: 'links', nach: 'ml', typ: 'assoziation' },
+        { von: 'rechts', nach: 'or', typ: 'assoziation' },
+        { von: 'rechts', nach: 'mr', typ: 'assoziation' },
+        { von: 'hm', nach: 'ur', typ: 'assoziation' },
+        { von: 'or', nach: 'ol', typ: 'abhaengigkeit', text: '«include»', textSeite: 1 },
+        { von: 'ur', nach: 'ul', typ: 'abhaengigkeit', text: '«include»', textSeite: 1 },
+      ],
+    },
+    felder: [
+      { id: '1', label: 'Akteur links', optionen: OPT_HALLE, erwartet: 'Verein' },
+      { id: '2', label: 'Akteur rechts oben', optionen: OPT_HALLE, erwartet: 'Verwaltung' },
+      { id: '3', label: 'Anwendungsfall oben links', optionen: OPT_HALLE, erwartet: 'Miete berechnen' },
+      { id: '4', label: 'Anwendungsfall oben rechts', optionen: OPT_HALLE, erwartet: 'Mietvertrag abschließen' },
+      { id: '5', label: 'Anwendungsfall Mitte links', optionen: OPT_HALLE, erwartet: 'Buchungsanfrage stellen' },
+      { id: '6', label: 'Anwendungsfall unten links', optionen: OPT_HALLE, erwartet: 'Übergabeprotokoll erstellen' },
+    ],
+    loesung: [
+      '[2] „Buchungsanfrage prüfen" steht schon da. Laut Text macht das die **Verwaltung**, also ist sie der Akteur mit der Linie dorthin.',
+      '[4] und [3] Die Verwaltung hat noch eine zweite Linie: zu ihrer zweiten Tätigkeit „Mietvertrag abschließen". Der «include»-Pfeil zeigt von dort auf das, was **immer** dazugehört: „Miete berechnen".',
+      '[1] und [5] Übrig bleibt der **Verein**. Er stellt die Buchungsanfrage.',
+      '[6] Zum Übergeben der Halle gehört **immer** das Übergabeprotokoll. Der «include»-Pfeil zeigt darauf.',
+      'Die Halle selbst ist kein Akteur und kein Anwendungsfall: Sie tut nichts, mit ihr wird etwas gemacht.',
+    ],
+  },
+
   // ---------- Zeichnen ----------
   {
     id: 'af-z1',
     art: 'zeichnen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-1',
+    sp: 'AP1-11-2-1',
+    k: ['K1', 'K2', 'K3', 'K4', 'K5'],
     titel: 'Fitnessstudio-App erweitern',
     text: 'Das begonnene Diagramm zeigt die App eines Fitnessstudios. Erweitere es nach diesen Vorgaben:\n- Mitglieder können **Kurse buchen**. Dabei wird **immer** die Mitgliedschaft geprüft.\n- Ist der Kurs voll, **kann** sich das Mitglied auf die **Warteliste** setzen lassen.\n- **Trainer** können alles, was Mitglieder können, und zusätzlich **Kurse anlegen**.',
     vorlage: {
@@ -359,6 +429,173 @@ export const aufgaben = [
       'Anwendungsfälle aus Sicht der Akteure benannt (Gegenstand + Tätigkeit)',
     ],
     hinweise: 'Den Erweiterungspunkt kannst du in die Ellipse von „Fahrzeug reservieren" schreiben (extension points: Abschluss der Reservierung) oder in eine Notiz am «extend»-Pfeil.',
+  },
+  {
+    id: 'af-z3',
+    art: 'zeichnen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-1',
+    k: ['K1', 'K2', 'K3', 'K4', 'K5'],
+    titel: 'Webseite eines Campingplatzes',
+    text: 'Ein Campingplatz bekommt eine neue Webseite. Das Anwendungsfalldiagramm dafür ist begonnen. Erweitere es für diese Sachverhalte:\n- Gäste ohne Konto können ein Konto anlegen.\n- Gäste mit und ohne Konto können Stellplätze suchen und sich, wenn sie möchten, Fotos und Lageplan eines Stellplatzes ansehen.\n- Gäste mit Konto können einen Stellplatz reservieren und ihre Rechnungen abrufen. Für beides müssen sie sich anmelden.',
+    vorlage: {
+      breite: 780,
+      hoehe: 440,
+      rahmen: [{ typ: 'system', x: 265, y: 12, w: 500, h: 416, text: '' }],
+      knoten: [
+        { id: 'gast', typ: 'akteur', x: 110, y: 30, text: 'Gast' },
+        { id: 'ohne', typ: 'akteur', x: 40, y: 210, text: 'Gast ohne Konto' },
+        ...platzSuchen.knoten,
+        { id: 'konto', typ: 'anwendungsfall', x: 300, y: 360, w: 180, text: 'Konto anlegen' },
+      ],
+      kanten: [
+        ...platzSuchen.kanten,
+        { von: 'ohne', nach: 'gast', typ: 'generalisierung', vonSeite: 'oben', via: [[58, 165], [128, 165]], nachSeite: 'unten' },
+        { von: 'ohne', nach: 'konto', typ: 'assoziation' },
+      ],
+    },
+    muster: {
+      breite: 780,
+      hoehe: 440,
+      rahmen: [{ typ: 'system', x: 265, y: 12, w: 500, h: 416, text: '' }],
+      knoten: [
+        { id: 'gast', typ: 'akteur', x: 110, y: 30, text: 'Gast' },
+        { id: 'ohne', typ: 'akteur', x: 40, y: 210, text: 'Gast ohne Konto' },
+        { id: 'mit', typ: 'akteur', x: 180, y: 210, text: 'Gast mit Konto', hervor: true },
+        ...platzSuchen.knoten,
+        { id: 'ansehen', typ: 'anwendungsfall', x: 585, y: 43, w: 165, text: 'Fotos und Lageplan ansehen', hervor: true },
+        { id: 'reservieren', typ: 'anwendungsfall', x: 300, y: 165, w: 180, text: 'Stellplatz reservieren', hervor: true },
+        { id: 'rechnung', typ: 'anwendungsfall', x: 300, y: 260, w: 180, text: 'Rechnung abrufen', hervor: true },
+        { id: 'anmelden', typ: 'anwendungsfall', x: 595, y: 212, w: 150, text: 'Anmelden', hervor: true },
+        { id: 'konto', typ: 'anwendungsfall', x: 300, y: 360, w: 180, text: 'Konto anlegen' },
+      ],
+      kanten: [
+        ...platzSuchen.kanten,
+        { von: 'ohne', nach: 'gast', typ: 'generalisierung', vonSeite: 'oben', via: [[58, 165], [128, 165]], nachSeite: 'unten' },
+        { von: 'mit', nach: 'gast', typ: 'generalisierung', vonSeite: 'oben', via: [[198, 165], [128, 165]], nachSeite: 'unten', hervor: true },
+        { von: 'ohne', nach: 'konto', typ: 'assoziation' },
+        { von: 'gast', nach: 'suchen', typ: 'assoziation', hervor: true },
+        { von: 'mit', nach: 'reservieren', typ: 'assoziation', hervor: true },
+        { von: 'mit', nach: 'rechnung', typ: 'assoziation', hervor: true },
+        { von: 'ansehen', nach: 'suchen', typ: 'abhaengigkeit', text: '«extend»', hervor: true },
+        { von: 'reservieren', nach: 'anmelden', typ: 'abhaengigkeit', text: '«include»', hervor: true },
+        { von: 'rechnung', nach: 'anmelden', typ: 'abhaengigkeit', text: '«include»', textSeite: -1, hervor: true },
+      ],
+    },
+    pruefliste: [
+      'Neuer Akteur **Gast mit Konto** außerhalb des Rahmens',
+      'Generalisierung **Gast mit Konto → Gast**, das hohle Dreieck sitzt am **Gast**',
+      'Linie vom **Gast** zu „Stellplatz suchen" (nur von ihm, nicht von den beiden anderen)',
+      'Anwendungsfall „Fotos und Lageplan ansehen" im Rahmen',
+      '**«extend»** gestrichelt von „Fotos und Lageplan ansehen" **zu** „Stellplatz suchen"',
+      '„Stellplatz reservieren" und „Rechnung abrufen", beide mit Linie zum Gast mit Konto',
+      '„Anmelden" ist **einmal** gezeichnet und hat keine Linie zu einem Akteur',
+      'Zwei **«include»**-Pfeile, von „Stellplatz reservieren" und von „Rechnung abrufen" **zu** „Anmelden"',
+    ],
+    hinweise: 'Grün ist, was du ergänzen solltest. Das vorgedruckte „EP: ansehen" ist der Hinweis auf das «extend»: Dort setzt die Erweiterung ein.',
+  },
+  {
+    id: 'af-z4',
+    art: 'zeichnen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-1',
+    k: ['K1', 'K2', 'K3', 'K5'],
+    titel: 'Werkzeugausgabe',
+    text: 'Eine Firma plant eine Software für ihre Werkzeugausgabe. Es gelten diese Anforderungen:\n- Der Monteur kann Werkzeug ausleihen und zurückgeben. Dabei wird immer der Barcode gescannt. Außerdem kann er seine Ausleihen ansehen.\n- Der Werkstattmeister kann alles, was ein Monteur kann. Zusätzlich kann er defektes Werkzeug ausmustern. Dabei wird immer der Barcode gescannt.\n\nErgänze das begonnene Anwendungsfalldiagramm.',
+    vorlage: {
+      breite: 760,
+      hoehe: 430,
+      rahmen: [{ typ: 'system', x: 190, y: 12, w: 555, h: 406, text: 'System' }],
+      knoten: [
+        { id: 'monteur', typ: 'akteur', x: 70, y: 110, text: 'Monteur' },
+        { id: 'leihen', typ: 'anwendungsfall', x: 230, y: 125, w: 180, text: 'Werkzeug ausleihen' },
+      ],
+      kanten: [{ von: 'monteur', nach: 'leihen', typ: 'assoziation' }],
+    },
+    muster: {
+      breite: 760,
+      hoehe: 430,
+      rahmen: [{ typ: 'system', x: 190, y: 12, w: 555, h: 406, text: 'System' }],
+      knoten: [
+        { id: 'monteur', typ: 'akteur', x: 70, y: 110, text: 'Monteur' },
+        { id: 'meister', typ: 'akteur', x: 70, y: 310, text: 'Werkstattmeister', hervor: true },
+        { id: 'liste', typ: 'anwendungsfall', x: 230, y: 38, w: 180, text: 'Ausleihen ansehen', hervor: true },
+        { id: 'leihen', typ: 'anwendungsfall', x: 230, y: 125, w: 180, text: 'Werkzeug ausleihen' },
+        { id: 'zurueck', typ: 'anwendungsfall', x: 230, y: 215, w: 180, text: 'Werkzeug zurückgeben', hervor: true },
+        { id: 'weg', typ: 'anwendungsfall', x: 230, y: 325, w: 180, text: 'Werkzeug ausmustern', hervor: true },
+        { id: 'scan', typ: 'anwendungsfall', x: 560, y: 215, w: 160, text: 'Barcode scannen', hervor: true },
+      ],
+      kanten: [
+        { von: 'monteur', nach: 'leihen', typ: 'assoziation' },
+        { von: 'monteur', nach: 'liste', typ: 'assoziation', hervor: true },
+        { von: 'monteur', nach: 'zurueck', typ: 'assoziation', hervor: true },
+        { von: 'meister', nach: 'monteur', typ: 'generalisierung', hervor: true },
+        { von: 'meister', nach: 'weg', typ: 'assoziation', hervor: true },
+        { von: 'leihen', nach: 'scan', typ: 'abhaengigkeit', text: '«include»', hervor: true },
+        { von: 'zurueck', nach: 'scan', typ: 'abhaengigkeit', text: '«include»', hervor: true },
+        { von: 'weg', nach: 'scan', typ: 'abhaengigkeit', text: '«include»', textSeite: -1, hervor: true },
+      ],
+    },
+    pruefliste: [
+      'Neuer Akteur **Werkstattmeister** außerhalb des Rahmens',
+      'Generalisierung **Werkstattmeister → Monteur**, das hohle Dreieck sitzt am **Monteur**',
+      'Anwendungsfälle „Werkzeug zurückgeben" und „Ausleihen ansehen", beide mit Linie zum Monteur',
+      'Anwendungsfall „Werkzeug ausmustern" mit Linie zum Werkstattmeister',
+      'Anwendungsfall „Barcode scannen", nur **einmal** gezeichnet',
+      'Drei **«include»**-Pfeile von Ausleihen, Zurückgeben und Ausmustern **zu** „Barcode scannen"',
+      '„Ausleihen ansehen" hat **keinen** «include»-Pfeil: Im Text steht dort nichts vom Scannen',
+    ],
+    hinweise: 'Grün ist, was du ergänzen solltest. Statt der Generalisierung sind Linien vom Werkstattmeister zu allen Anwendungsfällen des Monteurs inhaltlich auch richtig. „Kann alles, was … kann" meint aber die Generalisierung, und sie ist schneller gezeichnet.',
+  },
+  {
+    id: 'af-z5',
+    art: 'zeichnen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-1',
+    k: ['K1', 'K3', 'K4', 'K5'],
+    titel: 'Paketstation',
+    text: 'Für die Software einer **Paketstation** ist erst ein Akteur mit einem Anwendungsfall gezeichnet. Vervollständige das Diagramm. Zeichne auch die Systemgrenze mit dem Namen des Systems und den Erweiterungspunkt ein.\n- Der Empfänger kann ein Paket abholen. Dabei wird immer der Abholcode geprüft.\n- Falls gewünscht, kann er sich beim Abholen eine Quittung drucken lassen.\n- Der Zusteller kann ein Paket einlegen. Dazu muss immer ein freies Fach zugewiesen werden.',
+    vorlage: {
+      breite: 480,
+      hoehe: 170,
+      knoten: [
+        { id: 'emp', typ: 'akteur', x: 70, y: 40, text: 'Empfänger' },
+        { id: 'abholen', typ: 'anwendungsfall', x: 230, y: 53, w: 180, text: 'Paket abholen' },
+      ],
+      kanten: [{ von: 'emp', nach: 'abholen', typ: 'assoziation' }],
+    },
+    muster: {
+      breite: 760,
+      hoehe: 400,
+      rahmen: [{ typ: 'system', x: 190, y: 12, w: 555, h: 376, text: 'Paketstation' }],
+      knoten: [
+        { id: 'emp', typ: 'akteur', x: 70, y: 55, text: 'Empfänger' },
+        { id: 'zust', typ: 'akteur', x: 70, y: 290, text: 'Zusteller', hervor: true },
+        ...paketAbholen.knoten,
+        { id: 'code', typ: 'anwendungsfall', x: 555, y: 67, w: 165, text: 'Abholcode prüfen', hervor: true },
+        { id: 'quittung', typ: 'anwendungsfall', x: 230, y: 200, w: 180, text: 'Quittung drucken', hervor: true },
+        { id: 'einlegen', typ: 'anwendungsfall', x: 230, y: 305, w: 180, text: 'Paket einlegen', hervor: true },
+        { id: 'fach', typ: 'anwendungsfall', x: 555, y: 305, w: 165, text: 'Fach zuweisen', hervor: true },
+      ],
+      kanten: [
+        ...paketAbholen.kanten,
+        { von: 'emp', nach: 'abholen', typ: 'assoziation' },
+        { von: 'zust', nach: 'einlegen', typ: 'assoziation', hervor: true },
+        { von: 'abholen', nach: 'code', typ: 'abhaengigkeit', text: '«include»', hervor: true },
+        { von: 'quittung', nach: 'abholen', typ: 'abhaengigkeit', text: '«extend»', hervor: true },
+        { von: 'einlegen', nach: 'fach', typ: 'abhaengigkeit', text: '«include»', hervor: true },
+      ],
+    },
+    pruefliste: [
+      'Rahmen mit dem Namen **Paketstation** um alle Anwendungsfälle, beide Akteure außerhalb',
+      'Neuer Akteur **Zusteller** mit Linie zu „Paket einlegen"',
+      '**«include»** gestrichelt von „Paket abholen" **zu** „Abholcode prüfen"',
+      '**«include»** gestrichelt von „Paket einlegen" **zu** „Fach zuweisen"',
+      '**«extend»** gestrichelt von „Quittung drucken" **zu** „Paket abholen"',
+      'Erweiterungspunkt in der Ellipse „Paket abholen", mit einem Strich vom Namen getrennt, z. B. „EP: Quittung"',
+      'Keine Generalisierung zwischen Empfänger und Zusteller: Keiner kann alles, was der andere kann',
+    ],
+    hinweise: 'Grün ist, was du ergänzen solltest, dazu der Rahmen und der Erweiterungspunkt. Eine Notiz mit der Bedingung am «extend»-Pfeil, z. B. „Condition: {Quittung gewünscht}", ist zusätzlich richtig, hier aber nicht verlangt.',
   },
 ];
 

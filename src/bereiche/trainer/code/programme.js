@@ -12,7 +12,7 @@ export const PROGRAMME = [
     id: 'summe',
     titel: 'Summenbildung (Akkumulator)',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `summe = 0
 FÜR i = 0 BIS LÄNGE(werte) - 1
   summe = summe + werte[i]
@@ -32,7 +32,7 @@ AUSGABE summe`,
     id: 'maximum',
     titel: 'Größten Wert suchen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `max = werte[0]
 FÜR i = 1 BIS LÄNGE(werte) - 1
   WENN werte[i] > max DANN
@@ -55,7 +55,7 @@ AUSGABE "Maximum: ", max`,
     id: 'zaehlen',
     titel: 'Werte über einer Grenze zählen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `anzahl = 0
 FÜR i = 0 BIS LÄNGE(temperaturen) - 1
   WENN temperaturen[i] >= grenze DANN
@@ -78,7 +78,7 @@ AUSGABE anzahl, " Tage ab ", grenze, " Grad"`,
     id: 'durchschnitt',
     titel: 'Durchschnitt und Prozent',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `summe = 0
 bestanden = 0
 FÜR i = 0 BIS LÄNGE(punkte) - 1
@@ -106,7 +106,7 @@ AUSGABE "Bestanden: ", quote, " %"`,
     id: 'quersumme',
     titel: 'Quersumme mit DIV und MOD',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `q = 0
 SOLANGE zahl > 0
   q = q + zahl MOD 10
@@ -126,7 +126,7 @@ AUSGABE q`,
     id: 'rabatt',
     titel: 'Rabattstaffel (verschachtelte Verzweigung)',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `WENN betrag >= 1000 DANN
   WENN stammkunde DANN
     rabatt = 15
@@ -153,7 +153,7 @@ AUSGABE endpreis`,
     id: 'fakultaet',
     titel: 'Produkt in einer Zählschleife',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `ergebnis = 1
 FÜR i = 1 BIS n
   ergebnis = ergebnis * i
@@ -172,7 +172,7 @@ AUSGABE ergebnis`,
     id: 'binaer',
     titel: 'Dezimal in Binär umrechnen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `ergebnis = ""
 SOLANGE zahl > 0
   rest = zahl MOD 2
@@ -194,7 +194,7 @@ AUSGABE ergebnis`,
     id: 'bonus',
     titel: 'Funktion mit Rückgabewert',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-3',
+    sp: 'AP1-11-1-1',
     code: `FUNKTION bonus(umsatz, jahre)
   b = 0
   WENN umsatz > 50000 DANN
@@ -361,7 +361,7 @@ export const PUZZLES = [
     id: 'p-summe-gerade',
     titel: 'Summe der geraden Zahlen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-2',
+    sp: 'AP1-11-1-2',
     aufgabe: 'Das Programm soll alle geraden Zahlen im Array aufsummieren und die Summe ausgeben.',
     code: `summe = 0
 FÜR i = 0 BIS LÄNGE(zahlen) - 1
@@ -376,7 +376,7 @@ AUSGABE summe`,
     id: 'p-countdown',
     titel: 'Countdown mit kopfgesteuerter Schleife',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-2',
+    sp: 'AP1-11-1-2',
     aufgabe: 'Gib die Zahlen von start abwärts bis 1 aus, danach „Los!".',
     code: `zaehler = start
 SOLANGE zaehler > 0
@@ -390,7 +390,7 @@ AUSGABE "Los!"`,
     id: 'p-note',
     titel: 'Punkte in eine Note umrechnen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-2',
+    sp: 'AP1-11-1-2',
     aufgabe: 'Ab 92 Punkten gibt es „sehr gut", ab 81 „gut", ab 67 „befriedigend", sonst „nicht ausreichend geprüft".',
     code: `WENN punkte >= 92 DANN
   note = "sehr gut"
@@ -408,7 +408,7 @@ AUSGABE note`,
     id: 'p-passwort',
     titel: 'Passwort-Eingabe mit fußgesteuerter Schleife',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-2',
+    sp: 'AP1-11-1-2',
     aufgabe: 'Zähle die Versuche, bis das richtige Passwort aus der Liste der Eingaben kommt oder drei Versuche verbraucht sind.',
     code: `versuche = 0
 WIEDERHOLE
@@ -538,7 +538,7 @@ export const FEHLER = [
     id: 'f-grenze',
     titel: 'Schleife endet eine Stelle zu spät',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-4',
+    sp: 'AP1-11-1-2',
     beschreibung: 'Die Funktion soll die Summe aller Werte im Array zurückgeben.',
     code: `FUNKTION summe(werte)
   s = 0
@@ -557,7 +557,7 @@ ENDE FUNKTION`,
     id: 'f-startwert',
     titel: 'Falscher Startwert',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-4',
+    sp: 'AP1-11-1-2',
     beschreibung: 'Die Funktion soll das Produkt aller Zahlen von 1 bis n zurückgeben.',
     code: `FUNKTION produkt(n)
   p = 1
@@ -576,7 +576,7 @@ ENDE FUNKTION`,
     id: 'f-vergleich',
     titel: 'Vertauschter Vergleichsoperator',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-4',
+    sp: 'AP1-11-1-2',
     beschreibung: 'Die Funktion soll den größten Wert im Array zurückgeben.',
     code: `FUNKTION maximum(a)
   m = a[0]
@@ -597,7 +597,7 @@ ENDE FUNKTION`,
     id: 'f-rabatt',
     titel: 'Grenze falsch gesetzt',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-4',
+    sp: 'AP1-11-1-2',
     beschreibung: 'Ab einem Bestellwert von 500 € (einschließlich) gibt es 5 % Rabatt. Die Funktion soll den Rechnungsbetrag zurückgeben.',
     code: `FUNKTION betrag(wert)
   WENN wert >= 500 DANN
@@ -615,7 +615,7 @@ ENDE FUNKTION`,
     id: 'f-zaehler',
     titel: 'Zähler wird nicht erhöht',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-2-4',
+    sp: 'AP1-11-1-2',
     beschreibung: 'Die Funktion soll zählen, wie viele Werte negativ sind.',
     code: `FUNKTION negative(a)
   anzahl = 0

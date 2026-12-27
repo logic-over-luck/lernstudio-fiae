@@ -528,14 +528,14 @@ export default {
       art: 'programmieren',
       titel: 'Raumbuchung entwickeln',
       punkte: 25,
-      sp: ['AP1-8-2-3'],
+      sp: ['AP1-11-1-1'],
       situation:
         'In den neuen Räumen gibt es zwei Besprechungsräume für Mandantengespräche. Damit es keine Doppelbuchungen mehr gibt, entwickelt Ihr Team eine kleine Web-Anwendung „Raumbuchung“.',
       teile: [
         {
           nr: 'a',
           punkte: 7,
-          sp: ['AP1-8-3-1'],
+          sp: ['AP1-11-2-1'],
           text: 'Ihr Kollege hat mit dem Anwendungsfalldiagramm begonnen. Erweitern Sie das Diagramm um die folgenden Anforderungen:\n- Zum Buchen eines Raums und zum Stornieren einer Buchung müssen sich Mitarbeitende immer anmelden.\n- Beim Buchen eines Raums kann bei Bedarf eine Bewirtung (Getränke, Gebäck) bestellt werden. Der Erweiterungspunkt im Anwendungsfall „Raum buchen“ heißt „Bewirtung“.\n- Das Sekretariat kann alles, was Mitarbeitende können, und zusätzlich den Belegungsplan des Tages drucken.',
           vorgaben: [
             {
@@ -603,7 +603,7 @@ export default {
         {
           nr: 'ca',
           punkte: 6,
-          sp: ['AP1-8-2-3', 'AP1-8-2-1'],
+          sp: ['AP1-11-1-1'],
           text: 'Für eine Auswertung soll die Auslastung eines Besprechungsraums an einem Tag berechnet werden. Ein Raum ist täglich 10 Stunden buchbar, das sind 40 Viertelstunden. Jede angefangene Viertelstunde einer Buchung zählt voll; eine Buchung zählt höchstens 2 Stunden (8 Viertelstunden).\n\nFühren Sie einen Schreibtischtest für den Aufruf `auslastung([50, 120, 15, 135, 31])` durch. Tragen Sie die Werte der Variablen `s` und `slots` am Ende jedes Schleifendurchlaufs (nach Zeile 11) sowie den Rückgabewert ein.',
           vorgaben: [
             {
@@ -645,7 +645,7 @@ export default {
         {
           nr: 'cb',
           punkte: 3,
-          sp: ['AP1-8-2-2', 'AP1-8-2-4'],
+          sp: ['AP1-11-1-2'],
           text: 'Bei alten Datensätzen stehen versehentlich Buchungen mit einer Dauer von 0 oder weniger Minuten. Diese sollen bei der Berechnung nicht berücksichtigt werden. Geben Sie an, welche Pseudocode-Zeilen Sie an welcher Stelle ergänzen oder ändern.',
           antwort: { art: 'code', zeilen: 8 },
           loesung: [
@@ -660,7 +660,7 @@ export default {
         {
           nr: 'd',
           punkte: 3,
-          sp: ['AP1-8-4-2'],
+          sp: ['AP1-11-3-2'],
           text: 'Eine Buchung wird mit folgenden Attributen gespeichert. Geben Sie für jedes Attribut einen geeigneten Datentyp an und begründen Sie Ihre Wahl kurz. Die erste Zeile ist ein Beispiel.',
           antwort: {
             art: 'tabelle',

@@ -28,10 +28,10 @@ test('Datumsrechnung auf Tagesebene, auch über die Zeitumstellung', () => {
   assert.equal(tagVon(datumAusTag('2026-02-28')), '2026-02-28');
 });
 
-test('Inhalt: 4 Räume, 74 Blöcke, 293 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
+test('Inhalt: 4 Räume, 73 Blöcke, 285 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
   assert.equal(index.raeume.size, 4);
-  assert.equal(index.bloecke.size, 74);
-  assert.equal(index.sp.size, 293);
+  assert.equal(index.bloecke.size, 73);
+  assert.equal(index.sp.size, 285);
   for (const k of index.karten.values()) assert.ok(index.sp.has(k.sp), k.id);
 });
 
@@ -71,7 +71,7 @@ test('Offene Karten: Abhak-Reihenfolge, bewertete fallen heraus, Wieder-Öffnen 
   assert.deepEqual(offeneKarten(s, index, 'AP1'), kA);
   assert.equal(s.karten.get(kB[0]).stufe, 2);
   // Karten eines nicht abgehakten Stichpunkts dürfen trotzdem bewertet werden und laufen normal weiter
-  const fremd = index.kartenJeSp.get('AP1-8-3-1')[0];
+  const fremd = index.kartenJeSp.get('AP1-11-2-1')[0];
   s = ableiten([...ev, { t: T0 + 4, e: 'karte', id: fremd, n: 2 }], index, heute);
   assert.equal(s.karten.get(fremd).stufe, 2);
 });
@@ -225,28 +225,37 @@ test('Ränge: erster Rang Hello World, aufsteigend', () => {
   assert.equal(rangFuer(999999).naechster, null);
 });
 
-test('Heute im Fokus: angefangener Block vor offenem Thema; offene Karten werden gezählt', () => {
-  const fertig = index.bloecke.get('AP1-2-1');
-  const angefangen = index.bloecke.get('AP1-3-1');
+test('Heute im Fokus: PB1 – angefangener Block vor offenem Thema; offene Karten werden gezählt', () => {
+  const [fertig, angefangen] = index.raeume.get('PB1').bloeckeListe.filter((b) => b.sp.length > 1);
   const ev = [...fertig.sp.map((id) => ({ t: T0 - 3 * TAG, e: 'sp', id, an: true })), { t: T0, e: 'sp', id: angefangen.sp[0], an: true }];
-  let f = heuteImFokus(ableiten(ev, index, heute), index, 'AP1');
+  let f = heuteImFokus(ableiten(ev, index, heute), index, 'PB1');
   assert.equal(f.haupt.art, 'weiter');
   assert.equal(f.haupt.block.id, angefangen.id);
   assert.ok(!f.weitere.some((v) => v.block.id === fertig.id));
   const erwartet = [...fertig.sp, angefangen.sp[0]].reduce((n, id) => n + (index.kartenJeSp.get(id) ?? []).length, 0);
   assert.equal(f.offen, erwartet);
-  f = heuteImFokus(ableiten([], index, heute), index, 'AP1');
+  f = heuteImFokus(ableiten([], index, heute), index, 'PB1');
   assert.equal(f.haupt.art, 'neu');
   // Ohne Lernstand: der Block mit dem wichtigsten Stichpunkt (Reihenfolge-Wert), dann der mit der größeren Summe
-  const wichtigste = [...index.raeume.get('AP1').bloeckeListe].sort((a, b) => blockVergleich(blockWert(a, index), blockWert(b, index)))[0];
+  const wichtigste = [...index.raeume.get('PB1').bloeckeListe].sort((a, b) => blockVergleich(blockWert(a, index), blockWert(b, index)))[0];
   assert.equal(f.haupt.block.id, wichtigste.id);
+});
+
+test('Heute im Fokus: AP1 folgt genau der Lernreihenfolge, auch wenn Blöcke angefangen sind', () => {
+  const reihe = [...index.sp.values()].filter((s) => s.raum === 'AP1').sort((a, b) => a.rang - b.rang);
+  let f = heuteImFokus(ableiten([], index, heute), index, 'AP1');
+  assert.deepEqual([f.haupt, ...f.weitere].map((v) => v.sp.id), reihe.slice(0, 4).map((s) => s.id));
+  // Thema 1 und 3 abgehakt, dazu eins weit hinten: als Nächstes 2, dann 4, 5, 6
+  const ev = [0, 2, 60].map((i, n) => ({ t: T0 + n, e: 'sp', id: reihe[i].id, an: true }));
+  f = heuteImFokus(ableiten(ev, index, heute), index, 'AP1');
+  assert.deepEqual([f.haupt, ...f.weitere].map((v) => v.sp.id), [1, 3, 4, 5].map((i) => reihe[i].id));
 });
 
 test('Tempo bis zur Prüfung', () => {
   const s = ableiten([{ t: T0, e: 'termin', r: 'AP1', d: tagPlus(heute, 70) }], index, heute);
   const t = tempo(s, index, 'AP1');
-  assert.equal(t.offen, 124);
-  assert.equal(t.jeWoche, 13);
+  assert.equal(t.offen, 116);
+  assert.equal(t.jeWoche, 12);
 });
 
 test('Sicherung: erstellen, lesen, Versionsprüfung, Zusammenführen', () => {

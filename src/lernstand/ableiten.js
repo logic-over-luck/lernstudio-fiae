@@ -4,7 +4,7 @@
 // übersprungen, ohne etwas zu beschädigen.
 
 import { tagVon, tagPlus, tageZwischen } from './zeit.js';
-import { KARTEN_ABSTAND, KARTE_SICHER_AB, NOTE, PROBLEM_AB, naechsteStufe, mitPruefungsrunde, XP, rangFuer } from './regeln.js';
+import { KARTEN_ABSTAND, KARTE_SICHER_AB, NOTE, PROBLEM_AB, AUFGABEN_ABSTAND, AUFGABE_GESCHAFFT_AB, WACKELT_IN, naechsteStufe, nachAufgabe, mitPruefungsrunde, XP, rangFuer } from './regeln.js';
 
 export function leererStand() {
   return {
@@ -18,6 +18,10 @@ export function leererStand() {
     termine: {},
     notizen: new Map(),
     aufgaben: new Map(), // spId → { n, ok, zuletzt }
+    plan: new Map(), // spId → Aufgaben-Plan eines abgehakten, neu gebauten Themas: { stufe, roh, faellig, basis, sitzt, n, ok, zuletzt }
+    wackelt: new Map(), // Können-ID → Zeitpunkt, an dem die KI-Sitzung zuletzt „wackelt“ gemeldet hat
+    aussagen: new Map(), // Können-ID → { ok, t } aus der letzten KI-Sitzung
+    gemacht: new Map(), // „trainerId:aufgabenId“ → Zeitpunkt des letzten Versuchs
     trainer: new Map(), // trainerId → { n, ok }
     geloest: new Set(), // „trainerId:aufgabenId" fester Aufgaben (SQL-Labor), die schon einmal gelöst wurden
     pruefungen: [], // abgeschlossene Probeprüfungen { t, teil, titel, satz, p, max, dauer, sp }
@@ -55,6 +59,8 @@ export function ableiten(ereignisse, index, heute = tagVon(Date.now())) {
   // Prüfungsrunde mit dem zuletzt eingetragenen Termin (er kann nach den Kartenantworten gesetzt worden sein)
   for (const [id, k] of stand.karten) k.faellig = mitPruefungsrunde(k.roh, tagVon(k.zuletzt), terminFuerKarte(stand, index, id), id);
 
+  for (const [id, p] of stand.plan) p.faellig = planFaellig(stand, index, id, p);
+
   stand.heute = heute;
   stand.rang = rangFuer(stand.xp);
   stand.serie = serieBerechnen(stand.tage, heute);
@@ -66,6 +72,19 @@ function terminFuerKarte(stand, index, id) {
   return (sp && stand.termine[sp.raum]) || null;
 }
 
+// Fälligkeit der nächsten Aufgabe, auch hier mit Prüfungsrunde
+function planFaellig(stand, index, id, p) {
+  return mitPruefungsrunde(p.roh, p.zuletzt ?? p.basis, stand.termine[index.sp.get(id).raum] || null, id);
+}
+
+function aufgabeFuerPlan(stand, index, id, t, geschafft) {
+  const p = stand.plan.get(id);
+  if (!p) return;
+  nachAufgabe(p, tagVon(t), geschafft);
+  p.faellig = planFaellig(stand, index, id, p);
+  if (p.sitzt) for (const [k] of index.sp.get(id).koennen) stand.wackelt.delete(k);
+}
+
 function verarbeite(stand, spJeBlockErledigt, index, ev) {
   switch (ev.e) {
     case 'sp': {
@@ -74,6 +93,13 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
       const war = stand.spErledigt.has(ev.id);
       if (ev.an && !war) {
         stand.spErledigt.set(ev.id, ev.t);
+        if (sp.aufgabenWdh) {
+          const tag = tagVon(ev.t);
+          const roh = tagPlus(tag, sp.koennen.some(([k]) => stand.wackelt.has(k)) ? WACKELT_IN : AUFGABEN_ABSTAND[0]);
+          const p = { stufe: 0, roh, faellig: roh, basis: tag, sitzt: null, n: 0, ok: 0, zuletzt: null };
+          p.faellig = planFaellig(stand, index, ev.id, p);
+          stand.plan.set(ev.id, p);
+        }
         spJeBlockErledigt.set(sp.block, (spJeBlockErledigt.get(sp.block) ?? 0) + 1);
         stand.spXp.set(ev.id, ev.t);
         buche(stand, ev.t, XP.stichpunkt);
@@ -89,6 +115,7 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
         // Wieder abgewählt: Punkte zurück – am Tag, an dem sie gebucht wurden. So lässt sich
         // durch An- und Abhaken nichts sammeln.
         stand.spErledigt.delete(ev.id);
+        stand.plan.delete(ev.id);
         spJeBlockErledigt.set(sp.block, spJeBlockErledigt.get(sp.block) - 1);
         if (stand.spXp.has(ev.id)) {
           buche(stand, stand.spXp.get(ev.id), -XP.stichpunkt, false);
@@ -148,7 +175,9 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
         else a.fehlerZuletzt = ev.t;
         a.zuletzt = ev.t;
         stand.aufgaben.set(ev.sp, a);
+        aufgabeFuerPlan(stand, index, ev.sp, ev.t, ev.max > 0 ? ev.p / ev.max >= AUFGABE_GESCHAFFT_AB : !!ev.ok);
       }
+      if (ev.a) stand.gemacht.set(`${ev.tr}:${ev.a}`, ev.t);
       const tr = stand.trainer.get(ev.tr) ?? { n: 0, ok: 0 };
       tr.n += 1;
       if (ev.ok) tr.ok += 1;
@@ -177,8 +206,44 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
         else a.fehlerZuletzt = ev.t;
         a.zuletzt = ev.t;
         stand.aufgaben.set(id, a);
+        aufgabeFuerPlan(stand, index, id, ev.t, erreicht / max >= AUFGABE_GESCHAFFT_AB);
       }
       buche(stand, ev.t, XP.pruefung);
+      break;
+    }
+    case 'ki': {
+      // Zeilen aus einer KI-Sitzung: je Aussage „sitzt“ (1) oder „wackelt“ (0). Was wackelt, kommt früher wieder:
+      // die Karten dieser Aussage und die nächste Aufgabe des Themas. „Sitzt“ im Sinn der App vergibt die KI nicht.
+      const sp = index.sp.get(ev.sp);
+      if (!sp) break;
+      const tag = tagVon(ev.t);
+      const bald = tagPlus(tag, WACKELT_IN);
+      let wackelt = false;
+      for (const [k] of sp.koennen) {
+        const wert = ev.k?.[k.slice(ev.sp.length + 1)];
+        if (wert === undefined) continue;
+        stand.aussagen.set(k, { ok: !!wert, t: ev.t });
+        if (wert) {
+          stand.wackelt.delete(k);
+          continue;
+        }
+        wackelt = true;
+        stand.wackelt.set(k, ev.t);
+        for (const id of index.kartenJeSp.get(ev.sp) ?? []) {
+          const karte = stand.karten.get(id);
+          if (!karte || index.karten.get(id).k !== k) continue;
+          karte.stufe = Math.max(1, karte.stufe - 1);
+          if (karte.roh > bald) karte.roh = bald;
+          if (karte.faellig > bald) karte.faellig = bald;
+        }
+      }
+      const p = stand.plan.get(ev.sp);
+      if (p && wackelt) {
+        Object.assign(p, { stufe: Math.max(0, p.stufe - 1), basis: tag, zuletzt: tag, sitzt: null });
+        if (p.roh > bald) p.roh = bald;
+        p.faellig = planFaellig(stand, index, ev.sp, p);
+      }
+      buche(stand, ev.t, 0);
       break;
     }
     case 'termin':
@@ -239,7 +304,26 @@ export function offeneKarten(stand, index, raumId) {
   return [...stand.spErledigt]
     .filter(([id]) => index.sp.get(id)?.raum === raumId)
     .sort((a, b) => a[1] - b[1])
-    .flatMap(([id]) => (index.kartenJeSp.get(id) ?? []).filter((k) => !stand.karten.has(k)));
+    .flatMap(([id]) => {
+      const offen = (index.kartenJeSp.get(id) ?? []).filter((k) => !stand.karten.has(k));
+      // Aussagen, die in der KI-Sitzung gewackelt haben, zuerst
+      const vorn = (k) => (stand.wackelt.has(index.karten.get(k).k) ? 0 : 1);
+      return stand.wackelt.size ? offen.sort((a, b) => vorn(a) - vorn(b)) : offen;
+    });
+}
+
+// Zustand eines Themas: offen → gelernt (abgehakt) → sitzt (Aufgabe nach mindestens einer Woche geschafft)
+export function themenZustand(stand, id) {
+  if (!stand.spErledigt.has(id)) return 'offen';
+  return stand.plan.get(id)?.sitzt ? 'sitzt' : 'gelernt';
+}
+
+// Themen eines Raums mit fälliger Aufgabe: die am längsten fälligen zuerst, dann nach Lernreihenfolge
+export function faelligeAufgaben(stand, index, raumId) {
+  return [...stand.plan]
+    .filter(([id, p]) => index.sp.get(id)?.raum === raumId && p.faellig <= stand.heute)
+    .sort((a, b) => (a[1].faellig < b[1].faellig ? -1 : a[1].faellig > b[1].faellig ? 1 : (index.sp.get(a[0]).rang ?? 0) - (index.sp.get(b[0]).rang ?? 0)))
+    .map(([id]) => id);
 }
 
 export function istProblemkarte(stand, id) {

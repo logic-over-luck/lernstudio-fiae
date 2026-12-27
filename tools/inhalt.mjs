@@ -1,5 +1,6 @@
 // Liest die Lerninhalte aus inhalt/ und baut daraus das Datenpaket der App.
 // inhalt/<RAUM>.json: { raum, stichpunkte, karten } je Prüfungsteil; inhalt/glossar.json: alle Begriffe.
+// inhalt/nachschlagewerk.json: gestrichener Stoff der AP1, nur zum Nachlesen. `umleitung` in AP1.json: alte ID → neue ID.
 // inhalt/lernprompts/<RAUM>/**/<ID> <Titel>.md: fester Lernprompt je Stichpunkt (AP1, PB1, PB2, WiSo). Andere
 // Dateien dort (LIES_MICH.md und alles mit „_“ am Anfang) werden nicht geladen.
 
@@ -66,6 +67,8 @@ export function ladeDaten(wurzel) {
   const teile = RAEUME.map((r) => lies(wurzel, `${r}.json`));
   const { prompts } = ladeLernprompts(wurzel);
   return {
+    umleitung: Object.assign({}, ...teile.map((t) => t.umleitung ?? {})),
+    nachschlagen: lies(wurzel, 'nachschlagewerk.json'),
     raeume: teile.map((t) => t.raum),
     sp: Object.assign({}, ...teile.map((t) => t.stichpunkte)),
     karten: teile.flatMap((t) => t.karten),

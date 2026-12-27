@@ -6,6 +6,7 @@ import { link } from '../../router.js';
 import { TRAINER, trainerIn } from '../trainer/verzeichnis.js';
 import { Icon, Kbd } from '../../ui/bausteine.jsx';
 import { seitenName } from '../../daten/wichtigkeit.js';
+import { kiErgebnisOeffnen } from '../lernen/KiErgebnis.jsx';
 
 function eintraegeFuer(raum) {
   const liste = [];
@@ -17,6 +18,11 @@ function eintraegeFuer(raum) {
   liste.push({ art: 'Bereich', icon: 'book-open', titel: 'Glossar', ziel: link(raum, 'glossar') });
   liste.push({ art: 'Bereich', icon: 'chart-no-axes-column', titel: seitenName(r?.wichtig?.system), ziel: link(raum, 'wichtigkeit') });
   liste.push({ art: 'Bereich', icon: 'circle-question-mark', titel: 'Hilfe', ziel: link(raum, 'hilfe') });
+  if (r.bloeckeListe.some((b) => b.sp.some((id) => inhalt.sp.get(id).aufgabenWdh))) {
+    liste.push({ art: 'Bereich', icon: 'target', titel: 'Aufgaben wiederholen', ziel: link(raum, 'aufgaben') });
+    liste.push({ art: 'Bereich', icon: 'sparkles', titel: 'KI-Ergebnis einfügen', tun: () => kiErgebnisOeffnen() });
+  }
+  if (inhalt.nachschlagen.some((e) => e.raum === raum)) liste.push({ art: 'Bereich', icon: 'file-text', titel: 'Nachschlagewerk', ziel: link(raum, 'nachschlagewerk') });
   for (const anderer of inhalt.raeume.values())
     if (anderer.id !== raum) liste.push({ art: 'Lernraum', icon: 'arrow-left-right', titel: `Zu ${anderer.name} wechseln`, ziel: link(anderer.id) });
   for (const t of trainerIn(raum)) {
@@ -30,6 +36,8 @@ function eintraegeFuer(raum) {
     }
   for (const g of inhalt.glossar)
     if (g.sp.some((id) => inhalt.raumVon(id) === raum)) liste.push({ art: 'Glossar', icon: 'book-open', titel: g.b, zusatz: g.l ?? g.e, ziel: link(raum, 'glossar', null, { begriff: g.b }) });
+  // Gestrichener Stoff: findbar, aber hinter den Treffern aus dem Lernplan
+  for (const e of inhalt.nachschlagen) if (e.raum === raum) liste.push({ art: 'Nachschlagen', icon: 'file-text', titel: e.titel, zusatz: e.text, ziel: link(raum, 'nachschlagewerk', null, { eintrag: e.id }), hinten: true });
   return liste;
 }
 
@@ -80,7 +88,7 @@ export function Befehlspalette({ raum }) {
   const s = suche.trim().toLowerCase();
   const treffer = s
     ? alle
-        .map((e) => ({ e, p: bewerte(e, s) }))
+        .map((e) => ({ e, p: bewerte(e, s) * (e.hinten ? 0.9 : 1) }))
         .filter((x) => x.p > 0)
         .sort((a, b) => b.p - a.p)
         .slice(0, 40)
@@ -94,7 +102,8 @@ export function Befehlspalette({ raum }) {
   if (!offen) return null;
   const waehle = (e) => {
     setOffen(false);
-    location.hash = e.ziel;
+    if (e.tun) e.tun();
+    else location.hash = e.ziel;
   };
   return (
     <div class="dialog-huelle palette-huelle" onMouseDown={(e) => e.target === e.currentTarget && setOffen(false)}>
@@ -129,7 +138,7 @@ export function Befehlspalette({ raum }) {
         <ul class="palette__liste" ref={liste} role="listbox">
           {treffer.length === 0 && <li class="palette__leer">Nichts gefunden.</li>}
           {treffer.map((e, i) => (
-            <li key={e.ziel + e.titel} role="option" aria-selected={i === aktiv} class="palette__eintrag" onMouseMove={() => setAktiv(i)} onClick={() => waehle(e)}>
+            <li key={(e.ziel ?? '') + e.titel} role="option" aria-selected={i === aktiv} class="palette__eintrag" onMouseMove={() => setAktiv(i)} onClick={() => waehle(e)}>
               <Icon name={e.icon} groesse={16} />
               <span class="wachsen palette__text">
                 <span class="palette__titel">{e.titel}</span>

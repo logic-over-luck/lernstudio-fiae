@@ -4,9 +4,10 @@
 
 - **Lerninhalte: nur in `inhalt/`.** Eine Datei je Prüfungsteil (`AP1.json`, `PB1.json`, `PB2.json`, `WISO.json`)
   mit `raum` (Gliederung: Ordner → Blöcke → Stichpunkt-IDs), `stichpunkte` (je ID) und `karten`. Dazu `glossar.json`.
-  Es gibt keine weitere Quelle, keinen alten Stand und keine Übersetzung alter IDs.
+  Es gibt keine weitere Quelle und keinen alten Stand. Beim Umbau der AP1 (seit 27.12.2026) kommen zwei Dinge dazu:
+  `umleitung` in `AP1.json` (alte ID → neue ID) und `nachschlagewerk.json` (gestrichener Stoff), siehe „Umbau der AP1“.
 - **Lernprompts (alle vier Räume): `inhalt/lernprompts/<RAUM>/<Ordner>/`**, je Stichpunkt eine Datei `<ID> <Titel>.md`
-  (AP1 124, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
+  (AP1 116, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
   Drehbuch mehr). Der Build lädt sie über `tools/inhalt.mjs`;
   `src/bereiche/lernen/lernprompt-neu.js` wählt aus: neu lernen = feste Datei; abgehakt/Wiederholen = Kopf, Stoff und
   Lehrnotiz derselben Datei mit den Wiederholungs-Regeln aus `wiederholRegeln` (seit 12.11.2026; `lernprompt.js` ist
@@ -40,8 +41,8 @@
   - **Hinweis aus dem Lernplan** (seit 26.11.2026): Was die App am Stichpunkt als Hinweis zeigt (`neu.hinweis`), steht
     Wort für Wort als erste Zeile der Lehrnotiz: „**Hinweis aus dem Lernplan:** …“. Dort steht, was zu einem anderen
     Stichpunkt gehört und wo das Lehrbuch abweicht. Ändern: `neu.hinweis` in `inhalt/<RAUM>.json` bearbeiten, dann
-    `npm run hinweis einsetzen <RAUM>`; `npm run hinweis pruefen [RAUM]` nennt Prompts, die abweichen (181 der 293
-    Stichpunkte haben einen Hinweis, die anderen keine Zeile).
+    `npm run hinweis einsetzen <RAUM>`; `npm run hinweis pruefen [RAUM]` nennt Prompts, die abweichen (ohne
+    Hinweis gibt es keine Zeile).
   - **Abläufe in der Lehrnotiz** (seit 25.11.2026): Der Abschnitt „**Abläufe zum Verstehen (Hintergrund, mehr als die
     IHK verlangt):**“ hinter den Kerngedanken beschreibt Schritt für Schritt, was der Stoff nur aufzählt. Er kommt aus
     `tools/ablauf-ergaenzen.mjs`: `npm run ablauf start [ALLE|RAUM|Ordner wie AP1-4|Stichpunkt] [neu]`, dann
@@ -66,10 +67,33 @@
   und verweisen über Stichpunkt-IDs auf `inhalt/`.
 - **Build:** `tools/build.mjs` liest `inhalt/` über `tools/inhalt.mjs` und schreibt alles in eine Datei `Lernstudio.html`.
 
+## Umbau der AP1 (seit 27.12.2026, Branch `ap1-neu`)
+
+Die AP1 wird bereichsweise neu zugeschnitten: weniger Themen, jede Aussage mit Fundstelle. `main` bleibt unverändert, bis
+Sebastian zustimmt. Fertig ist „Code und Daten“ (`AP1-11`, neun Themen, erkennbar am Feld `aufgabenWdh: true`). Plan,
+Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in `arbeit/ap1-neu/`.
+
+- **Neue IDs:** Umgebaute Bereiche bekommen neue Ordnernummern ab 11 (geplant: 11 Code und Daten, 12 Rechnen, 13 Sicherheit,
+  14 Netzwerk, 15 Projekt, 16 Software, 17 Hardware, 18 Kunde und Betrieb, 19 Prüfungstechnik). So kann alter Lernstand
+  nichts verfälschen; er wird für die AP1 nicht übernommen.
+- **Umleitung:** PB1, PB2, WiSo, Glossar und die alten AP1-Themen nennen weiter die alten IDs. `src/daten/umleitung.js`
+  schreibt sie beim Laden um, auch in Texten und Lernprompts. Diese Dateien deshalb nicht von Hand anpassen.
+- **Nachschlagewerk:** Gestrichenes wird nicht gelöscht, sondern steht mit Grund in `inhalt/nachschlagewerk.json`
+  (`id` = alte Können-ID, `thema` = neues Thema). Findbar über Strg K, die Lernplan-Suche und eine eigene Seite; keine Karten,
+  kein Einfluss auf den Fortschritt.
+- **Bauen:** Quelle eines umgebauten Themas ist `inhalt/` wie bei allen anderen. `arbeit/ap1-neu/bau.py` hat die Dateien
+  einmalig aus `arbeit/ap1-neu/themen/` erzeugt; nach Änderungen direkt in `inhalt/` nicht noch einmal laufen lassen.
+- **Reihenfolge:** Umgebaute Themen stehen vorn (`rang`), geordnet nach Punkten seit 2025, Voraussetzungen davor. Für die
+  übrigen gilt weiter A vor B vor C. „Dein nächster Schritt“ folgt in der AP1 genau diesem `rang`, nicht mehr den Blöcken.
+- **Wiederholung über Aufgaben:** siehe „Lernkarten und Wiederholung“. Eine feste Aufgabe kommt nur hinein, wenn sie das Feld
+  `k` mit den geprüften Aussagen hat (`src/bereiche/trainer/wiederholung.js`). Je Thema mindestens sechs, zusammen alle Aussagen
+  (`tests/umbau.test.mjs`). Feste Aufgaben ohne Diagramm liegen in `src/bereiche/trainer/feste/`; Code mit Zahlenergebnis braucht
+  `probe`, damit der Test nachrechnet.
+
 ## IDs
 
 - Stichpunkt `AP1-6-2-3` = Raum-Ordner-Block-Nummer. Können-Aussage `AP1-6-2-3-K1`. Karte `AP1-6-2-3-K1-2`.
-- IDs nie umbenennen oder wiederverwenden, nur neue vergeben.
+- IDs nie umbenennen oder wiederverwenden, nur neue vergeben. Fällt eine ID weg, kommt sie in `umleitung`.
 - In Trainern steht `raum: ['AP2']` für „PB1 und PB2“ (siehe `src/bereiche/trainer/rahmen/raum.js`).
 
 ## Inhalte ändern
@@ -96,6 +120,7 @@
   Nach Änderungen an `ta`, `art` oder `neu.bautAuf` neu laufen lassen. Ein Rückwärtstest über die
   Altprüfungen ergab: Nur „Rechnen und Zeichnen zuerst“ sagt die nächste Prüfung besser voraus als Zufall.
   `prioHinweis`: Satz am Stichpunkt.
+  Für umgebaute Themen gilt das Skript nicht: `rang` steht fest, `klasse` ist nur noch A = üben, B = Wissen.
   Die App zeigt dann statt „Wichtigkeit“ die Seite „Lernreihenfolge“; `npm run pruefen` prüft die Regeln.
 - `neu.buch` (alle Räume; PB1, PB2 und WiSo am 10.11.2026 gegen den Buchtext geprüft): bis zu 3 Buchstellen `{buch, abschnitt, titel, von, bis}` (Bücher „IT-Berufe“, Hrsg. Gratzke:
   1 = Grundstufe LF 1–5, 2 = Fachstufe LF 6–9, 3 = Fachstufe LF 10–12; Druckseiten). `neu.nichtImBuch`: was in keinem
@@ -125,6 +150,19 @@ Weitere, die Konstanten stehen in `regeln.js`.
 - **Karten-Kachel** auf der Startseite: groß die Summe für heute (fällig + offen), darunter „X Wiederholungen ·
   Y neu“, unten „Z angefangen“.
 - Ändert sich die Zahl der Karten einer Aussage, das Feld `karten` in `neu.koennen` mit anpassen.
+
+### Umgebaute Themen: gelernt, sitzt, Aufgaben, KI-Zeilen
+
+Alles rechnet `ableiten.js`, die Konstanten stehen in `regeln.js`. Gilt nur für Themen mit `aufgabenWdh`.
+
+- **Gelernt** = abgehakt. **Sitzt** = eine Aufgabe geschafft (ab 80 % der Punkte im ersten Versuch), die mindestens 7 Tage nach
+  dem Abhaken, dem letzten Fehlversuch oder dem letzten „wackelt“ liegt.
+- **Aufgaben-Leiter:** `[2,8,21,45,75]` Tage. Danebengegangen: nach 2 Tagen wieder, „sitzt“ fällt weg. Vorzeitig geschafft
+  schiebt nichts hinaus. Die Prüfungsrunde gilt auch hier. Runde und Übersicht: `src/bereiche/aufgaben/`.
+- **KI-Zeilen:** Beim Kopieren kommt vor „## Stoff“ der Auftrag dazu, am Ende je Aussage „<ID> sitzt“ oder „<ID> wackelt“
+  auszugeben (`ki-ergebnis.js`). Er steht nicht in den Dateien, der Regelblock bleibt unberührt. Eingefügt wird am Thema oder
+  über Strg K; gespeichert als Ereignis `ki`. „Wackelt“ zieht die Karten der Aussage und die nächste Aufgabe auf morgen vor.
+- **Neue Ereignisarten** gehören auch in `ERLAUBTE_TYPEN` (`speicher.js`), sonst gehen sie beim Neuladen verloren.
 
 ## Offene Punkte
 

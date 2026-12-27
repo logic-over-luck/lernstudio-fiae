@@ -14,7 +14,8 @@ export const spickzettelAP1 = `- **Klasse** = Kasten mit drei Bereichen: oben de
 - **Sichtbarkeit**: \`+\` public (alle Klassen dürfen zugreifen), \`-\` private (nur die Klasse selbst) – Attribute meist \`-\`, Methoden meist \`+\`
 - **Assoziation**: Linie zwischen zwei Klassen; die **Multiplizität** steht am Ende der **gezählten** Klasse: \`1\` = genau eins, \`*\` = beliebig viele (auch keins)
 - **Aus dem Text ableiten**: Substantive mit eigenen Eigenschaften → Klassen, Eigenschaften → Attribute, Tätigkeiten → Methoden
-- **Typen**: ganze Zahl \`int\`, Kommazahl \`double\`, Text \`String\`, ja/nein \`boolean\`, Datum \`Date\``;
+- **Typen**: ganze Zahl \`int\`, Kommazahl \`double\`, Text \`String\`, ja/nein \`boolean\`, Datum \`Date\`
+- **Vererbung**: durchgezogene Linie, hohles Dreieck **an der Oberklasse**; Gemeinsames steht nur oben, Geerbtes unten nicht wiederholen`;
 
 // Klasse mit etwas mehr Breite als die Automatik, damit lange Signaturen nicht am Rand kleben
 const zeichen = (t) => String(t).replace(/^[*_]/, '').replace(/\{\d+\}/g, '[0]').length;
@@ -96,10 +97,28 @@ const notationAP1Diagramm = {
   kanten: [{ von: 'kunde', nach: 'bestellung', typ: 'assoziation', vonSeite: 'rechts', nachSeite: 'links', text: 'gibt auf ▸', textVon: '1', textNach: '*' }],
 };
 
+const vererbungAP1Diagramm = {
+  breite: 560,
+  hoehe: 290,
+  knoten: [
+    kl('konto', 180, 10, 'Konto', ['- kontoNr : String', '- saldo : double'], ['+ einzahlen(betrag : double) : void']),
+    kl('giro', 40, 195, 'Girokonto', ['- dispo : double'], []),
+    kl('spar', 370, 195, 'Sparkonto', ['- zinssatz : double'], []),
+  ],
+  kanten: [
+    { von: 'giro', nach: 'konto', typ: 'generalisierung', vonSeite: 'oben', nachSeite: 'unten:-50' },
+    { von: 'spar', nach: 'konto', typ: 'generalisierung', vonSeite: 'oben', nachSeite: 'unten:50' },
+  ],
+};
+
 export const notationAP1 = {
   text: 'So liest du das Diagramm: Jede Klasse ist ein Kasten mit drei Bereichen – oben der **Name**, in der Mitte die **Attribute**, unten die **Methoden**. Die Attribute sind privat (`-`), von außen kommt man nur über die öffentlichen Methoden (`+`) an sie heran. Die Linie zwischen den Klassen ist eine **Assoziation**: Ein Kunde gibt beliebig viele Bestellungen auf (`*` bei Bestellung), jede Bestellung gehört zu genau einem Kunden (`1` bei Kunde).',
-  diagramm: notationAP1Diagramm,
+  bilder: [
+    { titel: 'Zwei Klassen und eine Assoziation', diagramm: notationAP1Diagramm },
+    { titel: 'Oberklasse und Unterklassen', diagramm: vererbungAP1Diagramm },
+  ],
   punkte: [
+    '**Vererbung**: Das hohle Dreieck sitzt an der **Oberklasse**. Girokonto und Sparkonto erben Kontonummer, Saldo und `einzahlen`; in ihrem Kasten steht nur, was sie zusätzlich haben.',
     '**Attribut**: `Sichtbarkeit Name : Typ`, z. B. `- datum : Date`. **Methode**: `Sichtbarkeit Name(Parameter : Typ) : Rückgabetyp`, z. B. `+ setName(name : String) : void`. Der Typ steht in UML immer **hinter** dem Doppelpunkt, nicht davor wie in Java.',
     '`void` heißt „gibt nichts zurück", leere Klammern heißen „bekommt nichts übergeben".',
     '**Sichtbarkeit**: `-` private = nur die Klasse selbst darf zugreifen (Datenkapselung), `+` public = alle Klassen dürfen zugreifen.',
@@ -113,13 +132,45 @@ const OPT_MULT = ['1', '0..1', '1..*', '*'];
 const OPT_SICHT = ['+', '#', '-', '~'];
 const OPT_GANZES = ['Aggregation', 'Komposition'];
 
+// Vererbungslinie: von der Mitte der Unterklasse hoch auf Höhe y, dann zur Mitte der Oberklasse (Dreieck dort)
+const erbt = (unter, ober, y, mehr = {}) => ({
+  von: unter.id,
+  nach: ober.id,
+  typ: 'generalisierung',
+  vonSeite: 'oben',
+  via: [[unter.x + unter.w / 2, y], [ober.x + ober.w / 2, y]],
+  nachSeite: 'unten',
+  ...mehr,
+});
+const LOHN = {
+  ober: kl('ma', 252, 15, 'Mitarbeiter', ['Personalnummer', 'Name', 'Eintrittsdatum'], ['krankMelden()']),
+  ang: kl('ang', 90, 200, 'Angestellter', ['Monatsgehalt', 'Urlaubstage'], ['lohnBerechnen()']),
+  aus: kl('aus', 390, 200, 'Aushilfe', ['Stundenlohn', 'Arbeitsstunden'], ['lohnBerechnen()', 'stundenErfassen()']),
+};
+const ZAEHLER = {
+  ober: kl('z', 235, 15, 'Zaehler', ['- nummer : String', '- stand : double'], ['+ ablesen() : double']),
+  strom: kl('s', 60, 185, 'Stromzaehler', ['- zweiTarife : boolean'], ['+ kostenBerechnen() : double']),
+  wasser: kl('w', 390, 185, 'Wasserzaehler', ['- eichjahr : int'], ['+ kostenBerechnen() : double']),
+};
+const HAUS_FALSCH = {
+  ober: kl('g', 245, 15, 'Geraet', ['- raum : String', '- eingeschaltet : boolean', '- helligkeit : int'], ['+ einschalten() : void']),
+  lampe: kl('l', 50, 215, 'Lampe', [], ['+ verbrauchBerechnen() : double']),
+  thermo: kl('t', 400, 215, 'Thermostat', ['- raum : String', '- zieltemperatur : double'], ['+ verbrauchBerechnen() : double']),
+};
+const HAUS = {
+  ober: kl('g', 245, 15, 'Geraet', ['- raum : String', '- eingeschaltet : boolean'], ['+ einschalten() : void']),
+  lampe: kl('l', 50, 200, 'Lampe', ['- helligkeit : int'], ['+ verbrauchBerechnen() : double']),
+  thermo: kl('t', 400, 200, 'Thermostat', ['- zieltemperatur : double'], ['+ verbrauchBerechnen() : double']),
+};
+
 export const aufgaben = [
   // ---------- AP1-Niveau ----------
   {
     id: 'kl-e1',
     art: 'ergaenzen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-2',
+    sp: 'AP1-11-2-2',
+    k: ['K1', 'K2'],
     titel: 'Klasse Artikel im Lager',
     text: 'Für die Lagerverwaltung soll die Klasse **Artikel** modelliert werden. Ein Artikel hat eine Artikelnummer (ganze Zahl), eine Bezeichnung, einen Preis in Euro und Cent und einen Bestand. Andere Klassen dürfen die Attribute **nicht direkt** ändern; alle Methoden sind öffentlich. `einlagern` bekommt eine Menge übergeben, erhöht den Bestand und **gibt nichts zurück**. `istVerfuegbar` prüft, ob eine gewünschte Menge vorrätig ist. Ergänze die Lücken.',
     diagramm: {
@@ -159,7 +210,8 @@ export const aufgaben = [
     id: 'kl-e2',
     art: 'ergaenzen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-2',
+    sp: 'AP1-11-2-2',
+    k: ['K5'],
     titel: 'Kfz-Werkstatt: Multiplizitäten',
     text: 'In der Kfz-Werkstatt gilt: Ein Kunde kann **beliebig viele** Fahrzeuge besitzen; jedes Fahrzeug gehört **genau einem** Kunden. Ein Auftrag betrifft **genau ein** Fahrzeug; für ein Fahrzeug kann es **beliebig viele** Aufträge geben. Trage die Multiplizitäten ein.',
     diagramm: {
@@ -198,7 +250,8 @@ export const aufgaben = [
     id: 'kl-f1',
     art: 'fehler',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-2',
+    sp: 'AP1-11-2-2',
+    k: ['K2', 'K5'],
     titel: 'Fehler in der Arztpraxis',
     text: 'In einer Arztpraxis gilt: Ein Patient kann **beliebig viele** Termine haben, jeder Termin gehört zu **genau einem** Patienten. Attribute sind privat, Methoden öffentlich. Ein Kollege hat das Diagramm gezeichnet. Prüfe die markierten Stellen 1–4.',
     diagramm: {
@@ -259,7 +312,8 @@ export const aufgaben = [
     id: 'kl-q1',
     art: 'fragen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-2',
+    sp: 'AP1-11-2-2',
+    k: ['K2', 'K3'],
     titel: 'Klassen aus einem Text ableiten',
     text: 'Ein Kino beschreibt seine Anforderungen: „Jeder **Film** hat einen **Titel**, eine **Dauer** in ganzen Minuten und eine Altersfreigabe. Für jede **Vorstellung** wird gespeichert, ob sie **in 3D** läuft. Kunden können für eine Vorstellung **Tickets kaufen**." Ordne zu.',
     felder: [
@@ -288,6 +342,69 @@ export const aufgaben = [
       'Ganze Zahlen → `int`, ja/nein → `boolean`. Übergebene Werte stehen als `name : Typ` in der Klammer, die Rückgabe hinter dem Doppelpunkt.',
       'Private Attribute schützen die Daten: Nur die Klasse selbst entscheidet, wie sie geändert werden (z. B. kein negativer Preis).',
     ],
+  },
+  {
+    id: 'kl-f3',
+    art: 'fehler',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-2',
+    k: ['K3', 'K4'],
+    titel: 'Fehler in der Smart-Home-App',
+    text: 'Eine Smart-Home-App kennt Lampen und Thermostate. Beide stehen in einem Raum und sind ein- oder ausgeschaltet, beide kann man einschalten. Eine Lampe hat außerdem eine Helligkeit in Prozent, ein Thermostat eine Zieltemperatur. Den Verbrauch berechnen Lampe und Thermostat **unterschiedlich**. Ein Kollege hat dazu eine Klassenhierarchie mit der Oberklasse `Geraet` gezeichnet. Prüfe die Stellen 1–4.',
+    diagramm: {
+      breite: 700,
+      hoehe: 330,
+      knoten: [
+        HAUS_FALSCH.ober,
+        HAUS_FALSCH.lampe,
+        HAUS_FALSCH.thermo,
+        { id: 'm2', typ: 'text', x: 625, y: 257, text: '', marke: 2 },
+        { id: 'm3', typ: 'text', x: 35, y: 281, text: '', marke: 3 },
+        { id: 'm4', typ: 'text', x: 445, y: 88, text: '', marke: 4 },
+      ],
+      kanten: [
+        { von: 'g', nach: 'l', typ: 'generalisierung', vonSeite: 'unten:-50', via: [[291.5, 175], [167.5, 175]], nachSeite: 'oben', marke: 1 },
+        erbt(HAUS_FALSCH.thermo, HAUS_FALSCH.ober, 175),
+      ],
+    },
+    felder: [
+      {
+        id: '1',
+        label: 'Linie zwischen Geraet und Lampe',
+        optionen: ['korrekt', 'Die Linie muss gestrichelt sein', 'Das Dreieck gehört an die Oberklasse Geraet', 'Das Dreieck muss ausgefüllt sein'],
+        erwartet: 'Das Dreieck gehört an die Oberklasse Geraet',
+      },
+      {
+        id: '2',
+        label: 'Attribut `raum` in der Klasse Thermostat',
+        optionen: ['korrekt', 'Gehört nicht hierher: raum wird schon von Geraet geerbt', 'Muss eine eigene Klasse werden', 'Muss eine Methode sein'],
+        erwartet: 'Gehört nicht hierher: raum wird schon von Geraet geerbt',
+      },
+      {
+        id: '3',
+        label: 'Methode `verbrauchBerechnen()` steht in beiden Unterklassen',
+        optionen: ['korrekt', 'Darf nur in der Oberklasse stehen', 'Darf nur in einer der beiden Unterklassen stehen', 'Muss bei Lampe und Thermostat verschieden heißen'],
+        erwartet: 'korrekt',
+      },
+      {
+        id: '4',
+        label: 'Attribut `helligkeit` in der Klasse Geraet',
+        optionen: ['korrekt', 'Gehört in die Klasse Thermostat', 'Muss in allen drei Klassen stehen', 'Gehört in die Klasse Lampe'],
+        erwartet: 'Gehört in die Klasse Lampe',
+      },
+    ],
+    loesung: [
+      '[1] Das hohle Dreieck sitzt immer an der **Oberklasse**. Lies die Linie als „ist ein": Eine Lampe **ist ein** Gerät, also zeigt der Pfeil von Lampe zu Geraet.',
+      '[2] Was in der Oberklasse steht, haben die Unterklassen automatisch. Geerbtes schreibst du **nicht** noch einmal hin.',
+      '[3] Richtig: Der Name ist gleich, aber gerechnet wird unterschiedlich. Deshalb steht die Methode in **jeder** Unterklasse.',
+      '[4] Eine Helligkeit hat nur die Lampe. In die Oberklasse kommt nur, was **beide** haben, sonst hätte auch ein Thermostat eine Helligkeit.',
+    ],
+    muster: {
+      breite: 700,
+      hoehe: 300,
+      knoten: [HAUS.ober, HAUS.lampe, HAUS.thermo],
+      kanten: [erbt(HAUS.lampe, HAUS.ober, 160), erbt(HAUS.thermo, HAUS.ober, 160)],
+    },
   },
 
   // ---------- AP2-Niveau ----------
@@ -523,7 +640,8 @@ export const aufgaben = [
     id: 'kl-z1',
     art: 'zeichnen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-3-2',
+    sp: 'AP1-11-2-2',
+    k: ['K1', 'K2', 'K3', 'K5'],
     titel: 'Ticketsystem im IT-Support',
     text: 'Ein IT-Dienstleister verwaltet Supporttickets. Zeichne ein Klassendiagramm mit zwei Klassen und ihrer Beziehung:\n- Ein **Ticket** hat eine Nummer (ganze Zahl), einen Betreff, ein Erstelldatum und die Angabe, ob es erledigt ist (ja/nein).\n- Ein Ticket kann **geschlossen** werden (keine Rückgabe), und man kann seinen **Betreff abfragen**.\n- Ein **Mitarbeiter** hat eine Personalnummer (ganze Zahl), einen Namen und eine E-Mail-Adresse.\n- Einem Mitarbeiter kann man ein Ticket **zuweisen**; außerdem liefert er die **Anzahl seiner offenen Tickets**.\n- Jedes Ticket wird von **genau einem** Mitarbeiter bearbeitet, ein Mitarbeiter bearbeitet **beliebig viele** Tickets.\n- Attribute sind privat, Methoden öffentlich.',
     muster: {
@@ -625,6 +743,103 @@ export const aufgaben = [
       '**Realisierung** gestrichelt mit hohlem Dreieck von Buchung zu Abrechenbar; Buchung bietet `+ berechneBetrag() : double` an',
     ],
     hinweise: 'Warum hier zwei verschiedene Rauten? Zimmer gibt es ohne Hotel nicht → Komposition. Gäste bleiben, wenn sich die Reisegruppe auflöst → Aggregation. Die Raute sitzt in beiden Fällen am Ganzen.',
+  },
+  {
+    id: 'kl-z4',
+    art: 'zeichnen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-2',
+    k: ['K1', 'K2'],
+    titel: 'Parkgebühren berechnen',
+    text: 'Für ein Parkhaus soll die Klasse **ParkingFeeCalculator** die Parkgebühr berechnen. Sie soll diese Attribute besitzen:\n- freeMinutes: Parkdauer in Minuten, die nichts kostet\n- firstHour: Preis für die erste Stunde in EUR\n- furtherHour: Preis für jede weitere Stunde in EUR\n- dayMaximum: Höchstpreis pro Tag in EUR\n\n`freeMinutes` hat den Datentyp int, alle anderen Attribute haben den Datentyp double. Die Sichtbarkeit aller Attribute ist private.\n\nErgänze im Klassendiagramm den Klassennamen und die Attribute. Trage außerdem eine zweite öffentliche Methode ein: `changeDayMaximum` bekommt den neuen Preis `price` als double und gibt nichts zurück.',
+    vorlage: {
+      breite: 440,
+      hoehe: 170,
+      knoten: [kl('p', 55, 15, '', ['', '', '', ''], ['+ calculateFee(minutes : int) : double', ''], { w: 330 })],
+      kanten: [],
+    },
+    muster: {
+      breite: 440,
+      hoehe: 170,
+      knoten: [
+        kl(
+          'p',
+          55,
+          15,
+          'ParkingFeeCalculator',
+          ['- freeMinutes : int', '- firstHour : double', '- furtherHour : double', '- dayMaximum : double'],
+          ['+ calculateFee(minutes : int) : double', '+ changeDayMaximum(price : double) : void'],
+          { w: 330 },
+        ),
+      ],
+      kanten: [],
+    },
+    pruefliste: [
+      'Klassenname **ParkingFeeCalculator** im oberen Abschnitt',
+      '`- freeMinutes : int` – mit Minus und Datentyp',
+      '`- firstHour : double` – mit Minus und Datentyp',
+      '`- furtherHour : double` – mit Minus und Datentyp',
+      '`- dayMaximum : double` – mit Minus und Datentyp',
+      'Alle vier Attribute stehen im mittleren Abschnitt',
+      '`+ changeDayMaximum(price : double) : void` im unteren Abschnitt, mit Plus, Parameter und Rückgabetyp',
+    ],
+    hinweise: 'Typischer Fehler: `double firstHour` wie im Programm. Im Klassendiagramm steht der Name vorn und der Typ hinter dem Doppelpunkt. Ob vor dem Doppelpunkt ein Leerzeichen steht, ist egal.',
+  },
+  {
+    id: 'kl-z5',
+    art: 'zeichnen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-2',
+    k: ['K1', 'K3', 'K4'],
+    titel: 'Lohnabrechnung mit Oberklasse',
+    text: 'Für eine Lohnabrechnung sollen eigene Klassen für Angestellte und Aushilfen entworfen werden.\n\nDie Klasse **Angestellter** hat die Eigenschaften:\n- Personalnummer\n- Name\n- Monatsgehalt\n- Eintrittsdatum\n- Urlaubstage\n\nund die Methoden lohnBerechnen() und krankMelden().\n\nDie Klasse **Aushilfe** hat die Eigenschaften:\n- Name\n- Stundenlohn\n- Personalnummer\n- Arbeitsstunden\n- Eintrittsdatum\n\nund die Methoden krankMelden(), stundenErfassen() und lohnBerechnen().\n\nErstelle eine sinnvolle Klassenhierarchie mit der gemeinsamen Oberklasse **Mitarbeiter**. Der Lohn wird bei Angestellten und Aushilfen unterschiedlich berechnet. Datentypen und Zugriffsmodifikatoren sind nicht erforderlich.',
+    muster: {
+      breite: 620,
+      hoehe: 320,
+      knoten: [LOHN.ober, LOHN.ang, LOHN.aus],
+      kanten: [erbt(LOHN.ang, LOHN.ober, 165), erbt(LOHN.aus, LOHN.ober, 165)],
+    },
+    pruefliste: [
+      'Drei Klassen **Mitarbeiter**, **Angestellter**, **Aushilfe**, jede mit Name, Attributen und Methoden in eigenen Abschnitten',
+      'In Mitarbeiter stehen **Personalnummer**, **Name** und **Eintrittsdatum**, und nur dort',
+      '**krankMelden()** steht in Mitarbeiter und nicht noch einmal in den Unterklassen',
+      'Angestellter hat Monatsgehalt und Urlaubstage',
+      'Aushilfe hat Stundenlohn und Arbeitsstunden und die Methode stundenErfassen()',
+      '**lohnBerechnen()** steht in **beiden** Unterklassen, weil unterschiedlich gerechnet wird',
+      'Von beiden Unterklassen führt eine durchgezogene Linie zu Mitarbeiter, das **hohle Dreieck** sitzt an **Mitarbeiter**',
+    ],
+    hinweise: 'lohnBerechnen() darf **zusätzlich** auch in Mitarbeiter stehen. Nur dort wäre falsch, denn dann würde für beide gleich gerechnet.',
+  },
+  {
+    id: 'kl-z6',
+    art: 'zeichnen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-2',
+    k: ['K1', 'K2', 'K3', 'K4'],
+    titel: 'Strom- und Wasserzähler',
+    text: 'Ein Stadtwerk verwaltet seine Zähler. Vom Klassendiagramm steht erst die leere Oberklasse `Zaehler`. Vervollständige es mit Attributen, Methoden, Datentypen und Sichtbarkeiten:\n- Jeder Zähler hat eine Nummer (Text) und einen Stand (Kommazahl). Man kann ihn ablesen und bekommt dabei den Stand zurück.\n- Ein Stromzähler speichert zusätzlich, ob er zwei Tarife hat (ja oder nein).\n- Ein Wasserzähler speichert zusätzlich das Jahr der letzten Eichung (ganze Zahl).\n- Bei beiden kann man die Kosten berechnen und bekommt eine Kommazahl zurück. Gerechnet wird bei Strom und Wasser aber unterschiedlich.\n\nAlle Attribute sind privat, alle Methoden öffentlich.',
+    vorlage: {
+      breite: 440,
+      hoehe: 130,
+      knoten: [kl('z', 130, 15, 'Zaehler', ['', ''], [''], { w: 180 })],
+      kanten: [],
+    },
+    muster: {
+      breite: 670,
+      hoehe: 285,
+      knoten: [ZAEHLER.ober, ZAEHLER.strom, ZAEHLER.wasser],
+      kanten: [erbt(ZAEHLER.strom, ZAEHLER.ober, 150), erbt(ZAEHLER.wasser, ZAEHLER.ober, 150)],
+    },
+    pruefliste: [
+      'Zaehler: `- nummer : String` und `- stand : double`',
+      'Zaehler: `+ ablesen() : double`',
+      'Neue Klasse Stromzaehler mit `- zweiTarife : boolean`',
+      'Neue Klasse Wasserzaehler mit `- eichjahr : int`',
+      '`+ kostenBerechnen() : double` steht in **beiden** Unterklassen',
+      'Nummer, Stand und ablesen() stehen **nicht** noch einmal in den Unterklassen',
+      'Zwei durchgezogene Linien zu Zaehler, das **hohle Dreieck** sitzt an **Zaehler**',
+    ],
+    hinweise: 'Andere passende Namen sind richtig, z. B. `zaehlernummer` statt `nummer`. `kostenBerechnen()` darf zusätzlich in Zaehler stehen.',
   },
 ];
 

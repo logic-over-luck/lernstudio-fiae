@@ -5,7 +5,7 @@ import { inhalt } from './daten/inhalt.js';
 import { useRoute, link, geheZu } from './router.js';
 import { useLernstand, fehlerZustand } from './lernstand/store.js';
 import { setzeEinstellung, einstellung } from './lernstand/einstellungen.js';
-import { kartenZustand, offeneKarten } from './lernstand/ableiten.js';
+import { kartenZustand, offeneKarten, faelligeAufgaben } from './lernstand/ableiten.js';
 import { Icon, SymbolKnopf, Balken } from './ui/bausteine.jsx';
 import { Meldungen, BestaetigungsDialog, melde } from './ui/dialog.jsx';
 import { trainerIn, trainerById } from './bereiche/trainer/verzeichnis.js';
@@ -19,11 +19,14 @@ import { TrainerBereich } from './bereiche/trainer/index.jsx';
 import { PruefungBereich } from './bereiche/pruefung/Pruefung.jsx';
 import { SicherungsKnopf } from './bereiche/sicherung/Sicherung.jsx';
 import { Feier } from './bereiche/feier/Feier.jsx';
+import { Aufgaben } from './bereiche/aufgaben/Aufgaben.jsx';
+import { Nachschlagewerk } from './bereiche/nachschlagen/Nachschlagewerk.jsx';
+import { KiErgebnisDialog } from './bereiche/lernen/KiErgebnis.jsx';
 import { Befehlspalette } from './bereiche/palette/Befehlspalette.jsx';
 import { Intro, spieleIntro } from './bereiche/intro/Intro.jsx';
 import { TimerPille } from './bereiche/start/FokusTimer.jsx';
 
-const BEREICH_NAMEN = { start: 'Lernplan', lernen: 'Lernplan', karten: 'Lernkarten', pruefung: 'Probeprüfung', trainer: 'Üben', glossar: 'Glossar', wichtigkeit: 'Wichtigkeit', hilfe: 'Hilfe' };
+const BEREICH_NAMEN = { start: 'Lernplan', lernen: 'Lernplan', karten: 'Lernkarten', aufgaben: 'Aufgaben', nachschlagewerk: 'Nachschlagewerk', pruefung: 'Probeprüfung', trainer: 'Üben', glossar: 'Glossar', wichtigkeit: 'Wichtigkeit', hilfe: 'Hilfe' };
 
 export function App() {
   const route = useRoute();
@@ -68,6 +71,12 @@ export function App() {
       break;
     case 'karten':
       bereich = <Karten raum={raum} unter={route.unter} params={route.params} />;
+      break;
+    case 'aufgaben':
+      bereich = <Aufgaben raum={raum} unter={route.unter} params={route.params} />;
+      break;
+    case 'nachschlagewerk':
+      bereich = <Nachschlagewerk raum={raum} params={route.params} />;
       break;
     case 'pruefung':
       bereich = <PruefungBereich key={raum} raum={raum} />;
@@ -122,6 +131,7 @@ export function App() {
       {leisteOffen && <div class="leiste-schleier" onClick={() => setLeisteOffen(false)} />}
       <Meldungen />
       <BestaetigungsDialog />
+      <KiErgebnisDialog />
       <Feier />
       <Intro />
       <Befehlspalette raum={raum} />
@@ -136,6 +146,7 @@ function Leiste({ raum, route, stand }) {
   const karten = kartenZustand(stand, kartenIds);
   // Lernkarten: was heute ansteht – fällige und offene Karten zusammen
   const anstehend = karten.faellig + offeneKarten(stand, inhalt, raum).length;
+  const mitAufgaben = inhalt.raeume.get(raum).bloeckeListe.some((b) => b.sp.some((id) => inhalt.sp.get(id).aufgabenWdh));
   // Übersicht und Lernplan sind eine Seite: der Raum-Start gilt als Lernplan
   const aktiv = (bereich, unter = null) => (route.bereich === bereich || (bereich === 'lernen' && (route.bereich === 'start' || !route.bereich))) && (unter === null || route.unter === unter);
 
@@ -177,6 +188,7 @@ function Leiste({ raum, route, stand }) {
         <div class="nav-gruppe__titel ueberschrift-klein">Dein Arbeitsplatz</div>
         {navPunkt({ bereich: "lernen", icon: "list-checks", text: "Lernplan" })}
         {navPunkt({ bereich: "karten", icon: "layers", text: "Lernkarten", zahl: anstehend || null, zahlTon: "faellig" })}
+        {mitAufgaben && navPunkt({ bereich: "aufgaben", icon: "target", text: "Aufgaben", zahl: faelligeAufgaben(stand, inhalt, raum).length || null, zahlTon: "faellig" })}
         {navPunkt({ bereich: "pruefung", icon: "timer", text: "Probeprüfung" })}
       </nav>
 
@@ -188,6 +200,7 @@ function Leiste({ raum, route, stand }) {
       <nav class="nav-gruppe" aria-label="Nachschlagen">
         <div class="nav-gruppe__titel ueberschrift-klein">Nachschlagen</div>
         {navPunkt({ bereich: "glossar", icon: "book-open", text: "Glossar" })}
+        {inhalt.nachschlagen.some((e) => e.raum === raum) && navPunkt({ bereich: "nachschlagewerk", icon: "file-text", text: "Nachschlagewerk" })}
         {navPunkt({ bereich: "wichtigkeit", icon: "chart-no-axes-column", text: seitenName(inhalt.raeume.get(raum)?.wichtig?.system) })}
         {navPunkt({ bereich: "hilfe", icon: "circle-question-mark", text: "Hilfe" })}
       </nav>

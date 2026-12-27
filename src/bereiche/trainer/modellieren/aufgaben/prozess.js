@@ -186,7 +186,7 @@ export const aufgaben = [
     id: 'pr-q1',
     art: 'fragen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'EPK lesen: Störung im IT-Support',
     text: 'Die EPK zeigt, wie der IT-Support eine gemeldete Störung bearbeitet. Benenne die markierten Sinnbilder 1–5 und beantworte die Fragen zum Ablauf.',
     diagramm: {
@@ -251,7 +251,7 @@ export const aufgaben = [
     id: 'pr-q2',
     art: 'fragen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'BPMN lesen: Bestellung beim Lieferanten',
     text: 'Das BPMN-Diagramm zeigt, wie eine Fachabteilung Material über den Einkauf beim Lieferanten bestellt. Benenne die markierten Sinnbilder 1–6 und beantworte die Fragen.',
     diagramm: {
@@ -328,7 +328,7 @@ export const aufgaben = [
     id: 'pr-q3',
     art: 'fragen',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'Bewerbung: Wer macht was?',
     text: 'Das BPMN-Diagramm zeigt, wie ein Unternehmen eine Bewerbung bearbeitet. Gib den Ablauf in Worten wieder.',
     diagramm: {
@@ -406,7 +406,7 @@ export const aufgaben = [
     id: 'pr-f1',
     art: 'fehler',
     raum: ['AP1', 'AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'Grundregel der EPK: Wareneingang',
     text: 'Eine Kollegin hat den Wareneingang als EPK skizziert. Prüfe an den Stellen 1–4, ob die Grundregeln der EPK eingehalten sind.',
     diagramm: {
@@ -456,7 +456,7 @@ export const aufgaben = [
     id: 'pr-e1',
     art: 'ergaenzen',
     raum: ['AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'Gateways: Reisekostenabrechnung',
     text: 'Nach einer Dienstreise erstellt der Mitarbeiter seine Abrechnung, die Buchhaltung prüft sie. Sind die Belege vollständig, wird der Betrag überwiesen **und** die Abrechnung archiviert – beides unabhängig voneinander. Sonst weist die Buchhaltung die Abrechnung zurück. Ergänze die Gateways [1]–[3] und beantworte die Fragen.',
     diagramm: {
@@ -520,7 +520,7 @@ export const aufgaben = [
     id: 'pr-e2',
     art: 'ergaenzen',
     raum: ['AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'Konnektoren: Neue Mitarbeiterin',
     text: 'Nach der Vertragsunterschrift prüft die Personalabteilung die Einstellungsunterlagen. Sind sie unvollständig, werden sie nachgefordert. Sind sie vollständig, werden der IT-Zugang **und** der Arbeitsplatz eingerichtet. Wenn beides erledigt ist, ist der erste Arbeitstag vorbereitet. Ergänze die Konnektoren [1]–[3].',
     diagramm: {
@@ -585,7 +585,7 @@ export const aufgaben = [
     id: 'pr-f2',
     art: 'fehler',
     raum: ['AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'Fehler in der EPK: Reklamation',
     text: 'Ein Kunde reklamiert eine Ware. Der Kundenservice prüft die Reklamation und erstellt danach **entweder** eine Gutschrift **oder** liefert Ersatzware. Danach wird der Kunde informiert und der Vorgang abgeschlossen. Prüfe die Stellen 1–4.',
     diagramm: {
@@ -697,7 +697,7 @@ export const aufgaben = [
     id: 'pr-f3',
     art: 'fehler',
     raum: ['AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'Fehler in BPMN: Kfz-Werkstatt',
     text: 'Ein Kunde beauftragt eine Werkstatt mit einer Reparatur. Die Annahme nimmt den Auftrag an, die Technik prüft das Fahrzeug und bestellt **nur bei Bedarf** ein Ersatzteil, dann wird repariert. Die Annahme schickt dem Kunden die Rechnung. Prüfe die Stellen 1–4.',
     diagramm: {
@@ -826,7 +826,7 @@ export const aufgaben = [
     id: 'pr-z1',
     art: 'zeichnen',
     raum: ['AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'EPK: Bestellung beim Lieferanten',
     text: 'Zeichne den Ablauf als EPK mit Organisationseinheiten und Informationsobjekten:\n- Der Ablauf beginnt, wenn der **Meldebestand** eines Artikels unterschritten ist.\n- Der **Einkauf** ermittelt den Bestellwert; dazu nutzt er den **Artikelstamm**.\n- Liegt der Bestellwert **unter 500 €**, wird direkt bestellt.\n- Liegt er **bei 500 € oder darüber**, muss die **Abteilungsleitung** die Bestellung erst freigeben.\n- Danach versendet der Einkauf die **Bestellung** (Informationsobjekt) an den Lieferanten. Am Ende ist die Bestellung versendet.',
     muster: {
@@ -883,7 +883,7 @@ export const aufgaben = [
     id: 'pr-z2',
     art: 'zeichnen',
     raum: ['AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'BPMN: Störungsmeldung',
     text: 'Zeichne den Ablauf als BPMN-Diagramm:\n- Ein **Mitarbeiter** meldet dem IT-Support eine Störung (eigener Pool, der Inhalt seines Pools muss nicht gezeigt werden).\n- Im Pool **IT-Support** gibt es die Lanes **1st-Level** und **2nd-Level**.\n- Der 1st-Level legt ein **Ticket** an (Datenobjekt) und analysiert die Störung.\n- Kann der 1st-Level die Störung selbst lösen, behebt er sie. Sonst behebt sie der 2nd-Level.\n- Danach informiert der 1st-Level den Mitarbeiter. Am Ende ist die Störung behoben.',
     muster: {
@@ -940,7 +940,7 @@ export const aufgaben = [
     id: 'pr-z3',
     art: 'zeichnen',
     raum: ['AP2'],
-    sp: 'AP1-8-4-4',
+    sp: 'AP1-11-2-3',
     titel: 'Von der EPK zu BPMN: Wareneingang',
     text: 'Die Vorlage zeigt den Wareneingang als EPK. Zeichne denselben Ablauf als BPMN-Diagramm:\n- Pool **Unternehmen** mit den Lanes **Wareneingang**, **Lager** und **Buchhaltung**. Die Ware lagert das Lager ein, den Eingang bucht die Buchhaltung, alles andere erledigt der Wareneingang.\n- Eine Reklamation geht an den **Lieferanten** (eigener Pool).',
     vorlage: {

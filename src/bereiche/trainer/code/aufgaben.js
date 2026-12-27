@@ -95,7 +95,7 @@ export function schreibtisch(r, raum = 'AP1') {
   felder.push({ id: 'aus', label: 'Ausgabe des Programms (mehrere Zeilen mit / trennen)', typ: 'eigen', breit: true, soll: ausgabeText(tab.ausgabe), pruefe: (e) => pruefeAusgabe(e, tab.ausgabe) });
   return {
     titel: p.titel,
-    sp: istAp2(raum) ? 'PB2-3-1-1' : 'AP1-8-2-3',
+    sp: istAp2(raum) ? 'PB2-3-1-1' : 'AP1-11-1-1',
     text: `Führe einen Schreibtischtest durch. Startwerte: ${Object.entries(eingaben)
       .map(([k, v]) => `\`${k} = ${Array.isArray(v) ? `[${v.join(', ')}]` : typeof v === 'string' ? `"${v}"` : formatiere(v)}\``)
       .join(', ')}. Trage die Werte jedes Mal ein, wenn Zeile ${p.messzeile} ${p.messEreignis === 'schleifenende' ? 'einen Schleifendurchlauf abschließt' : 'ausgeführt wurde'}.`,
@@ -183,7 +183,7 @@ export function fehlersuche(r, raum = 'AP1') {
   felder.push({ id: 'zeile', label: 'Fehlerhafte Zeile', typ: 'auswahl', erwartet: String(f.zeile), optionen: zeilen.map((_, i) => ({ wert: String(i + 1), text: `Zeile ${i + 1}` })) });
   return {
     titel: 'Fehler im Code finden',
-    sp: istAp2(raum) ? 'PB2-3-1-1' : 'AP1-8-2-4',
+    sp: istAp2(raum) ? 'PB2-3-1-1' : 'AP1-11-1-2',
     text: `${f.beschreibung} Der Code enthält **einen inhaltlichen Fehler**.${mitTests ? ' Trage für den Aufruf ein, was herauskommen sollte und was der Code tatsächlich liefert, und finde dann die fehlerhafte Zeile.' : ' Finde die fehlerhafte Zeile.'}`,
     code: falscherCode,
     tests: mitTests ? tests.map((t) => ({ aufruf: `${f.aufruf}(${t.args.map((a) => formatiere(a)).join(', ')})` })) : null,

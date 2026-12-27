@@ -1,11 +1,13 @@
 // Baut Nachschlagetabellen über die Inhaltsdaten. Rein, ohne Browser-Abhängigkeit,
 // damit die Tests sie mit Node laden können.
 
+import { leiteUm } from './umleitung.js';
 import { wichtigkeitRaum, stufenVerteilung, terminVergleich, terminText } from './wichtigkeit.js';
 
 export const RAEUME = ['AP1', 'PB1', 'PB2', 'WISO'];
 
 export function baueIndex(daten) {
+  leiteUm(daten);
   const raeume = new Map();
   const ordner = new Map();
   const bloecke = new Map();
@@ -94,6 +96,13 @@ export function baueIndex(daten) {
   }
   for (const id of Object.keys(daten.lernprompts ?? {})) daten.lernprompts[id] = terminText(daten.lernprompts[id]);
 
+  // Nachschlagewerk: gestrichener Stoff, findbar über die Suche, ohne Karten und ohne Einfluss auf den Fortschritt
+  const nachschlagen = daten.nachschlagen ?? [];
+  for (const e of nachschlagen) {
+    e.text = terminText(e.text);
+    e.grund = terminText(e.grund);
+  }
+
   const push = (map, key, wert) => {
     let liste = map.get(key);
     if (!liste) map.set(key, (liste = []));
@@ -109,8 +118,13 @@ export function baueIndex(daten) {
     push(kartenJeRaum, s.raum, k.id);
   }
 
+  const nachschlagenJeSp = new Map();
+  for (const e of nachschlagen) push(nachschlagenJeSp, e.thema, e);
+
   return {
     daten,
+    nachschlagen,
+    nachschlagenJeSp,
     raeume,
     ordner,
     bloecke,

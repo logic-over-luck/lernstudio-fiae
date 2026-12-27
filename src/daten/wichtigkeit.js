@@ -146,7 +146,7 @@ export function wichtigkeitRaum(spListe) {
             system: 'klassen',
             stufe: KLASSE_NR[s.klasse],
             // In A, aber selbst kein Rechnen/Zeichnen: Voraussetzung oder Fertigkeit
-            name: s.klasse === 'A' && !['Rechnen', 'Zeichnen'].includes(s.art) ? GRUNDLAGE_NAME : KLASSEN[KLASSE_NR[s.klasse] - 1].name,
+            name: s.klasse === 'A' && !s.aufgabenWdh && !['Rechnen', 'Zeichnen'].includes(s.art) ? GRUNDLAGE_NAME : KLASSEN[KLASSE_NR[s.klasse] - 1].name,
             punkte: s.punkte,
             rang: s.rang,
             hinweis: s.prioHinweis ?? null,

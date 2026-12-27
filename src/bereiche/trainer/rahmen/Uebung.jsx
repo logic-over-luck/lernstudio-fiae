@@ -87,7 +87,8 @@ export function Spickzettel({ titel = 'Formeln und Regeln', text, offenStart = f
 // erzeuge(rng) → { titel?, text, tabelle?, felder: [...], loesung: [...], sp? }
 // arten: optionale Liste { name, ids } – damit lässt sich auswählen, welche Aufgabenarten kommen.
 // notizen: Feld „Rechenweg & Notizen“ zeigen (nur wo man wirklich rechnet).
-export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, ansicht: Ansicht, loesungName = 'Rechenweg', arten, notizen = true }) {
+// onErgebnis: Einzelaufgabe der Wiederholung – keine neue Aufgabe von hier aus, der erste Versuch zählt und wird gemeldet.
+export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, ansicht: Ansicht, loesungName = 'Rechenweg', arten, notizen = true, onErgebnis }) {
   const [startwert, setStartwert] = useState(() => Math.floor(Math.random() * 2 ** 31));
   const [gewaehlt, setGewaehlt] = useEinstellung(`arten.${trainerId}.${modusId}`, []);
   const auswahl = arten ? gewaehlt.filter((n) => arten.some((a) => a.name === n)) : [];
@@ -130,31 +131,32 @@ export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, a
     });
   };
 
-  const zaehle = (ok) => {
+  // p von max: richtige Felder im ersten Versuch
+  const zaehle = (p, max) => {
+    const ok = p === max;
     if (gezaehlt) return;
     setGezaehlt(true);
-    erfasse({ e: 'aufgabe', tr: trainerId, m: modusId, sp: aufgabe.sp ?? spIds[0], ok });
+    erfasse({ e: 'aufgabe', tr: trainerId, m: modusId, sp: aufgabe.sp ?? spIds[0], a: aufgabe.id, ok, p, max });
+    onErgebnis?.({ p, max });
     setSitzung((s) => ({ n: s.n + 1, ok: s.ok + (ok ? 1 : 0), serie: ok ? s.serie + 1 : 0 }));
   };
 
   const pruefe = () => {
     const r = {};
-    let alleOk = true;
     let leer = false;
     for (const f of aufgabe.felder) {
       const x = pruefeFeld(eingaben[f.id], f);
       r[f.id] = x;
-      if (!x.ok) alleOk = false;
       if (x.leer) leer = true;
     }
     if (leer && !Object.values(eingaben).some((v) => String(v ?? '').trim())) return;
     setErgebnis(r);
-    zaehle(alleOk);
+    zaehle(Object.values(r).filter((x) => x.ok).length, aufgabe.felder.length);
   };
 
   const aufdecken = () => {
     setLoesung(!loesung);
-    if (!loesung && !ergebnis) zaehle(false);
+    if (!loesung && !ergebnis) zaehle(0, aufgabe.felder.length);
   };
 
   const fertig = ergebnis && aufgabe.felder.every((f) => ergebnis[f.id]?.ok);
@@ -183,19 +185,21 @@ export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, a
 
   return (
     <div class="uebung">
-      <div class="uebung__kopf">
-        <div class="uebung__sitzung">
-          <span>
-            Diese Runde: <strong>{sitzung.ok}</strong>/{sitzung.n} richtig
-          </span>
-          {sitzung.serie >= 3 && (
-            <Marke ton="akzent" icon="flame">
-              {sitzung.serie} in Folge
-            </Marke>
-          )}
+      {!onErgebnis && (
+        <div class="uebung__kopf">
+          <div class="uebung__sitzung">
+            <span>
+              Diese Runde: <strong>{sitzung.ok}</strong>/{sitzung.n} richtig
+            </span>
+            {sitzung.serie >= 3 && (
+              <Marke ton="akzent" icon="flame">
+                {sitzung.serie} in Folge
+              </Marke>
+            )}
+          </div>
+          <Spickzettel text={spickzettel} />
         </div>
-        <Spickzettel text={spickzettel} />
-      </div>
+      )}
       {arten?.length > 1 && (
         <div class="arten" role="group" aria-label="Welche Aufgaben möchtest du üben?">
           <span class="arten__titel">Üben:</span>
@@ -228,8 +232,8 @@ export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, a
           class="aufgabe__felder"
           onSubmit={(e) => {
             e.preventDefault();
-            if (fertig) neu();
-            else pruefe();
+            if (!fertig) pruefe();
+            else if (!onErgebnis) neu();
           }}
         >
           {aufgabe.rechenblatt && (
@@ -288,7 +292,7 @@ export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, a
           })}
           {notizen && notizFeld}
           <div class="aufgabe__knoepfe">
-            {fertig ? (
+            {fertig && onErgebnis ? null : fertig ? (
               <Knopf variante="primaer" type="submit" iconRechts="arrow-right">
                 Neue Aufgabe <Kbd>Enter</Kbd>
               </Knopf>
@@ -300,7 +304,7 @@ export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, a
             <Knopf variante="zweit" icon={loesung ? 'eye-off' : 'eye'} onClick={aufdecken}>
               {loesung ? `${loesungName} ausblenden` : `${loesungName} zeigen`}
             </Knopf>
-            {!fertig && (
+            {!fertig && !onErgebnis && (
               <Knopf variante="geist" icon="refresh-cw" onClick={neu}>
                 Neue Aufgabe
               </Knopf>

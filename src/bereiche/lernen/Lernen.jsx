@@ -9,6 +9,7 @@ import { link } from '../../router.js';
 import { Reiter, Suchfeld, Knopf, Leer, Icon } from '../../ui/bausteine.jsx';
 import { oftBis, seitenName } from '../../daten/wichtigkeit.js';
 import { BlockKarte } from './BlockKarte.jsx';
+import { Eintrag, sucheNachschlagen } from '../nachschlagen/Nachschlagewerk.jsx';
 import { Uebersicht } from '../start/Start.jsx';
 
 function normal(text) {
@@ -96,6 +97,9 @@ export function Lernen({ raum, params }) {
       return n;
     });
 
+  const nachTreffer = suche.trim().length >= 3 ? sucheNachschlagen(suche, raum) : [];
+  const [nachAuf, setNachAuf] = useState(null);
+
   const spGesamt = r.bloeckeListe.reduce((n, b) => n + b.sp.length, 0);
 
   return (
@@ -146,7 +150,7 @@ export function Lernen({ raum, params }) {
         <div class="flaeche">
           {suche ? (
             <Leer icon="search" titel="Nichts gefunden" aktion={<Knopf onClick={() => setSuche('')}>Suche leeren</Knopf>}>
-              Kein Block und kein Stichpunkt enthält „{suche}". Versuch es mit einem anderen Begriff oder schau ins Glossar.
+              Kein Block und kein Stichpunkt enthält „{suche}". {nachTreffer.length ? 'Aber im Nachschlagewerk steht etwas dazu, siehe unten.' : 'Versuch es mit einem anderen Begriff oder schau ins Glossar.'}
             </Leer>
           ) : filter === 'offen' ? (
             <Leer icon="trophy" titel="Alles abgehakt!" aktion={<Knopf onClick={() => setFilter('alle')}>Alle Blöcke zeigen</Knopf>}>
@@ -158,6 +162,18 @@ export function Lernen({ raum, params }) {
         </div>
       ) : (
         gruppen.map((g, gi) => <OrdnerGruppe key={g.ordner.id} nummer={r.ordner.indexOf(g.ordner) + 1} gruppe={g} stand={stand} zustaende={zustaende} offen={offen} autoOffen={autoOffen} umschalten={umschalten} auswahl={auswahl} setAuswahl={setAuswahl} suche={suche.trim()} raum={raum} erste={gi === 0} />)
+      )}
+      {nachTreffer.length > 0 && (
+        <section class="flaeche nachschlagen__gruppe" aria-label="Treffer im Nachschlagewerk">
+          <h2 class="ueberschrift-klein">
+            <Icon name="book-open" groesse={13} /> Im Nachschlagewerk ({nachTreffer.length}) – musst du nicht lernen
+          </h2>
+          <ul class="np-zeilen">
+            {nachTreffer.slice(0, 8).map((e) => (
+              <Eintrag key={e.id} e={e} suche={suche.trim()} offen={nachAuf === e.id} onUmschalten={() => setNachAuf(nachAuf === e.id ? null : e.id)} />
+            ))}
+          </ul>
+        </section>
       )}
     </div>
   );

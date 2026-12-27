@@ -8,11 +8,11 @@
 import { useEffect, useState } from 'preact/hooks';
 import { inhalt } from '../../daten/inhalt.js';
 import { useLernstand, erfasse } from '../../lernstand/store.js';
-import { kartenZustand } from '../../lernstand/ableiten.js';
+import { kartenZustand, themenZustand } from '../../lernstand/ableiten.js';
 import { heuteImFokus, staerkenUndSchwaechen, tempo } from '../../lernstand/empfehlung.js';
 import { datumLang, tagPlus } from '../../lernstand/zeit.js';
 import { link, geheZu } from '../../router.js';
-import { Icon, Knopf, Balken, Zahl, BlockMarke, Marke, Ring } from '../../ui/bausteine.jsx';
+import { Icon, Knopf, Balken, Zahl, BlockMarke, StufenMarke, Marke, Ring } from '../../ui/bausteine.jsx';
 import { Dialog } from '../../ui/dialog.jsx';
 import { FokusTimer } from './FokusTimer.jsx';
 import { Woche } from './Aktivitaet.jsx';
@@ -72,6 +72,8 @@ export function Uebersicht({ raum }) {
           bloecke={r.bloeckeListe.length}
           termin={termin}
           t={t}
+          sitzt={spIds.filter((id) => themenZustand(stand, id) === 'sitzt').length}
+          mitAufgaben={spIds.some((id) => inhalt.sp.get(id).aufgabenWdh)}
           onTermin={() => setTerminOffen(true)}
         />
         <KartenKachel i={1} raum={raum} karten={karten} gemerkt={gemerkt} offen={fokus.offen} />
@@ -86,10 +88,12 @@ export function Uebersicht({ raum }) {
 
 function Fokus({ i, raum, fokus, sus }) {
   const h = fokus.haupt;
-  const zuBlock = (block) => geheZu(raum, 'lernen', null, { block: block.id });
+  // Vorschlag: ein Thema (feste Lernreihenfolge) oder ein Block
+  const zu = (v) => geheZu(raum, 'lernen', null, v.sp ? { sp: v.sp.id } : { block: v.block.id });
+  const titel = (v) => (v.sp ?? v.block).titel;
   const karten = (quelle) => geheZu(raum, 'karten', 'sitzung', { quelle });
   const unten = [
-    ...fokus.weitere.slice(0, 2).map((v) => ({ block: v.block, icon: v.art === 'weiter' ? 'step-forward' : 'circle', vor: 'Danach', nach: v.etikett })),
+    ...fokus.weitere.slice(0, 2).map((v) => ({ sp: v.sp, block: v.block, icon: v.art === 'weiter' ? 'step-forward' : 'circle', vor: 'Danach' })),
     ...sus.schwaechen.slice(0, 2).map((w) => ({ block: w.block, icon: 'target', ton: 'text-warn', vor: 'Wiederholen lohnt' })),
     ...sus.staerken.slice(0, 1).map((w) => ({ block: w.block, icon: 'circle-check', ton: 'text-gut', vor: 'Sitzt gut' })),
   ].slice(0, 4);
@@ -103,16 +107,27 @@ function Fokus({ i, raum, fokus, sus }) {
             <Marke ton="akzent" icon={h.art === 'weiter' ? 'step-forward' : 'rocket'}>
               {h.etikett}
             </Marke>
-            <BlockMarke w={h.block.wichtig} />
+            {h.sp ? <StufenMarke w={h.sp.wichtig} /> : <BlockMarke w={h.block.wichtig} />}
           </span>
         )}
       </div>
-      <h2 class="fokus-karte__titel">{h ? h.block.titel : 'Alles abgehakt.'}</h2>
-      {h?.block.satz && <p class="fokus-karte__satz">{h.block.satz}</p>}
+      <h2 class="fokus-karte__titel">{h ? titel(h) : 'Alles abgehakt.'}</h2>
+      {h && <p class="fokus-karte__satz">{h.sp ? h.sp.neu.ziel : h.block.satz}</p>}
       <p class="fokus-karte__grund">
         <Icon name="lightbulb" groesse={14} />
         <span>{h ? h.grund : fokus.karten.faellig ? `${fokus.karten.faellig} Lernkarten warten auf dich.` : 'Halte das Wissen mit Lernkarten und Altprüfungen frisch.'}</span>
       </p>
+      {fokus.aufgaben.length > 0 && (
+        <p class="fokus-karte__grund">
+          <Icon name="target" groesse={14} />
+          <span>
+            <strong>
+              {fokus.aufgaben.length} {fokus.aufgaben.length === 1 ? 'Aufgabe' : 'Aufgaben'}
+            </strong>{' '}
+            zur Wiederholung fällig. Mach sie am besten vor dem neuen Thema.
+          </span>
+        </p>
+      )}
       {fokus.offen > 0 && (
         <p class="fokus-karte__grund">
           <Icon name="sparkles" groesse={14} />
@@ -122,9 +137,14 @@ function Fokus({ i, raum, fokus, sus }) {
         </p>
       )}
       <div class="fokus-karte__knoepfe">
-        <Knopf variante="primaer" iconRechts="arrow-right" onClick={() => (h ? zuBlock(h.block) : karten('faellig'))}>
+        <Knopf variante="primaer" iconRechts="arrow-right" onClick={() => (h ? zu(h) : karten('faellig'))}>
           {h ? 'Lernen starten' : 'Karten lernen'}
         </Knopf>
+        {fokus.aufgaben.length > 0 && (
+          <Knopf icon="target" zahl={fokus.aufgaben.length} onClick={() => geheZu(raum, 'aufgaben', 'runde', { n: Date.now() })}>
+            Fällige Aufgaben
+          </Knopf>
+        )}
         {fokus.offen > 0 && (
           <Knopf icon="sparkles" zahl={fokus.offen} onClick={() => karten('neu')}>
             Offene Karten
@@ -141,11 +161,11 @@ function Fokus({ i, raum, fokus, sus }) {
       {unten.length > 0 && (
         <div class="fokus-neben" aria-label="Danach">
           {unten.map((u) => (
-            <button key={u.vor + u.block.id} class="fokus-weiter" onClick={() => zuBlock(u.block)}>
+            <button key={u.vor + (u.sp ?? u.block).id} class="fokus-weiter" onClick={() => zu(u)}>
               <Icon name={u.icon} groesse={14} class={u.ton ?? ''} />
               <span class="wachsen fokus-neben__text">
                 <span class="fokus-neben__vor">{u.vor}</span>
-                {u.block.titel}
+                {titel(u)}
               </span>
             </button>
           ))}
@@ -156,7 +176,7 @@ function Fokus({ i, raum, fokus, sus }) {
 }
 
 // Lernplan, Prüfungstermin und Tempo in einer Kachel – sie hängen zusammen
-function Fortschritt({ i, erledigt, gesamt, bloeckeFertig, bloecke, termin, t, onTermin }) {
+function Fortschritt({ i, erledigt, gesamt, bloeckeFertig, bloecke, termin, t, sitzt, mitAufgaben, onTermin }) {
   const anteil = gesamt ? erledigt / gesamt : 0;
   const imPlan = t.offen === 0 || (t.tage > 0 && t.dieseWoche >= t.jeWoche);
   return (
@@ -178,6 +198,12 @@ function Fortschritt({ i, erledigt, gesamt, bloeckeFertig, bloecke, termin, t, o
             <strong class="tabellenziffern">{bloeckeFertig}</strong>
             <span class="gedaempft"> / {bloecke} Blöcke</span>
           </div>
+          {mitAufgaben && (
+            <div data-tip="Themen, zu denen du mindestens eine Woche nach dem Lernen noch eine Aufgabe geschafft hast">
+              <strong class="tabellenziffern">{sitzt}</strong>
+              <span class="gedaempft"> {sitzt === 1 ? 'sitzt' : 'sitzen'}</span>
+            </div>
+          )}
           {termin && t.offen > 0 && t.tage > 0 && (
             <div class={`fortschritt__tempo ${imPlan ? 'text-gut' : 'text-warn'}`}>{imPlan ? 'Du liegst im Plan' : `${t.jeWoche} Stichpunkte/Woche nötig`}</div>
           )}

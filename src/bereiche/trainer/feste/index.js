@@ -1,0 +1,9 @@
+// Feste Aufgaben, die ohne Zeichnung auskommen: Code lesen, Fehler finden, Wissen anwenden.
+// Je Modus eine Datei; die Oberfläche teilen sie sich mit dem Trainer „Modellieren“ (FesteAufgaben.jsx).
+
+import pruefungsnah from './code.js';
+import erklaeren from './fehler.js';
+import sprachen from './sprachen.js';
+import datenbank from './datenbank.js';
+
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank };

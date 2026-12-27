@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: Programmieren und Modellieren › Daten, Masken und Abläufe modellieren › ER-Modell aus einem Text ergänzen
+Thema: Code und Daten › Datenbank und Bildschirmmaske › ER-Modell aus einem Text ergänzen
 
 ## So läuft unsere Sitzung
 
@@ -75,20 +75,20 @@ Stell immer **zwei** Fragen. Beispiel Regal und Buch:
 - Wie viele Bücher stehen in einem Regal? Viele → **n beim Buch**.
 - In wie vielen Regalen steht ein Buch? In einem → **1 beim Regal**.
 Ergebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.
-- Zweimal „viele“ → **n:m**, z. B. Schüler und Kurs.
-- Zweimal „eins“ → **1:1**, z. B. Mitarbeiter und Dienstausweis.
+- Zweimal „viele“ → **n:m**, z. B. Autor und Buch.
+- Zweimal „eins“ → **1:1**, z. B. Land und Hauptstadt.
 n und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.
 **Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.
 **Mehrzahl heißt nicht immer „viele“.** 2023H schrieb „Tätigkeiten, welche durch Mitarbeiter durchgeführt werden“. Gemeint war: Jede Tätigkeit macht ein Mitarbeiter, also 1:n. Einen Hinweis gab die Vorlage: Bei den Tätigkeiten war genau eine Ellipse für die Mitarbeiternummer frei.
 Typischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.
 
-### K7 – Attribut an der Beziehung (Stufe 3 Anwenden)
+### K5 – Attribut an der Beziehung (Stufe 3 Anwenden)
 Du kannst erkennen, wann ein Attribut zur Beziehung gehört, und es an die Raute zeichnen.
 
 Erklärung:
 Manche Angaben gehören zu keinem der beiden Rechtecke allein. Prüffrage: **Hängt der Wert davon ab, welche zwei zusammenkommen?**
-- Schüler und Kurs: Die Note hängt vom Schüler **und** vom Kurs ab → **Note an die Raute**.
-- Der Kursname ist für jeden Schüler gleich → **Name an den Kurs**.
+- Mitarbeiter und Projekt: Die Stunden hängen vom Mitarbeiter **und** vom Projekt ab → **Stunden an die Raute**.
+- Der Projektname ist für jeden Mitarbeiter gleich → **Name an das Projekt**.
 Das kommt fast immer bei **n:m** vor. In 2025H war es die Dosierung eines Wirkstoffs im Medikament, in 2026F die Verladezeit und die Menge je Artikel.
 Achtung bei Einheiten: In der Lösung zu 2025H hängt die Dosierungseinheit (mg, ml) am Wirkstoff, nur die Dosierung selbst an der Raute.
 
@@ -111,7 +111,7 @@ So wurde in 2025H gepunktet (8 Punkte): zwei neue Entitäten 2, zwei Kardinalit�
 **Aufteilung:**
 - Zeichen und Zuordnung: K1, K2
 - Schlüssel und Kardinalitäten: K3, K4 – danach ist eine Pause möglich
-- Attribut an der Beziehung: K7
+- Attribut an der Beziehung: K5
 - Alles zusammen an einer Vorlage: K6 – hier zeichne ich ein ganzes Modell
 
 **Schon geprüft:** In 6 von 11 Prüfungen, in den drei letzten jedes Mal: 2025H 8 Punkte, 2026F 8 Punkte, 2026H 9 Punkte, davor 2022H 6, 2023H 5, 2024H 6. Alle Aussagen kamen dort vor.

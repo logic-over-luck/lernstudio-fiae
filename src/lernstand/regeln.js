@@ -1,7 +1,7 @@
 // Alle Lernregeln an einer Stelle: Wiederholungs-Abstände, Kartenplanung, Punkte, Ränge.
 // Die Hilfe-Seite liest dieselben Werte, damit Erklärung und Verhalten nie auseinanderlaufen.
 
-import { tagPlus } from './zeit.js';
+import { tagPlus, tageZwischen } from './zeit.js';
 
 // Lernkarten: Abstand in Tagen je Stufe. Stufe 0 = neu oder vergessen.
 // (Die früheren Wiederholungs-Phasen eines Blocks gibt es nicht mehr. Alte Ereignisse `wdh` bleiben lesbar,
@@ -22,6 +22,17 @@ export const RUECKSTAU_AB = 150;
 // So oft „nicht gewusst“, dann gilt eine Karte als Problemkarte.
 export const PROBLEM_AB = 4;
 
+// Aufgaben: Neu gebaute Themen (Feld `aufgabenWdh`) werden nach dem Abhaken nicht nur mit Karten, sondern auch mit
+// Aufgaben wiederholt. Abstand in Tagen je Stufe; Stufe 0 = gerade gelernt oder zuletzt danebengegangen.
+export const AUFGABEN_ABSTAND = [2, 8, 21, 45, 75];
+// Eine Aufgabe gilt ab diesem Anteil der Punkte als geschafft.
+export const AUFGABE_GESCHAFFT_AB = 0.8;
+// Abhaken heißt „gelernt“. „Sitzt“ gibt es erst für eine geschaffte Aufgabe, die mindestens so viele Tage nach dem
+// Abhaken liegt – oder nach dem letzten Fehlversuch bzw. dem letzten „wackelt“ aus einer KI-Sitzung.
+export const SITZT_NACH = 7;
+// Meldet die KI-Sitzung „wackelt“: Karten der Aussage und die nächste Aufgabe kommen nach so vielen Tagen.
+export const WACKELT_IN = 1;
+
 export const NOTE = { NICHT: 0, UNSICHER: 1, GEWUSST: 2 };
 
 export function naechsteStufe(stufe, note) {
@@ -30,6 +41,22 @@ export function naechsteStufe(stufe, note) {
   if (note === NOTE.GEWUSST) return Math.min(stufe === 0 ? 2 : stufe + 1, KARTEN_MAX_STUFE);
   if (note === NOTE.UNSICHER) return Math.max(1, stufe - 1);
   return 0;
+}
+
+// Schreibt den Aufgaben-Plan eines Themas nach einer Aufgabe fort. p: { stufe, roh, faellig, basis, sitzt, n, ok, zuletzt }
+// Vorzeitig geschafft: kein Aufstieg (wie bei den Karten), außer es ist der Nachweis für „Sitzt“.
+export function nachAufgabe(p, tag, geschafft) {
+  p.n += 1;
+  p.zuletzt = tag;
+  if (!geschafft) return Object.assign(p, { stufe: 0, roh: tagPlus(tag, AUFGABEN_ABSTAND[0]), basis: tag, sitzt: null });
+  p.ok += 1;
+  const erstmals = !p.sitzt && tageZwischen(p.basis, tag) >= SITZT_NACH;
+  if (erstmals) p.sitzt = tag;
+  if (erstmals || tag >= p.faellig) {
+    p.stufe = Math.min(p.stufe + 1, AUFGABEN_ABSTAND.length - 1);
+    p.roh = tagPlus(tag, AUFGABEN_ABSTAND[p.stufe]);
+  }
+  return p;
 }
 
 // Fester, gleichmäßig verteilter Wert je Karte (für die Verteilung im Prüfungsfenster)

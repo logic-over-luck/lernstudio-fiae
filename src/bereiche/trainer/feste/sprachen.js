@@ -1,0 +1,301 @@
+// Feste Aufgaben zu C3 Programmiersprachen, Objektorientierung, Web (AP1-11-1-3). Format: ../modellieren/README.md, dazu `code`, freie Felder (`typ`),
+// `art: 'schreiben'` und `probe`; nur Aufgaben mit `k` kommen in die Wiederholung (../wiederholung.js).
+
+const SP = 'AP1-11-1-3';
+const RAUM = ['AP1'];
+
+const OPT_WERKZEUG = ['Interpreter', 'Linker', 'IDE', 'Compiler', 'Debugger'];
+const OPT_KRITERIUM = ['Anforderungen des Projekts', 'Können der Entwickler', 'Werkzeuge und Frameworks', 'Zukunft der Sprache'];
+const OPT_SEITE = ['statisch', 'dynamisch'];
+const OPT_OOP = ['Methode', 'Objekt', 'Sichtbarkeit', 'Klasse', 'Attribut'];
+const OPT_VORTEIL = ['Kapselung', 'Polymorphismus', 'Vererbung', 'Wiederverwendbarkeit'];
+
+export default [
+  {
+    id: 'c3-1',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K1'],
+    titel: 'Compiler oder Interpreter für die Wettersimulation',
+    text: 'Ein Wetterdienst lässt ein Programm entwickeln, das jede Nacht mehrere Stunden lang Simulationen rechnet. Zur Auswahl stehen eine Compiler-Sprache und eine Interpreter-Sprache.\na) Erläutern Sie den wesentlichen Unterschied zwischen den beiden Übersetzungsarten.\nb) Begründen Sie, welche der beiden Arten sich für die Simulation besser eignet.\nc) Beschreiben Sie in einem Satz, welche Aufgabe der Linker hat.',
+    musterText: 'a) Ein Compiler übersetzt den gesamten Quelltext **vor** der Ausführung in Maschinencode. Ein Interpreter liest den Quelltext erst **zur Laufzeit** und führt ihn Zeile für Zeile aus.\nb) Die Compiler-Sprache eignet sich besser: Die Übersetzung ist schon erledigt, wenn das Programm startet. Es läuft deshalb schneller, und das zählt bei stundenlangen Berechnungen.\nc) Der Linker verbindet die übersetzten Programmteile und die benötigten Bibliotheken zu einem ausführbaren Programm.',
+    pruefliste: [
+      'a) Compiler: übersetzt das **ganze Programm vor** der Ausführung',
+      'a) Compiler: übersetzt **in Maschinencode**',
+      'a) Interpreter: führt den Quelltext **zur Laufzeit** Zeile für Zeile (Anweisung für Anweisung) aus',
+      'b) Compiler-Sprache gewählt und mit der **schnelleren Ausführung** begründet',
+      'b) Die Begründung passt zum Fall: lange Berechnungen, Tempo ist wichtig',
+      'c) Linker **verbindet** übersetzte Teile und Bibliotheken zu einem ausführbaren Programm',
+    ],
+    hinweise: 'Nur „Der Compiler ist schneller“ reicht bei a) nicht. Gefragt ist, wann und wie übersetzt wird.',
+  },
+  {
+    id: 'c3-2',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K1', 'K2'],
+    titel: 'Welches Werkzeug arbeitet hier?',
+    text: 'Ein Team entwickelt in C++ die Steuerung für einen Aufzug. Zum Auswerten der Messwerte gibt es zusätzlich ein kleines Python-Skript. Wähle zu jeder Beobachtung das Werkzeug, das hier beschrieben wird.',
+    felder: [
+      { id: 'a', label: 'Die Datei `tuer.cpp` wird vor dem ersten Start vollständig in Maschinencode übersetzt.', optionen: OPT_WERKZEUG, erwartet: 'Compiler' },
+      { id: 'b', label: 'Das Programm hält in Zeile 40 an, und Mira sieht, welchen Wert `stockwerk` in diesem Moment hat.', optionen: OPT_WERKZEUG, erwartet: 'Debugger' },
+      { id: 'c', label: 'Aus den übersetzten Teilen und einer fertigen Mathematik-Bibliothek entsteht eine einzige startbare Datei.', optionen: OPT_WERKZEUG, erwartet: 'Linker' },
+      { id: 'd', label: 'Das Python-Skript wird gestartet und dabei Zeile für Zeile ausgeführt. Eine übersetzte Programmdatei gibt es vorher nicht.', optionen: OPT_WERKZEUG, erwartet: 'Interpreter' },
+      { id: 'e', label: 'Quelltext schreiben, übersetzen und nach Fehlern suchen: Das alles macht das Team in einem einzigen Programmfenster.', optionen: OPT_WERKZEUG, erwartet: 'IDE' },
+      {
+        id: 'f',
+        label: 'In `tuer.cpp` wird eine Zeile geändert. Was muss passieren, bevor die Änderung im Aufzug wirkt?',
+        optionen: ['Nichts, der Interpreter liest die Datei beim nächsten Start neu.', 'Der Debugger muss die Zeile ausführen.', 'Das Programm muss neu übersetzt und verbunden werden.', 'Die Bibliothek muss neu programmiert werden.'],
+        erwartet: 'Das Programm muss neu übersetzt und verbunden werden.',
+      },
+    ],
+    loesung: [
+      '**Compiler:** übersetzt das ganze Programm vorab in Maschinencode.',
+      '**Debugger:** hält das Programm an und zeigt die Werte der Variablen.',
+      '**Linker:** übersetzt nichts, sondern verbindet übersetzte Teile und Bibliotheken zu einem ausführbaren Programm.',
+      '**Interpreter:** führt den Quelltext zur Laufzeit Zeile für Zeile aus.',
+      '**IDE:** vereint Editor, Compiler und Debugger in einer Oberfläche.',
+      'C++ wird vorab übersetzt. Im Aufzug läuft das fertige Programm, nicht der Quelltext. Deshalb wirkt eine Änderung erst nach dem erneuten Übersetzen. Nur beim Python-Skript genügt ein neuer Start.',
+    ],
+  },
+  {
+    id: 'c3-3',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K2'],
+    titel: 'Bibliothek, Framework und Debugger im Webshop',
+    text: 'Eine Gärtnerei lässt einen Webshop programmieren. Im Angebot des Dienstleisters steht: „Wir verwenden ein Framework für Webanwendungen und eine Bibliothek zum Zeichnen von Diagrammen.“ Die Inhaberin kennt die Begriffe nicht.\na) Erläutern Sie den Unterschied zwischen einer Bibliothek und einem Framework.\nb) Während der Entwicklung zeigt der Warenkorb eine falsche Summe an. Beschreiben Sie, wie ein Debugger bei der Suche nach der Ursache hilft.',
+    musterText: 'a) Eine Bibliothek ist eine Sammlung fertiger Funktionen oder Klassen. Der eigene Code ruft sie auf, wenn er sie braucht, z. B. um ein Diagramm zu zeichnen. Ein Framework ist ein fertiges Programmgerüst: Es gibt Aufbau und Ablauf vor und ruft den eigenen Code auf.\nb) Man setzt vor der Berechnung der Summe einen Haltepunkt. Dort hält das Programm an. Danach führt man es Schritt für Schritt aus und beobachtet die Werte der Variablen. So sieht man, ab welcher Zeile die Summe falsch wird.',
+    pruefliste: [
+      'a) Bibliothek: Sammlung **fertiger Funktionen** oder Klassen',
+      'a) Bibliothek: **Der eigene Code ruft sie auf**',
+      'a) Framework: **Programmgerüst**, das Aufbau und Ablauf vorgibt',
+      'a) Framework: **Es ruft den eigenen Code auf**',
+      'b) Programm an einem **Haltepunkt** anhalten und **schrittweise** ausführen',
+      'b) Dabei die **Werte der Variablen** beobachten',
+    ],
+    hinweise: 'Der Unterschied liegt nicht in der Größe. Es zählt, wer wen aufruft. Und: Der Debugger findet den Fehler nicht von allein, er macht nur sichtbar, was im Programm passiert.',
+  },
+  {
+    id: 'c3-4',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K3'],
+    titel: 'Sprache für die Tourenplanung auswählen',
+    text: 'Ein Getränkelieferant lässt von seiner IT-Abteilung ein Programm für die Tourenplanung entwickeln. Es soll Straßenkarten anzeigen und mindestens zehn Jahre lang genutzt werden. Die drei Entwickler arbeiten seit Langem mit C#. Ein Kollege schlägt eine ganz neue Sprache vor, die noch niemand im Betrieb kennt.\na) Nennen Sie zwei Kriterien, die für die Auswahl einer Programmiersprache wichtig sind, und begründen Sie jedes Kriterium kurz.\nb) Empfehlen Sie dem Betrieb eine der beiden Sprachen und begründen Sie Ihre Empfehlung mit einer Angabe aus dem Text.',
+    musterText: 'a) Zwei davon genügen:\n- **Anforderungen des Projekts:** Nicht jede Sprache eignet sich für jede Aufgabe gleich gut, hier z. B. für die Anzeige von Karten.\n- **Können der Entwickler:** Kennen sie die Sprache schon, entfällt die Einarbeitung.\n- **Werkzeuge und Frameworks:** Mit passenden fertigen Bausteinen geht die Entwicklung schneller.\n- **Zukunft der Sprache:** Wird sie weiter gepflegt, bekommt das Programm auch in zehn Jahren noch Updates.\nb) Ich empfehle C#. Die drei Entwickler arbeiten schon lange damit und können sofort anfangen. Bei der neuen Sprache müssten sich alle erst einarbeiten, und es ist unklar, ob sie in zehn Jahren noch gepflegt wird.',
+    pruefliste: [
+      'a) **Erstes Kriterium** genannt, das für jede Sprachwahl gilt',
+      'a) Zum ersten Kriterium ein Satz, **warum** es wichtig ist',
+      'a) **Zweites Kriterium** genannt, das wirklich etwas anderes meint',
+      'a) Zum zweiten Kriterium ein Satz, **warum** es wichtig ist',
+      'b) Klar für eine Sprache entschieden und mit einer **Angabe aus dem Text** begründet',
+    ],
+    hinweise: 'Auch Kosten, Geschwindigkeit oder das Betriebssystem der Anwender sind gute Kriterien. „Modern“ oder „beliebt“ zählt nur, wenn du sagst, was das Projekt davon hat.',
+  },
+  {
+    id: 'c3-5',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K3'],
+    titel: 'Welches Kriterium steckt dahinter?',
+    text: 'Eine Hausverwaltung will eine Software zum Erfassen von Schäden selbst entwickeln. In der Besprechung geht es darum, welche Programmiersprache genommen wird. Ordne jeder Aussage das Kriterium zu, das dahintersteckt.',
+    felder: [
+      { id: 'a', label: '„Die Software muss auf den Tablets der Hausmeister laufen, das kann nicht jede Sprache gleich gut.“', optionen: OPT_KRITERIUM, erwartet: 'Anforderungen des Projekts' },
+      { id: 'b', label: '„Diese Sprache hat seit drei Jahren keine neue Version mehr bekommen.“', optionen: OPT_KRITERIUM, erwartet: 'Zukunft der Sprache' },
+      { id: 'c', label: '„Vier von fünf Kollegen müssten zuerst eine Schulung machen.“', optionen: OPT_KRITERIUM, erwartet: 'Können der Entwickler' },
+      { id: 'd', label: '„Für Formulare und Foto-Upload gibt es dort ein fertiges Gerüst, das spart uns Wochen.“', optionen: OPT_KRITERIUM, erwartet: 'Werkzeuge und Frameworks' },
+      {
+        id: 'e',
+        label: 'Welcher Satz ist eine vollständige Antwort auf „Nennen Sie ein Kriterium und begründen Sie es kurz“?',
+        optionen: [
+          'Können der Entwickler, verfügbare Frameworks und Zukunft der Programmiersprache.',
+          'Verfügbare Werkzeuge, weil man mit fertigen Bausteinen schneller entwickelt.',
+          'Die Sprache ist zurzeit sehr beliebt.',
+          'Es ist für jedes Projekt wichtig, dass man die Programmiersprache sorgfältig auswählt.',
+        ],
+        erwartet: 'Verfügbare Werkzeuge, weil man mit fertigen Bausteinen schneller entwickelt.',
+      },
+    ],
+    loesung: [
+      'Tablets sind eine Vorgabe aus dem Projekt → **Anforderungen des Projekts**.',
+      'Keine neuen Versionen heißt: Die Sprache wird wohl nicht weiter gepflegt → **Zukunft der Sprache**.',
+      'Schulungen sind nötig, weil Wissen im Team fehlt → **Können der Entwickler**.',
+      'Ein fertiges Gerüst ist ein Framework → **Werkzeuge und Frameworks**.',
+      'Zur vollständigen Antwort gehören **ein Kriterium und ein Grund**. Eine Aufzählung ohne Grund reicht nicht, und „beliebt“ sagt nicht, was das Projekt davon hat.',
+    ],
+  },
+  {
+    id: 'c3-6',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K4', 'K5'],
+    titel: 'Website eines Kinos',
+    text: 'Ein Kino überarbeitet seine Website. Entscheide für jede Seite, ob ihr Inhalt statisch oder dynamisch ist, und beantworte danach die Fragen zu den Sprachen.',
+    felder: [
+      { id: 'a', label: '„Anfahrt“: Text und Lageplan stehen in einer festen HTML-Datei.', optionen: OPT_SEITE, erwartet: 'statisch' },
+      { id: 'b', label: '„Freie Plätze“: Beim Aufruf wird aus der Datenbank geholt, welche Plätze noch nicht verkauft sind.', optionen: OPT_SEITE, erwartet: 'dynamisch' },
+      { id: 'c', label: '„Mein Konto“: Nach der Anmeldung sieht jeder Gast seine eigenen Buchungen.', optionen: OPT_SEITE, erwartet: 'dynamisch' },
+      { id: 'd', label: '„Geschichte des Hauses“: ein fester Text für alle Besucher, oben dreht sich ein animiertes Logo.', optionen: OPT_SEITE, erwartet: 'statisch' },
+      {
+        id: 'e',
+        label: 'In welcher Zeile stehen nur Programmiersprachen, mit denen sich dynamische Webinhalte entwickeln lassen?',
+        optionen: ['HTML, CSS, JavaScript', 'PHP, HTML, Python', 'Python, Ruby, PHP', 'CSS, Java, Ruby'],
+        erwartet: 'Python, Ruby, PHP',
+      },
+      {
+        id: 'f',
+        label: 'Warum zählt CSS nicht als Programmiersprache?',
+        optionen: [
+          'CSS wird nur auf dem Server ausgeführt und kommt beim Besucher gar nicht an.',
+          'CSS ist für eine Programmiersprache zu schwer zu lernen.',
+          'CSS beschreibt nur das Aussehen, man schreibt damit kein Programm.',
+          'CSS funktioniert nur zusammen mit einer Datenbank.',
+        ],
+        erwartet: 'CSS beschreibt nur das Aussehen, man schreibt damit kein Programm.',
+      },
+    ],
+    loesung: [
+      'Die Frage ist immer: **Entsteht der Inhalt erst beim Aufruf?**',
+      '„Anfahrt“ und „Geschichte des Hauses“ liegen fertig auf dem Server und sind für alle gleich → statisch. Die Animation ändert daran nichts, denn sie steckt in der festen Datei.',
+      '„Freie Plätze“ und „Mein Konto“ hängen von der Datenbank und vom angemeldeten Gast ab → dynamisch.',
+      'HTML und CSS sind keine Programmiersprachen. Deshalb fallen alle Zeilen weg, in denen eins von beiden steht.',
+      'HTML beschreibt den Inhalt, CSS das Aussehen.',
+    ],
+  },
+  {
+    id: 'c3-7',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K4', 'K5'],
+    titel: 'Neue Website für den Reiterhof',
+    text: 'Ein Reiterhof hat bisher eine Website aus fünf festen HTML-Seiten. Künftig sollen Reitschüler sich anmelden, freie Reitstunden sehen und eine davon buchen können.\na) Erläutern Sie den Unterschied zwischen einer statischen und einer dynamischen Website.\nb) Begründen Sie, welche der beiden Arten der Reiterhof künftig braucht.\nc) Nennen Sie drei Programmiersprachen, mit denen sich dynamische Webinhalte entwickeln lassen.',
+    musterText: 'a) Bei einer statischen Website wurden die Inhalte vorher erstellt. Sie bleiben unverändert und sehen für alle Besucher gleich aus. Bei einer dynamischen Website entstehen die Inhalte erst zur Laufzeit, abhängig von den Eingaben des Benutzers oder von anderen Angaben, z. B. aus einer Datenbank.\nb) Der Reiterhof braucht eine dynamische Website. Welche Stunden frei sind, ändert sich mit jeder Buchung, und jeder Reitschüler sieht nach der Anmeldung seine eigenen Daten.\nc) JavaScript, PHP und Python. Auch richtig sind z. B. Ruby und Java.',
+    pruefliste: [
+      'a) Statisch: Inhalte wurden **vorher erstellt** und bleiben **unverändert**',
+      'a) Dynamisch: Inhalte entstehen **zur Laufzeit** (beim Aufruf)',
+      'a) Dynamisch: abhängig von **Eingaben des Benutzers** oder anderen Angaben',
+      'b) Dynamisch gewählt und mit den **freien Stunden** oder der **Anmeldung** begründet',
+      'c) **Drei** richtige Programmiersprachen genannt',
+      'c) **HTML, CSS und SQL** stehen nicht in der Antwort',
+    ],
+    hinweise: 'Nur „Eine dynamische Seite ändert sich“ ist zu wenig. Sag, wann der Inhalt entsteht und wovon er abhängt.',
+  },
+  {
+    id: 'c3-8',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K6'],
+    titel: 'Begriffe am Thermostat zuordnen',
+    text: 'Eine Firma für Heizungstechnik steuert Thermostate mit einem Programm. Sieh dir den Ausschnitt an und ordne die Begriffe zu. Die Zeilen 8 bis 10 stehen außerhalb der Klasse.',
+    code: `KLASSE Thermostat
+  private raum : Text
+  private sollwert : Kommazahl
+  public setSollwert(neu : Kommazahl)
+  public getSollwert() : Kommazahl
+ENDE KLASSE
+
+bad = NEU Thermostat()
+bad.setSollwert(22.5)
+bad.sollwert = 90`,
+    felder: [
+      { id: 'a', label: '`bad` in Zeile 8', optionen: OPT_OOP, erwartet: 'Objekt' },
+      { id: 'b', label: '`sollwert` in Zeile 3', optionen: OPT_OOP, erwartet: 'Attribut' },
+      { id: 'c', label: '`Thermostat` in Zeile 1', optionen: OPT_OOP, erwartet: 'Klasse' },
+      { id: 'd', label: '`getSollwert()` in Zeile 5', optionen: OPT_OOP, erwartet: 'Methode' },
+      { id: 'e', label: '`private` und `public`', optionen: OPT_OOP, erwartet: 'Sichtbarkeit' },
+      {
+        id: 'f',
+        label: 'Was ist mit Zeile 10?',
+        optionen: [
+          'Erlaubt, weil bad ein Objekt der Klasse Thermostat ist und deshalb alles ändern darf.',
+          'Nicht erlaubt, weil sollwert private ist und die Zeile außerhalb der Klasse steht.',
+          'Erlaubt, weil Zeile 9 dasselbe macht.',
+          'Nicht erlaubt, weil man Attribute nach dem Erzeugen nie mehr ändern darf.',
+        ],
+        erwartet: 'Nicht erlaubt, weil sollwert private ist und die Zeile außerhalb der Klasse steht.',
+      },
+      {
+        id: 'g',
+        label: 'Der Sollwert soll nie über 30 Grad liegen. Wo prüft man das am besten?',
+        optionen: ['in der Methode setSollwert()', 'in der Methode getSollwert()', 'im Attribut raum', 'in jeder Zeile, die ein Thermostat erzeugt'],
+        erwartet: 'in der Methode setSollwert()',
+      },
+    ],
+    loesung: [
+      '`Thermostat` ist die **Klasse**, also der Bauplan. `bad` ist ein **Objekt**, das nach diesem Bauplan entstanden ist.',
+      '`raum` und `sollwert` sind **Attribute**: Eigenschaften, für die jedes Objekt eigene Werte hat.',
+      '`setSollwert()` und `getSollwert()` sind **Methoden**: Sie sagen, was ein Objekt tun kann.',
+      '`private` und `public` legen die **Sichtbarkeit** fest, also von wo aus der Zugriff erlaubt ist.',
+      'Zeile 10 greift von außen direkt auf ein privates Attribut zu. Das ist verboten. Zeile 9 geht, denn die Methode ist `public`.',
+      'Weil jede Änderung durch `setSollwert()` muss, genügt eine einzige Prüfung dort.',
+    ],
+  },
+  {
+    id: 'c3-9',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K6', 'K7'],
+    titel: 'Software für das Tierheim: prozedural oder objektorientiert?',
+    text: 'Ein Tierheim lässt eine Software entwickeln, die Tiere, Pflegestellen und Spenden verwaltet. Sie kann prozedural oder objektorientiert programmiert werden.\na) Erläutern Sie den Unterschied zwischen prozeduraler und objektorientierter Programmierung.\nb) Nennen Sie zwei Vorteile der objektorientierten Programmierung.\nc) Erklären Sie die Begriffe Klasse und Objekt am Beispiel eines Tieres.',
+    musterText: 'a) Ein prozedurales Programm ist eine Folge von Anweisungen, die in Funktionen aufgeteilt ist. Daten und Funktionen sind getrennt. In einem objektorientierten Programm stecken die Daten (Attribute) und die Funktionen dazu (Methoden) zusammen in Objekten.\nb) Zwei davon genügen: bessere Wiederverwendbarkeit, leichtere Erweiterbarkeit, bessere Wartbarkeit, Vererbung, Kapselung, Polymorphismus.\nc) Die Klasse Tier ist der Bauplan. Sie legt z. B. die Attribute name und alter und die Methode fuettern() fest. Ein Objekt ist ein konkretes Tier nach diesem Bauplan, z. B. die Katze Minka mit dem Alter 4.',
+    pruefliste: [
+      'a) Prozedural: Anweisungen in Funktionen, **Daten und Funktionen getrennt**',
+      'a) Objektorientiert: **Daten und Methoden zusammen in Objekten**',
+      'b) **Zwei verschiedene** Vorteile genannt',
+      'c) **Klasse** als Bauplan erklärt, der Attribute und Methoden festlegt',
+      'c) **Objekt** als konkretes Exemplar mit eigenen Werten erklärt',
+      'c) Beides am **Beispiel Tier** gezeigt',
+    ],
+    hinweise: 'Bei b) heißt es „nennen“, ein Stichwort je Vorteil genügt also. „Läuft schneller“ zählt nicht.',
+  },
+  {
+    id: 'c3-10',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K7'],
+    titel: 'Vorteile der Objektorientierung in der Musikschule',
+    text: 'Die Verwaltungssoftware einer Musikschule wurde objektorientiert neu geschrieben. Ordne jeder Beobachtung den Vorteil zu, den sie am besten zeigt.',
+    felder: [
+      { id: 'a', label: 'Die Klasse `Lehrer` bekommt alle Attribute und Methoden der Klasse `Person` und ergänzt nur noch `instrument`.', optionen: OPT_VORTEIL, erwartet: 'Vererbung' },
+      { id: 'b', label: 'Der Förderverein übernimmt die Klasse `Adresse` ohne Änderung in sein eigenes Programm.', optionen: OPT_VORTEIL, erwartet: 'Wiederverwendbarkeit' },
+      { id: 'c', label: 'Das Attribut `guthaben` lässt sich nur über die Methode `einzahlen()` ändern. Sie lehnt negative Beträge ab.', optionen: OPT_VORTEIL, erwartet: 'Kapselung' },
+      { id: 'd', label: 'Der Aufruf `preis()` rechnet bei Objekten der Klasse `Einzelstunde` anders als bei Objekten der Klasse `Gruppenstunde`.', optionen: OPT_VORTEIL, erwartet: 'Polymorphismus' },
+      {
+        id: 'e',
+        label: 'Woran hätte man die alte, prozedurale Fassung erkannt?',
+        optionen: [
+          'Sie bestand nur aus Anweisungen und hatte keine einzige Funktion.',
+          'Jeder Schüler war ein Objekt mit eigenen Attributen und Methoden.',
+          'Sie wurde Zeile für Zeile ausgeführt und nie übersetzt.',
+          'Die Schülerdaten und die Funktionen dafür standen getrennt voneinander.',
+        ],
+        erwartet: 'Die Schülerdaten und die Funktionen dafür standen getrennt voneinander.',
+      },
+      {
+        id: 'f',
+        label: 'Welche Aussage ist kein Vorteil der Objektorientierung?',
+        optionen: ['Das Programm lässt sich leichter erweitern.', 'Änderungen bleiben meist auf eine Klasse begrenzt.', 'Das Programm läuft immer schneller als ein prozedurales.', 'Klassen lassen sich in anderen Programmen nutzen.'],
+        erwartet: 'Das Programm läuft immer schneller als ein prozedurales.',
+      },
+    ],
+    loesung: [
+      '**Vererbung:** Eine Klasse übernimmt Attribute und Methoden einer anderen und ergänzt nur, was neu ist.',
+      '**Wiederverwendbarkeit:** Eine fertige Klasse passt auch in ein anderes Programm.',
+      '**Kapselung:** Das Attribut ist geschützt, jede Änderung läuft durch eine Methode, die prüfen kann.',
+      '**Polymorphismus:** gleicher Aufruf, aber je nach Objekt ein anderes Verhalten.',
+      '**Prozedural** heißt: Daten und Funktionen stehen getrennt. Funktionen gibt es auch dort.',
+      'Schneller wird ein Programm durch Objektorientierung nicht automatisch. In der Antwort bringt das keinen Punkt.',
+    ],
+  },
+];

@@ -619,14 +619,14 @@ export default {
       art: 'programmieren',
       titel: 'Die Werkstatt-App entwickeln',
       punkte: 25,
-      sp: ['AP1-8-3-3'],
+      sp: ['AP1-11-2-3'],
       situation:
         'Bisher werden Reparaturen auf Papier-Laufzetteln und in einer Tabellenkalkulation festgehalten. Ihr Team entwickelt eine Tablet-App, mit der die Werkstätten Reparaturaufträge annehmen, planen und abrechnen.',
       teile: [
         {
           nr: 'a',
           punkte: 7,
-          sp: ['AP1-8-3-3'],
+          sp: ['AP1-11-2-3'],
           text: 'Der Ablauf der Reparaturannahme soll als UML-Aktivitätsdiagramm dokumentiert werden. Ihre Kollegin hat den Anfang gezeichnet. Vervollständigen Sie das Diagramm nach der Aktion „Kostenvoranschlag erstellen“ gemäß folgender Beschreibung:\n- Liegt der Kostenvoranschlag über 150 €, muss der Kunde zustimmen. Dazu wird er angerufen. Lehnt er ab, wird das Fahrrad unrepariert zurückgegeben und der Ablauf endet.\n- Liegt der Betrag bei höchstens 150 € oder hat der Kunde zugestimmt, werden **gleichzeitig** die Ersatzteile im Lager reserviert und ein Termin im Werkstattplan eingetragen.\n- Erst wenn **beides** erledigt ist, wird das Fahrrad repariert. Anschließend wird der Kunde per SMS benachrichtigt; damit endet der Ablauf.',
           vorgaben: [{ titel: 'Begonnenes Aktivitätsdiagramm', diagramm: ablaufVorgabe }],
           antwort: { art: 'papier' },
@@ -647,7 +647,7 @@ export default {
         {
           nr: 'ba',
           punkte: 6,
-          sp: ['AP1-8-2-3', 'AP1-8-2-1'],
+          sp: ['AP1-11-1-1'],
           text: 'Bei der Übergabe eines E-Bikes soll die App abschätzen, wie viele der geplanten Fahrten eines Kunden mit einer Akkuladung möglich sind. Der Verbrauch hängt von der Unterstützungsstufe ab (1 = Eco, 2 = Tour, 3 = Turbo).\n\nFühren Sie einen Schreibtischtest für den Aufruf `anzahlFahrten([12, 20, 10, 22, 5], [2, 1, 3, 1, 2], 500)` durch. Tragen Sie die Werte am Ende jedes Schleifendurchlaufs (nach Zeile 21) ein. Die Spalte i zeigt den Wert zu Beginn des Durchlaufs. Geben Sie zum Schluss den Rückgabewert an.',
           vorgaben: [
             {
@@ -689,7 +689,7 @@ export default {
         {
           nr: 'bb',
           punkte: 3,
-          sp: ['AP1-8-2-4', 'AP1-8-2-2'],
+          sp: ['AP1-11-1-2'],
           text: 'In der App kann zusätzlich die Stufe 0 (Fahren ohne Motorunterstützung, kein Akkuverbrauch) gewählt werden. Andere Werte als 0 bis 3 kommen nicht vor.\n\nBeschreiben Sie, wie die Funktion eine Fahrt mit Stufe 0 bisher berechnet, und geben Sie eine Korrektur der Zeilen 7 bis 13 an.',
           antwort: { art: 'code', zeilen: 10 },
           loesung: [
@@ -704,7 +704,7 @@ export default {
         {
           nr: 'ca',
           punkte: 2,
-          sp: ['AP1-8-4-2'],
+          sp: ['AP1-11-3-2'],
           text: 'Die Tabellenkalkulation der Werkstatt sieht bisher so aus (Auszug). Erläutern Sie das Problem, das diese Art der Speicherung verursacht.',
           vorgaben: [
             {
@@ -729,7 +729,7 @@ export default {
         {
           nr: 'cb',
           punkte: 7,
-          sp: ['AP1-8-4-1'],
+          sp: ['AP1-11-3-1'],
           text: 'Für die App wird ein Datenmodell entworfen. Der Anfang ist bereits gezeichnet. Ergänzen Sie das ER-Diagramm (Chen-Notation) mit Primärschlüsseln und Kardinalitäten:\n- Für ein Fahrrad können im Lauf der Zeit beliebig viele Reparaturaufträge angelegt werden. Ein Reparaturauftrag betrifft genau ein Fahrrad. Zu jedem Auftrag werden eine Auftragsnummer, das Annahmedatum und der Status gespeichert.\n- In einem Reparaturauftrag können mehrere Ersatzteile verbaut werden; dasselbe Ersatzteil kann in vielen Aufträgen verbaut werden. Zu einem Ersatzteil werden Artikelnummer, Bezeichnung und Preis gespeichert.\n- Für jedes in einem Auftrag verbaute Ersatzteil wird die Menge gespeichert.',
           vorgaben: [{ titel: 'Begonnenes ER-Diagramm', diagramm: erVorgabe }],
           antwort: { art: 'papier' },
