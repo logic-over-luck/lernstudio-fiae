@@ -136,7 +136,8 @@ export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, a
     const ok = p === max;
     if (gezaehlt) return;
     setGezaehlt(true);
-    erfasse({ e: 'aufgabe', tr: trainerId, m: modusId, sp: aufgabe.sp ?? spIds[0], a: aufgabe.id, ok, p, max });
+    // k = Aussagen, die eine feste Aufgabe prüft: daraus entsteht der Nachweis für „Sitzt“
+    erfasse({ e: 'aufgabe', tr: trainerId, m: modusId, sp: aufgabe.sp ?? spIds[0], a: aufgabe.id, k: aufgabe.k, ok, p, max });
     onErgebnis?.({ p, max });
     setSitzung((s) => ({ n: s.n + 1, ok: s.ok + (ok ? 1 : 0), serie: ok ? s.serie + 1 : 0 }));
   };

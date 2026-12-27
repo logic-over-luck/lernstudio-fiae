@@ -2308,6 +2308,7 @@
     "l": null,
     "e": "Rechtliche Herrschaft über eine Sache: Der Eigentümer darf über sie verfügen. Abzugrenzen vom Besitz, der tatsächlichen Herrschaft.",
     "sp": [
+      "AP1-12-1-2",
       "AP1-3-3-1"
     ]
   },
@@ -4486,8 +4487,7 @@
     "l": null,
     "e": "Gebrauchsüberlassung gegen regelmäßige Raten: Der Leasinggeber bleibt Eigentümer, der Leasingnehmer nutzt die Sache für eine feste Laufzeit.",
     "sp": [
-      "AP1-3-2-1",
-      "AP1-3-3-1"
+      "AP1-12-1-2"
     ]
   },
   {
@@ -4627,7 +4627,7 @@
     "l": null,
     "e": "Fähigkeit eines Unternehmens, seine Zahlungen fristgerecht zu leisten; vorhandene flüssige Mittel.",
     "sp": [
-      "AP1-3-3-1"
+      "AP1-12-1-2"
     ]
   },
   {
@@ -4906,6 +4906,7 @@
     "l": null,
     "e": "Vertrag über die zeitweise Überlassung einer Sache gegen Entgelt; der Vermieter bleibt Eigentümer und hält die Sache gebrauchsfähig.",
     "sp": [
+      "AP1-12-1-2",
       "AP1-3-3-1"
     ]
   },

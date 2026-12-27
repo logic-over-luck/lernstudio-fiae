@@ -81,7 +81,7 @@ export function rechnung(r) {
     const optionen = [`Gesamtpreis „${pos[0].name}"`, 'Rabatt', 'Umsatzsteuer', 'Skonto'];
     return {
       titel: 'Rechnung prüfen',
-      sp: 'AP1-3-1-4',
+      sp: 'AP1-12-2-1',
       text: `In der folgenden Rechnung steckt **genau ein Rechenfehler** (Folgezeilen sind mit dem falschen Wert weitergerechnet oder unverändert). Welche Angabe ist falsch?`,
       tabelle: { ...tabelle, zeilen: [...tabelle.zeilen, ...zeilen.map(([t, w]) => [t, '', '', euro(w)])] },
       felder: [{ id: 'x', label: 'Fehlerhafte Angabe', typ: 'auswahl', erwartet: falsch, optionen }],
@@ -97,7 +97,7 @@ export function rechnung(r) {
 
   return {
     titel: 'Rechnung berechnen',
-    sp: 'AP1-3-1-4',
+    sp: 'AP1-12-2-1',
     text: `Berechne die Rechnung. Der Lieferant gewährt **${rabattP} % Rabatt**, die Umsatzsteuer beträgt **19 %**, bei Zahlung innerhalb von 10 Tagen dürfen **${skontoP} % Skonto** abgezogen werden. Runde jeden Betrag auf Cent.`,
     rechenblatt: {
       kopf: tabelle.kopf,
@@ -144,7 +144,7 @@ export function nutzungsdauer(r) {
     const ausfall = teilnehmer * stunden * satz;
     return {
       titel: 'Schulungskosten',
-      sp: 'AP1-3-1-2',
+      sp: 'AP1-12-1-1',
       text: `**${teilnehmer} Mitarbeiter** besuchen eine Schulung von **${stunden} Stunden**. Die Schulung kostet pauschal **${euro(gebuehr)}** netto. Während der Schulung fallen Arbeitsstunden aus, die mit **${satz} € je Stunde** bewertet werden. Wie hoch sind die Gesamtkosten der Schulung?`,
       felder: [
         { id: 'aus', label: 'Kosten der ausgefallenen Arbeitszeit', erwartet: ausfall, ...EUR },
@@ -166,7 +166,7 @@ export function nutzungsdauer(r) {
   const gesamt = ct(preis + laufend * monate);
   return {
     titel: 'Kosten je Monat',
-    sp: 'AP1-3-1-2',
+    sp: 'AP1-12-1-1',
     text: `Ein **${geraet}** kostet **${euro(preis)}** und wird über **${jahre} Jahre** genutzt. Jeden Monat fallen an: Wartung **${euro(wartung)}**${lizenz ? `, Lizenzen **${euro(lizenz)}**` : ''}, Strom **${euro(strom)}**. Der Kaufpreis wird gleichmäßig auf die Nutzungsdauer verteilt. Runde auf Cent.`,
     rechenblatt: {
       kopf: ['', 'Betrag'],
@@ -210,7 +210,7 @@ export function kalkulation(r) {
     const im = kosten <= budget;
     return {
       titel: 'Machbarkeit mit Budget',
-      sp: 'AP1-3-1-3',
+      sp: 'AP1-12-1-1',
       text: `Für die Einrichtung eines Schulungsraums sind **${stunden} Arbeitsstunden** zu je **${satz} €** und Material für **${euro(material)}** geplant. Das Budget beträgt **${euro(budget)}**. Ist das Vorhaben im Budget machbar?`,
       rechenblatt: {
         kopf: ['', 'Betrag'],
@@ -238,7 +238,7 @@ export function kalkulation(r) {
   const abw = ct(ist - kosten);
   return {
     titel: 'Vor- und Nachkalkulation',
-    sp: 'AP1-3-1-3',
+    sp: 'AP1-12-1-1',
     text: `**Vorkalkulation:** ${stunden} Stunden à ${satz} € und Material für ${euro(material)}.\n**Nachkalkulation:** tatsächlich ${istStunden} Stunden und Material für ${euro(istMaterial)}.\nBerechne beide Summen und die Abweichung (Ist − Soll) in Euro und in Prozent der geplanten Kosten. Runde auf zwei Nachkommastellen.`,
     rechenblatt: {
       kopf: ['', 'Vorkalkulation (Soll)', 'Nachkalkulation (Ist)'],
@@ -285,7 +285,7 @@ export function kostenvergleich(r) {
     const grenze = Math.floor(fix / jeNutzung + 1e-9) + 1;
     return {
       titel: 'Kauf oder Pay-per-Use',
-      sp: 'AP1-3-2-1',
+      sp: 'AP1-12-1-2',
       text: `Ein Gerät kann gekauft werden (**${euro(kauf)}** plus **${euro(wartungJahr)}** Wartung je Jahr) oder pro Nutzung bezahlt werden (**${euro(jeNutzung)}** je Nutzung). Betrachtet werden **${jahre} Jahre**. Ab wie vielen Nutzungen in diesem Zeitraum lohnt sich der Kauf? (ganze Nutzungen)`,
       felder: [
         { id: 'fix', label: `Kosten Kauf über ${jahre} Jahre`, erwartet: fix, ...EUR },
@@ -309,7 +309,7 @@ export function kostenvergleich(r) {
   const guenstig = Object.entries(werte).sort((a, b) => a[1] - b[1])[0][0];
   return {
     titel: 'Kauf, Leasing, Finanzierung',
-    sp: 'AP1-3-2-1',
+    sp: 'AP1-12-1-2',
     text: `Für ein Gerät liegen drei Angebote über **${monate} Monate** vor:\n- **Kauf:** ${euro(kauf)} sofort${restwert ? `; Wiederverkauf nach ${monate} Monaten für ${euro(restwert)}` : ''}\n- **Leasing:** ${euro(leasing)} je Monat${sonder ? `, einmalige Sonderzahlung ${euro(sonder)}` : ''}; danach Rückgabe\n- **Finanzierung:** Kaufpreis per Kredit, Zinsen insgesamt laut Bank ${euro(finanzZins)}${restwert ? '; Wiederverkauf wie beim Kauf' : ''}\nBerechne die Gesamtkosten und wähle das günstigste Angebot.`,
     rechenblatt: {
       kopf: ['', 'Kauf', 'Leasing', 'Finanzierung'],
@@ -342,7 +342,7 @@ export function kostenvergleich(r) {
 
 export function eigenleistung(r) {
   const art = r.art(['angebot', 'stunden', 'lizenz', 'lizenz', 'budget']);
-  const sp = 'AP1-3-2-4';
+  const sp = 'AP1-12-1-1';
   const NICHT_IN_DER_RECHNUNG = 'Nicht in der Rechnung: Abhängigkeit vom Dienstleister und Know-how, das nach außen geht bzw. im Haus bleibt.';
 
   if (art === 'angebot') {
@@ -481,7 +481,7 @@ export function tilgung(r) {
   felder.push({ id: 'summe', label: 'Summe aller Zinsen (Finanzierungskosten)', erwartet: summeZins, ...EUR, toleranz: 0.03, ...B });
   return {
     titel: 'Tilgungsplan',
-    sp: 'AP1-3-2-1',
+    sp: 'AP1-12-1-2',
     text: `Ein Darlehen über **${euro(darlehen)}** wird in **${jahre} Jahren** mit **gleichbleibender Tilgung** zurückgezahlt. Der Zinssatz beträgt **${z(zins)} %** pro Jahr auf die Restschuld am Jahresanfang. Vervollständige den Tilgungsplan – Jahr 1 ist vorgegeben.`,
     rechenblatt: {
       kopf: ['Jahr', 'Restschuld Anfang', 'Zinsen', 'Tilgung', 'Zahlung'],
@@ -524,7 +524,7 @@ export function angebot(r) {
   const best = sortiert[0].n;
   return {
     titel: 'Angebotsvergleich',
-    sp: 'AP1-3-2-2',
+    sp: 'AP1-12-2-1',
     text: `Für **${menge} Monitore** liegen drei Angebote vor (Preise netto). Berechne im Schema den Bezugspreis je Angebot. Welches ist das günstigste?`,
     tabelle: {
       kopf: ['Angebot', 'Preis je Stück', 'Rabatt', 'Skonto', 'Versand'],
@@ -598,7 +598,7 @@ export function nutzwert(r) {
     const sieger = ausschluss === null ? best : geraete[rang[1][1]];
     return {
       titel: 'Nutzwertanalyse (gewichtet)',
-      sp: 'AP1-3-2-3',
+      sp: 'AP1-12-2-2',
       text: `Berechne die Nutzwerte: Punkte (1–10, 10 = am besten) mal Gewichtung, je Gerät aufsummiert.${ausschluss !== null ? `\n**Zusatzbedingung:** ${geraete[ausschluss]} ist nicht lieferbar und scheidet aus.` : ''} Welches Gerät wird gewählt?`,
       rechenblatt: {
         kopf: ['Kriterium', 'Gewichtung', ...geraete.flatMap((g) => [`${g}: Punkte`, 'gewichtet'])],
@@ -642,7 +642,7 @@ export function nutzwert(r) {
   const best = geraete[summen.indexOf(Math.max(...summen))];
   return {
     titel: 'Nutzwertanalyse mit Rangpunkten',
-    sp: 'AP1-3-2-3',
+    sp: 'AP1-12-2-2',
     text: `Vergib je Kriterium Rangpunkte: **3** für den besten, **1** für den schlechtesten Wert (bei Preis, Gewicht und Lautstärke ist der niedrigste Wert der beste). Summiere die Punkte je Gerät.`,
     rechenblatt: {
       kopf: ['Kriterium', ...geraete.flatMap((g) => [g, 'Punkte'])],

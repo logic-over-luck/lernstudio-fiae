@@ -20,6 +20,18 @@ for (const [modus, liste] of Object.entries(FESTE)) {
       pruefeAufgabe(a, wo);
       // Ergebnisse von Code werden nachgerechnet, nicht geglaubt
       if (a.code && a.felder?.some((f) => f.typ === 'zahl')) assert.ok(a.probe, `${wo}: Code mit Zahlenergebnis braucht probe`);
+      if (a.art === 'rechnen' && !a.code) {
+        const werte = a.probe?.() ?? {};
+        for (const f of a.felder) if (f.typ === 'zahl') assert.ok(typeof werte[f.id] === 'number', `${wo}: Zahlenfeld ${f.id} wird in probe nicht nachgerechnet`);
+      }
     }
   });
 }
+
+test('Übungsarten mit festen Aufgaben: ID nur einmal vergeben, Rechnen-Themen haben genau eine', () => {
+  const alle = TRAINER.flatMap((t) => t.modi.map((m) => m.id));
+  for (const modus of Object.keys(FESTE)) assert.equal(alle.filter((id) => id === modus).length, 1, modus);
+  const rechnen = Object.values(daten.sp).filter((s) => s.id.startsWith('AP1-12-'));
+  assert.deepEqual(TRAINER.find((t) => t.id === 'rechnen').modi.flatMap((m) => m.sp).sort(), rechnen.map((s) => s.id).sort());
+  for (const s of rechnen) assert.ok(s.aufgabenWdh, s.id);
+});

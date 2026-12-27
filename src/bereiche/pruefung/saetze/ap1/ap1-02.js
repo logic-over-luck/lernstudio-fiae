@@ -309,14 +309,14 @@ export default {
       art: 'hardware',
       titel: 'Videoüberwachung und Arbeitsplätze',
       punkte: 25,
-      sp: ['AP1-4-2-2'],
+      sp: ['AP1-12-3-2'],
       situation:
         'In der Hauptfiliale werden Werkstatt, Verkaufsraum und Hof künftig mit IP-Kameras überwacht. Die Aufnahmen speichert ein Netzwerk-Videorekorder (NVR). Strom erhalten die Kameras über das Netzwerkkabel von einem PoE-Switch. Außerdem werden neue Werkstatt-Terminals und Kassenarbeitsplätze eingerichtet.',
       teile: [
         {
           nr: 'aa',
           punkte: 5,
-          sp: ['AP1-4-2-2', 'AP1-4-2-1'],
+          sp: ['AP1-12-3-2', 'AP1-12-3-1'],
           text: 'In der Hauptfiliale werden 6 Innenkameras mit einer Datenrate von je 4 Mbit/s und 2 Außenkameras mit je 6 Mbit/s installiert. Alle Kameras zeichnen rund um die Uhr auf. Die Aufnahmen werden 72 Stunden gespeichert und danach automatisch überschrieben. Für die Festplatte wird eine Reserve von 20 % eingeplant.\n\nBerechnen Sie die geforderten Werte. Rechnen Sie mit Dezimalpräfixen (1 Mbit = 10⁶ Bit, 1 MB = 10⁶ Byte, 1 GB = 10⁹ Byte, 1 TB = 10¹² Byte).',
           antwort: {
             art: 'zahlen',
@@ -359,7 +359,7 @@ export default {
         {
           nr: 'bb',
           punkte: 4,
-          sp: ['AP1-4-2-3', 'AP1-4-1-4'],
+          sp: ['AP1-12-3-3', 'AP1-4-1-4'],
           text: 'Der PoE-Switch hat 16 Ports, davon 12 PoE+-Ports nach IEEE 802.3at. Das gesamte PoE-Budget beträgt 130 W. Angeschlossen werden:\n- 6 Innenkameras mit je 5,8 W\n- 2 Außenkameras mit Heizung mit je 12,4 W\n- 3 WLAN-Access-Points mit je 16,5 W\n\nAlle Werte sind die maximale Leistungsaufnahme laut Datenblatt. Berechnen Sie den gesamten Leistungsbedarf, das verbleibende PoE-Budget und die Auslastung des Budgets in Prozent (eine Nachkommastelle).',
           antwort: {
             art: 'zahlen',
@@ -377,7 +377,7 @@ export default {
         {
           nr: 'bc',
           punkte: 2,
-          sp: ['AP1-4-1-4', 'AP1-4-2-3'],
+          sp: ['AP1-4-1-4', 'AP1-12-3-3'],
           text: 'Für die Hofeinfahrt soll zusätzlich eine schwenkbare Kamera mit einer maximalen Leistungsaufnahme von 24 W an einem freien PoE+-Port des Switches angeschlossen werden. Begründen Sie, ob das möglich ist, und schlagen Sie gegebenenfalls eine Lösung vor. Falls Sie bb) nicht lösen konnten, rechnen Sie mit einem Restbudget von 21 W.',
           antwort: { art: 'text', zeilen: 4 },
           loesung: [
@@ -505,7 +505,7 @@ export default {
         {
           nr: 'ac',
           punkte: 2,
-          sp: ['AP1-6-2-3', 'AP1-4-2-1'],
+          sp: ['AP1-6-2-3', 'AP1-12-3-1'],
           text: 'Das /48-Präfix soll in Subnetze mit dem Präfix /64 aufgeteilt werden. Berechnen Sie die Anzahl der möglichen /64-Subnetze und geben Sie an, wie viele Bit für die Interface-ID bleiben.',
           antwort: {
             art: 'zahlen',

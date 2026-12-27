@@ -520,5 +520,455 @@
     "thema": "AP1-11-3-3",
     "aus": "Bildschirmmasken entwerfen: Softwareergonomie, Corporate Identity, Barrierefreiheit",
     "grund": "Beim Entwurf von Masken nennt der Katalog nur das Stichwort Barrierefreiheit. Die vier Prinzipien waren dazu nie gefragt."
+  },
+  {
+    "id": "AP1-3-1-1-K6",
+    "raum": "AP1",
+    "titel": "Anschaffungskosten: Preisnachlässe und Nebenkosten",
+    "text": "Zu den **Anschaffungskosten** zählt alles, was anfällt, bis ein Gut **betriebsbereit** ist – nicht nur der Kaufpreis.\n`Anschaffungskosten = Kaufpreis − Preisnachlässe + Nebenkosten`\n- **Preisnachlässe** wie Rabatt, Skonto oder Bonus mindern den Betrag. Kommen Rabatt und Skonto zusammen: erst den Rabatt abziehen, dann das Skonto vom schon rabattierten Preis rechnen.\n- **Nebenkosten:** Fracht, Transportversicherung, Zoll, Aufstellen, Installation und Einrichtung.\n- Die Umsatzsteuer gehört nicht dazu, das Unternehmen verrechnet sie als Vorsteuer.\n- Schulungen der Mitarbeiter zählen streng genommen nicht dazu; im Kostenvergleich führst du sie trotzdem als einmalige Kosten auf.\nBeispiel: Server 6.000 € netto, 5 % Rabatt, Fracht 120 €, Installation durch den Händler 400 € → 5.700 € + 120 € + 400 € = **6.220 €**.",
+    "thema": "AP1-12-1-1",
+    "aus": "Kostenarten: Anschaffung, Betrieb, Lizenz, Finanzierung, fix und variabel",
+    "grund": "Der Begriff Anschaffungskosten steht in K2, Rabatt und Skonto stehen im Thema „Angebot und Rechnung“. Dass Fracht, Zoll und Installation dazuzählen, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-1-1-K7",
+    "raum": "AP1",
+    "titel": "TCO: direkte, indirekte Kosten und Restwert",
+    "text": "**TCO** fragt: Was kostet eine Lösung **insgesamt**, solange wir sie besitzen und nutzen?\n- **Anschaffung:** Kaufpreis und Nebenkosten\n- **direkte Kosten:** laufend Energie, Wartung, Lizenzen, Support; dazu Schulungen (die Schulung zur Einführung einmalig) – sie stehen auf einer Rechnung\n- **indirekte Kosten:** Arbeitszeit, die Nutzer bei Störungen oder bei der Umstellung verlieren, Hilfe unter Kollegen, entgangene Aufträge – schwer zu messen, aber oft groß\n- **Restwert:** Was das Gerät am Ende noch einbringt (Verkauf, Inzahlungnahme), senkt die Gesamtkosten.\nBeispiel: Notebook A kostet 900 €, B 1.100 €. B fällt seltener aus, braucht weniger Support und lässt sich nach drei Jahren für 250 € verkaufen – über die Nutzungsdauer kann B günstiger sein.",
+    "thema": "AP1-12-1-1",
+    "aus": "Kostenarten: Anschaffung, Betrieb, Lizenz, Finanzierung, fix und variabel",
+    "grund": "TCO war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Kosten über die ganze Nutzungsdauer rechnest du in K1 und K2."
+  },
+  {
+    "id": "AP1-3-1-1-Z1",
+    "raum": "AP1",
+    "titel": "Kostenrechnung: Abschreibung bis Zuschlagskalkulation",
+    "text": "Kostenrechnung im Betrieb: Abschreibung, Deckungsbeitrag, Betriebsabrechnungsbogen, Zuschlagskalkulation.",
+    "thema": "AP1-12-1-1",
+    "aus": "Kostenarten: Anschaffung, Betrieb, Lizenz, Finanzierung, fix und variabel",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-1-1-Z2",
+    "raum": "AP1",
+    "titel": "Einzel- und Gemeinkosten in der Zuschlagskalkulation",
+    "text": "Einzelkosten lassen sich einem Auftrag direkt zurechnen (Material, Projektstunden), Gemeinkosten wie Miete oder Verwaltung nur pauschal über einen Zuschlagssatz. In der Zuschlagskalkulation ergeben Material- und Fertigungskosten die Herstellkosten, mit den Zuschlägen für Verwaltung und Vertrieb die Selbstkosten.",
+    "thema": "AP1-12-1-1",
+    "aus": "Kostenarten: Anschaffung, Betrieb, Lizenz, Finanzierung, fix und variabel",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-1-2-K2",
+    "raum": "AP1",
+    "titel": "Jahreskosten aufsummieren, auch bei wachsendem Bestand",
+    "text": "- Je Jahr = je Monat × 12, je Monat = je Jahr ÷ 12.\n- Über mehrere Jahre: einmalige Kosten + laufende Kosten × Jahre.\n- Ändert sich der Bestand jedes Jahr, rechnest du **jedes Jahr einzeln** und addierst.\nBeispiel Archiv: Es kommen jedes Jahr 2 TB dazu, Speicher kostet 5 € je TB und Monat.\n- Jahr 1: 2 TB × 5 € × 12 = 120 €\n- Jahr 2: 4 TB × 5 € × 12 = 240 €\n- Jahr 3: 6 TB × 5 € × 12 = 360 €\n→ zusammen **720 €**\nNetto und brutto: `brutto = netto × 1,19`, `netto = brutto ÷ 1,19`.",
+    "thema": "AP1-12-1-1",
+    "aus": "Kosten über die Nutzungsdauer berechnen",
+    "grund": "Gesamtkosten über mehrere Jahre stehen in K2. Ein Bestand, der jedes Jahr wächst, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-1-2-K7",
+    "raum": "AP1",
+    "titel": "Return on Investment (ROI) berechnen",
+    "text": "Der ROI (Return on Investment) setzt den Gewinn einer Investition ins Verhältnis zu ihren Kosten: (Rückflüsse − Investition) ÷ Investition. Bei IT muss er wegen der kurzen Nutzungsdauer von wenigen Jahren rasch über null liegen.",
+    "thema": "AP1-12-1-1",
+    "aus": "Kosten über die Nutzungsdauer berechnen",
+    "grund": "Der ROI war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-3-K8",
+    "raum": "AP1",
+    "titel": "Wirtschaftliches Ergebnis eines Projekts",
+    "text": "`Projektergebnis = Ertrag − Kosten`\n- **Kundenprojekt:** Der Ertrag ist der Verkaufserlös (netto).\n- **Internes Projekt:** Es gibt keinen Verkaufserlös. Der Ertrag ist, was das Projekt **einspart**, z. B. Arbeitszeit, Lizenz- oder Wartungskosten.\n- Ergebnis ≥ 0: Die Kosten sind gedeckt, das Projekt hat sich gelohnt; < 0: Verlust.\nBeispiel: Ein internes Ticketsystem kostet 18.000 €. Es spart im betrachteten Zeitraum 600 Arbeitsstunden zu je 35 €, also 21.000 € → Ergebnis **+3.000 €**.",
+    "thema": "AP1-12-1-1",
+    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-3-K12",
+    "raum": "AP1",
+    "titel": "Abrechnung nach Aufwand oder Pauschale",
+    "text": "Dienstleistungen rechnet man nach Aufwand (Stunden mal Stundensatz) oder als Pauschale (fester Preis, egal wie viele Stunden es werden) ab; Fahrt-, Reise- und Fremdkosten können als Sondereinzelkosten (Kosten nur für diesen einen Auftrag) getrennt berechnet werden.",
+    "thema": "AP1-12-1-1",
+    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-3-K13",
+    "raum": "AP1",
+    "titel": "Lieferfähigkeit und Lieferwilligkeit prüfen",
+    "text": "Vor einem Angebot prüft der Anbieter seine Lieferfähigkeit (Menge, Termin, Personal) und seine Lieferwilligkeit (Bonität des Kunden, eigene Liquidität, erzielbarer Preis).",
+    "thema": "AP1-12-1-1",
+    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-3-K14",
+    "raum": "AP1",
+    "titel": "Vorwärtskalkulation bis zum Barverkaufspreis",
+    "text": "Angebotspreis vom Bezugspreis aus (Vorwärtskalkulation im Handel): Bezugspreis (Einkaufspreis nach Nachlässen plus Bezugskosten) plus Zuschlag für Handlungskosten ergibt die Selbstkosten, plus Gewinnzuschlag den Barverkaufspreis (netto); ohne Kundenskonto und -rabatt kommt darauf die Umsatzsteuer, sonst erst auf den Listenverkaufspreis netto.",
+    "thema": "AP1-12-1-1",
+    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
+    "grund": "Die Handelskalkulation war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-3-K15",
+    "raum": "AP1",
+    "titel": "Stundenverrechnungssatz netto und brutto berechnen",
+    "text": "Ein Dienstleister muss mit jeder **verkauften Stunde** auch die Zeit bezahlen, die er nicht verkaufen kann.\n- `Selbstkosten = Bruttolöhne + Arbeitgeberanteil + Gemeinkosten` (Gemeinkosten: Kosten des Betriebs, die zu keinem einzelnen Auftrag gehören, z. B. Miete, Verwaltung, Versicherungen)\n- `Selbstkostensatz = Selbstkosten ÷ abrechenbare Stunden`\n- `Netto-Stundensatz = Selbstkostensatz × (1 + Gewinnzuschlag)`\n- `Brutto-Stundensatz = Netto-Stundensatz × 1,19` (19 % Umsatzsteuer)\n**Abrechenbar** sind nur Stunden, die ein Kunde bezahlt. Urlaub, Krankheit und Feiertage fallen heraus, aber auch Akquise, Angebote schreiben, Rüst-, Warte- und Verteilzeiten – von gut 2.000 bezahlten Stunden im Jahr bleiben oft nur rund 1.500.\nBeispiel: 72.000 € Selbstkosten im Jahr ÷ 1.600 abrechenbare Stunden = 45 € Selbstkostensatz; mit 20 % Gewinnzuschlag 54 € netto je Stunde; mit 19 % Umsatzsteuer 54 € × 1,19 = **64,26 € brutto**.",
+    "thema": "AP1-12-1-1",
+    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
+    "grund": "Den Stundensatz aus Jahreskosten und Stunden rechnest du in K8. Gewinnzuschlag und abrechenbare Stunden waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-2-4-K5",
+    "raum": "AP1",
+    "titel": "Budget: eigene Mitarbeiter oder externe Vergabe",
+    "text": "Prüfe zwei Dinge: **Reicht die Zeit der eigenen Leute?** Und **passen die Kosten ins Budget?**\n- Genug Kapazität und günstiger → intern.\n- Keine Kapazität → extern, wenn es ins Budget passt.\n- Reicht beides nicht ganz → Mischung.\nAnnahme dabei: Der Aufwand in Stunden ist intern und extern gleich, außer die Aufgabe nennt verschiedene Werte. Sprengt selbst die Mischung das Budget, müssen Umfang, Termin oder Budget angepasst werden.\nBeispiel: 200 h Arbeit, Budget 14.000 €, intern nur 120 h frei. Rein extern (200 h × 85 €) wären es 17.000 € – zu teuer. Mischung: 120 h intern × 55 € = 6.600 € + 80 h extern × 85 € = 6.800 € = **13.400 €** → im Budget.",
+    "thema": "AP1-12-1-1",
+    "aus": "Eigenleistung oder Fremdvergabe",
+    "grund": "Beide Wege rechnen und das Budget prüfen stehen in K5 und K9. Eine Mischung aus eigenen und fremden Stunden war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-2-4-K6",
+    "raum": "AP1",
+    "titel": "Make-or-Buy nach Kernkompetenz und Kapazität",
+    "text": "**Make** (selbst machen) oder **Buy** (einkaufen bzw. vergeben)?\nFür **Make** spricht:\n- eigene Fachkräfte sind frei und können es\n- die Aufgabe gehört zur **Kernkompetenz** (das, was das Unternehmen besonders gut kann und wofür die Kunden kommen) – hier will man stark bleiben\n- vertrauliches **Know-how** soll im Haus bleiben\nFür **Buy** spricht:\n- Kapazität oder Fachwissen fehlen, etwa für eine Spezialtechnik\n- die Aufgabe liegt außerhalb der Kernkompetenz, z. B. Lohnabrechnung\nAußerdem: Wie eng ist der Termin? Wie viel Geld ist sofort verfügbar? Welche Risiken (Abhängigkeit, Qualität) gibt es? Zwischenformen sind möglich, etwa Teile vergeben und den Rest selbst machen.",
+    "thema": "AP1-12-1-1",
+    "aus": "Eigenleistung oder Fremdvergabe",
+    "grund": "Die Gründe stehen in K6. Kernkompetenz und Make-or-Buy als Begriffe waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-2-4-Z1",
+    "raum": "AP1",
+    "titel": "Make-or-buy, Outsourcing und Offshoring",
+    "text": "Make-or-buy, Outsourcing und Offshoring als Begriffe.",
+    "thema": "AP1-12-1-1",
+    "aus": "Eigenleistung oder Fremdvergabe",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-2-4-Z2",
+    "raum": "AP1",
+    "titel": "Outsourcing und Local Sourcing",
+    "text": "Outsourcing heißt, betriebliche Aufgaben an externe Dienstleister zu geben; Local Sourcing heißt, bevorzugt bei Anbietern aus der Region einzukaufen.",
+    "thema": "AP1-12-1-1",
+    "aus": "Eigenleistung oder Fremdvergabe",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-2-4-Z3",
+    "raum": "AP1",
+    "titel": "Formen der Auslagerung",
+    "text": "Formen der Auslagerung: IT-Outsourcing ganzer Bereiche, oft samt Systemen und Personal, selektives Outsourcing einzelner Aufgaben, Multi-Vendor-Sourcing mit mehreren Dienstleistern und On-Site-Management, bei dem der Dienstleister beim Kunden mit dessen Technik arbeitet.",
+    "thema": "AP1-12-1-1",
+    "aus": "Eigenleistung oder Fremdvergabe",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-2-1-K8",
+    "raum": "AP1",
+    "titel": "Kreditkauf oder Leasing über die Kosten hinaus",
+    "text": "**Kreditkauf**\n- Das Unternehmen wird **Eigentümer**, kann frei über das Gerät verfügen und es beliebig lange nutzen.\n- Das Gerät steht in der Bilanz und wird abgeschrieben.\n- Die Bank verlangt meist **Sicherheiten**, der Kredit belastet den Kreditrahmen.\n**Leasing**\n- Der Leasinggeber bleibt Eigentümer, das Gerät selbst dient als Sicherheit. In der IHK-Lösung zählt auch die Kurzform „keine Sicherheiten nötig, weil der Leasinggeber Eigentümer bleibt“.\n- Feste, **planbare Raten**, die sofort als Betriebsausgabe absetzbar sind.\n- Eigenkapital und Kreditrahmen bleiben frei.\n- Nach Ablauf einfach **erneuern** – passend für schnell veraltende IT; dafür insgesamt meist teurer und an die Vertragsbedingungen gebunden.\nFaustregel: Geräte, die lange genutzt werden → eher Kauf; Geräte, die regelmäßig ersetzt werden sollen → eher Leasing.",
+    "thema": "AP1-12-1-2",
+    "aus": "Kostenvergleich rechnen: Kauf, Leasing, Finanzierung, Pay-per-Use",
+    "grund": "Die Auswahl steht in K7, der Kreditspielraum als Vorteil von Leasing in K2. Bilanz und Abschreibung im Vergleich waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-2-1-K9",
+    "raum": "AP1",
+    "titel": "Fälligkeits-, Raten- und Annuitätendarlehen",
+    "text": "Die Darlehensarten unterscheiden sich darin, **wann** getilgt wird:\n- **Fälligkeitsdarlehen:** jedes Jahr nur Zinsen, die ganze Summe am Ende der Laufzeit.\n- **Ratendarlehen:** jedes Jahr gleiche Tilgung; weil die Restschuld sinkt, sinken Zinsen und Rate.\n- **Annuitätendarlehen:** jedes Jahr gleiche Rate (Annuität); der Zinsanteil sinkt, der Tilgungsanteil steigt.\nBeispiel: 12.000 €, 5 % Zinsen, 3 Jahre – Zinsen insgesamt: Fälligkeitsdarlehen 1.800 €, Annuitätendarlehen rund 1.220 €, Ratendarlehen 1.200 €.\nJe länger die Schuld stehen bleibt, desto teurer wird es. Dafür ist die gleichbleibende Rate beim Annuitätendarlehen gut planbar.",
+    "thema": "AP1-12-1-2",
+    "aus": "Kostenvergleich rechnen: Kauf, Leasing, Finanzierung, Pay-per-Use",
+    "grund": "Gefragt war nur das Ratendarlehen (K5). Fälligkeits- und Annuitätendarlehen kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-2-1-Z1",
+    "raum": "AP1",
+    "titel": "Eigen- und Fremdfinanzierung",
+    "text": "Eigen- und Fremdfinanzierung unterscheiden.",
+    "thema": "AP1-12-1-2",
+    "aus": "Kostenvergleich rechnen: Kauf, Leasing, Finanzierung, Pay-per-Use",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-3-1-K9",
+    "raum": "AP1",
+    "titel": "Leasing gegen Miete: Pflichten und Risiko",
+    "text": "Bei beiden bleibt der Überlassende Eigentümer – der Unterschied liegt bei **Pflichten** und **Risiko**:\n- **Miete:** Der Vermieter hält die Sache gebrauchsfähig, repariert sie und trägt das Risiko, wenn sie ohne Schuld des Mieters kaputtgeht. Meist kürzer und kündbar.\n- **Leasing:** Der Leasingnehmer wartet, repariert und versichert selbst; geht das Gerät verloren, zahlt er trotzdem weiter. In der festen Grundlaufzeit kann er nicht kündigen.\n- **Dreieck:** Der Kunde wählt das Gerät beim Hersteller aus, die Leasinggesellschaft kauft und bezahlt es und überlässt es ihm gegen Raten – Leasing ist damit auch eine **Finanzierung**.\nBeispiel: Ein geleaster Kopierer fällt beim Umzug herunter – der Leasingnehmer zahlt die Reparatur und weiter die Raten.",
+    "thema": "AP1-12-1-2",
+    "aus": "Kauf-, Miet- und Leasingvertrag; Vertragsbestandteile",
+    "grund": "Ein Satz zum Unterschied steht in K1. Risiko und Rolle der Leasinggesellschaft waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-1-4-K5",
+    "raum": "AP1",
+    "titel": "Pflichtangaben einer Rechnung",
+    "text": "- Name und Anschrift von Leistendem und Empfänger\n- Steuernummer oder USt-IdNr.\n- Rechnungsdatum\n- fortlaufende Rechnungsnummer\n- Menge und Art der Leistung (Leistungsbeschreibung)\n- Zeitpunkt der Leistung\n- Nettoentgelt\n- Steuersatz und Steuerbetrag\n- vereinbarte Entgeltminderungen, z. B. Skonto",
+    "thema": "AP1-12-2-1",
+    "aus": "Rechnung prüfen: Positionen, Rabatt, Umsatzsteuer, Skonto",
+    "grund": "Die Pflichtangaben waren in keiner der elf Prüfungen verlangt. Im Katalog ist nur eine Musterrechnung abgedruckt."
+  },
+  {
+    "id": "AP1-3-1-4-K9",
+    "raum": "AP1",
+    "titel": "Ablauf einer Beschaffung mit Gegenstücken beim Lieferanten",
+    "text": "Einkauf beim Käufer und Auftragsbearbeitung beim Verkäufer laufen spiegelbildlich:\n- **Anfrage** → Lieferant erstellt ein **Angebot**\n- **Bestellung** → Lieferant schickt eine **Auftragsbestätigung**\n- **Wareneingang** prüfen → Lieferant hat mit Lieferschein **versendet**\n- **Rechnungseingang** beim Käufer: Rechnung erhalten und gegen Bestellung und Lieferschein prüfen → **Rechnungsstellung** beim Lieferanten: Rechnung erstellen und ausstellen\n- **Zahlung** → Lieferant überwacht den **Zahlungseingang**\nDer Beschaffungsablauf beschreibt die Schritte beider Geschäftspartner. Welche Vorgänge bereits stattgefunden haben, belegst du mit den Angaben im Material: Stehen auf einer Rechnung Bestell-, Liefer- und Rechnungsdatum, nennst du Bestellung, Lieferung und Rechnungsstellung. Rechnungseingang oder Zahlung leitest du daraus nicht automatisch ab; eine Zahlungsfrist in der Zukunft ist noch keine erfolgte Zahlung.",
+    "thema": "AP1-12-2-1",
+    "aus": "Rechnung prüfen: Positionen, Rabatt, Umsatzsteuer, Skonto",
+    "grund": "Der ganze Ablauf einer Beschaffung war in keiner der elf Prüfungen verlangt. Der Katalog nennt für die AP1 nur einzelne Schritte daraus, z. B. Angebote einholen und bewerten."
+  },
+  {
+    "id": "AP1-3-1-4-K10",
+    "raum": "AP1",
+    "titel": "Zahlungsverzug ohne Mahnung und seine Folgen",
+    "text": "Normalerweise kommt ein Kunde erst durch eine **Mahnung** in Zahlungsverzug. Ohne Mahnung geht es,\n- wenn ein Zahlungstermin **nach dem Kalender** vereinbart ist – Verzug mit Ablauf dieses Tages,\n- sonst spätestens **30 Tage nach Fälligkeit und Zugang der Rechnung**; bei Verbrauchern nur, wenn die Rechnung darauf hinweist.\nDeshalb steht auf Rechnungen oft: „Ab dem … tritt auch ohne weitere Nachricht Verzug ein.“\nDann kann der Lieferant verlangen:\n- weiter den Rechnungsbetrag,\n- **Verzugszinsen** auf den offenen Betrag,\n- Ersatz **weiterer Verzugsschäden**, z. B. Kosten eines Inkassos.",
+    "thema": "AP1-12-2-1",
+    "aus": "Rechnung prüfen: Positionen, Rabatt, Umsatzsteuer, Skonto",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der Zahlungsverzug kommt mit dem Thema „Wenn der Vertrag nicht erfüllt wird“ wieder in den Lernplan."
+  },
+  {
+    "id": "AP1-3-1-4-Z1",
+    "raum": "AP1",
+    "titel": "Höhe der Verzugszinsen und 40-Euro-Pauschale",
+    "text": "Verzugszinsen betragen jährlich 5 Prozentpunkte über dem Basiszinssatz, wenn ein Verbraucher beteiligt ist, sonst 9 Prozentpunkte; ist der Schuldner kein Verbraucher, kann der Gläubiger zusätzlich eine Pauschale von 40 € verlangen (§ 288 BGB, Stand 10/2026).",
+    "thema": "AP1-12-2-1",
+    "aus": "Rechnung prüfen: Positionen, Rabatt, Umsatzsteuer, Skonto",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-2-2-K1",
+    "raum": "AP1",
+    "titel": "Vergleichbare Gesamt- oder Monatspreise",
+    "text": "Angebote sind oft verschieden angegeben – je Stück, je Packung, je Monat, je Jahr. Rechne sie auf **dieselbe Basis** um.\n- Gesamtpreis für die benötigte Menge: Du brauchst 25 Kabel, A verkauft einzeln für 4 €, B im 10er-Pack für 35 € → A: 100 €; B: 3 Packs (nur ganze Packs, 2,5 aufgerundet) = 105 €.\n- Kosten je Monat oder Jahr: 30 € je Monat = 360 € je Jahr gegenüber 330 € je Jahr.",
+    "thema": "AP1-12-2-1",
+    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
+    "grund": "Ganze Pakete und gleiche Zeiträume stehen im Thema „Kosten rechnen“. Als eigene Aufgabe zum Angebotsvergleich kam das in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-2-2-K3",
+    "raum": "AP1",
+    "titel": "Rechnerisch günstigstes Angebot",
+    "text": "- Alle Angebote auf die gleiche Basis bringen (gleiche Menge, gleicher Zeitraum, gleiche Leistung).\n- Werte vergleichen, das niedrigste ist das günstigste.\n- Begründen mit dem Wert und dem Abstand zu den anderen: „Angebot B ist mit 330 € im Jahr um 30 € günstiger als A.“",
+    "thema": "AP1-12-2-1",
+    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
+    "grund": "Der rechnerische Vergleich steht im Thema „Nutzwertanalyse“ in einem Satz. Als eigene Aufgabe kam er in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-2-2-K6",
+    "raum": "AP1",
+    "titel": "Gefahren zu hoher und zu niedriger Preise",
+    "text": "- **Preis zu hoch:** Die Kunden wandern zur Konkurrenz ab.\n- **Preis zu niedrig:** Die Kosten werden nicht gedeckt – das Unternehmen macht Verlust.",
+    "thema": "AP1-12-2-1",
+    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
+    "grund": "In 2023H stand die Antwort in einem englischen Text. Das übst du beim Thema „Englische Fachtexte verstehen“."
+  },
+  {
+    "id": "AP1-3-2-2-K7",
+    "raum": "AP1",
+    "titel": "Aspekte der Preisbestimmung aus einem Text",
+    "text": "Typische Aspekte, die in solchen Texten stehen:\n- **Kosten kalkulieren:** Der Preis muss die eigenen Kosten decken.\n- **Kunden kennen:** Was sind sie bereit zu zahlen?\n- **Markt beobachten:** Was verlangt die Konkurrenz?\n- **Preismodell wählen:** z. B. Festpreis, Preis je Nutzer, Abo.\nSuch im Text nach Sätzen, die zu diesen vier Punkten passen. In der Prüfung war der Text englisch, die Antworten waren auf Deutsch verlangt.",
+    "thema": "AP1-12-2-1",
+    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
+    "grund": "In 2023H stand die Antwort in einem englischen Text. Das übst du beim Thema „Englische Fachtexte verstehen“."
+  },
+  {
+    "id": "AP1-3-2-2-K8",
+    "raum": "AP1",
+    "titel": "Angebotsvergleich mit Nettopreisen wegen Vorsteuer",
+    "text": "Ein Unternehmen mit Vorsteuerabzug zahlt die Umsatzsteuer zwar zunächst an den Lieferanten, **verrechnet** sie aber mit der eigenen Umsatzsteuerschuld beim Finanzamt.\n- Kosten sind deshalb nur die **Nettobeträge**.\n- Ein Bruttovergleich würde verfälschen, sobald Positionen unterschiedlich besteuert sind.\n- Anders bei Privatkunden: Für sie ist der **Bruttopreis** die tatsächliche Belastung.\nBeispiel: Angebot 1.000 € + 190 € USt → Kosten für den Betrieb: 1.000 €.\nHäufigste Falle: Ein Angebot nennt den Preis inklusive USt (1.190 €), ein anderes netto (1.050 €). Erst alles auf netto umrechnen (1.190 € ÷ 1,19 = 1.000 €) – dann ist das erste Angebot günstiger.",
+    "thema": "AP1-12-2-1",
+    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-2-2-Z1",
+    "raum": "AP1",
+    "titel": "Beschaffungsplanung und ABC-Analyse",
+    "text": "Eine Beschaffung wird nach was, wie viel, wann und wo geplant und läuft über Bezugsquellen ermitteln, Angebote einholen und vergleichen, verhandeln und vergeben. Die ABC-Analyse trennt wenige wertvolle A-Artikel, die man sorgfältig verhandelt, von vielen geringwertigen C-Artikeln, die man vereinfacht bestellt.",
+    "thema": "AP1-12-2-1",
+    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-2-3-K8",
+    "raum": "AP1",
+    "titel": "Quantitative und qualitative Hardware-Kriterien",
+    "text": "- **Quantitativ** = in einer Einheit messbar und direkt vergleichbar: 16 GB gegen 32 GB, 1,2 kg gegen 1,8 kg, 45 W gegen 65 W, 28 dB gegen 35 dB.\n- **Qualitativ** = nicht direkt messbar, muss **eingeschätzt** werden: Passt das Gerät zur vorhandenen Umgebung? Lässt es sich aufrüsten? Wie robust ist es? Wie gut ist das Druckbild?\nFür die Nutzwertanalyse heißt das: Quantitative Kriterien setzt du nach einer festen Regel in Punkte um, qualitative brauchen eine begründete Einschätzung – dort steckt die Subjektivität.",
+    "thema": "AP1-12-2-2",
+    "aus": "Qualitativer Angebotsvergleich mit der Nutzwertanalyse",
+    "grund": "K5 erklärt den quantitativen und den qualitativen Vergleich. Die Einteilung einzelner Kriterien in messbar und nur einschätzbar und die langen Listen mit Hardware-Kriterien waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-2-3-K9",
+    "raum": "AP1",
+    "titel": "Kritik an der Nutzwertanalyse",
+    "text": "Die Nutzwertanalyse wirkt genau, ist aber nur so gut wie ihre Annahmen:\n- **Gewichtung ist subjektiv:** Wer „Design“ mit 30 % gewichtet, bekommt ein anderes Ergebnis als mit 5 %. Abhilfe: Gewichte **vorab** im Team festlegen und begründen.\n- **Abhängige Kriterien** zählen doppelt: „Rechenleistung“ und „Prozessortakt“ messen fast dasselbe. Abhilfe: Kriterien klar abgrenzen.\n- **Punkte** für weiche Kriterien sind Ermessen. Abhilfe: Bewertungsskala vorher beschreiben, mehrere Bewerter.\nLiegen zwei Angebote dicht beieinander, kann schon eine kleine Änderung die Rangfolge drehen – dann Kosten und Ausschlussbedingungen zusätzlich heranziehen.",
+    "thema": "AP1-12-2-2",
+    "aus": "Qualitativer Angebotsvergleich mit der Nutzwertanalyse",
+    "grund": "Kritik an der Nutzwertanalyse war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-2-3-Z1",
+    "raum": "AP1",
+    "titel": "Öffentliche Ausschreibung und Zuschlag",
+    "text": "Öffentliche Auftraggeber schreiben Aufträge aus: Leistung und Zuschlagskriterien werden vorab bekannt gemacht, nach der Eignungsprüfung der Bieter werden die Angebote gewertet, und das wirtschaftlichste Angebot – nicht zwingend das billigste – erhält den Zuschlag.",
+    "thema": "AP1-12-2-2",
+    "aus": "Qualitativer Angebotsvergleich mit der Nutzwertanalyse",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-2-1-K1",
+    "raum": "AP1",
+    "titel": "Umrechnung Dezimal-, Binär-, Hexadezimalsystem",
+    "text": "- **Dezimal** (Basis 10): Ziffern 0–9\n- **Binär** (auch **dual**, Basis 2): Ziffern 0 und 1\n- **Hexadezimal** (Basis 16): 0–9 und A=10, B=11, C=12, D=13, E=14, F=15\n**Binär → dezimal:** jede 1 mit ihrer Zweierpotenz (von rechts 1, 2, 4, 8, 16 …) multiplizieren und addieren. 1011 0101 = 128 + 32 + 16 + 4 + 1 = **181**.\n**Dezimal → binär:** die größten passenden Zweierpotenzen abziehen. 172 = 128 + 32 + 8 + 4 → **1010 1100**. Oder fortlaufend durch 2 teilen und die Reste von unten nach oben lesen: 172 : 2 = 86 Rest 0, 86 : 2 = 43 Rest 0, 43 : 2 = 21 Rest 1, 21 : 2 = 10 Rest 1, 10 : 2 = 5 Rest 0, 5 : 2 = 2 Rest 1, 2 : 2 = 1 Rest 0, 1 : 2 = 0 Rest 1 → 1010 1100.\n**Binär ↔ hexadezimal:** von rechts Vierergruppen bilden, jede Gruppe ist eine Hex-Ziffer. 1010 1100 → A C → **AC**.",
+    "thema": "AP1-12-3-1",
+    "aus": "Zahlensysteme und Präfixe: binär, hexadezimal, kB und KiB",
+    "grund": "Dezimal und binär stehen in K5. Hexadezimal umzurechnen war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs; du brauchst es erst bei IPv6 und MAC-Adresse."
+  },
+  {
+    "id": "AP1-4-2-1-K8",
+    "raum": "AP1",
+    "titel": "Prinzip des Stellenwertsystems",
+    "text": "Ob dezimal, dual oder hexadezimal – alle drei funktionieren gleich, nur die **Basis** ist anders.\n- **Basis 10:** Ziffern 0–9, Stellenwerte 1, 10, 100, …\n- **Basis 2:** Ziffern 0 und 1, Stellenwerte 1, 2, 4, 8, …\n- **Basis 16:** Ziffern 0–9 und A–F, Stellenwerte 1, 16, 256, …\nDer Wert einer Ziffer hängt von ihrer **Stelle** ab. Beispiel: 1011 (dual) = 1·8 + 0·4 + 1·2 + 1·1 = 11.\nWer das Prinzip verstanden hat, kann jede Umrechnung herleiten, statt Tabellen auswendig zu lernen.",
+    "thema": "AP1-12-3-1",
+    "aus": "Zahlensysteme und Präfixe: binär, hexadezimal, kB und KiB",
+    "grund": "Die Stellenwerte bei binär stehen in K5. Das allgemeine Prinzip für jede Basis war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-2-1-K9",
+    "raum": "AP1",
+    "titel": "Hexadezimalzahlen: Zweck und Schreibweise",
+    "text": "Vier Bit haben 16 mögliche Werte – genau so viele Ziffern hat das Hexadezimalsystem. Darum lässt sich jede Gruppe von 4 Bit durch **eine** Hex-Ziffer ersetzen:\n`1111 1111 1000 1000 0000 0000` = `FF 88 00`\nGespeichert werden dieselben Bits – nur die **Schreibweise** für Menschen wird kürzer und übersichtlicher.\nKennzeichnung:\n- Mathematik: Basis als Index, z. B. FF₁₆\n- Quellcode: `0x` für hexadezimal, `0b` für dual, ohne Präfix dezimal (eine führende 0 kann als Oktalzahl gelesen werden)\n- Webfarben: `#FF8800`",
+    "thema": "AP1-12-3-1",
+    "aus": "Zahlensysteme und Präfixe: binär, hexadezimal, kB und KiB",
+    "grund": "Hexadezimalzahlen kamen nur als Schreibweise von IPv6- und MAC-Adressen vor, nie als eigene Frage."
+  },
+  {
+    "id": "AP1-4-2-1-Z1",
+    "raum": "AP1",
+    "titel": "Oktalsystem, BCD, Fest- und Gleitkommazahlen",
+    "text": "Oktalsystem, BCD, Fest- und Gleitkommazahlen.",
+    "thema": "AP1-12-3-1",
+    "aus": "Zahlensysteme und Präfixe: binär, hexadezimal, kB und KiB",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-2-1-Z2",
+    "raum": "AP1",
+    "titel": "Dateiformat und Dateiendung",
+    "text": "Ein Dateiformat legt fest, welche Daten wie angeordnet sind und was sie bedeuten; die Dateiendung ist nur ein Hinweis darauf. Unformatierter Text (TXT) enthält nur Zeichen, formatierte Dokumente (RTF, DOCX, PDF) auch Layout.",
+    "thema": "AP1-12-3-1",
+    "aus": "Zahlensysteme und Präfixe: binär, hexadezimal, kB und KiB",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-2-5-K1",
+    "raum": "AP1",
+    "titel": "Bedeutung einer Bitfolge durch Code",
+    "text": "Im Rechner gibt es nur Bits. Damit sie etwas bedeuten, braucht es einen **Code**, den Sender und Empfänger vorher vereinbart haben:\n- **kodieren:** Zahl, Zeichen, Farbe → Bitfolge\n- **dekodieren:** Bitfolge → Zahl, Zeichen, Farbe\nDieselbe Bitfolge kann je nach Code etwas völlig anderes sein. Erst die richtige Deutung macht aus Daten eine Information.\nBeispiel: Öffnest du eine Bilddatei im Texteditor, siehst du Zeichensalat – der Editor dekodiert die Bits mit dem falschen Code.",
+    "thema": "AP1-12-3-1",
+    "aus": "Zeichen und Zahlen binär kodieren: ASCII, Unicode, Dualzahlen",
+    "grund": "ASCII steht in K6. Der allgemeine Begriff Code war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-2-5-K2",
+    "raum": "AP1",
+    "titel": "Ganzzahlen als Dualzahl und Wertebereich",
+    "text": "Eine Zahl kann auf zwei Arten im Speicher stehen:\n- **als Text:** jede Ziffer ein Zeichen aus dem Zeichensatz – „42“ sind die Zeichen „4“ und „2“. Gut zum Anzeigen, aber nicht zum Rechnen.\n- **als Dualzahl:** 42 = `00101010` – damit kann der Prozessor direkt rechnen.\nWie groß eine vorzeichenlose Ganzzahl werden kann, hängt von der Bitzahl ab: **0 bis 2^n − 1**.\n- 8 Bit: 0 bis 255\n- 16 Bit: 0 bis 65.535\nBeispiel: Liest ein Programm eine Zahl aus einem Eingabefeld, kommt Text an – erst nach der Umwandlung in eine Zahl kann es damit rechnen.",
+    "thema": "AP1-12-3-1",
+    "aus": "Zeichen und Zahlen binär kodieren: ASCII, Unicode, Dualzahlen",
+    "grund": "Der Wertebereich steht in K4. Wie eine Zahl im Speicher steht, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-2-5-K3",
+    "raum": "AP1",
+    "titel": "ASCII, Unicode und UTF-8",
+    "text": "Ein **Zeichensatz** ordnet jedem Zeichen eine eindeutige Zahl zu.\n- **ASCII:** 7 Bit = 128 Zeichen; zuerst 32 Steuerzeichen, dann Leerzeichen, Ziffern, Groß- und Kleinbuchstaben (A = 65, a = 97). Keine Umlaute.\n- **Unicode:** ein gemeinsamer Code für alle Schriften der Welt (weit über 100.000 Zeichen, mehr als in 16 Bit passt). Er löst die vielen unverträglichen Ländersätze ab, bei denen dasselbe Byte je nach Land ein anderes Zeichen war.\n- **UTF-8:** speichert Unicode mit **variabler Länge**, 1 bis 4 Byte; die ASCII-Zeichen bleiben ein Byte – deshalb Standard im Web.\nBeispiel: Erscheint „Ã¼“ statt „ü“, wurde UTF-8-Text mit einem falschen Zeichensatz gelesen.",
+    "thema": "AP1-12-3-1",
+    "aus": "Zeichen und Zahlen binär kodieren: ASCII, Unicode, Dualzahlen",
+    "grund": "ASCII und Unicode stehen in K6. Der Aufbau von UTF-8 war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-2-2-K9",
+    "raum": "AP1",
+    "titel": "Reicht der Speicher für die Datenmenge",
+    "text": "Rechne Kapazität und Bedarf in **dieselbe Einheit** um und vergleiche.\nBeispiel: Bedarf 3,52 TiB, Festplatte 4 TB.\n- 4 TB = 4 × 10¹² Byte ÷ 2⁴⁰ ≈ 3,64 TiB\n- 3,64 TiB > 3,52 TiB → reicht, aber nur knapp.\nBedenke Reserve und Wachstum: Bei so wenig Luft ist eine größere Platte die sicherere Empfehlung.",
+    "thema": "AP1-12-3-2",
+    "aus": "Datenmengen und Speicherbedarf berechnen",
+    "grund": "Die Umrechnung in dieselbe Einheit steht in K6. Die Frage, ob ein Speicher reicht, kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-2-2-K10",
+    "raum": "AP1",
+    "titel": "Analoge gegen digitale Daten",
+    "text": "- **analog:** kontinuierlich, jeder Zwischenwert ist möglich – Zeigeruhr, Temperaturverlauf, Schallwelle\n- **digital:** diskret, nur endlich viele Werte – Digitaluhr, Zahl im Speicher\nEin Rechner kann nur mit digitalen Werten arbeiten. Darum werden analoge Signale **digitalisiert**: in festen Abständen gemessen und jeder Messwert auf eine der verfügbaren Stufen gerundet. Je mehr Messungen und Stufen, desto genauer – und desto größer die Datenmenge.\nBeispiel: Ein Scanner digitalisiert ein Papierdokument, ein Mikrofon mit Soundkarte die Sprache im Videocall.",
+    "thema": "AP1-12-3-2",
+    "aus": "Datenmengen und Speicherbedarf berechnen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-2-2-K11",
+    "raum": "AP1",
+    "titel": "Speicherbedarf einer Audioaufnahme",
+    "text": "Beim **Sampling** wird die Schallwelle in festen Abständen gemessen und jeder Messwert als Zahl gespeichert.\n- **Abtastrate:** Messungen je Sekunde (CD: 44.100 Hz)\n- **Abtasttiefe:** Bit je Messwert (CD: 16 Bit = 65.536 Stufen)\n- **Kanäle:** mono 1, stereo 2, 5.1 sechs\nRechnung für 1 Minute CD-Qualität:\n`44.100 · 16 Bit · 2 · 60 s = 84.672.000 Bit = 10.584.000 Byte ≈ 10,09 MiB`\nAchte auf die Einheiten: Bit durch 8 ergibt Byte, Datenmengen in KiB/MiB mit Binärpräfix.",
+    "thema": "AP1-12-3-2",
+    "aus": "Datenmengen und Speicherbedarf berechnen",
+    "grund": "Audio kam in keiner der elf Prüfungen vor; der Katalog nennt nur digitalisierte Dokumente, Videos usw."
+  },
+  {
+    "id": "AP1-4-2-2-Z1",
+    "raum": "AP1",
+    "titel": "Überblick: Kompression, Formate und OCR",
+    "text": "Verlustfreie und verlustbehaftete Kompression; Bild- und Audioformate; OCR.",
+    "thema": "AP1-12-3-2",
+    "aus": "Datenmengen und Speicherbedarf berechnen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-2-4-K5",
+    "raum": "AP1",
+    "titel": "Reicht die Leitung für die Übertragung",
+    "text": "Zwei Wege:\n- Dauer berechnen und mit der verfügbaren Zeit vergleichen.\n- Oder: `nötige Rate = Datenmenge in Bit ÷ verfügbare Sekunden` und mit der vorhandenen Rate vergleichen.\nBeispiel: 60 GiB sollen in 2 Stunden hochgeladen werden.\n- 60 × 1.073.741.824 × 8 ≈ 515,4 Mrd. Bit ÷ 7.200 s ≈ **71,6 Mbit/s** nötig\n- Upload nur 40 Mbit/s → reicht **nicht**.",
+    "thema": "AP1-12-3-2",
+    "aus": "Übertragungsraten und Übertragungszeiten berechnen",
+    "grund": "Die Zeit rechnest du in K7 aus. Die Frage, ob eine Leitung in einer bestimmten Zeit ausreicht, kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-2-4-K7",
+    "raum": "AP1",
+    "titel": "Durchsatz unter der Bruttorate",
+    "text": "Datenblätter nennen die **Bruttorate** – alles, was über die Leitung geht. Nutzdaten sind weniger:\n- **Leitungscodierung:** zusätzliche Bits, damit der Empfänger das Signal sicher erkennt (z. B. bei SATA und USB 3.0 in der angegebenen Rate enthalten, bei Ethernet schon herausgerechnet)\n- **Protokoll-Overhead:** Kopfdaten, Prüfsummen, Bestätigungen\nDazu kommt die Einheitenfalle: Schnittstellen in **bit/s**, Kopierprogramme in **Byte/s** – Faktor 8.\nBeispiel: 1 Gbit/s ÷ 8 = 125 MB/s brutto; über eine 1-Gbit/s-Verbindung kommen beim Kopieren davon etwa 110–118 MB/s an (bei Ethernet fehlt der Rest nur wegen des Protokoll-Overheads), nicht 1.000 – und erst recht nicht 1 GB/s.",
+    "thema": "AP1-12-3-2",
+    "aus": "Übertragungsraten und Übertragungszeiten berechnen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-2-4-K8",
+    "raum": "AP1",
+    "titel": "Datenrate gegen Signalgeschwindigkeit",
+    "text": "Datenrate gegen Signalgeschwindigkeit: Die Datenrate gibt an, wie viele Bit je Sekunde übertragen werden, die Signalgeschwindigkeit, wie schnell sich das Signal ausbreitet – in Kupfer wie in Glasfaser etwa zwei Drittel der Lichtgeschwindigkeit; Glasfaser ist also nicht „schneller“, sondern erlaubt höhere Datenraten.",
+    "thema": "AP1-12-3-2",
+    "aus": "Übertragungsraten und Übertragungszeiten berechnen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-2-4-Z1",
+    "raum": "AP1",
+    "titel": "Netzlast nach Lastprofil",
+    "text": "Die Netzlast eines Arbeitsplatzes hängt vom Lastprofil ab: Anmelden mit servergespeichertem Profil, laufende Arbeit, Abmelden; eine CAD-Workstation mit Serverdaten erzeugt viel, ein Büro-PC wenig Last.",
+    "thema": "AP1-12-3-2",
+    "aus": "Übertragungsraten und Übertragungszeiten berechnen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-2-3-K8",
+    "raum": "AP1",
+    "titel": "Gesamtwirkungsgrad mehrerer Stufen",
+    "text": "Jede Stufe gibt nur einen Teil der Leistung weiter. Hintereinander geschaltet gehen die Verluste **nacheinander** ab – deshalb wird multipliziert, nicht addiert.\n`η_gesamt = η₁ · η₂`\nBeispiel USV mit Gleichrichter (90 %) und Wechselrichter (90 %): η = 0,9 · 0,9 = 0,81.\nBrauchen die Server 810 W, nimmt die USV auf: `P_auf = 810 W / 0,81 = 1.000 W` – 190 W werden zu Wärme.",
+    "thema": "AP1-12-3-3",
+    "aus": "Leistung, Energie, Wirkungsgrad und Stromkosten berechnen",
+    "grund": "Mehrere Stufen hintereinander kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs."
   }
 ]

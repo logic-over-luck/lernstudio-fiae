@@ -1,0 +1,167 @@
+{
+ "AP1-3-1-6": {
+  "titel": "Digitale Rechnung und E-Rechnung",
+  "ziel": "Vor- und Nachteile digitaler Rechnungen nennen, eine E-Rechnung von einer PDF-Rechnung unterscheiden und wissen, ab wann Unternehmen sie empfangen und ausstellen müssen.",
+  "kurz": "**Ist eine Rechnung als PDF schon eine E-Rechnung?** Hier lernst du, was digitale Rechnungen im Betrieb bringen und was eine echte E-Rechnung ausmacht. Rabattgründe und GiroCode stehen jetzt im Thema „Angebot und Rechnung“.",
+  "hinweis": "Fristen der E-Rechnung (K5): Stand 10/2026, am 19.10.2026 am Wortlaut von § 27 Abs. 38 UStG geprüft (Übergangsregel bis Ende 2026 für alle, bis Ende 2027 bei höchstens 800.000 € Vorjahresumsatz); Ausnahmen (Kleinunternehmer, bis 250 €, Fahrausweise) am 27.12.2026 nach den FAQ des Bundesfinanzministeriums ergänzt; vor jeder Prüfung gegenprüfen.",
+  "buch": [],
+  "nichtImBuch": [
+   "digitale Rechnung/E-Rechnung"
+  ],
+  "notiz": [
+   "**Aufteilung:**",
+   "- PDF oder E-Rechnung, und wer was muss: K5",
+   "- Rechnungen im Rechnungsmanagementsystem: K4 (baut auf der E-Rechnung auf)",
+   "",
+   "**Schon geprüft:** In Prüfungen: K4 (2025H, 4 Punkte) · Noch nicht geprüft: K5",
+   "",
+   "**Kerngedanken:**",
+   "- Ob etwas eine E-Rechnung ist, entscheidet nicht der Versandweg, sondern ob Software die Daten lesen kann. Eine ZUGFeRD-Datei sieht aus wie eine PDF und ist trotzdem eine E-Rechnung, weil der Datensatz eingebettet ist.",
+   "- Die E-Rechnung erspart das Abtippen beim Verbuchen. Der GiroCode erspart es beim Bezahlen; er gehört zum Thema „Angebot und Rechnung“.",
+   "",
+   "**Typische Missverständnisse:**",
+   "- Viele denken, eine Rechnung per E-Mail sei eine E-Rechnung; richtig ist: Eine reine PDF ohne eingebetteten Datensatz ist nur ein Bild für Menschen, eine E-Rechnung ist ein strukturierter Datensatz.",
+   "- Viele denken, die Umsatzgrenze gelte auch für das Empfangen; richtig ist: Sie gilt nur für das Ausstellen und meint den Vorjahresumsatz dessen, der die Rechnung ausstellt.",
+   "",
+   "**Fachwörter:**",
+   "- E-Rechnung: Rechnung als strukturierter Datensatz",
+   "- XRechnung / ZUGFeRD: Formate für E-Rechnungen",
+   "- Rechnungsmanagementsystem: Software, die Rechnungen verarbeitet und archiviert",
+   "",
+   "**So fragt die IHK:** Echte Aufgabe (2025H, 4 Punkte): in einer Tabelle zwei Vorteile und zwei Nachteile der digitalen Rechnung in einem automatischen Rechnungsmanagementsystem „nennen“ (K4). Die Lösung zählt als Vorteile auf: Effizienz, geringere Kosten, einfacher Zugriff und bessere Nachverfolgbarkeit, Integration, Nachhaltigkeit, keine Medienbrüche; als Nachteile: Anfangsinvestitionen, Sicherheitsrisiken wie Datenmissbrauch, Bedenken wegen Veränderungen, Schulungskosten. Andere passende Antworten sind möglich. Zu Format und Pflichten der E-Rechnung (K5) gibt es keine eigene Aufgabe.",
+   "",
+   "**Fallen:**",
+   "- Die Fristen hier gelten für Rechnungen zwischen Unternehmen, nicht für Rechnungen an Privatpersonen. Ausgenommen vom Ausstellen sind z. B. Kleinunternehmer, Rechnungen bis 250 € und Fahrausweise.",
+   "- Vor- und Nachteile getrennt nennen. Stichworte reichen, aber genauer ist besser: statt „kostet Geld“ lieber „Kosten für Umstellung und Schulung“."
+  ],
+  "aussagen": {
+   "K4": {
+    "satz": "Du kannst Vor- und Nachteile digitaler Rechnungen in einem Rechnungsmanagementsystem nennen: schnellere, automatische Verarbeitung und Archivierung gegenüber Umstellungsaufwand, Abhängigkeit von der Technik und Sicherheitsrisiken.",
+    "erklaerung": [
+     [
+      "- Datensicherheit muss gewährleistet sein",
+      "- Sicherheitsrisiko – Rechnungsdaten können gestohlen oder missbraucht werden"
+     ],
+     [
+      "- Aufwand für die Umstellung",
+      "- Aufwand und Kosten für Umstellung und Schulung"
+     ],
+     [
+      "- einfache Archivierung und schnelle Suche",
+      "- einfache Archivierung und schnelle Suche\n- geringere Kosten, z. B. für Papier und Porto"
+     ]
+    ]
+   },
+   "K5": {
+    "satz": "Du kannst eine E-Rechnung von einer PDF-Rechnung unterscheiden und die Pflichten dazu nennen: Eine E-Rechnung ist ein strukturierter Datensatz in einem Format wie XRechnung oder ZUGFeRD, den Software ohne Abtippen automatisch prüfen und verbuchen kann, eine reine PDF ist nur ein Bild für Menschen; Unternehmen müssen E-Rechnungen seit 1.1.2025 empfangen können und sie im Geschäft mit anderen Unternehmen ab 1.1.2027 ausstellen, wenn ihr Vorjahresumsatz über 800.000 € lag, ab 1.1.2028 auch alle übrigen, bis auf wenige Ausnahmen.",
+    "erklaerung": [
+     [
+      "Eine **E-Rechnung** ist kein Dokument zum Anschauen, sondern ein **strukturierter Datensatz** (z. B. XRechnung als XML oder ZUGFeRD als PDF mit eingebettetem XML).",
+      "Entscheidend an einer **E-Rechnung** ist nicht, wie sie aussieht, sondern der **strukturierte Datensatz** darin (z. B. XRechnung als XML oder ZUGFeRD als PDF mit eingebettetem XML)."
+     ],
+     [
+      "ab 1.1.2028 alle.",
+      "ab 1.1.2028 auch alle übrigen.\n- **Ausgenommen** vom Ausstellen sind z. B. Kleinunternehmer, Rechnungen bis 250 € und Fahrausweise. Empfangen können müssen es trotzdem alle."
+     ],
+     [
+      "Stand 10/2026",
+      "Stand 12/2026"
+     ]
+    ]
+   }
+  },
+  "karten": {
+   "AP1-3-1-6-K4-1": {
+    "h": "- Vorteile: schnellere, automatische Verarbeitung; einfache Archivierung und Suche\n- Nachteile: Umstellungsaufwand; Abhängigkeit von der Technik; Sicherheitsrisiken wie Datenmissbrauch\nAuch richtig: geringere Kosten, weniger Papier; als Nachteil Anschaffungs- und Schulungskosten."
+   },
+   "AP1-3-1-6-K5-2": {
+    "h": "- Empfangen: seit 1.1.2025 alle Unternehmen\n- Ausstellen: ab 1.1.2027 bei mehr als 800.000 € Vorjahresumsatz, ab 1.1.2028 auch alle übrigen\n- Ausgenommen vom Ausstellen z. B.: Kleinunternehmer, Rechnungen bis 250 €, Fahrausweise\n(gilt für Rechnungen an andere Unternehmen; Stand 12/2026)"
+   },
+   "AP1-3-1-6-K5-1": {
+    "v": "Ein Lieferant schickt seine Rechnung als einfache PDF ohne eingebetteten Datensatz per E-Mail. Ist das eine E-Rechnung? Begründe.",
+    "h": "Nein. Eine E-Rechnung ist ein strukturierter Datensatz (z. B. XRechnung oder ZUGFeRD), den die Software des Empfängers ohne Abtippen automatisch prüfen und verbuchen kann. Eine reine PDF ist nur ein Bild der Rechnung für Menschen.\nAnders bei ZUGFeRD: Dort steckt der Datensatz in der PDF, das ist eine E-Rechnung."
+   }
+  }
+ },
+ "AP1-3-3-1": {
+  "titel": "Kaufvertrag und Vertragsbestandteile",
+  "ziel": "Das Zustandekommen eines Kaufvertrags begründen, sagen, was in einen Vertrag gehört, und einen SaaS-Vertrag den Vertragsarten zuordnen.",
+  "kurz": "**Wann ist ein Kaufvertrag eigentlich geschlossen?** Hier lernst du, wie er zustande kommt, welche Pflichten daraus entstehen und was in einen Vertrag gehört. Miete und Leasing stehen jetzt im Thema „Kauf, Miete, Leasing und Kredit“.",
+  "hinweis": "Das Lehrbuch behandelt Vertragsstrafe und Konventionalstrafe als zwei Dinge und setzt die Konventionalstrafe mit pauschaliertem Schadensersatz gleich; richtig ist: Vertragsstrafe und Konventionalstrafe sind dasselbe, pauschalierter Schadensersatz ist eine eigene Regelung.",
+  "buch": [
+   "2.9.4"
+  ],
+  "notiz": [
+   "**Aufteilung:**",
+   "- Der Kaufvertrag: Zustandekommen K4; Verpflichtung und Erfüllung K10",
+   "- Inhalt eines Vertrags: Vertragsbestandteile K5, K6; Vertragsstrafe K7",
+   "- Zum Schluss: SaaS als Miete K8",
+   "",
+   "**Schon geprüft:** In Prüfungen: K4 (2024F), K5 (2024F) · Noch nicht geprüft: K6, K7, K8, K10",
+   "",
+   "**Kerngedanken:**",
+   "- War die Bestellung der Antrag, ist die Annahme die erste Erklärung oder Handlung, mit der der Verkäufer zustimmt: Bestätigt er die Bestellung, ist schon die Bestätigung die Annahme, die spätere Lieferung nur noch Erfüllung. Liefert er ohne ein Wort, ist die Lieferung die Annahme; das heißt Annahme durch schlüssiges Handeln. Hatte der Verkäufer vorher verbindlich angeboten, ist schon die Bestellung die Annahme; eine Auftragsbestätigung danach ändert daran nichts.",
+   "- Das Verpflichtungsgeschäft ist der Vertragsschluss: Beide versprechen etwas, übergeben ist noch nichts. Das Erfüllungsgeschäft ist das tatsächliche Übergeben, Übereignen, Abnehmen und Bezahlen. Eigentum wechselt erst dort, und der Käufer hat erst mit der Zahlung vollständig erfüllt.",
+   "- Eigentum und Besitz bei Miete und Leasing gehören zum Thema „Kauf, Miete, Leasing und Kredit“.",
+   "",
+   "**Typische Missverständnisse:**",
+   "- Viele denken, jedes Angebot im Katalog, im Webshop oder mit dem Zusatz „freibleibend“ sei schon ein Antrag. Richtig ist: Das ist nur eine Aufforderung, selbst ein Angebot abzugeben; der Antrag ist dann erst die Bestellung. Und wer einen Antrag mit Änderungen annimmt, lehnt ihn ab und macht einen neuen Antrag.",
+   "- Viele denken, der Kaufvertrag entstehe immer mit der Auftragsbestätigung oder erst mit der Rechnung. Richtig ist: Es zählt, welche Erklärung der Antrag und welche die Annahme war. Kommt die Rechnung nach der Bestätigung oder der Lieferung, ist der Vertrag längst geschlossen.",
+   "",
+   "**Fachwörter:**",
+   "- Willenserklärungen: Antrag und Annahme, müssen übereinstimmen",
+   "- Verpflichtungsgeschäft: der Vertragsschluss, beide versprechen ihre Leistung",
+   "- Erfüllungsgeschäft: tatsächliche Übergabe, Übereignung und Zahlung",
+   "- Vertragsstrafe: vorab vereinbarter Betrag bei verschuldeter Pflichtverletzung",
+   "",
+   "**So fragt die IHK:**",
+   "- Kurzer Block ohne Material in einer größeren Aufgabe zu einer Beschaffung, zum Beispiel Arbeitsplätze mit einer Bestellung ohne Auftragsbestätigung.",
+   "- Zeitpunkt des Kaufvertrags „erläutern und begründen“, 2 Punkte: 1 für das Datum, 1 für Antrag und Annahme mit der Lieferung als schlüssigem Handeln. Das Rechnungsdatum gilt als falsch.",
+   "- Drei Inhalte eines Kaufvertrags „nennen“ (3 Punkte), ausdrücklich keine juristischen Bestandteile wie Willenserklärungen.",
+   "- Zu K6, K7, K8 und K10 gibt es keine echte Aufgabe.",
+   "",
+   "**Fallen:**",
+   "- Ein SaaS-Abo als Kauf einordnen oder Miete und Werkvertrag ohne Begründung zuordnen. Die Begründung ist Überlassung auf Zeit oder geschuldetes fertiges Ergebnis.",
+   "- Beim Zeitpunkt des Kaufvertrags nur das Datum nennen. Die Begründung mit Antrag und Annahme ist die Hälfte der Antwort.",
+   "- Die Lieferung als Annahme nehmen, obwohl der Verkäufer vorher schon bestätigt hat.",
+   "- Vertragsschluss und Erfüllung nicht trennen, also meinen, mit dem Vertrag sei der Käufer schon Eigentümer.",
+   "- Auf die Frage nach Inhalten eines Kaufvertrags Antrag und Annahme nennen.",
+   "- Eine Zahlungsfrist („zahlbar in 14 Tagen“) wegen der Frist zu den Terminen ordnen. Sie ist eine Zahlungsbedingung und gehört zu den Entgelten.",
+   "- Bei der Vertragsstrafe nur eine Hälfte nennen. Zur vollständigen Erklärung gehören beide: kein Schadensnachweis nötig, und der Zweck ist Druck zur Vertragstreue.",
+   "- Konventionalstrafe für etwas anderes halten als Vertragsstrafe. Manche Lehrbücher setzen sie fälschlich mit dem pauschalierten Schadensersatz gleich."
+  ],
+  "aussagen": {
+   "K7": {
+    "erklaerung": [
+     [
+      "- Sie wird fällig, sobald die Pflicht verletzt ist – der Auftraggeber muss **keinen Schaden beweisen**.",
+      "- Sie wird fällig, sobald der Auftragnehmer die Pflicht schuldhaft verletzt, z. B. den Termin durch eigenes Verschulden verpasst. Der Auftraggeber muss **keinen Schaden beweisen**."
+     ]
+    ],
+    "satz": "Du kannst erklären, was eine Vertragsstrafe (auch Konventionalstrafe) ist: ein im Vertrag vorab festgelegter Betrag, den eine Partei bei einer verschuldeten Pflichtverletzung wie einem verpassten Termin zahlen muss, ohne dass ein Schaden nachgewiesen werden muss; sie soll dazu anhalten, den Vertrag einzuhalten."
+   },
+   "K10": {
+    "erklaerung": [
+     [
+      "erfüllt sind die Pflichten erst, wenn das tatsächlich geschieht (Erfüllungsgeschäft) – erst dann geht auch das Eigentum über.",
+      "erfüllt sind die Pflichten erst, wenn das tatsächlich geschieht (Erfüllungsgeschäft).\nDas Eigentum geht mit der Übergabe über, nicht schon mit dem Vertrag. Ausnahme: Der Verkäufer behält es sich vor, bis bezahlt ist (Eigentumsvorbehalt)."
+     ]
+    ]
+   }
+  },
+  "karten": {
+   "AP1-3-3-1-K4-2": {
+    "h": "- Verkäufer macht ein verbindliches Angebot (Antrag), Käufer bestellt genau so (Annahme)\n- Käufer bestellt ohne vorheriges verbindliches Angebot (Antrag), Verkäufer bestätigt oder liefert (Annahme)"
+   },
+   "AP1-3-3-1-K6-1": {
+    "v": "Ordne jede Regelung einem Bestandteil zu: Leistungsbeschreibung, Termine, Entgelte oder Sanktionen. (a) „Lieferung bis 15. März“, (b) „je Tag Verspätung 0,5 % des Auftragswerts“, (c) „Einrichtung von 12 Arbeitsplätzen mit Office-Paket“, (d) „Pauschalpreis 9.800 € netto“."
+   },
+   "AP1-3-3-1-K7-1": {
+    "h": "Dasselbe wie eine Vertragsstrafe: ein vorab vereinbarter Betrag, der bei einer verschuldeten Pflichtverletzung (z. B. Termin selbst verschuldet verpasst) fällig wird, ohne dass ein Schaden nachgewiesen werden muss."
+   },
+   "AP1-3-3-1-K10-2": {
+    "v": "Ein Betrieb bestellt am 2. März auf ein verbindliches Angebot hin einen Server. Der Händler liefert ihn am 9. März, der Betrieb nimmt ihn ab und bezahlt am 20. März. Wann liegen Verpflichtungs- und Erfüllungsgeschäft vor?"
+   }
+  }
+ }
+}

@@ -156,9 +156,9 @@ test('Reihenfolge-Wert: eigener Anteil plus LAMBDA × offene Abhängige', () => 
   assert.equal(blockWert(b, index, () => false).bester, -1);
 });
 
-test('Beispiel AP1: Zahlensysteme und Präfixe in 6 von 11 Prüfungen, Klasse A', () => {
-  const z = spIn('AP1').find((x) => x.titel.startsWith('Zahlensysteme und Präfixe'));
-  assert.equal(z.wichtig.x, 6);
+test('Beispiel AP1: Datenmengen in 5 von 11 Prüfungen, Klasse A', () => {
+  const z = index.sp.get('AP1-12-3-2');
+  assert.equal(z.wichtig.x, 5);
   assert.equal(z.klasse, 'A');
 });
 
@@ -187,7 +187,7 @@ test('Lernreihenfolge AP1: neu gebaute Themen vorn, dahinter A, B, C wie bisher,
   const alleSps = spIn('AP1');
   const neue = alleSps.filter((s) => s.aufgabenWdh);
   const sps = alleSps.filter((s) => !s.aufgabenWdh);
-  assert.equal(neue.length, 9);
+  assert.equal(neue.length, 16);
   assert.ok(neue.every((s) => s.rang <= neue.length));
   // in den neuen Themen jede Voraussetzung vor ihrem Thema, und nach Punkten: das stärkste Thema zuerst
   for (const s of neue) for (const v of s.neu.bautAuf) if (index.sp.get(v).raum === 'AP1') assert.ok(index.sp.get(v).rang < s.rang, `${v} vor ${s.id}`);
@@ -202,9 +202,7 @@ test('Lernreihenfolge AP1: neu gebaute Themen vorn, dahinter A, B, C wie bisher,
   const min = (k) => Math.min(...sps.filter((s) => s.klasse === k).map((s) => s.rang));
   assert.ok(max('A') < min('B') && max('B') < min('C'));
   const rang = (titel) => sps.find((s) => s.titel.startsWith(titel)).rang;
-  assert.ok(rang('Kostenarten') < rang('Kosten über die Nutzungsdauer'));
   assert.ok(rang('IPv4-Konfiguration') < rang('IPv4-Subnetting'));
-  assert.ok(rang('Zahlensysteme') < rang('Datenmengen'));
   // Englisch als Fertigkeit in A, mit Hinweis
   const engl = sps.find((s) => s.titel.startsWith('Englische Fachtexte'));
   assert.equal(engl.klasse, 'A');

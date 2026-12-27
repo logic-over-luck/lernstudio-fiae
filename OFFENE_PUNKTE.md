@@ -62,14 +62,17 @@ Protokoll lässt sich nichts vergleichen. Modell und Stufe gleich lassen (Opus 5
   anderen Stichpunkts sind. Wird daraus in einer Sitzung eine Aufgabe (wie die Bauform bei AP1-4-1-2-K3 oder der
   „echte Takt“ bei K2), den Halbsatz in dieser einen Datei mit einem Verweis versehen, nicht den Regelblock ändern.
 
-## 6. Umbau der AP1: Etappe 1 „Code und Daten“ wird erprobt (Branch `ap1-neu`)
+## 6. Umbau der AP1: „Code und Daten“ und „Rechnen“ werden erprobt (Branch `ap1-neu`)
 
-Die übrigen acht Bereiche (50 Themen, `arbeit/ap1-neu/soll.txt`) erst nach Sebastians Rückmeldung bauen, `main` erst nach
-seinem Ja ändern. Beim Lernen beobachten:
+Die übrigen sieben Bereiche (43 Themen, `arbeit/ap1-neu/soll.txt`) gibt Sebastian einzeln in Auftrag, je Chat einen. Ablauf und
+Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Lernen beobachten:
 
 - **Umfang:** Fehlt in einer Übung oder KI-Sitzung etwas, das der Stoff nicht erklärt? Dann Thema und Aussage notieren.
 - **Aufgaben-Wiederholung:** Passen die Abstände (2, 8, 21, 45, 75 Tage) und die Grenze von 80 %? Ist die Selbstbewertung bei
   Zeichenaufgaben ehrlich machbar?
+- **„Sitzt“ dauert jetzt länger:** Jede Aussage braucht eine geschaffte Aufgabe, mit den fälligen Terminen sind das je
+  nach Thema zwei Wochen bis viereinhalb Monate („Kosten rechnen“, neun Aussagen). Deshalb liegen höchstens 21 Tage zwischen zwei Aufgaben,
+  solange Nachweise fehlen (`STUFE_BIS_NACHWEIS` in `regeln.js`). Wer schneller will, startet in der Übersicht „Aufgaben“ selbst eine.
 - **KI-Zeilen:** Gibt die KI am Ende wirklich je Aussage eine Zeile aus, und wie streng ist sie bei „wackelt“?
-- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der neun neuen Lernprompts.
-- **Buchstellen** der neun Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.
+- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 16 neuen Lernprompts.
+- **Buchstellen** der 16 Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.

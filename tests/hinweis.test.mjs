@@ -38,7 +38,7 @@ test('Im Repo steht in jedem Prompt der Hinweis aus seiner JSON – oder keiner,
   assert.deepEqual(
     erg.map((e) => [e.raum, e.zahl, e.fehler, e.abweichler]),
     [
-      ['AP1', 116, [], []],
+      ['AP1', 110, [], []],
       ['PB1', 76, [], []],
       ['PB2', 23, [], []],
       ['WISO', 70, [], []],

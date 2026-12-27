@@ -36,7 +36,7 @@ export const THEMEN = [
     name: 'Zahlensysteme',
     icon: 'binary',
     kurz: 'Dezimal, binär, hexadezimal und oktal – in alle Richtungen umrechnen, Zweierpotenzen sicher anwenden.',
-    koennen: ['AP1-4-2-1-K1', 'AP1-4-2-1-K2', 'AP1-4-2-1-K8', 'AP1-4-2-1-K9'],
+    koennen: ['AP1-12-3-1-K3', 'AP1-12-3-1-K4', 'AP1-12-3-1-K5'],
     spickzettel:
       '- Dezimal → binär/hex: fortlaufend durch 2 bzw. 16 teilen, die Reste **von unten nach oben** lesen\n' +
       '- Binär/hex → dezimal: Ziffer · Stellenwert addieren (von rechts: 1, 2, 4, 8 … bzw. 1, 16, 256 …)\n' +
@@ -52,7 +52,7 @@ export const THEMEN = [
     name: 'Bit, Byte und Präfixe',
     icon: 'hash',
     kurz: 'Bit und Byte, kB und KiB, GHz und Mbit/s – wann 1.000 gilt, wann 1.024, und wie man sauber umrechnet.',
-    koennen: ['AP1-4-2-1-K3', 'AP1-4-2-1-K4', 'AP1-4-2-1-K5', 'AP1-4-2-1-K7'],
+    koennen: ['AP1-12-3-1-K1', 'AP1-12-3-1-K2'],
     spickzettel:
       '- 8 Bit = 1 Byte · Bit → Byte: ÷ 8 · Byte → Bit: · 8 · kleines b = Bit, großes B = Byte\n' +
       '- **Dezimalpräfixe** (Potenzen von 1.000): kB, MB, GB, TB – Hersteller, Übertragungsraten, physikalische Größen (GHz, MHz)\n' +
@@ -119,7 +119,7 @@ export const THEMEN = [
     name: 'Speicherbedarf',
     icon: 'hard-drive',
     kurz: 'Bilder, Audio, Messwerte und ganze Sammlungen: Anzahl · Bit je Wert, dann sauber in MiB, GiB und TiB.',
-    koennen: ['AP1-4-2-2-K1', 'AP1-4-2-2-K2', 'AP1-4-2-2-K5', 'AP1-4-2-2-K6', 'AP1-4-2-2-K7', 'AP1-4-2-2-K8', 'AP1-4-2-2-K9', 'AP1-4-2-2-K11'],
+    koennen: ['AP1-12-3-2-K1', 'AP1-12-3-2-K2', 'AP1-12-3-2-K4', 'AP1-12-3-2-K5', 'AP1-12-3-2-K8'],
     spickzettel:
       '- Speicher in Bit = **Anzahl der Werte · Bit je Wert** · ÷ 8 → Byte · je Stufe ÷ 1.024 → KiB, MiB, GiB, TiB\n' +
       '- Bild: Breite · Höhe · Farbtiefe (Bit) · Audio: Abtastrate · Abtasttiefe · Kanäle · Sekunden\n' +
@@ -193,7 +193,7 @@ export const THEMEN = [
     name: 'Übertragungsdauer',
     icon: 'cable',
     kurz: 'Datenmenge und Übertragungsrate: wie lange ein Download dauert, welche Rate nötig ist – mit den richtigen Einheiten.',
-    koennen: ['AP1-4-2-4-K1', 'AP1-4-2-4-K2'],
+    koennen: ['AP1-12-3-2-K6', 'AP1-12-3-2-K7'],
     spickzettel:
       '- **Dauer = Datenmenge ÷ Übertragungsrate** · Rate = Datenmenge ÷ Dauer · Datenmenge = Rate · Dauer\n' +
       '- Datenmenge in Bit: Byte · 8, Binärpräfix beachten (1 MiB = 1.024² Byte)\n' +
@@ -256,7 +256,7 @@ export const THEMEN = [
     name: 'Leistung und Stromkosten',
     icon: 'zap',
     kurz: 'P = U · I, Netzteil und Wirkungsgrad, Energie in kWh und was sie im Jahr kostet – auch Steckdose und USB-Anschluss.',
-    koennen: ['AP1-4-2-3-K1', 'AP1-4-2-3-K2', 'AP1-4-2-3-K3', 'AP1-4-2-3-K4', 'AP1-4-2-3-K5', 'AP1-4-2-3-K6', 'AP1-4-2-3-K7', 'AP1-4-2-3-K8'],
+    koennen: ['AP1-12-3-3-K1', 'AP1-12-3-3-K2', 'AP1-12-3-3-K3', 'AP1-12-3-3-K4', 'AP1-12-3-3-K5', 'AP1-12-3-3-K7'],
     spickzettel:
       '- **P = U · I** (W = V · A) → I = P ÷ U · U = P ÷ I\n' +
       '- Netzteil: Summe der Komponenten · (1 + Zuschlag), dann das nächstgrößere Netzteil\n' +

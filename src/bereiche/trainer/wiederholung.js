@@ -1,13 +1,15 @@
 // Welche Aufgabe ein Thema in der Wiederholung bekommt. Rein, ohne Browser-Abhängigkeit.
 //
 // In die Wiederholung kommen nur feste Aufgaben mit dem Feld `k` (Aussagen, die sie prüft), in der AP1.
-// Gewählt wird: zuerst, was eine wackelnde Aussage prüft; dann, was noch nie dran war; dann, was am längsten her ist.
-// Beim Nachweis für „Sitzt“ (ab der zweiten Aufgabe) kommen Aufgaben auf Papier und Rechenaufgaben vor Auswahlaufgaben,
-// weil sie der Prüfung am nächsten sind.
+// Gewählt wird: zuerst, was wackelnde Aussagen prüft; dann, was die meisten Aussagen prüft, denen der Nachweis für „Sitzt“ noch
+// fehlt (sobald er zählt); dann, was noch nie dran war; dann, was am längsten her ist. Beim Nachweis (ab der zweiten Aufgabe)
+// kommen Aufgaben auf Papier und Rechenaufgaben vor Auswahlaufgaben, weil sie der Prüfung am nächsten sind.
 
 import { AUFGABEN } from './modellieren/aufgaben/index.js';
 import { FESTE } from './feste/index.js';
 import { TRAINER } from './verzeichnis.js';
+import { nachweisAb } from '../../lernstand/regeln.js';
+import { tagVon } from '../../lernstand/zeit.js';
 
 const trainerVon = (modus) => TRAINER.find((t) => t.modi.some((m) => m.id === modus))?.id;
 
@@ -26,12 +28,16 @@ const wieInDerPruefung = (a) => ['zeichnen', 'schreiben', 'rechnen'].includes(a.
 export function waehleAufgabe(spId, stand, jetzt = Date.now()) {
   const pool = poolFuer(spId);
   if (!pool.length) return null;
-  const nachweis = (stand.plan.get(spId)?.stufe ?? 0) >= 1;
+  const plan = stand.plan.get(spId);
+  const nachweis = (plan?.stufe ?? 0) >= 1;
+  const heute = tagVon(jetzt);
+  const fehlt = (k) => plan && !plan.belegt.has(k) && heute >= nachweisAb(plan, k);
   const wert = ({ tr, a }) => {
     const t = stand.gemacht.get(`${tr}:${a.id}`) ?? 0;
     return [
       t && jetzt - t < FRISCH ? 1 : 0, // gerade erst gemacht: nur, wenn nichts anderes da ist
-      a.k.some((k) => stand.wackelt.has(`${spId}-${k}`)) ? 0 : 1,
+      -a.k.filter((k) => stand.wackelt.has(`${spId}-${k}`)).length,
+      -a.k.filter((k) => fehlt(`${spId}-${k}`)).length,
       nachweis && !wieInDerPruefung(a) ? 1 : 0,
       t,
     ];

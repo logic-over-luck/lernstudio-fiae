@@ -1,7 +1,7 @@
 // Alle Lernregeln an einer Stelle: Wiederholungs-Abstände, Kartenplanung, Punkte, Ränge.
 // Die Hilfe-Seite liest dieselben Werte, damit Erklärung und Verhalten nie auseinanderlaufen.
 
-import { tagPlus, tageZwischen } from './zeit.js';
+import { tagPlus } from './zeit.js';
 
 // Lernkarten: Abstand in Tagen je Stufe. Stufe 0 = neu oder vergessen.
 // (Die früheren Wiederholungs-Phasen eines Blocks gibt es nicht mehr. Alte Ereignisse `wdh` bleiben lesbar,
@@ -25,10 +25,14 @@ export const PROBLEM_AB = 4;
 // Aufgaben: Neu gebaute Themen (Feld `aufgabenWdh`) werden nach dem Abhaken nicht nur mit Karten, sondern auch mit
 // Aufgaben wiederholt. Abstand in Tagen je Stufe; Stufe 0 = gerade gelernt oder zuletzt danebengegangen.
 export const AUFGABEN_ABSTAND = [2, 8, 21, 45, 75];
+// Solange einer Aussage noch der Nachweis für „Sitzt“ fehlt, wächst der Abstand höchstens bis zu dieser Stufe (21 Tage).
+// Sonst käme ein Thema mit vielen Aussagen auch ohne einen einzigen Fehler erst nach über einem Jahr zum Sitzen.
+export const STUFE_BIS_NACHWEIS = 2;
 // Eine Aufgabe gilt ab diesem Anteil der Punkte als geschafft.
 export const AUFGABE_GESCHAFFT_AB = 0.8;
-// Abhaken heißt „gelernt“. „Sitzt“ gibt es erst für eine geschaffte Aufgabe, die mindestens so viele Tage nach dem
-// Abhaken liegt – oder nach dem letzten Fehlversuch bzw. dem letzten „wackelt“ aus einer KI-Sitzung.
+// Abhaken heißt „gelernt“. „Sitzt“ gibt es erst, wenn jede Aussage des Themas in einer geschafften Aufgabe vorkam, die
+// mindestens so viele Tage nach dem Abhaken liegt, und nichts mehr wackelt. Ging eine Aufgabe daneben, brauchen ihre
+// Aussagen einen neuen Nachweis, wieder mit so vielen Tagen Abstand.
 export const SITZT_NACH = 7;
 // Meldet die KI-Sitzung „wackelt“: Karten der Aussage und die nächste Aufgabe kommen nach so vielen Tagen.
 export const WACKELT_IN = 1;
@@ -43,21 +47,46 @@ export function naechsteStufe(stufe, note) {
   return 0;
 }
 
-// Schreibt den Aufgaben-Plan eines Themas nach einer Aufgabe fort. p: { stufe, roh, faellig, basis, sitzt, n, ok, zuletzt }
-// Vorzeitig geschafft: kein Aufstieg (wie bei den Karten), außer es ist der Nachweis für „Sitzt“.
-export function nachAufgabe(p, tag, geschafft) {
+// Schreibt den Aufgaben-Plan eines Themas nach einer Aufgabe fort.
+// p: { stufe, roh, faellig, basis, sitzt, daneben, belegt, neuAb, n, ok, zuletzt }
+//   basis = Tag des Abhakens · belegt: Können-ID → Tag des Nachweises · neuAb: Können-ID → Tag des letzten Fehlversuchs
+// ks: Können-IDs, die diese Aufgabe prüft. Leer bei Zufallsaufgaben und Probeprüfungen: Sie zählen für den nächsten
+// Termin, belegen aber keine Aussage. `sitzt` setzt der Aufrufer danach mit `sitztNachweis`.
+export function nachAufgabe(p, tag, geschafft, ks = []) {
   p.n += 1;
   p.zuletzt = tag;
-  if (!geschafft) return Object.assign(p, { stufe: 0, roh: tagPlus(tag, AUFGABEN_ABSTAND[0]), basis: tag, sitzt: null });
-  p.ok += 1;
-  const erstmals = !p.sitzt && tageZwischen(p.basis, tag) >= SITZT_NACH;
-  if (erstmals) p.sitzt = tag;
-  if (erstmals || tag >= p.faellig) {
-    p.stufe = Math.min(p.stufe + 1, AUFGABEN_ABSTAND.length - 1);
-    p.roh = tagPlus(tag, AUFGABEN_ABSTAND[p.stufe]);
+  p.daneben = !geschafft;
+  if (!geschafft) {
+    for (const k of ks) {
+      p.belegt.delete(k);
+      p.neuAb.set(k, tag);
+    }
+    return Object.assign(p, { stufe: 0, roh: tagPlus(tag, AUFGABEN_ABSTAND[0]) });
   }
+  p.ok += 1;
+  for (const k of ks) if (tag >= nachweisAb(p, k)) p.belegt.set(k, tag);
+  if (tag >= p.faellig) aufstieg(p, tag);
   return p;
 }
+
+// Vorzeitig geschafft: kein Aufstieg (wie bei den Karten), außer das Thema sitzt mit dieser Aufgabe zum ersten Mal.
+export function aufstieg(p, tag) {
+  p.stufe = Math.min(p.stufe + 1, AUFGABEN_ABSTAND.length - 1);
+  p.roh = tagPlus(tag, AUFGABEN_ABSTAND[p.stufe]);
+}
+
+// Noch kein „Sitzt“: Der Abstand bleibt bei höchstens STUFE_BIS_NACHWEIS
+export function deckeln(p, tag) {
+  if (p.sitzt || p.stufe <= STUFE_BIS_NACHWEIS) return;
+  const roh = tagPlus(tag, AUFGABEN_ABSTAND[STUFE_BIS_NACHWEIS]);
+  Object.assign(p, { stufe: STUFE_BIS_NACHWEIS, roh: roh < p.roh ? roh : p.roh });
+}
+
+// Ab diesem Tag zählt eine geschaffte Aufgabe als Nachweis für die Aussage
+export const nachweisAb = (p, k) => tagPlus(p.neuAb.get(k) ?? p.basis, SITZT_NACH);
+
+// Welche Aussagen fehlen noch für „Sitzt“? aussagen: alle Können-IDs des Themas · wackelt: Map oder Set
+export const offeneNachweise = (p, aussagen, wackelt) => aussagen.filter((k) => !p.belegt.has(k) || wackelt.has(k));
 
 // Fester, gleichmäßig verteilter Wert je Karte (für die Verteilung im Prüfungsfenster)
 function streuwert(id, n) {

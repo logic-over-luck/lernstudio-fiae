@@ -2278,7 +2278,16 @@ body {
     font-size: 12.5px;
   }
   .rb__tabelle td.rb__zelle {
-    min-width: 96px;
+    min-width: 78px;
+  }
+  /* breite Rechenblätter: die Zeilennamen bleiben beim Wischen stehen */
+  .rb__tabelle th:first-child,
+  .rb__tabelle td:first-child:not(.rb__zelle) {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--flaeche-2);
+    white-space: normal;
   }
   .rb__tabelle th,
   .rb__tabelle td {

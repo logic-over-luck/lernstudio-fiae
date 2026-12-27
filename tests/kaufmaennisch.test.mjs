@@ -36,7 +36,7 @@ test('Eigenleistung: Gleichstand und erste günstigere Menge, Kosten stimmen', (
   const arten = new Set();
   for (let s = 1; s < 400; s++) {
     const a = k.eigenleistung(zufall(s));
-    assert.equal(a.sp, 'AP1-3-2-4');
+    assert.equal(a.sp, 'AP1-12-1-1');
     arten.add(a.titel);
     const w = Object.fromEntries(a.felder.map((f) => [f.id, f.erwartet]));
     if (a.titel === 'Eigenentwicklung oder Lizenzen') {

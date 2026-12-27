@@ -1,4 +1,5 @@
 # Neue Gliederung: id-Kürzel -> (Bereich, Titel, Art, Aussagen, Karten, alte Themen)
+# 3-1-6 und 3-3-1 stehen doppelt: Der Rechenteil ist in R3 und R2 gebaut, der Rest wartet in der App auf S4 und K6 (reste_Rechnen.json)
 B=dict(T='Prüfungstechnik',R='Rechnen',P='Projekt und Qualität',K='Kunde, Betrieb und Verträge',H='Hardware und Arbeitsplatz',S='Software und Betriebssystem',N='Netzwerk',D='Sicherheit und Datenschutz',C='Code, Modelle und Daten')
 TH=[
 ('T1','Aufgabe lesen und Punkte holen: Operatoren, Folgefehler, Ersatzwert','Üben',4,4,[]),
@@ -34,7 +35,7 @@ TH=[
 ('S1','Betriebssystem einrichten: UEFI, Partition, Dateisystem, Rechte','Wissen',8,14,['5-2-1','5-2-2']),
 ('S2','Kommandozeile: Dateibefehle und chmod','Üben',4,12,['5-2-3']),
 ('S3','Software und Cloud auswählen','Wissen',8,14,['5-1-1','5-1-2','5-1-3','5-1-5','5-2-4']),
-('S4','KI und digitale Abläufe im Betrieb','Wissen',5,8,['1-3-3','5-1-4']),
+('S4','KI und digitale Abläufe im Betrieb','Wissen',5,8,['1-3-3','5-1-4','3-1-6']),
 ('S5','Client-Server, Domäne, Remote-Desktop','Wissen',5,8,['5-2-5']),
 ('N1','OSI-Modell, Protokolle und Ports','Üben',6,16,['6-1-1','6-1-2']),
 ('N2','Netzwerkgeräte und WLAN','Wissen',4,10,['6-1-3','6-1-5','6-1-6','6-3-1']),

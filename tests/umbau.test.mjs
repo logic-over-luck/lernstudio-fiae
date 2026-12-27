@@ -6,7 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ladeDaten } from '../tools/inhalt.mjs';
 import { baueIndex } from '../src/daten/index.js';
-import { ableiten } from '../src/lernstand/ableiten.js';
+import { ableiten, themenZustand } from '../src/lernstand/ableiten.js';
+import { tagVon } from '../src/lernstand/zeit.js';
 import { poolFuer, waehleAufgabe } from '../src/bereiche/trainer/wiederholung.js';
 
 const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -87,4 +88,45 @@ test('Auswahl der nächsten Aufgabe: nichts doppelt hintereinander, Wackelndes z
   assert.ok(waehleAufgabe(s.id, st, T).a.k.includes(k.split('-').at(-1)));
   const nach = ableiten([{ t: T, e: 'sp', id: s.id, an: true }, { t: T + 2 * TAG, e: 'aufgabe', tr: 'modellieren', m: 'er', sp: s.id, a: 'weg', ok: true }], index, '2027-01-06');
   assert.ok(['zeichnen', 'schreiben', 'rechnen'].includes(waehleAufgabe(s.id, nach, T + 10 * TAG).a.art));
+});
+
+test('Wer die vorgeschlagenen Aufgaben schafft, bringt jedes Thema zum „Sitzen“', () => {
+  const T = new Date(2027, 0, 4, 10).getTime();
+  const TAG = 86400000;
+  for (const s of neue) {
+    const ev = [{ t: T, e: 'sp', id: s.id, an: true }];
+    let n = 0;
+    let stand;
+    // eine Aufgabe zum ersten Termin, danach ab dem achten Tag jeden Tag eine
+    for (const tag of [2, ...Array.from({ length: 12 }, (_, i) => 8 + i)]) {
+      const jetzt = T + tag * TAG;
+      stand = ableiten(ev, index, tagVon(jetzt));
+      if (themenZustand(stand, s.id) === 'sitzt') break;
+      const { tr, modus, a } = waehleAufgabe(s.id, stand, jetzt);
+      ev.push({ t: jetzt, e: 'aufgabe', tr, m: modus, sp: s.id, a: a.id, k: a.k, ok: true, p: 1, max: 1 });
+      n++;
+    }
+    assert.equal(themenZustand(stand, s.id), 'sitzt', `${s.id}: nach ${n} Aufgaben noch nicht`);
+    assert.ok(n >= 2 && n <= 8, `${s.id}: ${n} Aufgaben bis „Sitzt“`);
+  }
+});
+
+test('Wer nur die fälligen Aufgaben macht und alle schafft, hat jedes Thema nach spätestens fünf Monaten sitzen', () => {
+  const T = new Date(2027, 0, 4, 10).getTime();
+  const TAG = 86400000;
+  for (const s of neue) {
+    const ev = [{ t: T, e: 'sp', id: s.id, an: true }];
+    let tag = 0;
+    let stand;
+    do {
+      tag++;
+      const jetzt = T + tag * TAG;
+      stand = ableiten(ev, index, tagVon(jetzt));
+      if (stand.plan.get(s.id).faellig > tagVon(jetzt)) continue;
+      const { tr, modus, a } = waehleAufgabe(s.id, stand, jetzt);
+      ev.push({ t: jetzt, e: 'aufgabe', tr, m: modus, sp: s.id, a: a.id, k: a.k, ok: true, p: 1, max: 1 });
+      stand = ableiten(ev, index, tagVon(jetzt));
+    } while (themenZustand(stand, s.id) !== 'sitzt' && tag < 150);
+    assert.equal(themenZustand(stand, s.id), 'sitzt', `${s.id} ${s.titel}: nach ${tag} Tagen noch nicht`);
+  }
 });

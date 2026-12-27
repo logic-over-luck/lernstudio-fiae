@@ -4,9 +4,9 @@
 import { useMemo, useState } from 'preact/hooks';
 import { inhalt } from '../../daten/inhalt.js';
 import { useLernstand, aktuellerStand } from '../../lernstand/store.js';
-import { faelligeAufgaben, themenZustand } from '../../lernstand/ableiten.js';
+import { faelligeAufgaben, themenZustand, sitztStand } from '../../lernstand/ableiten.js';
 import { AUFGABE_GESCHAFFT_AB, SITZT_NACH } from '../../lernstand/regeln.js';
-import { relativ, tagPlus } from '../../lernstand/zeit.js';
+import { relativ } from '../../lernstand/zeit.js';
 import { geheZu, link } from '../../router.js';
 import { Icon, Knopf, SymbolKnopf, Balken, Leer } from '../../ui/bausteine.jsx';
 import { ZustandMarke } from './Zustand.jsx';
@@ -36,8 +36,8 @@ function Uebersicht({ raum }) {
           <div class="ueberschrift-klein ueberschrift-klein--akzent">{r.name} · Wiederholen</div>
           <h1 class="seitenkopf__titel">Aufgaben</h1>
           <p class="seitenkopf__text">
-            Was du abhakst, gilt als gelernt. Danach bekommst du dazu in festen Abständen eine Aufgabe. Schaffst du eine, die mindestens {SITZT_NACH} Tage
-            später liegt, <strong>sitzt</strong> das Thema. Geht eine daneben, kommt die nächste früher.
+            Was du abhakst, gilt als gelernt. Danach bekommst du dazu in festen Abständen eine Aufgabe. Ein Thema <strong>sitzt</strong>, wenn jede Aussage
+            mindestens {SITZT_NACH} Tage später in einer geschafften Aufgabe vorkam und nichts mehr wackelt. Geht eine daneben, kommt die nächste früher.
           </p>
         </div>
       </header>
@@ -198,7 +198,7 @@ function EinzelAufgabe({ id, eintrag, letzte, onErgebnis, onWeiter }) {
       {aufPapier(a) ? (
         <PapierAufgabe a={a} trainerId={tr} modus={modusObjekt} onErgebnis={melde} />
       ) : (
-        <Uebung erzeuge={erzeuge} trainerId={tr} modusId={modus} spIds={[id]} ansicht={AufgabenAnsicht} loesungName="Erklärung" notizen={!!a.code} onErgebnis={melde} />
+        <Uebung erzeuge={erzeuge} trainerId={tr} modusId={modus} spIds={[id]} ansicht={AufgabenAnsicht} loesungName={tr === 'rechnen' ? 'Rechenweg' : 'Erklärung'} notizen={tr === 'rechnen' || !!a.code} onErgebnis={melde} />
       )}
       {ergebnis && <Urteil ergebnis={ergebnis} stand={stand} id={id} sassVorher={sassVorher} letzte={letzte} onWeiter={onWeiter} />}
     </>
@@ -209,13 +209,20 @@ function Urteil({ ergebnis, stand, id, sassVorher, letzte, onWeiter }) {
   const p = stand.plan.get(id);
   const sitzt = !!p?.sitzt;
   const naechste = p ? `Nächste Aufgabe ${relativ(p.faellig, stand.heute)}.` : 'Das Thema ist noch nicht abgehakt, deshalb ist nichts geplant.';
+  const s = sitztStand(stand, inhalt, id);
+  // Was für „Sitzt“ noch fehlt, in einem Satz
+  const fehlt = !s
+    ? ''
+    : s.ab && s.ab > stand.heute && s.offen.length === s.gesamt
+      ? `Für „Sitzt“ zählen Aufgaben erst ${relativ(s.ab, stand.heute)}.`
+      : `Für „Sitzt“ fehlt der Nachweis noch bei ${s.offen.length} von ${s.gesamt} Aussagen${s.wackelt ? `, ${s.wackelt} davon ${s.wackelt === 1 ? 'wackelt' : 'wackeln'}` : ''}.`;
   const satz = !ergebnis.ok
     ? `${sassVorher ? 'Das Thema sitzt nicht mehr sicher. ' : ''}${naechste}`
     : sitzt && !sassVorher
       ? `Das Thema sitzt jetzt. ${naechste}`
       : sitzt || !p
         ? naechste
-        : `Sitzt gibt es ab ${relativ(tagPlus(p.basis, SITZT_NACH), stand.heute)}. ${naechste}`;
+        : `${fehlt} ${naechste}`;
   return (
     <section class={`flaeche flaeche--gross wdh__urteil wdh__urteil--${ergebnis.ok ? 'gut' : 'schlecht'} erscheinen`} role="status">
       <Icon name={ergebnis.ok ? 'circle-check' : 'refresh-cw'} groesse={22} />

@@ -36,6 +36,14 @@ export function pruefeAufgabe(a, wo) {
     assert.equal(new Set(f.optionen).size, f.optionen.length, `${wo}: Feld ${f.id} doppelte Option`);
     assert.ok(f.optionen.includes(f.erwartet), `${wo}: Feld ${f.id}: erwartet steht nicht in optionen`);
   }
+  // Rechenblatt: jede Lücke hat ihr Feld, und jedes Feld mit imBlatt steht genau einmal im Blatt
+  const zellen = (a.rechenblatt?.zeilen ?? []).flatMap((z) => z.zellen ?? z).filter((c) => c?.feld).map((c) => c.feld);
+  assert.deepEqual([...zellen].sort(), a.felder.filter((f) => f.imBlatt).map((f) => f.id).sort(), `${wo}: Lücken im Rechenblatt passen nicht zu den Feldern`);
+  if (a.rechenblatt) {
+    const breite = (z) => (z.zellen ?? z).reduce((n, c) => n + (c?.span ?? 1), 0);
+    for (const z of a.rechenblatt.zeilen) assert.equal(breite(z), a.rechenblatt.kopf?.length ?? breite(a.rechenblatt.zeilen[0]), `${wo}: Rechenblatt, Zeile ${JSON.stringify(z)}`);
+  }
+  if (a.tabelle) for (const z of a.tabelle.zeilen) assert.equal(z.length, a.tabelle.kopf.length, `${wo}: Tabelle, Zeile ${JSON.stringify(z)}`);
   if (a.probe) {
     const werte = a.probe();
     for (const f of a.felder) if (f.id in werte) {

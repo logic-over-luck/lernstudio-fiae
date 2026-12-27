@@ -114,7 +114,7 @@ Andere Kästen, eigene Farben oder eigene Layouts im Text gibt es nicht. Bilder 
 - Höchstens 3 neue Begriffe je Teil, höchstens 8–9 je Kapitel. Nur Begriffe, die in Prüfung oder Katalog vorkommen.
 - Danach immer dasselbe Wort; Alltagsbilder (Rädchen, Lampe, Wasserrohr) nur als Brücke – Prüfungssatz nur Fachsprache.
 - Synonyme einmal nennen (`auch="Dualsystem"`), dann nicht mehr wechseln.
-- Glossar-Eintrag: `{ "begriff": "…", "langform": null, "erklaerung": "1–2 Sätze, sachlich", "sp": ["AP1-4-2-1"] }`,
+- Glossar-Eintrag: `{ "begriff": "…", "langform": null, "erklaerung": "1–2 Sätze, sachlich", "sp": ["AP1-12-3-1"] }`,
   alphabetisch einsortiert (`localeCompare(…, 'de')`), Datei mit 2 Leerzeichen eingerückt. Gibt es den Begriff mit
   anderer Bedeutung schon (z. B. „Stelle“ in WiSo), Klammerzusatz: „Stelle (Zahl)“. Vorhandene Einträge nicht ändern,
   außer um einen Fehler zu beheben.

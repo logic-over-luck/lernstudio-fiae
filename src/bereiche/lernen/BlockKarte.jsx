@@ -4,7 +4,7 @@
 import { useState } from 'preact/hooks';
 import { inhalt } from '../../daten/inhalt.js';
 import { erfasse } from '../../lernstand/store.js';
-import { kartenZustand } from '../../lernstand/ableiten.js';
+import { kartenZustand, sitztStand } from '../../lernstand/ableiten.js';
 import { useEinstellung } from '../../lernstand/einstellungen.js';
 import { geheZu, link } from '../../router.js';
 import { Icon, Knopf, SymbolKnopf, Haken, StufenMarke, BlockMarke, Marke, Aufklapp, Ring, Rich, Treffer } from '../../ui/bausteine.jsx';
@@ -225,6 +225,12 @@ function SpDetail({ sp, stand, raum }) {
           <ZustandMarke stand={stand} id={sp.id} />
           <span class="wachsen">
             Nächste Aufgabe <strong>{relativ(plan.faellig, stand.heute)}</strong>
+            {!plan.sitzt && (
+              <span class="gedaempft">
+                {' '}
+                · für „Sitzt“ {sp.koennen.length - sitztStand(stand, inhalt, sp.id).offen.length} von {sp.koennen.length} Aussagen nachgewiesen
+              </span>
+            )}
           </span>
           {poolFuer(sp.id).length > 0 && (
             <Knopf groesse="s" icon="target" onClick={() => geheZu(raum, 'aufgaben', 'runde', { sp: sp.id, n: Date.now() })}>

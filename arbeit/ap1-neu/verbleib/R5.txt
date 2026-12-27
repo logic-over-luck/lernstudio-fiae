@@ -1,0 +1,16 @@
+AP1-4-2-2-K1 -> K1
+AP1-4-2-2-K2 -> R6-K4
+AP1-4-2-2-K5 -> K8
+AP1-4-2-2-K6 -> K2
+AP1-4-2-2-K7 -> K4
+AP1-4-2-2-K8 -> K5
+AP1-4-2-2-K9 -> K6 + nachschlagen | Die Umrechnung in dieselbe Einheit steht in K6. Die Frage, ob ein Speicher reicht, kam in keiner der elf Prüfungen vor.
+AP1-4-2-2-K10 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-4-2-2-K11 -> nachschlagen | Audio kam in keiner der elf Prüfungen vor; der Katalog nennt nur digitalisierte Dokumente, Videos usw.
+AP1-4-2-4-K1 -> K7
+AP1-4-2-4-K2 -> K6
+AP1-4-2-4-K3 -> K3 + K5
+AP1-4-2-4-K4 -> K7
+AP1-4-2-4-K5 -> K7 + nachschlagen | Die Zeit rechnest du in K7 aus. Die Frage, ob eine Leitung in einer bestimmten Zeit ausreicht, kam in keiner der elf Prüfungen vor.
+AP1-4-2-4-K7 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-4-2-4-K8 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.

@@ -4,7 +4,7 @@
 // übersprungen, ohne etwas zu beschädigen.
 
 import { tagVon, tagPlus, tageZwischen } from './zeit.js';
-import { KARTEN_ABSTAND, KARTE_SICHER_AB, NOTE, PROBLEM_AB, AUFGABEN_ABSTAND, AUFGABE_GESCHAFFT_AB, WACKELT_IN, naechsteStufe, nachAufgabe, mitPruefungsrunde, XP, rangFuer } from './regeln.js';
+import { KARTEN_ABSTAND, KARTE_SICHER_AB, NOTE, PROBLEM_AB, AUFGABEN_ABSTAND, AUFGABE_GESCHAFFT_AB, WACKELT_IN, naechsteStufe, nachAufgabe, aufstieg, deckeln, offeneNachweise, nachweisAb, mitPruefungsrunde, XP, rangFuer } from './regeln.js';
 
 export function leererStand() {
   return {
@@ -18,8 +18,8 @@ export function leererStand() {
     termine: {},
     notizen: new Map(),
     aufgaben: new Map(), // spId → { n, ok, zuletzt }
-    plan: new Map(), // spId → Aufgaben-Plan eines abgehakten, neu gebauten Themas: { stufe, roh, faellig, basis, sitzt, n, ok, zuletzt }
-    wackelt: new Map(), // Können-ID → Zeitpunkt, an dem die KI-Sitzung zuletzt „wackelt“ gemeldet hat
+    plan: new Map(), // spId → Aufgaben-Plan eines abgehakten, neu gebauten Themas (Felder: siehe nachAufgabe in regeln.js)
+    wackelt: new Map(), // Können-ID → Zeitpunkt, an dem die KI-Sitzung „wackelt“ gemeldet hat; weg erst durch eine geschaffte Aufgabe zu genau dieser Aussage oder ein späteres „sitzt“
     aussagen: new Map(), // Können-ID → { ok, t } aus der letzten KI-Sitzung
     gemacht: new Map(), // „trainerId:aufgabenId“ → Zeitpunkt des letzten Versuchs
     trainer: new Map(), // trainerId → { n, ok }
@@ -77,12 +77,30 @@ function planFaellig(stand, index, id, p) {
   return mitPruefungsrunde(p.roh, p.zuletzt ?? p.basis, stand.termine[index.sp.get(id).raum] || null, id);
 }
 
-function aufgabeFuerPlan(stand, index, id, t, geschafft) {
+// k: Kurzkennungen der Aussagen, die die Aufgabe prüft (['K1', 'K3']), oder nichts
+function aufgabeFuerPlan(stand, index, id, t, geschafft, k) {
+  const sp = index.sp.get(id);
+  const ks = Array.isArray(k) ? sp.koennen.map(([kid]) => kid).filter((kid) => k.includes(kid.slice(id.length + 1))) : [];
+  // Nur was wirklich dran war, wackelt nicht mehr – auch wenn das Thema noch nicht abgehakt ist
+  if (geschafft) for (const kid of ks) stand.wackelt.delete(kid);
   const p = stand.plan.get(id);
   if (!p) return;
-  nachAufgabe(p, tagVon(t), geschafft);
+  const tag = tagVon(t);
+  const vorher = p.stufe;
+  const sass = p.sitzt;
+  nachAufgabe(p, tag, geschafft, ks);
+  sitztNeu(stand, index, id, tag);
+  if (!sass && p.sitzt && p.stufe === vorher) aufstieg(p, tag);
+  deckeln(p, tag);
   p.faellig = planFaellig(stand, index, id, p);
-  if (p.sitzt) for (const [k] of index.sp.get(id).koennen) stand.wackelt.delete(k);
+}
+
+// Sitzt: alle Aussagen belegt, nichts wackelt, der letzte Versuch ging nicht daneben
+function sitztNeu(stand, index, id, tag) {
+  const p = stand.plan.get(id);
+  if (!p) return;
+  const ja = !p.daneben && offeneNachweise(p, index.sp.get(id).koennen.map(([k]) => k), stand.wackelt).length === 0;
+  p.sitzt = ja ? (p.sitzt ?? tag) : null;
 }
 
 function verarbeite(stand, spJeBlockErledigt, index, ev) {
@@ -96,7 +114,7 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
         if (sp.aufgabenWdh) {
           const tag = tagVon(ev.t);
           const roh = tagPlus(tag, sp.koennen.some(([k]) => stand.wackelt.has(k)) ? WACKELT_IN : AUFGABEN_ABSTAND[0]);
-          const p = { stufe: 0, roh, faellig: roh, basis: tag, sitzt: null, n: 0, ok: 0, zuletzt: null };
+          const p = { stufe: 0, roh, faellig: roh, basis: tag, sitzt: null, daneben: false, belegt: new Map(), neuAb: new Map(), n: 0, ok: 0, zuletzt: null };
           p.faellig = planFaellig(stand, index, ev.id, p);
           stand.plan.set(ev.id, p);
         }
@@ -175,7 +193,7 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
         else a.fehlerZuletzt = ev.t;
         a.zuletzt = ev.t;
         stand.aufgaben.set(ev.sp, a);
-        aufgabeFuerPlan(stand, index, ev.sp, ev.t, ev.max > 0 ? ev.p / ev.max >= AUFGABE_GESCHAFFT_AB : !!ev.ok);
+        aufgabeFuerPlan(stand, index, ev.sp, ev.t, ev.max > 0 ? ev.p / ev.max >= AUFGABE_GESCHAFFT_AB : !!ev.ok, ev.k);
       }
       if (ev.a) stand.gemacht.set(`${ev.tr}:${ev.a}`, ev.t);
       const tr = stand.trainer.get(ev.tr) ?? { n: 0, ok: 0 };
@@ -213,7 +231,8 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
     }
     case 'ki': {
       // Zeilen aus einer KI-Sitzung: je Aussage „sitzt“ (1) oder „wackelt“ (0). Was wackelt, kommt früher wieder:
-      // die Karten dieser Aussage und die nächste Aufgabe des Themas. „Sitzt“ im Sinn der App vergibt die KI nicht.
+      // die Karten dieser Aussage und die nächste Aufgabe des Themas. Den Nachweis für „Sitzt“ liefern nur Aufgaben; ein
+      // späteres „sitzt“ aus der KI nimmt aber das „wackelt“ zurück.
       const sp = index.sp.get(ev.sp);
       if (!sp) break;
       const tag = tagVon(ev.t);
@@ -239,10 +258,11 @@ function verarbeite(stand, spJeBlockErledigt, index, ev) {
       }
       const p = stand.plan.get(ev.sp);
       if (p && wackelt) {
-        Object.assign(p, { stufe: Math.max(0, p.stufe - 1), basis: tag, zuletzt: tag, sitzt: null });
+        Object.assign(p, { stufe: Math.max(0, p.stufe - 1), zuletzt: tag });
         if (p.roh > bald) p.roh = bald;
         p.faellig = planFaellig(stand, index, ev.sp, p);
       }
+      sitztNeu(stand, index, ev.sp, tag);
       buche(stand, ev.t, 0);
       break;
     }
@@ -312,7 +332,18 @@ export function offeneKarten(stand, index, raumId) {
     });
 }
 
-// Zustand eines Themas: offen → gelernt (abgehakt) → sitzt (Aufgabe nach mindestens einer Woche geschafft)
+// Was für „Sitzt“ noch fehlt: { gesamt, offen: [Können-ID …], wackelt: Anzahl, ab: Tag | null }
+// ab = frühester Tag, an dem eine geschaffte Aufgabe für eine der offenen Aussagen zählt
+export function sitztStand(stand, index, id) {
+  const p = stand.plan.get(id);
+  if (!p) return null;
+  const alle = index.sp.get(id).koennen.map(([k]) => k);
+  const offen = offeneNachweise(p, alle, stand.wackelt);
+  const ab = offen.filter((k) => !p.belegt.has(k)).map((k) => nachweisAb(p, k)).sort()[0] ?? null;
+  return { gesamt: alle.length, offen, wackelt: offen.filter((k) => stand.wackelt.has(k)).length, ab };
+}
+
+// Zustand eines Themas: offen → gelernt (abgehakt) → sitzt (jede Aussage mit Abstand in einer Aufgabe geschafft, nichts wackelt)
 export function themenZustand(stand, id) {
   if (!stand.spErledigt.has(id)) return 'offen';
   return stand.plan.get(id)?.sitzt ? 'sitzt' : 'gelernt';

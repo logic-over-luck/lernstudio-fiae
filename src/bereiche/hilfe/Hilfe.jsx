@@ -80,7 +80,7 @@ export function Hilfe({ raum }) {
         {mitAufgaben && (
           <Abschnitt icon="target" titel="Gelernt und sitzt">
             <p>
-              Neu gebaute Themen (zurzeit „Code und Daten“) wiederholst du nicht nur mit Karten, sondern auch mit <strong>Aufgaben</strong> wie in der Prüfung.
+              Neu gebaute Themen (zurzeit „Code und Daten“ und „Rechnen“) wiederholst du nicht nur mit Karten, sondern auch mit <strong>Aufgaben</strong> wie in der Prüfung.
             </p>
             <ul>
               <li>
@@ -88,16 +88,20 @@ export function Hilfe({ raum }) {
                 {AUFGABEN_ABSTAND.slice(1).join(', ')} Tagen.
               </li>
               <li>
-                <strong>Sitzt</strong> gibt es für eine geschaffte Aufgabe, die mindestens {SITZT_NACH} Tage nach dem Abhaken oder dem letzten Fehlversuch liegt.
-                Geschafft heißt: mindestens {Math.round(AUFGABE_GESCHAFFT_AB * 100)} % der Punkte im ersten Versuch.
+                <strong>Sitzt</strong> gibt es erst, wenn jede Aussage des Themas mindestens {SITZT_NACH} Tage nach dem Abhaken in einer geschafften Aufgabe vorkam
+                und nichts mehr wackelt. Dafür brauchst du meist mehrere Aufgaben; ausgewählt wird zuerst, was noch fehlt. Geschafft heißt: mindestens {Math.round(AUFGABE_GESCHAFFT_AB * 100)} % der Punkte im ersten Versuch.
               </li>
-              <li>Geht eine Aufgabe daneben, kommt die nächste nach {AUFGABEN_ABSTAND[0]} Tagen, und „sitzt“ fällt weg.</li>
+              <li>
+                Geht eine Aufgabe daneben, kommt die nächste nach {AUFGABEN_ABSTAND[0]} Tagen, und „sitzt“ fällt weg. Was in ihr dran war, muss mindestens{' '}
+                {SITZT_NACH} Tage später noch einmal klappen.
+              </li>
               <li>In den letzten {PRUEFUNG_FENSTER / 7} Wochen vor dem eingetragenen Prüfungstermin kommt jedes Thema noch einmal mit einer Aufgabe dran.</li>
             </ul>
             <p>
               <strong>KI-Ergebnis einfügen:</strong> Am Ende einer KI-Sitzung gibt die KI je Aussage eine Zeile aus, „sitzt“ oder „wackelt“. Kopier sie und füg
               sie am Thema ein. Was wackelt, kommt früher wieder: die Karten dazu und die nächste Aufgabe schon morgen, und die Wiederholung mit der KI
-              fängt damit an.
+              fängt damit an. „Wackelt“ verschwindet erst, wenn genau diese Aussage in einer geschafften Aufgabe dran war oder eine spätere KI-Sitzung „sitzt“
+              meldet.
             </p>
           </Abschnitt>
         )}

@@ -1,0 +1,8 @@
+AP1-4-2-3-K1 -> K1
+AP1-4-2-3-K2 -> K5
+AP1-4-2-3-K3 -> K3
+AP1-4-2-3-K4 -> K4
+AP1-4-2-3-K5 -> K3 + K4
+AP1-4-2-3-K6 -> K2
+AP1-4-2-3-K7 -> K7
+AP1-4-2-3-K8 -> nachschlagen | Mehrere Stufen hintereinander kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs.

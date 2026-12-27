@@ -186,4 +186,4 @@ if __name__=='__main__':
             d,v,f=pruef(c); schlecht+=len(f)
             print(c,d.get('titel'),'·',len(d['k']),'Aussagen ·',sum(len(k['karten']) for k in d['k']),'Karten ·',sum(1 for x in v.values() if x['nach']),'Nachschlagen','· OK' if not f else ''); print('\n'.join('  '+x for x in f))
         sys.exit(1 if schlecht else 0)
-    bauen()
+    sys.exit('Gesperrt: bau.py würde die fertigen Themen überschreiben. Weitere Bereiche baut bau_bereich.py.')

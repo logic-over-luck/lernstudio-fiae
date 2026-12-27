@@ -1,4 +1,4 @@
-// Feste Aufgaben: gemeinsame Oberfläche für „Modellieren“ und die festen Aufgaben des Code-Trainers (../feste/).
+// Feste Aufgaben: gemeinsame Oberfläche für „Modellieren“ und die festen Aufgaben der Trainer „Code“ und „Rechnen“ (../feste/).
 //
 // – Üben: Felder ausfüllen oder auswählen, automatisch geprüft (mit Diagramm oder Quelltext)
 // – Papier: zeichnen oder schreiben wie in der Prüfung, dann Musterlösung und Prüfliste zum Selbstvergleich
@@ -13,9 +13,13 @@ import { Diagramm } from '../modellieren/diagramm.jsx';
 
 export const aufPapier = (a) => a.art === 'zeichnen' || a.art === 'schreiben';
 
-export function FesteAufgaben({ trainerId, modus, aufgaben, spickzettel, notation, ansicht }) {
-  const ueben = useMemo(() => aufgaben.filter((a) => !aufPapier(a)), [aufgaben]);
-  const papier = useMemo(() => aufgaben.filter(aufPapier), [aufgaben]);
+// rechnen: Notizfeld für den Rechenweg zeigen und die Erklärung „Rechenweg“ nennen
+export function FesteAufgaben({ trainerId, modus, aufgaben, spickzettel, notation, ansicht, rechnen = false }) {
+  // Nach jeder Wertung zeichnet der Trainer neu und übergibt eine neue Liste mit denselben Aufgaben. Deshalb nach den IDs
+  // merken, sonst springt die Übung beim Klick auf „Prüfen“ zu einer anderen Aufgabe.
+  const inhalt = aufgaben.map((a) => a.id).join('|');
+  const ueben = useMemo(() => aufgaben.filter((a) => !aufPapier(a)), [inhalt]);
+  const papier = useMemo(() => aufgaben.filter(aufPapier), [inhalt]);
   const eintraege = [
     ueben.length && { id: 'ueben', text: 'Üben', icon: 'target', zahl: ueben.length },
     papier.length && { id: 'zeichnen', text: papier.every((a) => a.muster) ? 'Zeichnen' : papier.some((a) => a.muster) ? 'Zeichnen & Schreiben' : papier.some((a) => a.art === 'schreiben') ? 'Schreiben' : 'Ausarbeiten', icon: 'pencil', zahl: papier.length },
@@ -26,7 +30,7 @@ export function FesteAufgaben({ trainerId, modus, aufgaben, spickzettel, notatio
   return (
     <div class="modell">
       {eintraege.length > 1 && <Reiter eintraege={eintraege} aktiv={reiter} onWahl={setReiter} label="Art der Übung" />}
-      {reiter === 'ueben' && <Ueben key={modus.id} aufgaben={ueben} trainerId={trainerId} modus={modus} spickzettel={spickzettel} />}
+      {reiter === 'ueben' && <Ueben key={modus.id} aufgaben={ueben} trainerId={trainerId} modus={modus} spickzettel={spickzettel} rechnen={rechnen} />}
       {reiter === 'zeichnen' && <Papier aufgaben={papier} trainerId={trainerId} modus={modus} />}
       {reiter === 'notation' && notation}
     </div>
@@ -39,14 +43,15 @@ export function alsUebung(a) {
   const mitBild = Boolean(a.diagramm);
   return {
     ...a,
-    titel: `${ART_NAME[a.art] ?? 'Aufgabe'} · ${a.titel}`,
+    titel: `${artName(a) ?? 'Aufgabe'} · ${a.titel}`,
     felder: a.felder.map((f) => ({ ...f, typ: f.typ ?? 'auswahl', label: mitBild && /^\d+$/.test(f.id) ? `**[${f.id}]** ${f.label}` : f.label, breit: true })),
   };
 }
 
-const ART_NAME = { ergaenzen: 'Ergänzen', fehler: 'Fehler finden', fragen: 'Verstehen', zuordnen: 'Zuordnen', rechnen: 'Schreibtischtest', zeichnen: 'Zeichnen', schreiben: 'Schreiben' };
+const ART_NAME = { ergaenzen: 'Ergänzen', fehler: 'Fehler finden', fragen: 'Verstehen', zuordnen: 'Zuordnen', rechnen: 'Rechnen', zeichnen: 'Zeichnen', schreiben: 'Schreiben' };
+const artName = (a) => (a.art === 'rechnen' && a.code ? 'Schreibtischtest' : ART_NAME[a.art]);
 
-function Ueben({ aufgaben, trainerId, modus, spickzettel }) {
+function Ueben({ aufgaben, trainerId, modus, spickzettel, rechnen }) {
   const erzeuge = useCallback(
     (rng) => {
       // nicht zweimal hintereinander dieselbe Aufgabe
@@ -58,7 +63,7 @@ function Ueben({ aufgaben, trainerId, modus, spickzettel }) {
     },
     [aufgaben, modus.id],
   );
-  return <Uebung erzeuge={erzeuge} trainerId={trainerId} modusId={modus.id} spIds={modus.sp} spickzettel={spickzettel} ansicht={AufgabenAnsicht} loesungName="Erklärung" notizen={aufgaben.some((a) => a.code)} />;
+  return <Uebung erzeuge={erzeuge} trainerId={trainerId} modusId={modus.id} spIds={modus.sp} spickzettel={spickzettel} ansicht={AufgabenAnsicht} loesungName={rechnen ? 'Rechenweg' : 'Erklärung'} notizen={rechnen || aufgaben.some((a) => a.code)} />;
 }
 
 export function lueckenFuer(aufgabe, eingaben, ergebnis, loesung) {
@@ -117,7 +122,7 @@ export function PapierAufgabe({ a, trainerId, modus, weiter, onErgebnis }) {
   const n = haken.filter(Boolean).length;
   const speichern = () => {
     const ok = n === haken.length;
-    erfasse({ e: 'aufgabe', tr: trainerId, m: modus.id, sp: a.sp, a: a.id, ok, p: n, max: haken.length });
+    erfasse({ e: 'aufgabe', tr: trainerId, m: modus.id, sp: a.sp, a: a.id, k: a.k, ok, p: n, max: haken.length });
     setGespeichert({ ok, n });
     onErgebnis?.({ p: n, max: haken.length });
   };
@@ -209,7 +214,7 @@ export function Galerie({ aufgaben, notation }) {
         <section key={a.id} class="flaeche flaeche--gross aufgabe" data-aufgabe={a.id}>
           <div class="zeile">
             <div class="ueberschrift-klein ueberschrift-klein--akzent wachsen">
-              {a.id} · {ART_NAME[a.art] ?? 'Zeichnen'} · {a.titel}
+              {a.id} · {artName(a) ?? 'Zeichnen'} · {a.titel}
             </div>
             <Marke>{(a.raum ?? ['AP1', 'AP2']).join(' · ')}</Marke>
           </div>
@@ -219,6 +224,7 @@ export function Galerie({ aufgaben, notation }) {
           {a.diagramm && <Diagramm d={a.diagramm} />}
           {a.diagramm && a.felder && <Diagramm d={a.diagramm} luecken={lueckenFuer(a, {}, null, true)} marken={false} />}
           {a.vorlage && <Diagramm d={a.vorlage} marken={false} />}
+          {a.rechenblatt && <Tabelle kopf={a.rechenblatt.kopf} zeilen={a.rechenblatt.zeilen.map((z) => (z.zellen ?? z).map((c) => (c?.feld ? `[${c.feld}]` : (c?.text ?? c))))} />}
           {a.felder && (
             <ol class="modell__galerie-felder">
               {a.felder.map((f) => (

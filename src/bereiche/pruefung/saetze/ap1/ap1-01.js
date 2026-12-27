@@ -13,14 +13,14 @@ export default {
       art: 'wirtschaft',
       titel: 'Neue Arbeitsplätze beschaffen',
       punkte: 25,
-      sp: ['AP1-3-2-3'],
+      sp: ['AP1-12-2-2'],
       situation:
         'Für alle 25 Arbeitsplätze sollen kompakte Mini-PCs mit je zwei Monitoren beschafft werden. Drei Anbieter haben Angebote abgegeben. Die Kanzleileitung hat die Kriterien gewichtet und die Angebote mit 1 (schlecht) bis 10 (sehr gut) Punkten bewertet.',
       teile: [
         {
           nr: 'aa',
           punkte: 6,
-          sp: ['AP1-3-2-3'],
+          sp: ['AP1-12-2-2'],
           text: 'Vervollständigen Sie die Nutzwertanalyse: Berechnen Sie die gewichteten Punkte für die Angebote B und C, die Summen (Nutzwerte) aller drei Angebote und tragen Sie die Rangfolge ein (Rang 1 = höchster Nutzwert). Die Gewichtung eines Kriteriums gilt für alle Angebote gleich; gewichteter Wert = Punkte × Gewichtung. Die Spalte „A gew.“ ist als Beispiel vorgegeben.',
           antwort: {
             art: 'tabelle',
@@ -56,7 +56,7 @@ export default {
         {
           nr: 'ab',
           punkte: 2,
-          sp: ['AP1-3-2-3', 'AP1-3-2-2'],
+          sp: ['AP1-12-2-2'],
           text: 'Erst nach der Bewertung teilen die Anbieter ihre Lieferzeiten mit: Anbieter A liefert in 2 Wochen, Anbieter B in 7 Wochen, Anbieter C in 3 Wochen. Die Geräte müssen vor dem Umzug geliefert und eingerichtet sein.\n\nNennen Sie das Angebot, das die Kanzlei nun wählen sollte, und begründen Sie Ihre Wahl.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [
@@ -67,7 +67,7 @@ export default {
         {
           nr: 'b',
           punkte: 6,
-          sp: ['AP1-3-1-2', 'AP1-3-1-4'],
+          sp: ['AP1-12-1-1', 'AP1-12-2-1'],
           text: 'Die Kanzlei entscheidet sich für den Kauf bei Anbieter A. Die Geräte werden einmalig bezahlt. Um den Kauf später mit einem Leasingangebot vergleichen zu können, sollen Sie die durchschnittlichen Kosten je Monat ermitteln: Verteilen Sie die Anschaffungskosten gleichmäßig auf die geplante Nutzungsdauer und rechnen Sie die Wartung auf einen Monat um. Runden Sie auf zwei Nachkommastellen.',
           vorgaben: [
             {
@@ -100,7 +100,7 @@ export default {
         {
           nr: 'ca',
           punkte: 2,
-          sp: ['AP1-3-2-1'],
+          sp: ['AP1-12-1-2'],
           text: 'Anbieter A bietet alternativ ein Leasing an: 27,90 € netto je Arbeitsplatz und Monat (Mini-PC, zwei Monitore und Vor-Ort-Service), Laufzeit 48 Monate.\n\nBerechnen Sie die monatliche Leasingrate für alle 25 Arbeitsplätze und die monatliche Differenz zum Kauf aus b). Falls Sie b) nicht lösen konnten, rechnen Sie mit 580,00 € je Monat.',
           antwort: {
             art: 'zahlen',
@@ -117,7 +117,7 @@ export default {
         {
           nr: 'cb',
           punkte: 2,
-          sp: ['AP1-3-2-1', 'AP1-3-3-1'],
+          sp: ['AP1-12-1-2'],
           text: 'Nennen Sie zwei Gründe, die trotz der höheren monatlichen Kosten für das Leasing sprechen können.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [
@@ -158,7 +158,7 @@ export default {
         {
           nr: 'e',
           punkte: 3,
-          sp: ['AP1-4-2-3', 'AP1-4-3-3'],
+          sp: ['AP1-12-3-3', 'AP1-4-3-3'],
           text: 'Die alten Tower-PCs nehmen im Betrieb durchschnittlich 85 W auf, die neuen Mini-PCs 18 W. Alle 25 Arbeitsplätze laufen an 220 Arbeitstagen je 8 Stunden. Die Kanzlei zahlt 0,34 € je kWh.\n\nBerechnen Sie die jährliche Einsparung an elektrischer Energie in kWh und an Stromkosten in €.',
           antwort: {
             art: 'zahlen',
@@ -312,7 +312,7 @@ export default {
         {
           nr: 'da',
           punkte: 3,
-          sp: ['AP1-4-2-2', 'AP1-4-2-1'],
+          sp: ['AP1-12-3-2', 'AP1-12-3-1'],
           text: 'Die Mandantendaten des alten Fileservers (900 GiB) werden über das Netzwerk auf das neue NAS kopiert. Die Verbindung arbeitet mit 1 Gbit/s; davon sind erfahrungsgemäß 70 % für die Nutzdaten verfügbar.\n\nBerechnen Sie die Dauer der Übertragung in Sekunden (ganzzahlig) und in Stunden (zwei Nachkommastellen).',
           antwort: {
             art: 'zahlen',
@@ -330,7 +330,7 @@ export default {
         {
           nr: 'db',
           punkte: 2,
-          sp: ['AP1-4-2-1', 'AP1-1-5-3'],
+          sp: ['AP1-12-3-1', 'AP1-1-5-3'],
           text: 'Nach der Einrichtung prüfen Sie einen Arbeitsplatz anhand eines Testprotokolls. Laut Datenblatt stellt das neue NAS für die Mandantendaten eine Freigabe mit einer nutzbaren Kapazität von 8 TB bereit.\n\nBegründen Sie die Abweichung bei Testfall T2.',
           vorgaben: [
             {
@@ -354,7 +354,7 @@ export default {
         {
           nr: 'dc',
           punkte: 1,
-          sp: ['AP1-4-2-1'],
+          sp: ['AP1-12-3-1'],
           text: 'Rechnen Sie 8 TB in TiB um (zwei Nachkommastellen).',
           antwort: { art: 'zahlen', felder: [{ id: 'tib', label: '8 TB in TiB', erwartet: 7.276, stellen: 2, toleranz: 0.01, einheit: 'TiB' }] },
           loesung: ['8 × 10¹² Byte / 2⁴⁰ Byte = 8.000.000.000.000 / 1.099.511.627.776 ≈ **7,28 TiB** (abgeschnitten 7,27 TiB)'],

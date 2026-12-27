@@ -49,11 +49,9 @@ test('Themen: Kompetenzen der Stichpunkte sind abgedeckt', () => {
   const koennenVon = (id) => (daten.sp[id]?.koennen ?? []).map(([k]) => k);
   const spIds = [...new Set(modi.flatMap((m) => m.sp))].filter((id) => koennenVon(id).length);
   const abgedeckt = new Set(THEMEN.flatMap((t) => t.koennen));
-  // Reines Wissen bleibt dem Lernplan überlassen: ASCII/Binärdatei, analog/digital, Befehlszeile außer chmod.
-  // Offen: Übertragung übt nur Dauer und Einheiten, nicht Videostream, Upload-Richtung, Leitung beurteilen, Durchsatz.
-  const nichtImTrainer = new Set(['AP1-4-2-1-K6', 'AP1-4-2-2-K10', 'AP1-5-2-3-K1', 'AP1-5-2-3-K2', 'AP1-5-2-3-K4', 'AP1-5-2-3-K6', 'AP1-5-2-3-K7', 'AP1-5-2-3-K8', 'AP1-4-2-4-K3', 'AP1-4-2-4-K4', 'AP1-4-2-4-K5', 'AP1-4-2-4-K7',
-    // seit 29.10.2026 aus der Kür hochgestuft, noch ohne Thema im Trainer: Bitrate gegen Signalgeschwindigkeit
-    'AP1-4-2-4-K8']);
+  // Reines Wissen bleibt dem Lernplan überlassen: Textdatei/Binärdatei, Befehlszeile außer chmod.
+  // Video-Datenrate und PoE übt der Trainer „Rechnen wie in der Prüfung“ (feste/rechnen/).
+  const nichtImTrainer = new Set(['AP1-12-3-1-K6', 'AP1-12-3-2-K3', 'AP1-12-3-3-K6', 'AP1-5-2-3-K1', 'AP1-5-2-3-K2', 'AP1-5-2-3-K4', 'AP1-5-2-3-K6', 'AP1-5-2-3-K7', 'AP1-5-2-3-K8']);
   for (const id of spIds) {
     for (const k of koennenVon(id)) {
       if (nichtImTrainer.has(k)) continue;
@@ -210,7 +208,7 @@ test('Aufgaben: jede Art jedes Themas, viele Startwerte, Musterlösung wird ange
 
 test('Aufgaben: Zahlensysteme – Aufgabentext und Antwort passen zusammen', () => {
   for (let s = 1; s < 400; s++) {
-    const a = erzeugeAufgabe('zahlensysteme', zufall(s), { sp: 'AP1-4-2-1' });
+    const a = erzeugeAufgabe('zahlensysteme', zufall(s), { sp: 'AP1-12-3-1' });
     const d = a.text.match(/Dezimalzahl \*\*([\d.]+)\*\*/);
     if (d) assert.equal(a.felder[0].erwartet, Number(d[1].replace(/\./g, '')));
     const h = a.text.match(/Hexadezimalzahl \*\*([0-9A-F]+)\*\*/);
@@ -235,16 +233,16 @@ test('Aufgaben: Stichproben gegen Hand-Rechnung', () => {
   }
   // Netzteil: das gewählte Netzteil ist das kleinste über dem Bedarf
   for (let s = 1; s < 100; s++) {
-    const a = erzeugeAufgabe('strom', zufall(s), { sp: 'AP1-4-2-3', arten: ['netzteil'] });
+    const a = erzeugeAufgabe('strom', zufall(s), { sp: 'AP1-12-3-3', arten: ['netzteil'] });
     const bedarf = a.felder[1].erwartet;
     const nt = Number(a.felder[2].erwartet);
     assert.ok(nt >= bedarf && nt - bedarf < 100, `${nt} W für ${bedarf} W`);
   }
   // Steckdose und Speicherkarte: Entscheidung eindeutig
   for (let s = 1; s < 100; s++) {
-    const st = erzeugeAufgabe('strom', zufall(s), { sp: 'AP1-4-2-3', arten: ['steckdose'] });
+    const st = erzeugeAufgabe('strom', zufall(s), { sp: 'AP1-12-3-3', arten: ['steckdose'] });
     assert.equal(st.felder[2].erwartet, st.felder[1].erwartet > 3680 ? 'ja' : 'nein');
-    const sk = erzeugeAufgabe('speicher', zufall(s), { sp: 'AP1-4-2-2', arten: ['reicht'] });
+    const sk = erzeugeAufgabe('speicher', zufall(s), { sp: 'AP1-12-3-2', arten: ['reicht'] });
     const karte = Number(sk.text.match(/\*\*(\d+) GB\*\*/)[1]);
     assert.equal(sk.felder[1].erwartet, sk.felder[0].erwartet * 1024 ** 3 <= karte * 1e9 ? 'ja' : 'nein');
   }

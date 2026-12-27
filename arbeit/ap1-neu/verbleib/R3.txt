@@ -1,0 +1,20 @@
+AP1-3-1-4-K1 -> K4
+AP1-3-1-4-K2 -> K3
+AP1-3-1-4-K3 -> K5
+AP1-3-1-4-K4 -> K4 + K7
+AP1-3-1-4-K5 -> nachschlagen | Die Pflichtangaben waren in keiner der elf Prüfungen verlangt. Im Katalog ist nur eine Musterrechnung abgedruckt.
+AP1-3-1-4-K6 -> K6
+AP1-3-1-4-K7 -> K5
+AP1-3-1-4-K9 -> nachschlagen | Der ganze Ablauf einer Beschaffung war in keiner der elf Prüfungen verlangt. Der Katalog nennt für die AP1 nur einzelne Schritte daraus, z. B. Angebote einholen und bewerten.
+AP1-3-1-4-K10 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Der Zahlungsverzug kommt mit dem Thema „Wenn der Vertrag nicht erfüllt wird“ wieder in den Lernplan.
+AP1-3-1-6-K1 -> K7
+AP1-3-1-6-K2 -> K8
+AP1-3-1-6-K3 -> K8
+AP1-3-2-2-K1 -> R1-K3 + nachschlagen | Ganze Pakete und gleiche Zeiträume stehen im Thema „Kosten rechnen“. Als eigene Aufgabe zum Angebotsvergleich kam das in keiner der elf Prüfungen vor.
+AP1-3-2-2-K2 -> R4-K5
+AP1-3-2-2-K3 -> R4-K5 + nachschlagen | Der rechnerische Vergleich steht im Thema „Nutzwertanalyse“ in einem Satz. Als eigene Aufgabe kam er in keiner der elf Prüfungen vor.
+AP1-3-2-2-K4 -> K1 + K2
+AP1-3-2-2-K5 -> R4-K5
+AP1-3-2-2-K6 -> nachschlagen | In 2023H stand die Antwort in einem englischen Text. Das übst du beim Thema „Englische Fachtexte verstehen“.
+AP1-3-2-2-K7 -> nachschlagen | In 2023H stand die Antwort in einem englischen Text. Das übst du beim Thema „Englische Fachtexte verstehen“.
+AP1-3-2-2-K8 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.

@@ -1,7 +1,7 @@
 // „gelernt“ und „sitzt“ als Marke; offene Themen und Themen ohne Aufgaben-Wiederholung zeigen nichts.
 
 import { inhalt } from '../../daten/inhalt.js';
-import { themenZustand } from '../../lernstand/ableiten.js';
+import { themenZustand, sitztStand } from '../../lernstand/ableiten.js';
 import { SITZT_NACH } from '../../lernstand/regeln.js';
 import { Marke } from '../../ui/bausteine.jsx';
 
@@ -12,12 +12,13 @@ export function ZustandMarke({ stand, id, nurSitzt }) {
   if (z === 'offen' || (nurSitzt && z !== 'sitzt')) return null;
   if (z === 'sitzt')
     return (
-      <Marke ton="gut" icon="circle-check" tip={`Du hast mindestens ${SITZT_NACH} Tage nach dem Lernen noch eine Aufgabe dazu geschafft.`}>
+      <Marke ton="gut" icon="circle-check" tip={`Jede Aussage kam mindestens ${SITZT_NACH} Tage nach dem Abhaken in einer geschafften Aufgabe vor, und nichts wackelt.`}>
         Sitzt
       </Marke>
     );
+  const s = sitztStand(stand, inhalt, id);
   return (
-    <Marke ton="neutral" tip={`Abgehakt. „Sitzt“ gibt es für eine geschaffte Aufgabe mindestens ${SITZT_NACH} Tage später.`}>
+    <Marke ton="neutral" tip={`Abgehakt. Für „Sitzt“ fehlt der Nachweis bei ${s.offen.length} von ${s.gesamt} Aussagen: Jede muss mindestens ${SITZT_NACH} Tage nach dem Abhaken in einer geschafften Aufgabe vorkommen.`}>
       Gelernt
     </Marke>
   );

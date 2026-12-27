@@ -5,5 +5,6 @@ import pruefungsnah from './code.js';
 import erklaeren from './fehler.js';
 import sprachen from './sprachen.js';
 import datenbank from './datenbank.js';
+import { RECHNEN } from './rechnen/index.js';
 
-export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank };
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN };
