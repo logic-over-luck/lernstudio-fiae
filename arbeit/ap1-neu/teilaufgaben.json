@@ -1,0 +1,2144 @@
+[
+{
+"id": "2021H-A1-a",
+"ex": "2021H",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 102
+},
+{
+"id": "2021H-A1-b",
+"ex": "2021H",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 131
+},
+{
+"id": "2021H-A1-c",
+"ex": "2021H",
+"punkte": 14.0,
+"op": "eintragen",
+"zeile": 164
+},
+{
+"id": "2021H-A1-d",
+"ex": "2021H",
+"punkte": 1.0,
+"op": "markieren",
+"zeile": 206
+},
+{
+"id": "2021H-A1-e",
+"ex": "2021H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 227
+},
+{
+"id": "2021H-A2-a",
+"ex": "2021H",
+"punkte": 6.0,
+"op": "errechnen",
+"zeile": 266
+},
+{
+"id": "2021H-A2-b",
+"ex": "2021H",
+"punkte": 4.0,
+"op": "berechnen",
+"zeile": 305
+},
+{
+"id": "2021H-A2-c",
+"ex": "2021H",
+"punkte": 3.0,
+"op": "Vorschläge machen",
+"zeile": 337
+},
+{
+"id": "2021H-A2-d",
+"ex": "2021H",
+"punkte": 4.0,
+"op": "nachweisen",
+"zeile": 362
+},
+{
+"id": "2021H-A2-e",
+"ex": "2021H",
+"punkte": 8.0,
+"op": "korrigieren",
+"zeile": 391
+},
+{
+"id": "2021H-A3-a",
+"ex": "2021H",
+"punkte": 5.0,
+"op": "benennen",
+"zeile": 482
+},
+{
+"id": "2021H-A3-ba",
+"ex": "2021H",
+"punkte": 2.0,
+"op": "berechnen",
+"zeile": 518
+},
+{
+"id": "2021H-A3-bb",
+"ex": "2021H",
+"punkte": 2.0,
+"op": "ermitteln",
+"zeile": 541
+},
+{
+"id": "2021H-A3-c",
+"ex": "2021H",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 566
+},
+{
+"id": "2021H-A3-d",
+"ex": "2021H",
+"punkte": 6.0,
+"op": "beschreiben",
+"zeile": 601
+},
+{
+"id": "2021H-A3-e",
+"ex": "2021H",
+"punkte": 7.0,
+"op": "erklären, begründen",
+"zeile": 633
+},
+{
+"id": "2021H-A4-a",
+"ex": "2021H",
+"punkte": 6.0,
+"op": "zuordnen (ankreuzen), begründen",
+"zeile": 679
+},
+{
+"id": "2021H-A4-b",
+"ex": "2021H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 718
+},
+{
+"id": "2021H-A4-c",
+"ex": "2021H",
+"punkte": 6.0,
+"op": "begründen (Begründung hinzufügen)",
+"zeile": 745
+},
+{
+"id": "2021H-A4-d",
+"ex": "2021H",
+"punkte": 2.0,
+"op": "Auskunft geben, benennen",
+"zeile": 800
+},
+{
+"id": "2021H-A4-e",
+"ex": "2021H",
+"punkte": 4.0,
+"op": "anführen, beschreiben",
+"zeile": 825
+},
+{
+"id": "2021H-A4-fa",
+"ex": "2021H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 856
+},
+{
+"id": "2021H-A4-fb",
+"ex": "2021H",
+"punkte": 2.0,
+"op": "unterbreiten (Vorschlag)",
+"zeile": 881
+},
+{
+"id": "2022F-A1-aa",
+"ex": "2022F",
+"punkte": 6.0,
+"op": "vermerken",
+"zeile": 61
+},
+{
+"id": "2022F-A1-ab",
+"ex": "2022F",
+"punkte": 3.0,
+"op": "ergänzen",
+"zeile": 94
+},
+{
+"id": "2022F-A1-b",
+"ex": "2022F",
+"punkte": 9.0,
+"op": "wählen, beschreiben",
+"zeile": 132
+},
+{
+"id": "2022F-A1-ca",
+"ex": "2022F",
+"punkte": 6.0,
+"op": "schildern",
+"zeile": 189
+},
+{
+"id": "2022F-A1-cb",
+"ex": "2022F",
+"punkte": 1.0,
+"op": "",
+"zeile": 224
+},
+{
+"id": "2022F-A2-aa",
+"ex": "2022F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 270
+},
+{
+"id": "2022F-A2-ab",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 294
+},
+{
+"id": "2022F-A2-b",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "erläutern",
+"zeile": 317
+},
+{
+"id": "2022F-A2-c",
+"ex": "2022F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 339
+},
+{
+"id": "2022F-A2-d",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 373
+},
+{
+"id": "2022F-A2-e",
+"ex": "2022F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 402
+},
+{
+"id": "2022F-A2-fa",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 453
+},
+{
+"id": "2022F-A2-fb",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 474
+},
+{
+"id": "2022F-A2-ga",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "erläutern",
+"zeile": 516
+},
+{
+"id": "2022F-A2-gb",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 537
+},
+{
+"id": "2022F-A2-gc",
+"ex": "2022F",
+"punkte": 1.0,
+"op": "angeben",
+"zeile": 558
+},
+{
+"id": "2022F-A3-a",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 583
+},
+{
+"id": "2022F-A3-b",
+"ex": "2022F",
+"punkte": 3.0,
+"op": "nennen, geben",
+"zeile": 607
+},
+{
+"id": "2022F-A3-c",
+"ex": "2022F",
+"punkte": 6.0,
+"op": "ergänzen",
+"zeile": 639
+},
+{
+"id": "2022F-A3-d",
+"ex": "2022F",
+"punkte": 4.0,
+"op": "benennen, interpretieren",
+"zeile": 678
+},
+{
+"id": "2022F-A3-ea",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 750
+},
+{
+"id": "2022F-A3-eb",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 771
+},
+{
+"id": "2022F-A3-fa",
+"ex": "2022F",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 808
+},
+{
+"id": "2022F-A3-fb",
+"ex": "2022F",
+"punkte": 3.0,
+"op": "angeben",
+"zeile": 830
+},
+{
+"id": "2022F-A3-fc",
+"ex": "2022F",
+"punkte": 2.0,
+"op": "benennen",
+"zeile": 858
+},
+{
+"id": "2022F-A4-a",
+"ex": "2022F",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 905
+},
+{
+"id": "2022F-A4-b",
+"ex": "2022F",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 938
+},
+{
+"id": "2022F-A4-c",
+"ex": "2022F",
+"punkte": 5.0,
+"op": "",
+"zeile": 973
+},
+{
+"id": "2022F-A4-d",
+"ex": "2022F",
+"punkte": 9.0,
+"op": "eintragen",
+"zeile": 1006
+},
+{
+"id": "2022F-A4-e",
+"ex": "2022F",
+"punkte": 4.0,
+"op": "berechnen, aufrunden, angeben",
+"zeile": 1074
+},
+{
+"id": "2022H-A1-aa",
+"ex": "2022H",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 47
+},
+{
+"id": "2022H-A1-ab",
+"ex": "2022H",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 68
+},
+{
+"id": "2022H-A1-b",
+"ex": "2022H",
+"punkte": 6.0,
+"op": "beschreiben",
+"zeile": 90
+},
+{
+"id": "2022H-A1-c",
+"ex": "2022H",
+"punkte": 3.0,
+"op": "beschreiben",
+"zeile": 132
+},
+{
+"id": "2022H-A1-d",
+"ex": "2022H",
+"punkte": 5.0,
+"op": "nennen",
+"zeile": 158
+},
+{
+"id": "2022H-A1-e",
+"ex": "2022H",
+"punkte": 5.0,
+"op": "berechnen",
+"zeile": 186
+},
+{
+"id": "2022H-A1-f",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "angeben, begründen",
+"zeile": 214
+},
+{
+"id": "2022H-A2-a",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "ermitteln",
+"zeile": 253
+},
+{
+"id": "2022H-A2-ba",
+"ex": "2022H",
+"punkte": 4.0,
+"op": "ermitteln",
+"zeile": 287
+},
+{
+"id": "2022H-A2-bb",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "ermitteln, runden",
+"zeile": 322
+},
+{
+"id": "2022H-A2-ca",
+"ex": "2022H",
+"punkte": 4.0,
+"op": "berechnen",
+"zeile": 372
+},
+{
+"id": "2022H-A2-cb",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "ermitteln",
+"zeile": 401
+},
+{
+"id": "2022H-A2-cc",
+"ex": "2022H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 430
+},
+{
+"id": "2022H-A2-d",
+"ex": "2022H",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 456
+},
+{
+"id": "2022H-A2-e",
+"ex": "2022H",
+"punkte": 4.0,
+"op": "gegenüberstellen",
+"zeile": 488
+},
+{
+"id": "2022H-A3-a",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 526
+},
+{
+"id": "2022H-A3-b",
+"ex": "2022H",
+"punkte": 4.0,
+"op": "identifizieren, angeben",
+"zeile": 553
+},
+{
+"id": "2022H-A3-c",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "angeben",
+"zeile": 579
+},
+{
+"id": "2022H-A3-d",
+"ex": "2022H",
+"punkte": 6.0,
+"op": "vergeben",
+"zeile": 600
+},
+{
+"id": "2022H-A3-e",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "angeben",
+"zeile": 645
+},
+{
+"id": "2022H-A3-f",
+"ex": "2022H",
+"punkte": 2.0,
+"op": "angeben, benennen",
+"zeile": 667
+},
+{
+"id": "2022H-A3-g",
+"ex": "2022H",
+"punkte": 10.0,
+"op": "berechnen, bewerten, durchführen, entscheiden",
+"zeile": 690
+},
+{
+"id": "2022H-A4-aa",
+"ex": "2022H",
+"punkte": 3.0,
+"op": "angeben",
+"zeile": 852
+},
+{
+"id": "2022H-A4-ab",
+"ex": "2022H",
+"punkte": 4.0,
+"op": "angeben",
+"zeile": 876
+},
+{
+"id": "2022H-A4-ac",
+"ex": "2022H",
+"punkte": 4.0,
+"op": "angeben",
+"zeile": 903
+},
+{
+"id": "2022H-A4-b",
+"ex": "2022H",
+"punkte": 7.0,
+"op": "ergänzen, erstellen",
+"zeile": 932
+},
+{
+"id": "2022H-A4-c",
+"ex": "2022H",
+"punkte": 6.0,
+"op": "vervollständigen",
+"zeile": 982
+},
+{
+"id": "2023F-A1-a",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 84
+},
+{
+"id": "2023F-A1-b",
+"ex": "2023F",
+"punkte": 16.0,
+"op": "analysieren, ergänzen, berechnen",
+"zeile": 119
+},
+{
+"id": "2023F-A1-c",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "entscheiden, begründen",
+"zeile": 169
+},
+{
+"id": "2023F-A1-d",
+"ex": "2023F",
+"punkte": 2.0,
+"op": "angeben, begründen",
+"zeile": 194
+},
+{
+"id": "2023F-A2-aa",
+"ex": "2023F",
+"punkte": 10.0,
+"op": "ermitteln",
+"zeile": 254
+},
+{
+"id": "2023F-A2-ab",
+"ex": "2023F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 297
+},
+{
+"id": "2023F-A2-ba",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "beschreiben, erklären",
+"zeile": 328
+},
+{
+"id": "2023F-A2-bb",
+"ex": "2023F",
+"punkte": 3.0,
+"op": "vergleichen, ermitteln",
+"zeile": 352
+},
+{
+"id": "2023F-A2-bc",
+"ex": "2023F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 377
+},
+{
+"id": "2023F-A2-bd",
+"ex": "2023F",
+"punkte": 2.0,
+"op": "erläutern",
+"zeile": 406
+},
+{
+"id": "2023F-A3-a",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "benennen, beschreiben",
+"zeile": 431
+},
+{
+"id": "2023F-A3-ba",
+"ex": "2023F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 481
+},
+{
+"id": "2023F-A3-bb",
+"ex": "2023F",
+"punkte": 2.0,
+"op": "erklären",
+"zeile": 507
+},
+{
+"id": "2023F-A3-bc",
+"ex": "2023F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 528
+},
+{
+"id": "2023F-A3-bd",
+"ex": "2023F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 555
+},
+{
+"id": "2023F-A3-be",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 581
+},
+{
+"id": "2023F-A3-ca",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 609
+},
+{
+"id": "2023F-A3-cb",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 630
+},
+{
+"id": "2023F-A4-a",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "angeben",
+"zeile": 655
+},
+{
+"id": "2023F-A4-ba",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 694
+},
+{
+"id": "2023F-A4-bb",
+"ex": "2023F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 717
+},
+{
+"id": "2023F-A4-c",
+"ex": "2023F",
+"punkte": 8.0,
+"op": "erstellen",
+"zeile": 756
+},
+{
+"id": "2023F-A4-da",
+"ex": "2023F",
+"punkte": 3.0,
+"op": "ermitteln, erstellen",
+"zeile": 936
+},
+{
+"id": "2023F-A4-db",
+"ex": "2023F",
+"punkte": 4.0,
+"op": "ermitteln, erstellen",
+"zeile": 961
+},
+{
+"id": "2023H-A1-a",
+"ex": "2023H",
+"punkte": 6.0,
+"op": "ergänzen",
+"zeile": 47
+},
+{
+"id": "2023H-A1-ba",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 98
+},
+{
+"id": "2023H-A1-bb",
+"ex": "2023H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 124
+},
+{
+"id": "2023H-A1-c",
+"ex": "2023H",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 151
+},
+{
+"id": "2023H-A1-da",
+"ex": "2023H",
+"punkte": 1.0,
+"op": "benennen",
+"zeile": 192
+},
+{
+"id": "2023H-A1-db",
+"ex": "2023H",
+"punkte": 1.0,
+"op": "benennen",
+"zeile": 213
+},
+{
+"id": "2023H-A1-dc",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 234
+},
+{
+"id": "2023H-A1-e",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "beurteilen",
+"zeile": 259
+},
+{
+"id": "2023H-A2-a",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "nennen, begründen",
+"zeile": 298
+},
+{
+"id": "2023H-A2-b",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "erläutern",
+"zeile": 329
+},
+{
+"id": "2023H-A2-c",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 356
+},
+{
+"id": "2023H-A2-d",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "eintragen",
+"zeile": 385
+},
+{
+"id": "2023H-A2-e",
+"ex": "2023H",
+"punkte": 5.0,
+"op": "berechnen",
+"zeile": 423
+},
+{
+"id": "2023H-A2-f",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "formulieren",
+"zeile": 459
+},
+{
+"id": "2023H-A3-a",
+"ex": "2023H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 494
+},
+{
+"id": "2023H-A3-b",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 515
+},
+{
+"id": "2023H-A3-ca",
+"ex": "2023H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 557
+},
+{
+"id": "2023H-A3-cb",
+"ex": "2023H",
+"punkte": 3.0,
+"op": "beurteilen, nennen",
+"zeile": 578
+},
+{
+"id": "2023H-A3-cc",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 614
+},
+{
+"id": "2023H-A3-cd",
+"ex": "2023H",
+"punkte": 2.0,
+"op": "beurteilen",
+"zeile": 638
+},
+{
+"id": "2023H-A3-da",
+"ex": "2023H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 663
+},
+{
+"id": "2023H-A3-db",
+"ex": "2023H",
+"punkte": 3.0,
+"op": "beschreiben",
+"zeile": 684
+},
+{
+"id": "2023H-A4-aa",
+"ex": "2023H",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 785
+},
+{
+"id": "2023H-A4-ab",
+"ex": "2023H",
+"punkte": 3.0,
+"op": "in Reihenfolge bringen, eintragen",
+"zeile": 817
+},
+{
+"id": "2023H-A4-ba",
+"ex": "2023H",
+"punkte": 6.0,
+"op": "erstellen, einzeichnen",
+"zeile": 861
+},
+{
+"id": "2023H-A4-bb",
+"ex": "2023H",
+"punkte": 1.0,
+"op": "ermitteln",
+"zeile": 904
+},
+{
+"id": "2023H-A4-bc",
+"ex": "2023H",
+"punkte": 1.0,
+"op": "ermitteln",
+"zeile": 925
+},
+{
+"id": "2023H-A4-ca",
+"ex": "2023H",
+"punkte": 5.0,
+"op": "ergänzen",
+"zeile": 971
+},
+{
+"id": "2023H-A4-cb",
+"ex": "2023H",
+"punkte": 2.0,
+"op": "erstellen",
+"zeile": 998
+},
+{
+"id": "2023H-A4-cc",
+"ex": "2023H",
+"punkte": 3.0,
+"op": "erstellen",
+"zeile": 1023
+},
+{
+"id": "2023H-A4-cd",
+"ex": "2023H",
+"punkte": 3.0,
+"op": "analysieren, beschreiben",
+"zeile": 1048
+},
+{
+"id": "2024F-A1-aa",
+"ex": "2024F",
+"punkte": 4.0,
+"op": "ermitteln",
+"zeile": 61
+},
+{
+"id": "2024F-A1-ab",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "auswählen",
+"zeile": 95
+},
+{
+"id": "2024F-A1-b",
+"ex": "2024F",
+"punkte": 7.0,
+"op": "berechnen, angeben",
+"zeile": 120
+},
+{
+"id": "2024F-A1-c",
+"ex": "2024F",
+"punkte": 4.0,
+"op": "zuordnen",
+"zeile": 157
+},
+{
+"id": "2024F-A1-d",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "erläutern, begründen",
+"zeile": 202
+},
+{
+"id": "2024F-A1-e",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 227
+},
+{
+"id": "2024F-A1-fa",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 259
+},
+{
+"id": "2024F-A1-fb",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "angeben",
+"zeile": 282
+},
+{
+"id": "2024F-A2-a",
+"ex": "2024F",
+"punkte": 4.0,
+"op": "interpretieren",
+"zeile": 338
+},
+{
+"id": "2024F-A2-b",
+"ex": "2024F",
+"punkte": 4.0,
+"op": "benennen, zuordnen",
+"zeile": 370
+},
+{
+"id": "2024F-A2-c",
+"ex": "2024F",
+"punkte": 5.0,
+"op": "nennen",
+"zeile": 416
+},
+{
+"id": "2024F-A2-d",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 447
+},
+{
+"id": "2024F-A2-e",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 470
+},
+{
+"id": "2024F-A2-f",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "angeben",
+"zeile": 495
+},
+{
+"id": "2024F-A2-g",
+"ex": "2024F",
+"punkte": 4.0,
+"op": "zuordnen",
+"zeile": 519
+},
+{
+"id": "2024F-A3-a",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 558
+},
+{
+"id": "2024F-A3-b",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 586
+},
+{
+"id": "2024F-A3-c",
+"ex": "2024F",
+"punkte": 4.0,
+"op": "erläutern",
+"zeile": 614
+},
+{
+"id": "2024F-A3-da",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "berechnen",
+"zeile": 643
+},
+{
+"id": "2024F-A3-db",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "berechnen",
+"zeile": 664
+},
+{
+"id": "2024F-A3-dc",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "berechnen",
+"zeile": 687
+},
+{
+"id": "2024F-A3-e",
+"ex": "2024F",
+"punkte": 4.0,
+"op": "berechnen, benennen",
+"zeile": 708
+},
+{
+"id": "2024F-A3-f",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "berechnen",
+"zeile": 743
+},
+{
+"id": "2024F-A4-a",
+"ex": "2024F",
+"punkte": 6.0,
+"op": "nennen, hinweisen, ergänzen",
+"zeile": 782
+},
+{
+"id": "2024F-A4-b",
+"ex": "2024F",
+"punkte": 2.0,
+"op": "erklären",
+"zeile": 823
+},
+{
+"id": "2024F-A4-c",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 850
+},
+{
+"id": "2024F-A4-da",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 901
+},
+{
+"id": "2024F-A4-db",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "zuweisen",
+"zeile": 922
+},
+{
+"id": "2024F-A4-e",
+"ex": "2024F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 943
+},
+{
+"id": "2024F-A4-f",
+"ex": "2024F",
+"punkte": 6.0,
+"op": "berechnen, angeben, runden, darstellen",
+"zeile": 974
+},
+{
+"id": "2024H-A1-a",
+"ex": "2024H",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 29
+},
+{
+"id": "2024H-A1-b",
+"ex": "2024H",
+"punkte": 3.0,
+"op": "beschreiben",
+"zeile": 56
+},
+{
+"id": "2024H-A1-c",
+"ex": "2024H",
+"punkte": 4.0,
+"op": "begründen",
+"zeile": 91
+},
+{
+"id": "2024H-A1-da",
+"ex": "2024H",
+"punkte": 2.0,
+"op": "begründen",
+"zeile": 131
+},
+{
+"id": "2024H-A1-db",
+"ex": "2024H",
+"punkte": 4.0,
+"op": "markieren, anpassen",
+"zeile": 153
+},
+{
+"id": "2024H-A1-dc",
+"ex": "2024H",
+"punkte": 5.0,
+"op": "beschreiben",
+"zeile": 183
+},
+{
+"id": "2024H-A1-dd",
+"ex": "2024H",
+"punkte": 4.0,
+"op": "angeben, nennen",
+"zeile": 211
+},
+{
+"id": "2024H-A2-a",
+"ex": "2024H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 245
+},
+{
+"id": "2024H-A2-b",
+"ex": "2024H",
+"punkte": 3.0,
+"op": "nennen, begründen",
+"zeile": 272
+},
+{
+"id": "2024H-A2-c",
+"ex": "2024H",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 299
+},
+{
+"id": "2024H-A2-d",
+"ex": "2024H",
+"punkte": 5.0,
+"op": "ergänzen",
+"zeile": 323
+},
+{
+"id": "2024H-A2-e",
+"ex": "2024H",
+"punkte": 6.0,
+"op": "ermitteln, begründen",
+"zeile": 368
+},
+{
+"id": "2024H-A2-f",
+"ex": "2024H",
+"punkte": 6.0,
+"op": "berechnen, angeben",
+"zeile": 415
+},
+{
+"id": "2024H-A3-a",
+"ex": "2024H",
+"punkte": 7.0,
+"op": "ermitteln",
+"zeile": 456
+},
+{
+"id": "2024H-A3-ba",
+"ex": "2024H",
+"punkte": 3.0,
+"op": "erklären",
+"zeile": 525
+},
+{
+"id": "2024H-A3-bb",
+"ex": "2024H",
+"punkte": 2.0,
+"op": "begründen",
+"zeile": 555
+},
+{
+"id": "2024H-A3-bc",
+"ex": "2024H",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 576
+},
+{
+"id": "2024H-A3-ca",
+"ex": "2024H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 609
+},
+{
+"id": "2024H-A3-cb",
+"ex": "2024H",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 630
+},
+{
+"id": "2024H-A3-cc",
+"ex": "2024H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 656
+},
+{
+"id": "2024H-A3-cd",
+"ex": "2024H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 681
+},
+{
+"id": "2024H-A4-a",
+"ex": "2024H",
+"punkte": 6.0,
+"op": "erklären, anführen",
+"zeile": 713
+},
+{
+"id": "2024H-A4-b",
+"ex": "2024H",
+"punkte": 6.0,
+"op": "erweitern, angeben",
+"zeile": 746
+},
+{
+"id": "2024H-A4-c",
+"ex": "2024H",
+"punkte": 6.0,
+"op": "beschreiben",
+"zeile": 785
+},
+{
+"id": "2024H-A4-d",
+"ex": "2024H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 814
+},
+{
+"id": "2024H-A4-e",
+"ex": "2024H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 842
+},
+{
+"id": "2025F-A1-aa",
+"ex": "2025F",
+"punkte": 6.0,
+"op": "vervollständigen, bestimmen",
+"zeile": 66
+},
+{
+"id": "2025F-A1-ab",
+"ex": "2025F",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 103
+},
+{
+"id": "2025F-A1-ac",
+"ex": "2025F",
+"punkte": 3.0,
+"op": "berechnen, runden",
+"zeile": 124
+},
+{
+"id": "2025F-A1-b",
+"ex": "2025F",
+"punkte": 4.0,
+"op": "zuordnen",
+"zeile": 155
+},
+{
+"id": "2025F-A1-c",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "benennen",
+"zeile": 193
+},
+{
+"id": "2025F-A1-d",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "ergänzen",
+"zeile": 223
+},
+{
+"id": "2025F-A1-ea",
+"ex": "2025F",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 262
+},
+{
+"id": "2025F-A1-eb",
+"ex": "2025F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 288
+},
+{
+"id": "2025F-A2-aa",
+"ex": "2025F",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 324
+},
+{
+"id": "2025F-A2-ab",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 345
+},
+{
+"id": "2025F-A2-ba",
+"ex": "2025F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 370
+},
+{
+"id": "2025F-A2-bb",
+"ex": "2025F",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 397
+},
+{
+"id": "2025F-A2-bc",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 418
+},
+{
+"id": "2025F-A2-c",
+"ex": "2025F",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 443
+},
+{
+"id": "2025F-A2-da",
+"ex": "2025F",
+"punkte": 4.0,
+"op": "erläutern",
+"zeile": 475
+},
+{
+"id": "2025F-A2-db",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "angeben",
+"zeile": 502
+},
+{
+"id": "2025F-A3-aa",
+"ex": "2025F",
+"punkte": 9.0,
+"op": "eintragen",
+"zeile": 582
+},
+{
+"id": "2025F-A3-ab",
+"ex": "2025F",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 622
+},
+{
+"id": "2025F-A3-b",
+"ex": "2025F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 643
+},
+{
+"id": "2025F-A3-c",
+"ex": "2025F",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 665
+},
+{
+"id": "2025F-A3-d",
+"ex": "2025F",
+"punkte": 6.0,
+"op": "berechnen, angeben",
+"zeile": 694
+},
+{
+"id": "2025F-A3-e",
+"ex": "2025F",
+"punkte": 8.0,
+"op": "angeben",
+"zeile": 738
+},
+{
+"id": "2025F-A4-a",
+"ex": "2025F",
+"punkte": 6.0,
+"op": "wählen, beschreiben",
+"zeile": 826
+},
+{
+"id": "2025F-A4-b",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "erläutern",
+"zeile": 885
+},
+{
+"id": "2025F-A4-c",
+"ex": "2025F",
+"punkte": 4.0,
+"op": "errechnen, berücksichtigen",
+"zeile": 911
+},
+{
+"id": "2025F-A4-d",
+"ex": "2025F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 940
+},
+{
+"id": "2025F-A4-ea",
+"ex": "2025F",
+"punkte": 3.0,
+"op": "angeben",
+"zeile": 986
+},
+{
+"id": "2025F-A4-eb",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "begründen",
+"zeile": 1033
+},
+{
+"id": "2025F-A4-fa",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "erklären",
+"zeile": 1058
+},
+{
+"id": "2025F-A4-fb",
+"ex": "2025F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 1081
+},
+{
+"id": "2025H-A1-a",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "nennen",
+"zeile": 94
+},
+{
+"id": "2025H-A1-b",
+"ex": "2025H",
+"punkte": 6.0,
+"op": "beschreiben",
+"zeile": 119
+},
+{
+"id": "2025H-A1-ca",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "berechnen, runden",
+"zeile": 151
+},
+{
+"id": "2025H-A1-cb",
+"ex": "2025H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 172
+},
+{
+"id": "2025H-A1-da",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 206
+},
+{
+"id": "2025H-A1-db",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 234
+},
+{
+"id": "2025H-A1-ea",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 262
+},
+{
+"id": "2025H-A1-eb",
+"ex": "2025H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 290
+},
+{
+"id": "2025H-A2-a",
+"ex": "2025H",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 325
+},
+{
+"id": "2025H-A2-ba",
+"ex": "2025H",
+"punkte": 9.0,
+"op": "erstellen",
+"zeile": 359
+},
+{
+"id": "2025H-A2-bb",
+"ex": "2025H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 435
+},
+{
+"id": "2025H-A2-ca",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "ermitteln, runden, Rechenweg angeben",
+"zeile": 467
+},
+{
+"id": "2025H-A2-cb",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "ermitteln, runden, Rechenweg angeben",
+"zeile": 490
+},
+{
+"id": "2025H-A2-cc",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "ermitteln",
+"zeile": 520
+},
+{
+"id": "2025H-A3-a",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "begründen, nennen",
+"zeile": 549
+},
+{
+"id": "2025H-A3-b",
+"ex": "2025H",
+"punkte": 4.0,
+"op": "ergänzen",
+"zeile": 575
+},
+{
+"id": "2025H-A3-c",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 608
+},
+{
+"id": "2025H-A3-d",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 635
+},
+{
+"id": "2025H-A3-ea",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "ermitteln",
+"zeile": 661
+},
+{
+"id": "2025H-A3-eb",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "begründen",
+"zeile": 683
+},
+{
+"id": "2025H-A3-f",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "konfigurieren",
+"zeile": 708
+},
+{
+"id": "2025H-A3-g",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "auswählen, begründen",
+"zeile": 750
+},
+{
+"id": "2025H-A3-h",
+"ex": "2025H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 789
+},
+{
+"id": "2025H-A4-aa",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 850
+},
+{
+"id": "2025H-A4-ab",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 871
+},
+{
+"id": "2025H-A4-ac",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 892
+},
+{
+"id": "2025H-A4-b",
+"ex": "2025H",
+"punkte": 8.0,
+"op": "modellieren, angeben, zuordnen",
+"zeile": 913
+},
+{
+"id": "2025H-A4-ca",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 995
+},
+{
+"id": "2025H-A4-cb",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "Schreibtischtest durchführen, angeben",
+"zeile": 1027
+},
+{
+"id": "2025H-A4-da",
+"ex": "2025H",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 1075
+},
+{
+"id": "2025H-A4-db",
+"ex": "2025H",
+"punkte": 2.0,
+"op": "korrigieren",
+"zeile": 1098
+},
+{
+"id": "2026F-A1-aa",
+"ex": "2026F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 58
+},
+{
+"id": "2026F-A1-ab",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 84
+},
+{
+"id": "2026F-A1-ac",
+"ex": "2026F",
+"punkte": 4.0,
+"op": "auswählen, berechnen",
+"zeile": 117
+},
+{
+"id": "2026F-A1-ad",
+"ex": "2026F",
+"punkte": 4.0,
+"op": "berechnen, runden, Rechenweg angeben",
+"zeile": 146
+},
+{
+"id": "2026F-A1-b",
+"ex": "2026F",
+"punkte": 5.0,
+"op": "berechnen, aufrunden, Rechenweg angeben",
+"zeile": 168
+},
+{
+"id": "2026F-A1-ca",
+"ex": "2026F",
+"punkte": 1.0,
+"op": "nennen",
+"zeile": 212
+},
+{
+"id": "2026F-A1-cb",
+"ex": "2026F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 233
+},
+{
+"id": "2026F-A1-cc",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "verbinden",
+"zeile": 254
+},
+{
+"id": "2026F-A2-a",
+"ex": "2026F",
+"punkte": 4.0,
+"op": "errechnen",
+"zeile": 282
+},
+{
+"id": "2026F-A2-b",
+"ex": "2026F",
+"punkte": 8.0,
+"op": "ausfüllen, angeben",
+"zeile": 313
+},
+{
+"id": "2026F-A2-c",
+"ex": "2026F",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 353
+},
+{
+"id": "2026F-A2-d",
+"ex": "2026F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 382
+},
+{
+"id": "2026F-A2-e",
+"ex": "2026F",
+"punkte": 6.0,
+"op": "korrigieren, eintragen",
+"zeile": 409
+},
+{
+"id": "2026F-A3-a",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 503
+},
+{
+"id": "2026F-A3-ba",
+"ex": "2026F",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 535
+},
+{
+"id": "2026F-A3-bb",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 562
+},
+{
+"id": "2026F-A3-ca",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 595
+},
+{
+"id": "2026F-A3-cb",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 620
+},
+{
+"id": "2026F-A3-da",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 659
+},
+{
+"id": "2026F-A3-db",
+"ex": "2026F",
+"punkte": 3.0,
+"op": "nennen, beschreiben",
+"zeile": 680
+},
+{
+"id": "2026F-A3-ea",
+"ex": "2026F",
+"punkte": 3.0,
+"op": "benennen",
+"zeile": 764
+},
+{
+"id": "2026F-A3-eb",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 786
+},
+{
+"id": "2026F-A3-ec",
+"ex": "2026F",
+"punkte": 4.0,
+"op": "nennen",
+"zeile": 812
+},
+{
+"id": "2026F-A4-a",
+"ex": "2026F",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 848
+},
+{
+"id": "2026F-A4-ba",
+"ex": "2026F",
+"punkte": 5.0,
+"op": "ergänzen",
+"zeile": 881
+},
+{
+"id": "2026F-A4-bb",
+"ex": "2026F",
+"punkte": 10.0,
+"op": "berechnen",
+"zeile": 921
+},
+{
+"id": "2026F-A4-c",
+"ex": "2026F",
+"punkte": 8.0,
+"op": "ergänzen, kennzeichnen",
+"zeile": 1019
+},
+{
+"id": "2026H-A1-a",
+"ex": "2026H",
+"punkte": 7.0,
+"op": "erweitern",
+"zeile": 36
+},
+{
+"id": "2026H-A1-b",
+"ex": "2026H",
+"punkte": 4.0,
+"op": "zuordnen",
+"zeile": 99
+},
+{
+"id": "2026H-A1-c",
+"ex": "2026H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 146
+},
+{
+"id": "2026H-A1-d",
+"ex": "2026H",
+"punkte": 6.0,
+"op": "vervollständigen",
+"zeile": 171
+},
+{
+"id": "2026H-A1-e",
+"ex": "2026H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 208
+},
+{
+"id": "2026H-A2-a",
+"ex": "2026H",
+"punkte": 3.0,
+"op": "begründen, Umrechnung durchführen",
+"zeile": 247
+},
+{
+"id": "2026H-A2-ba",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "angeben",
+"zeile": 305
+},
+{
+"id": "2026H-A2-bb",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 328
+},
+{
+"id": "2026H-A2-ca",
+"ex": "2026H",
+"punkte": 3.0,
+"op": "beschreiben",
+"zeile": 364
+},
+{
+"id": "2026H-A2-cb",
+"ex": "2026H",
+"punkte": 3.0,
+"op": "angeben",
+"zeile": 401
+},
+{
+"id": "2026H-A2-cc",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "auswählen",
+"zeile": 434
+},
+{
+"id": "2026H-A2-cd",
+"ex": "2026H",
+"punkte": 4.0,
+"op": "vervollständigen",
+"zeile": 457
+},
+{
+"id": "2026H-A2-da",
+"ex": "2026H",
+"punkte": 4.0,
+"op": "ergänzen",
+"zeile": 500
+},
+{
+"id": "2026H-A2-db",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 535
+},
+{
+"id": "2026H-A3-a",
+"ex": "2026H",
+"punkte": 4.0,
+"op": "beschreiben",
+"zeile": 562
+},
+{
+"id": "2026H-A3-ba",
+"ex": "2026H",
+"punkte": 6.0,
+"op": "berechnen",
+"zeile": 622
+},
+{
+"id": "2026H-A3-bb",
+"ex": "2026H",
+"punkte": 3.0,
+"op": "erläutern",
+"zeile": 655
+},
+{
+"id": "2026H-A3-ca",
+"ex": "2026H",
+"punkte": 9.0,
+"op": "ergänzen",
+"zeile": 693
+},
+{
+"id": "2026H-A3-cb",
+"ex": "2026H",
+"punkte": 3.0,
+"op": "bestimmen",
+"zeile": 726
+},
+{
+"id": "2026H-A4-a",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 763
+},
+{
+"id": "2026H-A4-ba",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 792
+},
+{
+"id": "2026H-A4-bb",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 815
+},
+{
+"id": "2026H-A4-c",
+"ex": "2026H",
+"punkte": 6.0,
+"op": "erläutern",
+"zeile": 840
+},
+{
+"id": "2026H-A4-d",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "beschreiben",
+"zeile": 873
+},
+{
+"id": "2026H-A4-ea",
+"ex": "2026H",
+"punkte": 3.0,
+"op": "erklären",
+"zeile": 902
+},
+{
+"id": "2026H-A4-eb",
+"ex": "2026H",
+"punkte": 6.0,
+"op": "erklären",
+"zeile": 925
+},
+{
+"id": "2026H-A4-f",
+"ex": "2026H",
+"punkte": 2.0,
+"op": "nennen",
+"zeile": 952
+}
+]

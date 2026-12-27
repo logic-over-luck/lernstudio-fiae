@@ -22920,49 +22920,37 @@
       "ordner": "AP1-8",
       "block": "AP1-8-4",
       "pos": 1,
-      "titel": "Einfache ER-Modelle",
+      "titel": "ER-Modell aus einem Text ergänzen",
       "art": "Zeichnen",
       "koennen": [
         [
           "AP1-8-4-1-K1",
-          "Du kannst Entitäten als Rechtecke, Beziehungen als Rauten und Attribute als Ellipsen darstellen."
+          "Du kannst Entitäten als Rechteck, Beziehungen als Raute, Attribute als Ellipse und den Primärschlüssel unterstrichen zeichnen."
         ],
         [
           "AP1-8-4-1-K2",
-          "Du kannst aus einer Textbeschreibung Entitäten, ihre Attribute und die Beziehungen zwischen ihnen ableiten."
+          "Du kannst aus einem Text Entitäten, Attribute und Beziehungen ablesen und jedes Attribut genau einmal dort einzeichnen, wo es hingehört."
         ],
         [
           "AP1-8-4-1-K3",
-          "Du kannst im ER-Diagramm für jede Entität den Primärschlüssel ergänzen."
+          "Du kannst für jede Entität einen Primärschlüssel festlegen und unterstreichen, auch wenn der Text keinen nennt."
         ],
         [
           "AP1-8-4-1-K4",
-          "Du kannst die Kardinalitäten 1:1, 1:n und m:n aus dem Text bestimmen."
-        ],
-        [
-          "AP1-8-4-1-K5",
-          "Du kannst ein ER-Modell so ergänzen, dass jedes Attribut bei der richtigen Entität steht und keine Angabe doppelt gespeichert wird; einen Fremdschlüssel kannst du bei einer 1:n-Beziehung auf der n-Seite markieren, verlangt ist er im ER-Diagramm aber nicht, sondern erst im relationalen Modell."
-        ],
-        [
-          "AP1-8-4-1-K6",
-          "Du kannst ein bestehendes ER-Modell um eine Entität mit ihrer Beziehung erweitern."
+          "Du kannst aus dem Text die Kardinalität 1:1, 1:n oder n:m bestimmen und an die richtige Seite schreiben."
         ],
         [
           "AP1-8-4-1-K7",
-          "Du kannst Attribute, die erst durch die Beziehung entstehen, an der Beziehung einzeichnen, zum Beispiel Anzahl und Einstelldatum zwischen Pflanze und Gewächshaus."
+          "Du kannst erkennen, wann ein Attribut zur Beziehung gehört, und es an die Raute zeichnen."
         ],
         [
-          "AP1-8-4-1-K8",
-          "Du kannst erklären, wozu ein ER-Modell dient: Es stellt die bei der Analyse erhobenen Daten und ihre Beziehungen grafisch und unabhängig von einer bestimmten Datenbanksoftware dar, damit sich Auftraggeber und Entwickler vor der Umsetzung auf das Datenmodell verständigen können."
-        ],
-        [
-          "AP1-8-4-1-K9",
-          "Du kannst Entität und Entitätstyp unterscheiden: Eine Entität ist ein einzelnes, konkretes Objekt wie die Kundin mit der Kundennummer 4711, der Entitätstyp fasst gleichartige Entitäten mit denselben Attributen zusammen, zum Beispiel Kunde – ähnlich wie Objekt und Klasse."
+          "AP1-8-4-1-K6",
+          "Du kannst eine begonnene Vorlage nach dem Text vollständig ergänzen und vor der Abgabe prüfen, ob jeder Bewertungspunkt drin ist."
         ]
       ],
       "gewicht": 4.3,
       "klasse": "A",
-      "punkte": 34,
+      "punkte": 42,
       "rang": 10,
       "pruef": [
         [
@@ -22979,7 +22967,7 @@
         ],
         [
           "2025H",
-          0.5
+          1
         ],
         [
           "2026F",
@@ -22994,6 +22982,7 @@
         "2022H-A4-c",
         "2023H-A4-ca",
         "2024H-A4-b",
+        "2025H-A4-b",
         "2026F-A4-c",
         "2026H-A3-ca"
       ],
@@ -23002,134 +22991,106 @@
         "PB1-6-1-1"
       ],
       "neu": {
-        "ziel": "Ein begonnenes ER-Modell nach einer Textbeschreibung um Entitäten, Attribute, Schlüssel, Beziehungen und Kardinalitäten ergänzen.",
+        "ziel": "Ein begonnenes ER-Modell nach einem Text ergänzen: Entitäten, Attribute, Primärschlüssel, Beziehungen und Kardinalitäten.",
         "hinweis": null,
-        "kurz": "**Welche Daten braucht eine Firma – und wie hängen sie zusammen?** Hier lernst du, ein ER-Modell aus einer Textbeschreibung mit Entitäten, Attributen, Schlüsseln, Beziehungen und Kardinalitäten zu ergänzen.",
+        "kurz": "**Ein Kunde beschreibt, welche Daten er speichern will. Du machst daraus ein ER-Modell.** In den Prüfungen ist es meist angefangen und du ergänzt den Rest. Hier lernst du, wie du aus dem Text jeden Punkt holst.",
         "bautAuf": [],
         "koennen": [
           {
             "id": "AP1-8-4-1-K1",
-            "kurz": "ER-Sinnbilder: Rechteck, Raute, Ellipse",
+            "kurz": "Zeichen: Rechteck, Raute, Ellipse, Unterstrich",
             "stufe": 3,
             "herkunft": [
-              "beleg:2026H-A3-ca"
+              "beleg:2026H-A3-ca",
+              "beleg:2025H-A4-b",
+              "beleg:2022H-A4-c",
+              "katalog:AP1.04.08"
             ],
             "vorgegeben": null,
-            "erklaerung": "In der Chen-Notation:\n- **Entität:** **Rechteck** – genau genommen der Entitätstyp, also alle gleichartigen Dinge, über die Daten gespeichert werden (Kunde, Artikel, Bestellung); in der Prüfung heißt das Rechteck meist kurz „Entität“.\n- **Beziehung:** **Raute** zwischen zwei Entitäten (z. B. „bestellt“).\n- **Attribut:** **Ellipse**, mit einer Linie an der Entität (z. B. Name, Preis).",
-            "karten": 2,
+            "erklaerung": "Das sind die Zeichen der Chen-Notation:\n- **Rechteck = Entität:** ein Ding, über das Daten gespeichert werden, z. B. Kunde oder Gerät.\n- **Raute = Beziehung:** steht zwischen zwei Rechtecken. Darin steht ein Verb, z. B. „leiht“.\n- **Ellipse = Attribut:** eine Eigenschaft, z. B. Name. Sie hängt mit einer Linie an ihrer Entität.\n- **Unterstrichen = Primärschlüssel.**\nZwei Rechtecke verbindest du nie direkt, dazwischen steht immer eine Raute.",
+            "karten": 1,
             "neu": null
           },
           {
             "id": "AP1-8-4-1-K2",
-            "kurz": "Entitäten, Attribute und Beziehungen aus Text",
+            "kurz": "Attribute an die richtige Entität",
             "stufe": 3,
             "herkunft": [
-              "beleg:2026F-A4-c",
-              "beleg:2026H-A3-ca"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "Lies den Text und such:\n- **Substantive** für Dinge oder Personen → **Entitäten**\n- deren **Eigenschaften** → **Attribute**\n- **Verben**, die Entitäten verbinden → **Beziehungen**\nBeispiel: „Ein Kunde mit Name und Adresse bestellt Artikel. Jeder Artikel hat eine Bezeichnung und einen Preis.“\n→ Entitäten Kunde, Artikel; Beziehung „bestellt“; Attribute Name, Adresse bzw. Bezeichnung, Preis.",
-            "karten": 1,
-            "neu": null
-          },
-          {
-            "id": "AP1-8-4-1-K3",
-            "kurz": "Primärschlüssel je Entität",
-            "stufe": 3,
-            "herkunft": [
-              "beleg:2026F-A4-c",
-              "beleg:2026H-A3-ca"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "Der **Primärschlüssel** ist das Attribut (oder die Kombination), das **jeden Datensatz eindeutig** kennzeichnet – nie leer, nie doppelt.\nIm ER-Diagramm wird er **unterstrichen**.\nBeispiele: Kundennummer bei Kunde, Artikelnummer bei Artikel.\nDer Name eignet sich nicht – zwei Kunden können gleich heißen.\nNennt der Text kein sicher eindeutiges Merkmal, ergänzt du selbst eine Nummer als Primärschlüssel, z. B. Auftrags-ID. In Prüfungslösungen steht statt der Unterstreichung auch „(PS)“ oder „PK“ am Namen.",
-            "karten": 1,
-            "neu": null
-          },
-          {
-            "id": "AP1-8-4-1-K4",
-            "kurz": "Kardinalitäten 1:1, 1:n und m:n",
-            "stufe": 3,
-            "herkunft": [
-              "beleg:2022H-A4-c",
-              "beleg:2023H-A4-ca"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "Frag **in beide Richtungen**: Mit wie vielen der anderen Seite ist einer verbunden?\n- **1:1** – ein Mitarbeiter hat genau einen Dienstausweis, ein Ausweis gehört zu genau einem Mitarbeiter.\n- **1:n** – ein Kunde hat viele Bestellungen, eine Bestellung gehört zu genau einem Kunden. (1 an der Seite von Kunde, n an der Seite von Bestellung.)\n- **m:n** – ein Schüler belegt viele Kurse, ein Kurs hat viele Schüler.",
-            "karten": 3,
-            "neu": null
-          },
-          {
-            "id": "AP1-8-4-1-K5",
-            "kurz": "Attribute richtig zuordnen, Fremdschlüssel optional",
-            "stufe": 3,
-            "herkunft": [
+              "beleg:2025H-A4-b",
               "beleg:2024H-A4-b",
               "beleg:2023H-A4-ca",
               "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Drei Regeln:\n- **Jedes Attribut zur Entität, die es beschreibt.** Der Kundenname gehört zu Kunde – stünde er bei Bestellung, würde er bei jeder Bestellung wiederholt.\n- **Nichts doppelt speichern.**\n- **Fremdschlüssel sind im ER-Diagramm nicht verlangt:** Die Raute zeigt die Verknüpfung schon. Markierst du ihn trotzdem, dann bei 1:n auf der **n-Seite** (Kundennummer bei Bestellung), z. B. als „Kundennummer (FK)“ oder „Kundennummer#“. Pflicht wird er erst im relationalen Modell, also in der Tabelle.",
+            "erklaerung": "Geh den Text Satz für Satz durch:\n- Ding oder Person, über die mehrere Angaben gespeichert werden → **Rechteck**\n- Eigenschaft davon → **Ellipse**\n- Verb, das zwei Dinge verbindet → **Raute**\nPrüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert.\n**Fremdschlüssel:** Normalerweise lässt du ihn weg, die Raute zeigt die Verbindung schon. Ausnahme: Die Vorlage zeigt schon Fremdschlüssel „(FK)“ oder es bleibt eine leere Ellipse übrig. Dann trägst du auf der n-Seite den Primärschlüssel der anderen Entität ein. In 2023H gab es dafür einen Punkt.",
             "karten": 2,
             "neu": null
           },
           {
-            "id": "AP1-8-4-1-K6",
-            "kurz": "ER-Modell um Entität erweitern",
+            "id": "AP1-8-4-1-K3",
+            "kurz": "Primärschlüssel, notfalls selbst anlegen",
             "stufe": 3,
             "herkunft": [
-              "beleg:2024H-A4-b"
+              "beleg:2026H-A3-ca",
+              "beleg:2026F-A4-c",
+              "beleg:2025H-A4-b",
+              "beleg:2024H-A4-b",
+              "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "- Neue **Entität** als Rechteck mit **Primärschlüssel** und Attributen einzeichnen.\n- **Beziehung** als Raute zur bestehenden Entität ziehen und benennen.\n- **Kardinalität** eintragen.\nBeispiel: Das Modell Kunde – Bestellung soll erfassen, welcher Mitarbeiter die Bestellung bearbeitet: neue Entität `Mitarbeiter` (Personalnummer unterstrichen, Name), Beziehung „bearbeitet“, Mitarbeiter 1 – n Bestellung.",
+            "erklaerung": "Der **Primärschlüssel** kennzeichnet jeden Datensatz eindeutig, z. B. die Kundennummer. Name oder Datum taugen nicht, weil sie mehrfach vorkommen können.\n- Steht im Text eine eindeutige Nummer, nimm sie.\n- Steht keine da, legst du selbst eine an, z. B. „Wartungs-Nr“. Das war in 2022H, 2024H und 2026H nötig, in 2026H sogar bei allen drei Entitäten.\n- Unterstreiche den Namen immer. So verlangt es die Notation.\n**Jede** Entität braucht einen, auch die, die in der Vorlage schon dasteht.",
             "karten": 1,
             "neu": null
           },
           {
-            "id": "AP1-8-4-1-K7",
-            "kurz": "Attribute an der Beziehung",
+            "id": "AP1-8-4-1-K4",
+            "kurz": "Kardinalität: in beide Richtungen fragen",
             "stufe": 3,
             "herkunft": [
+              "beleg:2025H-A4-b",
+              "beleg:2026F-A4-c",
+              "beleg:2026H-A3-ca",
+              "beleg:2024H-A4-b",
+              "beleg:2023H-A4-ca",
+              "beleg:2022H-A4-c"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Stell immer **zwei** Fragen. Beispiel Regal und Buch:\n- Wie viele Bücher stehen in einem Regal? Viele → **n beim Buch**.\n- In wie vielen Regalen steht ein Buch? In einem → **1 beim Regal**.\nErgebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.\n- Zweimal „viele“ → **n:m**, z. B. Schüler und Kurs.\n- Zweimal „eins“ → **1:1**, z. B. Mitarbeiter und Dienstausweis.\nn und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.\n**Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.\nTypischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-8-4-1-K7",
+            "kurz": "Attribut an der Beziehung",
+            "stufe": 3,
+            "herkunft": [
+              "beleg:2025H-A4-b",
               "beleg:2026F-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Manche Angaben gehören **weder** zur einen **noch** zur anderen Entität allein, sondern entstehen erst **durch die Beziehung**. Diese Attribute hängst du **an die Raute**.\nBeispiele:\n- **Menge** bei Bestellung – enthält – Artikel: Die Menge ist keine Eigenschaft des Artikels und nicht der Bestellung allein, sondern „wie viele von diesem Artikel in dieser Bestellung“.\n- **Anzahl und Einstelldatum** bei Pflanze – steht in – Gewächshaus: wie viele Töpfe dieser Pflanze seit wann in diesem Gewächshaus stehen.",
-            "karten": 2,
+            "erklaerung": "Manche Angaben gehören zu keinem der beiden Rechtecke allein. Prüffrage: **Hängt der Wert davon ab, welche zwei zusammenkommen?**\n- Rezept und Zutat: Wie viel Mehl, hängt vom Rezept **und** von der Zutat ab → **Menge an die Raute**.\n- Der Name der Zutat ist in jedem Rezept gleich → **Name an die Zutat**.\nDas kommt fast immer bei **n:m** vor. In 2025H war es die Dosierung eines Wirkstoffs im Medikament, in 2026F die Verladezeit und die Menge je Artikel.\nAchtung bei Einheiten: Die Einheit (mg, ml) ist bei einem Wirkstoff immer dieselbe. In 2025H hing sie deshalb am Wirkstoff, nur die Dosierung an der Raute.",
+            "karten": 1,
             "neu": null
           },
           {
-            "id": "AP1-8-4-1-K8",
-            "kurz": "Zweck eines ER-Modells",
-            "stufe": 2,
+            "id": "AP1-8-4-1-K6",
+            "kurz": "Vorlage ergänzen und auf Punkte prüfen",
+            "stufe": 3,
             "herkunft": [
-              "buch:GS-5.8.2-S593"
+              "beleg:2025H-A4-b",
+              "beleg:2026F-A4-c",
+              "beleg:2026H-A3-ca",
+              "beleg:2024H-A4-b",
+              "beleg:2023H-A4-ca",
+              "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Das **ER-Modell** (Entity-Relationship-Modell) entsteht in der **Planungsphase**, im konzeptionellen Entwurf.\n- Es zeigt, **welche Dinge** gespeichert werden (Entitätstypen), **welche Merkmale** sie haben (Attribute) und **wie sie zusammenhängen** (Beziehungen mit Kardinalitäten).\n- Es ist **unabhängig** von der späteren Datenbanksoftware.\n- Als Grafik verstehen es auch Fachleute ohne Datenbankwissen: Fehler im Verständnis fallen auf, **bevor** Tabellen angelegt sind.\nBeispiel: Die Leiterin der Werkstatt sieht im Modell, dass ein Auftrag nur einem Fahrzeug zugeordnet ist, und merkt an, dass Sammelaufträge vorkommen.",
-            "karten": 2,
-            "neu": null
-          },
-          {
-            "id": "AP1-8-4-1-K9",
-            "kurz": "Entität gegenüber Entitätstyp",
-            "stufe": 2,
-            "herkunft": [
-              "buch:GS-5.8.2-S594"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "- **Entität:** ein bestimmtes, unterscheidbares Ding der realen Welt – die Kundin Anna Berg, der Laptop mit Inventarnummer L-0815.\n- **Entitätstyp:** die Zusammenfassung aller gleichartigen Entitäten mit denselben Attributen – Kunde, Gerät.\nIm ER-Diagramm wird der **Entitätstyp** als Rechteck gezeichnet, nicht jede einzelne Entität.\nIn der späteren Tabelle wird der Entitätstyp zur **Tabelle**, jede Entität zu einem **Datensatz** (Zeile).\nVergleich mit der Objektorientierung: Entitätstyp ≈ Klasse, Entität ≈ Objekt.",
-            "karten": 2,
+            "erklaerung": "Arbeite in dieser Reihenfolge:\n1. Fehlende Rechtecke einzeichnen und beschriften.\n2. Rauten einzeichnen und mit einem Verb benennen.\n3. Attribute anhängen und jede Angabe im Text durchstreichen, die du eingezeichnet hast.\n4. Was übrig bleibt, gehört oft an eine Raute.\n5. In jedem Rechteck den Primärschlüssel unterstreichen.\n6. An jede Raute auf beiden Seiten die Kardinalität schreiben.\nSo wurde in 2025H gepunktet (8 Punkte): zwei neue Entitäten 2, zwei Kardinalitäten 2, Attribute richtig zugeordnet 2, alle Primärschlüssel 1, Attribut an der Beziehung 1.",
+            "karten": 1,
             "neu": null
           }
         ],
-        "kuer": [
-          {
-            "text": "Sonderformen der Chen-Notation: schwache Entität, mehrwertiges und abgeleitetes Attribut, Teilnahmegrad.",
-            "kurz": "Sonderformen der Chen-Notation",
-            "quellen": [
-              "lernzettel:fi-de-2025"
-            ]
-          }
-        ],
+        "kuer": [],
         "buch": [
           {
             "buch": 1,
@@ -36910,88 +36871,60 @@
       "h": "- Endknoten (Kreis mit Punkt): beendet alle Abläufe der Aktivität\n- Ablaufende (Kreis mit X): beendet nur den eigenen Zweig, parallele Zweige laufen weiter"
     },
     {
-      "id": "AP1-8-4-1-K1-1",
+      "id": "AP1-8-4-1-K1-3",
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K1",
-      "v": "Mit welchen Symbolen werden im ER-Diagramm Entität, Beziehung und Attribut gezeichnet?",
-      "h": "- Entität: Rechteck\n- Beziehung: Raute\n- Attribut: Ellipse, mit einer Linie verbunden"
+      "v": "Welche vier Zeichen brauchst du für ein ER-Modell in Chen-Notation?",
+      "h": "- Rechteck: Entität\n- Raute: Beziehung\n- Ellipse: Attribut\n- unterstrichen: Primärschlüssel"
     },
     {
-      "id": "AP1-8-4-1-K1-2",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K1",
-      "v": "Was ist im ER-Modell eine Entität?",
-      "h": "Ein unterscheidbares Objekt der realen Welt – Person, Gegenstand oder Vorgang –, über das Daten gespeichert werden, z. B. ein bestimmter Kunde, ein bestimmter Artikel oder eine bestimmte Bestellung."
-    },
-    {
-      "id": "AP1-8-4-1-K2-1",
+      "id": "AP1-8-4-1-K2-2",
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K2",
-      "v": "Wie leitest du aus einer Textbeschreibung Entitäten, Attribute und Beziehungen ab?",
-      "h": "- Entitäten: Substantive für Dinge oder Personen, über die Daten gespeichert werden\n- Attribute: deren Eigenschaften\n- Beziehungen: Verben, die Entitäten verbinden, z. B. „bestellt“"
+      "v": "Wie findest du heraus, an welches Rechteck ein Attribut gehört?",
+      "h": "Frag: Wen beschreibt die Angabe? Dort zeichnest du sie ein, und zwar nur einmal."
     },
     {
-      "id": "AP1-8-4-1-K3-2",
+      "id": "AP1-8-4-1-K2-3",
+      "sp": "AP1-8-4-1",
+      "k": "AP1-8-4-1-K2",
+      "v": "Alle Angaben aus dem Text sind im ER-Modell, aber in der Vorlage ist noch eine Ellipse leer. Was gehört vermutlich hinein?",
+      "h": "Ein Fremdschlüssel: der Primärschlüssel der Entität auf der anderen Seite der 1:n-Beziehung. Er steht auf der n-Seite."
+    },
+    {
+      "id": "AP1-8-4-1-K3-3",
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K3",
-      "v": "Wie wird der Primärschlüssel im ER-Diagramm gekennzeichnet?",
-      "h": "Der Name des Schlüsselattributs in der Ellipse wird unterstrichen."
+      "v": "Der Text nennt für eine Entität keine eindeutige Angabe. Was zeichnest du als Primärschlüssel ein?",
+      "h": "Eine selbst angelegte Nummer, z. B. „Wartungs-Nr“, unterstrichen."
     },
     {
-      "id": "AP1-8-4-1-K4-1",
+      "id": "AP1-8-4-1-K4-5",
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K4",
-      "v": "Wie bestimmst du aus einem Text die Kardinalität einer Beziehung zwischen A und B?",
-      "h": "In beide Richtungen fragen: Mit wie vielen B ist ein A verbunden, mit wie vielen A ein B? Je Seite: höchstens eins → 1, mehrere → n bzw. m."
+      "v": "Du willst die Kardinalität zwischen A und B bestimmen. Welche zwei Fragen stellst du, und wohin schreibst du die Antworten?",
+      "h": "- Wie viele B gehören zu einem A? Antwort an die Seite von B.\n- Wie viele A gehören zu einem B? Antwort an die Seite von A."
     },
     {
-      "id": "AP1-8-4-1-K4-2",
+      "id": "AP1-8-4-1-K4-6",
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K4",
-      "v": "Welche Kardinalität haben diese Beziehungen? (a) Kunde – Bestellung, (b) Schüler – Kurs, (c) Mitarbeiter – persönlicher Dienstausweis",
-      "h": "- (a) 1:n – ein Kunde, viele Bestellungen\n- (b) m:n – ein Schüler, viele Kurse; ein Kurs, viele Schüler\n- (c) 1:1 – je Mitarbeiter ein Ausweis, je Ausweis ein Mitarbeiter"
+      "v": "Im Text steht nur: „Jede Reparatur wird von genau einem Techniker ausgeführt.“ Welche Kardinalität trägst du ein?",
+      "h": "Techniker 1 : n Reparatur. Die andere Richtung überlegst du selbst: Ein Techniker führt viele Reparaturen aus."
     },
     {
-      "id": "AP1-8-4-1-K4-3",
+      "id": "AP1-8-4-1-K7-3",
       "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K4",
-      "v": "In der Chen-Notation (Rechteck, Raute, Ellipse) ist Kunde – bestellt – Bestellung eine 1:n-Beziehung. Wo steht die 1, wo das n?",
-      "h": "Die 1 steht an der Linie zur Entität Kunde, das n an der Linie zur Entität Bestellung."
+      "k": "AP1-8-4-1-K7",
+      "v": "Woran erkennst du, dass ein Attribut an die Raute gehört?",
+      "h": "Sein Wert hängt davon ab, welche zwei zusammenkommen, z. B. die Menge einer Zutat in einem Rezept."
     },
     {
-      "id": "AP1-8-4-1-K5-1",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K5",
-      "v": "Warum gehört der Kundenname zur Entität Kunde und nicht zur Entität Bestellung?",
-      "h": "Er ist eine Eigenschaft des Kunden. Stünde er bei der Bestellung, würde er bei jeder Bestellung erneut gespeichert – die Angabe wäre doppelt vorhanden."
-    },
-    {
-      "id": "AP1-8-4-1-K5-2",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K5",
-      "v": "Kunde – bestellt – Bestellung ist eine 1:n-Beziehung. Musst du im ER-Diagramm einen Fremdschlüssel einzeichnen, und wenn du ihn einzeichnest, wo?",
-      "h": "Nein, im ER-Diagramm (Chen-Notation) ist er nicht verlangt; die Beziehung (Raute) zeigt die Verknüpfung schon. Wenn du ihn markierst, dann bei Bestellung, also auf der n-Seite (Kundennummer). Pflicht ist er erst im relationalen Modell, also in der Tabelle."
-    },
-    {
-      "id": "AP1-8-4-1-K6-1",
+      "id": "AP1-8-4-1-K6-3",
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K6",
-      "v": "Ein ER-Modell enthält Kunde – bestellt – Bestellung. Künftig bearbeitet jede Bestellung genau ein Mitarbeiter, ein Mitarbeiter bearbeitet viele Bestellungen. Wie erweiterst du das Modell?",
-      "h": "- neue Entität Mitarbeiter (Rechteck) mit Primärschlüssel Personalnummer und z. B. Name\n- Beziehung „bearbeitet“ (Raute) zwischen Mitarbeiter und Bestellung\n- Kardinalität: 1 bei Mitarbeiter, n bei Bestellung"
-    },
-    {
-      "id": "AP1-8-4-1-K7-1",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K7",
-      "v": "Bestellung – enthält – Artikel ist eine m:n-Beziehung. Wohin gehört das Attribut Menge?",
-      "h": "An die Beziehung „enthält“: Die Menge beschreibt weder die Bestellung allein noch den Artikel allein, sondern den Artikel in dieser Bestellung."
-    },
-    {
-      "id": "AP1-8-4-1-K7-2",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K7",
-      "v": "Zwischen Pflanze und Gewächshaus besteht die m:n-Beziehung „steht in“. Wo zeichnest du die Attribute Anzahl und Einstelldatum ein?",
-      "h": "An der Beziehung (Raute): Beide entstehen erst, wenn eine bestimmte Pflanze in ein bestimmtes Gewächshaus gestellt wird."
+      "v": "Was prüfst du vor der Abgabe eines ER-Modells an jedem Rechteck, an jeder Raute und an jeder Angabe im Text?",
+      "h": "- Rechteck: Primärschlüssel da und unterstrichen?\n- Raute: Name und auf beiden Seiten eine Kardinalität?\n- Angabe: genau einmal eingezeichnet?"
     },
     {
       "id": "AP1-8-4-2-K2-1",
@@ -37643,34 +37576,6 @@
       "k": "AP1-8-3-3-K7",
       "v": "Bezahlen und Archivieren laufen parallel; danach soll versandt werden. Welches Element steht vor „Versenden“?",
       "h": "Ein Synchronisationsbalken, denn Versenden darf erst starten, wenn beide Zweige fertig sind."
-    },
-    {
-      "id": "AP1-8-4-1-K8-1",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K8",
-      "v": "Wozu dient ein ER-Modell?",
-      "h": "Es stellt die zu speichernden Daten und ihre Beziehungen grafisch und softwareunabhängig dar, damit Auftraggeber und Entwickler das Datenmodell vor der Umsetzung abgleichen können."
-    },
-    {
-      "id": "AP1-8-4-1-K8-2",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K8",
-      "v": "In welcher Phase des Datenbankentwurfs entsteht das ER-Modell?",
-      "h": "Im konzeptionellen Entwurf, nach der Anforderungsanalyse und vor dem logischen Entwurf."
-    },
-    {
-      "id": "AP1-8-4-1-K9-1",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K9",
-      "v": "Was ist der Unterschied zwischen Entität und Entitätstyp?",
-      "h": "Entität: ein konkretes Objekt (z. B. Kundin Anna Berg). Entitätstyp: die Zusammenfassung gleichartiger Entitäten mit denselben Attributen (z. B. Kunde)."
-    },
-    {
-      "id": "AP1-8-4-1-K9-2",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K9",
-      "v": "Was wird aus Entitätstyp und Entität in einer relationalen Tabelle?",
-      "h": "Der Entitätstyp wird zur Tabelle, jede Entität zu einem Datensatz."
     },
     {
       "id": "AP1-8-4-2-K6-1",

@@ -1,0 +1,4811 @@
+[
+ {
+  "id": "2021H-A1-a",
+  "typ": "projekt",
+  "verlangt": "Vier Merkmale aufzählen, an denen man ein Projekt erkennt.",
+  "wissen": [
+   "Projekt ist einmalig (keine Routine)",
+   "Projekt hat ein klares Ziel",
+   "Projekt ist zeitlich begrenzt (Anfang und Ende)",
+   "Mittel sind begrenzt (Personal, Geld)",
+   "Projekt ist komplex und hat eine eigene Organisationsform"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Je Merkmal 1 Punkt, Stichwort genügt.",
+  "thema": "P1"
+ },
+ {
+  "id": "2021H-A1-b",
+  "typ": "projekt",
+  "verlangt": "Die Buchstaben M, A, R und T der SMART-Regel auf Deutsch oder Englisch ausschreiben.",
+  "wissen": [
+   "M = messbar",
+   "A = akzeptiert, erreichbar oder attraktiv",
+   "R = realistisch",
+   "T = terminiert"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "S (spezifisch) ist als Beispielzeile vorgegeben",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Beim A sind drei Deutungen richtig.",
+  "thema": "P1"
+ },
+ {
+  "id": "2021H-A1-c",
+  "typ": "netzplan",
+  "verlangt": "Einen halb ausgefüllten Netzplan mit 11 Vorgängen fertigstellen: leere Knoten benennen und alle Zeiten und Puffer eintragen.",
+  "wissen": [
+   "Vorwärts rechnen: FEZ = FAZ + Dauer; bei mehreren Vorgängern zählt der größte FEZ als FAZ",
+   "Rückwärts rechnen: SAZ = SEZ - Dauer; bei mehreren Nachfolgern zählt der kleinste SAZ als SEZ",
+   "Beim letzten Vorgang ist SEZ = FEZ",
+   "GP = SAZ - FAZ, FP = FAZ des Nachfolgers - FEZ des Vorgangs",
+   "Leere Knoten über die Spalte Vorgänger und die Pfeile dem richtigen Vorgang zuordnen"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Vorgangstabelle mit Dauer und Vorgängern, Legende des Knotens, Formeln für FP und GP, Knoten A und B fertig, FAZ bei C bis F eingetragen",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Aufgabentext nennt nur FAZ bis FP, die fünf leeren Knoten brauchen aber auch Name und Dauer. Punkte: Knoten C bis F je 1, G bis K je 2. Falle: E hat GP 9, aber FP 0, weil H direkt folgt.",
+  "thema": "P3"
+ },
+ {
+  "id": "2021H-A1-d",
+  "typ": "netzplan",
+  "verlangt": "Den kritischen Weg im fertigen Netzplan markieren.",
+  "wissen": [
+   "Kritischer Weg = Kette der Vorgänge mit Gesamtpuffer 0 vom Start bis zum Ende"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Eigener Netzplan aus c)",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Ergebnis A-B-D-G-I-J-K. Hängt am Ergebnis von c), kein Ersatzwert.",
+  "thema": "P3"
+ },
+ {
+  "id": "2021H-A1-e",
+  "typ": "netzplan",
+  "verlangt": "Sagen, ob vier Stunden Verspätung bei Vorgang H das Projektende verschieben, und warum.",
+  "wissen": [
+   "Eine Verspätung kleiner oder gleich dem Gesamtpuffer verschiebt das Projektende nicht",
+   "Puffer von H ablesen (9 h) und mit der Verspätung (4 h) vergleichen"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Eigener Netzplan aus c)",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Ohne den Vergleich 9 h zu 4 h fehlt die Begründung.",
+  "thema": "P3"
+ },
+ {
+  "id": "2021H-A2-a",
+  "typ": "strom",
+  "verlangt": "Für zwei PCs die Leistung aus dem Stromnetz und die Stromkosten pro Monat ausrechnen.",
+  "wissen": [
+   "Leistung aus dem Netz = benötigte Leistung / Wirkungsgrad (60 W / 0,76)",
+   "Betriebsstunden pro Monat = Stunden pro Tag x Arbeitstage (9 x 20 = 180 h)",
+   "Energie in kWh = Watt x Stunden / 1.000",
+   "Kosten = kWh x Preis pro kWh; 30 Cent = 0,30 EUR"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Wirkungsgrad-Formel auf Englisch, Tabelle, Netzleistung von PC-A (139,53 W) als Kontrollwert",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Musterlösung schneidet ab: 60 / 0,76 = 78,947, also gerundet 78,95 W statt 78,94 W (Kosten bleiben 4,26 EUR). Im Rechenweg fehlt das Teilen durch 1.000. Falle: mit 0,76 malnehmen statt teilen.",
+  "thema": "R7"
+ },
+ {
+  "id": "2021H-A2-b",
+  "typ": "kosten",
+  "verlangt": "Ausrechnen, nach wie vielen Monaten sich der 100 EUR teurere PC durch gesparten Strom lohnt.",
+  "wissen": [
+   "Ersparnis pro Monat = Differenz der laufenden Kosten",
+   "Amortisationsdauer = Mehrpreis / Ersparnis pro Monat",
+   "Auf volle Monate aufrunden (30,58 wird 31)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Ersatzwerte 6,83 EUR und 4,78 EUR",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Mit Ersatzwerten 48,78, also 49 Monate. Immer aufrunden, nicht kaufmännisch runden.",
+  "thema": "R1"
+ },
+ {
+  "id": "2021H-A2-c",
+  "typ": "umwelt",
+  "verlangt": "Drei weitere Ideen nennen, wie ein IT-Arbeitsplatz weniger Strom kostet.",
+  "wissen": [
+   "Schaltbare Steckdosenleiste gegen Standby-Verbrauch",
+   "Monitor mit guter Energieeffizienzklasse wählen",
+   "Sparsame Geräte nehmen, z. B. Thin Client oder Notebook",
+   "Energiesparmodus und automatisches Abschalten einstellen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Klassen A+ und A++ in der Musterlösung sind bei Monitoren veraltet, heute gilt A bis G.",
+  "thema": "H6"
+ },
+ {
+  "id": "2021H-A2-d",
+  "typ": "strom",
+  "verlangt": "Rechnerisch zeigen, dass die angeschlossenen Geräte eine Steckdosenleiste mit 16 A überlasten.",
+  "wissen": [
+   "P = U x I",
+   "Netzspannung in Deutschland ist 230 V (steht nicht in der Aufgabe)",
+   "16 A x 230 V = 3.680 W als Höchstlast",
+   "Alle Leistungen addieren, Stückzahl beachten (3 x 180 W), und mit der Höchstlast vergleichen"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Leistung je Gerät und 16 A; keine Formel, keine Spannung",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "230 V muss man auswendig wissen. Ergebnis 4.140 W ist mehr als 3.680 W.",
+  "thema": "R7"
+ },
+ {
+  "id": "2021H-A2-e",
+  "typ": "code-lesen",
+  "verlangt": "In einem kurzen PowerShell-Skript zwei Fehler finden und die Zeilen richtig hinschreiben.",
+  "wissen": [
+   "Prozent = Teil / Ganzes x 100 (nicht 1.000)",
+   "Bedingung muss zum Text im if-Zweig passen: Warnung bei weniger als 15 %, also -lt statt -gt",
+   "Unterschied -lt (kleiner) und -le (kleiner oder gleich): unter 15 % heißt -lt",
+   "SizeRemaining ist der freie, nicht der belegte Speicher"
+  ],
+  "tiefe": "code",
+  "gegeben": "Englische Tabelle der Vergleichsoperatoren, kurze Erklärung zu Write-Host und Get-Volume, Fehlerbeschreibung",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "8 Punkte für zwei Zeilen, also etwa 4 Punkte je Fehler. PowerShell-Kenntnis ist nicht nötig, Logik reicht.",
+  "thema": "C2"
+ },
+ {
+  "id": "2021H-A3-a",
+  "typ": "bedarf",
+  "verlangt": "Fünf Inhalte nennen, die üblicherweise in ein Lastenheft gehören.",
+  "wissen": [
+   "Vorstellung des Auftraggebers und Ausgangslage (vorhandene IT)",
+   "Ziel des Projekts",
+   "Funktionale Anforderungen",
+   "Zeitrahmen",
+   "Vorgaben zu IT-Sicherheit, Datenschutz und Budget"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Aufgabe erklärt selbst, was ein Lastenheft ist",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Budget steht hier nicht in der Musterlösung, aber in 2023F-A4-bb.",
+  "thema": "K1"
+ },
+ {
+  "id": "2021H-A3-ba",
+  "typ": "kosten",
+  "verlangt": "Gesamtkosten für 20 Umzüge von Postfächern bei festem Stundensatz ausrechnen.",
+  "wissen": [
+   "Gesamtstunden = Anzahl x Dauer je Stück",
+   "Kosten = Stunden x Stundensatz (40 h x 130 EUR = 5.200 EUR)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Stundensatz, Dauer und Anzahl stehen im Text",
+  "heute": "ja",
+  "katalog": "01.02",
+  "notiz": "Rechenweg ist Pflicht.",
+  "thema": "R1"
+ },
+ {
+  "id": "2021H-A3-bb",
+  "typ": "kosten",
+  "verlangt": "Ausrechnen, wie viele Arbeitstage zwei Personen für die Arbeit brauchen.",
+  "wissen": [
+   "Dauer in Tagen = Gesamtstunden / (Personen x Stunden pro Tag)",
+   "40 h / (2 x 8 h) = 2,5 Tage"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Eigentlich eine Termin- und Kapazitätsrechnung. 2,5 oder aufgerundet 3 Tage gelten beide. Schreibweise der Musterlösung mit Kettengleichung (40/8 = 5 Tage = 5 Tage/2) ist formal falsch.",
+  "thema": "R1"
+ },
+ {
+  "id": "2021H-A3-c",
+  "typ": "service",
+  "verlangt": "Je zwei Vor- und Nachteile von Fernwartung gegenüber Wartung vor Ort nennen.",
+  "wissen": [
+   "Vorteil: keine Fahrtkosten und Reisezeit",
+   "Vorteil: weitere Fachleute lassen sich leicht dazuholen",
+   "Nachteil: Risiko für den Datenschutz, fremde Daten können eingesehen werden",
+   "Nachteil: geht nicht, wenn die Verbindung gestört ist",
+   "Nachteil: gesicherte Verbindung kostet zusätzlich"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.03",
+  "notiz": "",
+  "thema": "K3"
+ },
+ {
+  "id": "2021H-A3-d",
+  "typ": "wandel",
+  "verlangt": "Drei von vier Schulungsformen kurz beschreiben: am Arbeitsplatz, Webinar, Video-Tutorial, Multiplikatoren.",
+  "wissen": [
+   "Schulung am Arbeitsplatz: vor Ort, während der Arbeitszeit",
+   "Webinar: online, fester Termin, Rückfragen möglich",
+   "Video-Tutorial: jederzeit und beliebig oft, aber keine Rückfragen",
+   "Multiplikatoren: wenige werden geschult und geben ihr Wissen an die anderen weiter"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Die vier Begriffe sind vorgegeben, eine Form darf man weglassen",
+  "heute": "ja",
+  "katalog": "07.05",
+  "notiz": "2 Punkte je Form, also zwei Aussagen schreiben (Zeit/Ort und Rückfragen).",
+  "thema": "K5"
+ },
+ {
+  "id": "2021H-A3-e",
+  "typ": "backup",
+  "verlangt": "RAID 0, 1 und 5 erklären und für eine Praxis das passende Level mit Begründung auswählen.",
+  "wissen": [
+   "RAID 0: Daten in Streifen verteilt, schnell, kein Schutz bei Plattenausfall",
+   "RAID 1: Spiegelung, eine Platte darf ausfallen, Nutzkapazität nur 50 %",
+   "RAID 5: Streifen mit verteilter Parität, eine Platte darf ausfallen, Verlust nur eine Plattengröße (bei 3 Platten 33 %)",
+   "Auswahl an den genannten Zielen begründen: Ausfallschutz und wenig Kapazitätsverlust führt zu RAID 5"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Die zwei Ziele des Kunden stehen im Text",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "RAID gehört nach 2. Auflage 2024 zu Teil 2. Punkte: 3 x 2 für die Erklärungen, 1 für die Entscheidung.",
+  "thema": "D6"
+ },
+ {
+  "id": "2021H-A4-a",
+  "typ": "schutzziel",
+  "verlangt": "Vier Sicherheitsmaßnahmen je einem Schutzziel zuordnen und die Zuordnung begründen.",
+  "wissen": [
+   "Vertraulichkeit = nur Berechtigte können Daten lesen (Festplatte verschlüsseln)",
+   "Integrität = Daten sind unverändert und richtig (Hashwert prüfen, zentrale Bearbeitung auf dem Server)",
+   "Verfügbarkeit = Daten sind da, wenn man sie braucht (Datensicherung)",
+   "Gleicher Hashwert vor und nach dem Download heißt: Datei wurde nicht verändert"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Beispielzeile sichere Passwörter ist ausgefüllt",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "Kreuz bringt 0,5, Begründung 1 Punkt. Tücke: zentrale Bearbeitung auf dem Server zählt als Integrität (kein unterschiedlicher Stand), andere Zuordnung geht mit guter Begründung.",
+  "thema": "D1"
+ },
+ {
+  "id": "2021H-A4-b",
+  "typ": "massnahme",
+  "verlangt": "Zu zwei Grundschutz-Anforderungen (automatische Updates, getrennte Benutzerrollen) je eine konkrete Umsetzung nennen.",
+  "wissen": [
+   "Automatische Updates für Betriebssystem und Virensignaturen einschalten",
+   "Im Alltag ohne Administratorrechte arbeiten, Installationen nur mit eigenem Admin-Konto"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Beide Anforderungen sind benannt",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D8"
+ },
+ {
+  "id": "2021H-A4-c",
+  "typ": "schutzziel",
+  "verlangt": "Für drei Anwendungen begründen, warum der vorgegebene Schutzbedarf passt.",
+  "wissen": [
+   "Schutzbedarf richtet sich nach dem Schaden, der entstehen kann",
+   "Begründung muss zum genannten Schutzziel passen: Was passiert, wenn genau dieses Ziel verletzt ist?",
+   "Mittel = Schaden begrenzt (Briefe kommen später), hoch = beträchtlich, sehr hoch = existenzbedrohend (falsche Diagnose)"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Beschreibung der Kategorien, Schutzziel und Kategorie je Anwendung, eine Beispielzeile",
+  "heute": "ja",
+  "katalog": "06.02",
+  "notiz": "Kategorie heißt hier noch niedrig bis mittel. Im aktuellen Katalog (06.03) und beim BSI: normal, hoch, sehr hoch.",
+  "thema": "D1"
+ },
+ {
+  "id": "2021H-A4-d",
+  "typ": "datenschutz",
+  "verlangt": "Sagen, welche Daten gesetzlich besonders geschützt sind, und ein Gesetz dazu nennen.",
+  "wissen": [
+   "Geschützt sind personenbezogene Daten, z. B. Patienten- und Mitarbeiterdaten",
+   "Rechtsgrundlage ist die DSGVO oder das BDSG"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "Musterlösung nennt nur personenbezogene Daten. Genauer wäre: Gesundheitsdaten sind eine besondere Kategorie nach Art. 9 DSGVO.",
+  "thema": "D7"
+ },
+ {
+  "id": "2021H-A4-e",
+  "typ": "massnahme",
+  "verlangt": "Zwei Merkmale eines sicheren Passworts nennen und erklären, warum sie schützen.",
+  "wissen": [
+   "Lang genug: mehr Möglichkeiten, Durchprobieren dauert zu lange",
+   "Verschiedene Zeichenarten: größerer Zeichenvorrat, schwerer zu knacken",
+   "Keine echten Wörter: Wörterbuchangriff läuft ins Leere",
+   "Für jeden Zugang ein eigenes Passwort: ein Leck öffnet nicht alles"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Je Merkmal 2 Punkte: Merkmal und Wirkung. Nur nennen reicht nicht.",
+  "thema": "D2"
+ },
+ {
+  "id": "2021H-A4-fa",
+  "typ": "backup",
+  "verlangt": "Zwei Risiken beschreiben, wenn nur freitags auf eine Partition derselben Festplatte gesichert wird.",
+  "wissen": [
+   "Sicherung liegt auf derselben Platte: bei Defekt, Diebstahl oder Brand sind Original und Kopie weg",
+   "Nur wöchentlich gesichert: bis zu eine Woche Arbeit geht verloren"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Ablauf der bisherigen Sicherung im Text",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D6"
+ },
+ {
+  "id": "2021H-A4-fb",
+  "typ": "backup",
+  "verlangt": "Einen konkreten Vorschlag machen, wie die Sicherung besser wird.",
+  "wissen": [
+   "Täglich mindestens die geänderten Daten sichern",
+   "Auf ein externes Medium sichern, es danach trennen und an einem anderen Ort lagern"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Gleicher Text wie fa)",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Nur 1 Vorschlag gefragt, die Musterlösung nennt Medium und Zyklus. Am besten beides schreiben.",
+  "thema": "D6"
+ },
+ {
+  "id": "2022F-A1-aa",
+  "typ": "bedarf",
+  "verlangt": "Aus dem Firmentext drei Werbebotschaften für eine Vorstellungsfolie formulieren.",
+  "wissen": [
+   "Geeignete Fakten aus dem Text wählen: 720 Mitarbeitende, weltweite Standorte, internationale Großprojekte",
+   "Aus jedem Fakt einen Nutzen für den Kunden machen (viele Mitarbeitende = auch große Aufträge pünktlich)",
+   "Negatives weglassen: Krise und Wechsel der Geschäftsführung"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Firmentext und eine ausformulierte Beispielbotschaft",
+  "heute": "ja",
+  "katalog": "02.04",
+  "notiz": "Musterlösung zeigt bei aa) nur Stichpunkte, die ganzen Botschaften stehen bei ab). Sie nennt auch Referenzen und Zertifikate, die im Text gar nicht vorkommen.",
+  "thema": "K2"
+ },
+ {
+  "id": "2022F-A1-ab",
+  "typ": "bedarf",
+  "verlangt": "Zu jeder der drei Botschaften den kurzen Stichpunkt für die Folie schreiben.",
+  "wissen": [
+   "Auf die Folie kommen kurze Stichpunkte, keine ganzen Sätze",
+   "Stichpunkt und Botschaft müssen zusammenpassen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Beispielstichpunkt auf der Folie",
+  "heute": "ja",
+  "katalog": "02.04",
+  "notiz": "Leichte Folgepunkte aus aa).",
+  "thema": "K2"
+ },
+ {
+  "id": "2022F-A1-b",
+  "typ": "bedarf",
+  "verlangt": "Drei IT-Leistungen auswählen und dem Kunden in ganzen Sätzen mit Nutzen verkaufen.",
+  "wissen": [
+   "Drei Begriffe fachlich erklären können, z. B. Cloud-Hosting, Migration, Webhosting, Big Data",
+   "Nutzen für den Kunden nennen (z. B. flexibel erweiterbar, keine eigene Hardware nötig)",
+   "Ganze Sätze in Wir- und Sie-Form, positiv formuliert"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Liste mit acht Leistungen, ausformuliertes Beispiel Industrie 4.0",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "Je Leistung 2 Punkte Inhalt und 1 Punkt Sprache. Industrie 4.0 ist das Beispiel und zählt nicht.",
+  "thema": "K2"
+ },
+ {
+  "id": "2022F-A1-ca",
+  "typ": "bedarf",
+  "verlangt": "Erklären, wozu man Lastenheft, Zeitrahmen und Ist-Analyse braucht, um ein Angebot zu schreiben.",
+  "wissen": [
+   "Lastenheft: alle Anforderungen des Kunden, Grundlage der Kalkulation",
+   "Zeitrahmen: Personal und Material rechtzeitig einplanen",
+   "Ist-Analyse: Ausgangslage kennen, um den Aufwand abzuschätzen"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Beispielzeile räumliche Gegebenheiten",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "2 Punkte je Zeile, die Musterlösung bei der Ist-Analyse ist sehr knapp.",
+  "thema": "K1"
+ },
+ {
+  "id": "2022F-A1-cb",
+  "typ": "bedarf",
+  "verlangt": "Eine weitere formale Angabe nennen, die in ein Angebot gehört.",
+  "wissen": [
+   "Ansprechpartner mit Kontaktdaten",
+   "Bindungsfrist (bis wann das Angebot gilt)",
+   "Datum der Anfrage"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Adresse als Beispiel",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "",
+  "thema": "K2"
+ },
+ {
+  "id": "2022F-A2-aa",
+  "typ": "englisch",
+  "typ2": "hardware",
+  "verlangt": "Aus einer englischen Anleitung mit Bildern die drei Schritte beim CPU-Einbau nennen.",
+  "wissen": [
+   "Reihenfolge: Hebel öffnen, CPU einsetzen, Hebel schließen",
+   "Englisch: lever = Hebel, socket = Sockel, to lift = anheben, to push down = herunterdrücken"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Englischer Text und drei Bilder",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Antwort steht komplett im Text.",
+  "thema": "H1"
+ },
+ {
+  "id": "2022F-A2-ab",
+  "typ": "englisch",
+  "typ2": "hardware",
+  "verlangt": "Aus derselben Anleitung die zwei Vorsichtspunkte beim Einsetzen der CPU beschreiben.",
+  "wissen": [
+   "Pfeil auf der CPU muss zum Pfeil auf dem Sockel zeigen (nur eine Lage passt)",
+   "CPU ohne Kraft einsetzen, sonst verbiegen die Kontakte"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Englischer Text und Bild 2 mit Kreismarkierung",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Antwort steht komplett im Text.",
+  "thema": "H1"
+ },
+ {
+  "id": "2022F-A2-b",
+  "typ": "hardware",
+  "verlangt": "Erklären, wozu Wärmeleitpaste zwischen CPU und Kühler dient.",
+  "wissen": [
+   "Paste füllt kleine Unebenheiten zwischen CPU und Kühler",
+   "Luft leitet Wärme schlecht, die Paste leitet sie besser zum Kühler"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "H1"
+ },
+ {
+  "id": "2022F-A2-c",
+  "typ": "hardware",
+  "verlangt": "Erklären, wie man zwei RAM-Riegel steckt, damit Dual Channel läuft.",
+  "wissen": [
+   "Ein Riegel in jeden Kanal: A1 und B1 oder A2 und B2, nicht A1 und A2",
+   "Beide Riegel gleich groß (am besten baugleich)",
+   "Im Handbuch des Mainboards nachsehen, welche Slots zusammengehören"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Bild der vier Slots mit Beschriftung A1, A2, B1, B2",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Falle: Slots stehen in der Reihenfolge B1, B2, A1, A2. Farbe zeigt das Paar, Buchstabe den Kanal.",
+  "thema": "H1"
+ },
+ {
+  "id": "2022F-A2-d",
+  "typ": "hardware",
+  "verlangt": "Je einen Vor- und Nachteil einer M.2-SSD gegenüber einer SATA-SSD nennen.",
+  "wissen": [
+   "Vorteil: schneller (über NVMe/PCIe) oder kleiner und ohne Kabel",
+   "Nachteil: teurer oder nur ein bis zwei Steckplätze auf dem Mainboard"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "M.2 ist nur die Bauform, es gibt auch M.2-SSDs mit SATA. Die Musterlösung meint NVMe.",
+  "thema": "H2"
+ },
+ {
+  "id": "2022F-A2-e",
+  "typ": "anschluss",
+  "verlangt": "Drei Buchsen einer Grafikkarte auf einem Foto erkennen.",
+  "wissen": [
+   "DisplayPort: rechteckig, nur eine Ecke abgeschrägt",
+   "HDMI: flach, unten beide Ecken abgeschrägt",
+   "DVI: breit, viele Kontaktlöcher in drei Reihen, seitlich Schrauben"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Foto mit Pfeilen A, B, C",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Ohne Bild nicht lösbar.",
+  "thema": "H4"
+ },
+ {
+  "id": "2022F-A2-fa",
+  "typ": "anschluss",
+  "verlangt": "Die Besonderheit einer mit BIOS markierten USB-Buchse beschreiben.",
+  "wissen": [
+   "Über diese Buchse wird das BIOS/UEFI per USB-Stick aktualisiert (BIOS Flashback)"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Foto mit Aufdruck BIOS und BIOS FLBK",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Aufdruck auf dem Foto verrät die Antwort.",
+  "thema": "H4"
+ },
+ {
+  "id": "2022F-A2-fb",
+  "typ": "anschluss",
+  "verlangt": "Zwei Vorteile von USB-C gegenüber der alten rechteckigen USB-3-Buchse nennen.",
+  "wissen": [
+   "Stecker passt in beiden Richtungen",
+   "Höhere Ladeleistung möglich",
+   "Höhere Datenrate möglich"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Foto beider Buchsen",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Musterlösung ist ungenau: USB-C ist eine Steckerform, das Tempo hängt vom USB-Standard ab. Am sichersten ist beidseitig steckbar.",
+  "thema": "H4"
+ },
+ {
+  "id": "2022F-A2-ga",
+  "typ": "hardware",
+  "verlangt": "Den Begriff logische Prozessoren erklären.",
+  "wissen": [
+   "Ein Kern kann zwei Threads gleichzeitig bearbeiten (Hyperthreading/SMT)",
+   "Das Betriebssystem sieht dadurch doppelt so viele Prozessoren wie Kerne (16 Kerne, 32 logische)"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Taskmanager-Werte: 16 Kerne, 32 logische Prozessoren",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "H1"
+ },
+ {
+  "id": "2022F-A2-gb",
+  "typ": "hardware",
+  "verlangt": "Die Aufgabe eines Cache-Speichers allgemein beschreiben.",
+  "wissen": [
+   "Cache ist ein sehr schneller Zwischenspeicher",
+   "Er hält oft gebrauchte Daten bereit, dadurch weniger Zugriffe auf langsameren Speicher"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Taskmanager-Werte zu L1, L2, L3",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "H1"
+ },
+ {
+  "id": "2022F-A2-gc",
+  "typ": "daten",
+  "verlangt": "3,4 GHz in Hertz umrechnen.",
+  "wissen": [
+   "Giga = 10^9, also 3,4 GHz = 3.400.000.000 Hz"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Wert im Taskmanager-Bild",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Falle: bei Hertz nie mit 1.024 rechnen.",
+  "thema": "R6"
+ },
+ {
+  "id": "2022F-A3-a",
+  "typ": "netz-modell",
+  "verlangt": "Zwei Angaben nennen, die man für die Anmeldung in einem WLAN mit WPA-PSK braucht.",
+  "wissen": [
+   "SSID (Name des WLAN)",
+   "Pre-Shared Key (gemeinsames WLAN-Passwort)"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Verfahren WPA-PSK ist genannt",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N2"
+ },
+ {
+  "id": "2022F-A3-b",
+  "typ": "netz-modell",
+  "verlangt": "Vorteil, Nachteil und passende Firmengröße für WPA-Enterprise mit RADIUS nennen.",
+  "wissen": [
+   "Vorteil: jeder meldet sich mit eigenem Namen und Passwort an, Zugänge lassen sich einzeln sperren",
+   "Nachteil: aufwendiger, ein RADIUS-Server ist nötig",
+   "Geeignet für mittlere und große Unternehmen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Ausgefüllte Vergleichszeile zu WPA-PSK, von der man das Gegenteil ableiten kann",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N2"
+ },
+ {
+  "id": "2022F-A3-c",
+  "typ": "netz-modell",
+  "typ2": "netz-fehler",
+  "verlangt": "Eine Tabelle zu den OSI-Schichten 7, 3, 2 und 1 mit Name, Protokoll, Adresse und Fehlerbeispiel ausfüllen.",
+  "wissen": [
+   "Namen: 7 Anwendung, 3 Vermittlung, 2 Sicherung, 1 Bitübertragung",
+   "Protokolle: Schicht 7 z. B. DNS, DHCP, HTTP; Schicht 3 IPv4/IPv6; Schicht 2 Ethernet",
+   "Adressen: Schicht 3 IP-Adresse, Schicht 2 MAC-Adresse",
+   "Fehlerbeispiele: 7 Server falsch eingestellt, 3 falsche IP-Adresse, 2 Netzwerkkarte defekt"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Zeile 4 (Transport, TCP/UDP, Ports) komplett, Fehlerbeispiel für Schicht 1",
+  "heute": "ja",
+  "katalog": "03.02",
+  "notiz": "12 Felder für 6 Punkte, also 0,5 je Feld. Netzwerkkarte defekt bei Schicht 2 ist strittig, gilt laut Musterlösung aber.",
+  "thema": "N1"
+ },
+ {
+  "id": "2022F-A3-d",
+  "typ": "netz-fehler",
+  "verlangt": "Im WLAN-Statusfenster einen Wert der OSI-Schicht 1 finden und deuten.",
+  "wissen": [
+   "Zu Schicht 1 gehören Medienstatus, Signalqualität und Übertragungsrate",
+   "IPv4- und IPv6-Konnektivität gehören nicht zu Schicht 1",
+   "Gute Signalwerte heißen: Schicht 1 ist in Ordnung, der Fehler liegt weiter oben"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Bildschirmfoto Status von WLAN",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Widerspruch: Aufgabe verlangt einen Wert, das Schema gibt 1 Punkt pro Wert und 2 für die Deutung, bei 4 Punkten also zwei Werte. Sicherheitshalber zwei nennen.",
+  "thema": "N6"
+ },
+ {
+  "id": "2022F-A3-ea",
+  "typ": "netz-adresse",
+  "verlangt": "Erklären, woher die Adresse 50-1A-C5-F2-38-B7 kommt.",
+  "wissen": [
+   "Sechs Hex-Paare mit Bindestrich = MAC-Adresse (physische Adresse)",
+   "MAC-Adresse wird vom Hersteller der Netzwerkkarte fest vergeben"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "ipconfig-Ausgabe mit der Zeile Physische Adresse",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N5"
+ },
+ {
+  "id": "2022F-A3-eb",
+  "typ": "netz-adresse",
+  "verlangt": "Erklären, woher eine IPv6-Adresse mit fe80 kommt.",
+  "wissen": [
+   "fe80:: ist eine Link-Local-Adresse, gilt nur im eigenen Netzabschnitt",
+   "Der Rechner gibt sie sich selbst, ohne DHCP oder Router"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "ipconfig-Ausgabe mit der Zeile Verbindungslokale IPv6-Adresse",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Gleiche Frage kommt in 2022H-A3-f wieder.",
+  "thema": "N4"
+ },
+ {
+  "id": "2022F-A3-fa",
+  "typ": "netz-adresse",
+  "verlangt": "Den Server nennen, der beim Erneuern der IP-Adresse antwortet.",
+  "wissen": [
+   "DHCP-Server vergibt IP-Adressen automatisch (ipconfig /renew)"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "ipconfig-Ausgabe",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N5"
+ },
+ {
+  "id": "2022F-A3-fb",
+  "typ": "subnetz",
+  "verlangt": "Aus IP-Adresse und Maske die Netz-, Host- und Broadcastadresse angeben.",
+  "wissen": [
+   "255.255.255.0 = /24: die ersten drei Zahlen sind das Netz, die letzte der Host",
+   "Netzadresse: Hostteil auf 0 (192.168.0.0)",
+   "Broadcast: Hostteil auf 255 (192.168.0.255)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "IP-Adresse 192.168.0.52 und Maske 255.255.255.0 in der Ausgabe",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Hostadresse: 0.0.0.52 und 192.168.0.52 gelten beide.",
+  "thema": "N3"
+ },
+ {
+  "id": "2022F-A3-fc",
+  "typ": "netz-fehler",
+  "verlangt": "Aus allen Ausgaben den eigentlichen Fehler benennen.",
+  "wissen": [
+   "Vor dem Erneuern gab es keine IPv4-Adresse, danach schon: es fehlte die IP-Zuteilung per DHCP",
+   "Ping auf das Gateway klappt (0 % Verlust), also ist die Verbindung jetzt in Ordnung"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "ipconfig vorher und nachher, Ping-Ausgabe",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Man muss die Bilder aus e) und f) vergleichen, der Ping allein zeigt den Fehler nicht.",
+  "thema": "N6"
+ },
+ {
+  "id": "2022F-A4-a",
+  "typ": "englisch",
+  "verlangt": "Aus einem englischen Text vier Funktionen einer Software zur PC-Verwaltung herausziehen.",
+  "wissen": [
+   "Englisch: software distribution = Softwareverteilung, patch management = Updates verteilen, license management = Lizenzverwaltung, inventory = Bestandsaufnahme",
+   "Funktionen als deutsche Stichwörter nennen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Englischer Text, alle Antworten stehen darin",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "Falle: Voraussetzungen im Text (fertige Pakete, Agent) sind keine Leistungsmerkmale.",
+  "thema": "T3"
+ },
+ {
+  "id": "2022F-A4-b",
+  "typ": "software",
+  "verlangt": "Je zwei Vor- und Nachteile von Cloud-Software gegenüber Software auf eigenen Servern nennen.",
+  "wissen": [
+   "Vorteile: geringe Anschaffungskosten, immer aktuell, leicht erweiterbar, Anbieter sichert Daten",
+   "Nachteile: ohne Internet kein Zugriff, abhängig vom Anbieter, Daten eventuell im Ausland",
+   "On-Premises = läuft auf eigenen Servern im Haus"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Zwei Vor- und Nachteile meint je zwei (4 Punkte).",
+  "thema": "S3"
+ },
+ {
+  "id": "2022F-A4-c",
+  "typ": "kosten",
+  "verlangt": "Ausrechnen, ab wie vielen Lizenzen Selbstentwickeln über zehn Jahre günstiger ist als Kaufen.",
+  "wissen": [
+   "Eigenentwicklung = (einmalige Stunden + Wartungsstunden x Jahre) x Stundensatz",
+   "12.000 h x 75 EUR + 140 h x 10 x 75 EUR = 1.005.000 EUR",
+   "Lizenzkosten je Stück über die Laufzeit: 25 EUR x 10 = 250 EUR",
+   "Grenzmenge = Gesamtkosten / Lizenzkosten je Stück = 4.020"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Alle Zahlen im Text, keine Formel",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Ungenauigkeit in der Musterlösung: Bei genau 4.020 Lizenzen sind beide gleich teuer, günstiger ist es erst ab 4.021. Falle: Wartung gilt pro Jahr.",
+  "thema": "R1"
+ },
+ {
+  "id": "2022F-A4-d",
+  "typ": "code-lesen",
+  "verlangt": "Neun fertige Anweisungen in der richtigen Reihenfolge in ein leeres Struktogramm mit zwei verschachtelten Schleifen eintragen.",
+  "wissen": [
+   "Zähler vor der Schleife auf 0 setzen",
+   "Liste holen, bevor die Schleife über sie läuft",
+   "Innere Schleife (Software) steht in der äußeren (PCs); innerer Zähler wird bei jedem PC neu auf 0 gesetzt",
+   "Zähler am Ende der jeweiligen Schleife um 1 erhöhen"
+  ],
+  "tiefe": "code",
+  "gegeben": "Alle neun Anweisungen, Beschreibung der Funktionen und Variablen, leeres Gerüst mit Einrückung",
+  "heute": "teil2",
+  "katalog": "04.07",
+  "notiz": "Struktogramm ist als Form gestrichen. Die Logik (verschachtelte Schleifen über Listen) bleibt über Pseudocode in 04.07. Logisch darf man PCNr = 0 und getPC() tauschen, ebenso SoftwareNr = 0 und getSoftware().",
+  "thema": "C2"
+ },
+ {
+  "id": "2022F-A4-e",
+  "typ": "uebertragung",
+  "verlangt": "Ausrechnen, wie lange 100 MiByte in die Cloud brauchen.",
+  "wissen": [
+   "Sichern in die Cloud = Upload, also 40 Mbit/s nehmen, nicht 100",
+   "MiByte in Bit: x 1.024 x 1.024 x 8",
+   "Mbit/s in bit/s: x 1.000.000",
+   "Zeit = Datenmenge / Übertragungsrate, Ergebnis auf volle Sekunden aufrunden"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Datenmenge, Download- und Uploadrate; keine Formel",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Aufgabe widerspricht sich: Zeit in Minuten verlangt, aber auf volle Sekunden aufrunden. Musterlösung gibt nur 21 s an (20,97 s).",
+  "thema": "R5"
+ },
+ {
+  "id": "2022H-A1-aa",
+  "typ": "markt",
+  "verlangt": "Den Fachbegriff für wenige Anbieter und viele Nachfrager nennen.",
+  "wissen": [
+   "Oligopol = wenige Anbieter, viele Nachfrager"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Beschreibung des Marktes",
+  "heute": "ja",
+  "katalog": "02.01",
+  "notiz": "",
+  "thema": "K4"
+ },
+ {
+  "id": "2022H-A1-ab",
+  "typ": "markt",
+  "verlangt": "Den Fachbegriff für viele Anbieter und viele Nachfrager nennen.",
+  "wissen": [
+   "Polypol = viele Anbieter, viele Nachfrager"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Beschreibung des Marktes",
+  "heute": "ja",
+  "katalog": "02.01",
+  "notiz": "",
+  "thema": "K4"
+ },
+ {
+  "id": "2022H-A1-b",
+  "typ": "projekt",
+  "verlangt": "Zu sechs vorgegebenen Projektschritten je eine Tätigkeit in Stichpunkten beschreiben.",
+  "wissen": [
+   "Istzustand: heutigen Ablauf und seine Schwächen aufnehmen",
+   "Sollkonzept: Ziele und verbesserten Ablauf festlegen",
+   "Planung: Phasen, Termine, Personal und Kosten festlegen; Umsetzung: neuen Ablauf einführen",
+   "Zielerreichung prüfen: Soll-Ist-Vergleich",
+   "Ausblick: weitere Verbesserungen festhalten"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Namen aller sieben Schritte, Beispiel zu Schritt 1",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "1 Punkt je Schritt.",
+  "thema": "P2"
+ },
+ {
+  "id": "2022H-A1-c",
+  "typ": "projekt",
+  "verlangt": "Drei Gruppen von Stakeholdern nennen und ihren Einfluss auf das Projekt beschreiben.",
+  "wissen": [
+   "Stakeholder = alle, die vom Projekt betroffen sind oder es beeinflussen",
+   "Anteilseigner oder Geschäftsleitung: geben Geld frei",
+   "Mitarbeitende: tragen das Projekt mit oder bremsen es",
+   "Lieferanten oder Kunden: müssen technisch und terminlich mitziehen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.02",
+  "notiz": "1 Punkt je Gruppe, aber nur mit Einfluss. Gruppe allein reicht nicht.",
+  "thema": "P1"
+ },
+ {
+  "id": "2022H-A1-d",
+  "typ": "projekt",
+  "verlangt": "Zusammen fünf Vor- oder Nachteile eines externen Projektberaters nennen.",
+  "wissen": [
+   "Vorteile: Fachwissen und Erfahrung, Entlastung des eigenen Personals, bessere Methoden",
+   "Nachteile: zusätzliche Kosten, Wissen bleibt außerhalb der Firma, Abhängigkeit",
+   "Nachteil: kennt die internen Abläufe nicht",
+   "Nachteil: mehr Aufwand für Abstimmung und Datenschutz"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.02",
+  "notiz": "Im Katalog nur sinngemäß (Machbarkeit). Verteilung auf Vor- und Nachteile ist frei.",
+  "thema": "T2"
+ },
+ {
+  "id": "2022H-A1-e",
+  "typ": "kosten",
+  "verlangt": "Den tatsächlichen Stundensatz eigener Fachkräfte aus Jahreskosten und Arbeitszeit ausrechnen.",
+  "wissen": [
+   "Echte Arbeitstage = Arbeitstage - Urlaub - Krankheit - Feiertage (260 - 30 - 5 - 5 = 220)",
+   "Jahresstunden = echte Arbeitstage x Stunden pro Tag (1.716 h)",
+   "Stundensatz = Jahreskosten / Jahresstunden (81,59 EUR)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Alle Zahlen als Liste, keine Formel",
+  "heute": "ja",
+  "katalog": "01.02",
+  "notiz": "Die 85 EUR des Beraters braucht man für die Rechnung nicht, ein Vergleich ist nicht verlangt.",
+  "thema": "R1"
+ },
+ {
+  "id": "2022H-A1-f",
+  "typ": "vertrag",
+  "verlangt": "Zwischen Dienst- und Werkvertrag für den Projektberater wählen und begründen.",
+  "wissen": [
+   "Werkvertrag: ein Ergebnis (Erfolg) ist geschuldet",
+   "Dienstvertrag: nur die Arbeitsleistung ist geschuldet, kein Erfolg"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Beide Vertragsarten sind genannt",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "Musterlösung lässt nur den Werkvertrag gelten, obwohl reine Beratung üblicherweise ein Dienstvertrag ist.",
+  "thema": "K6"
+ },
+ {
+  "id": "2022H-A2-a",
+  "typ": "daten",
+  "verlangt": "Ausrechnen, wie viele Kamerabilder eine Anlage pro Tag macht.",
+  "wissen": [
+   "Einheiten angleichen: 30,48 m = 3.048 cm",
+   "Bilder pro Minute = Bandgeschwindigkeit / Bildlänge (3.048 cm / 30,48 cm = 100)",
+   "Auf den Tag hochrechnen: x 60 Minuten x 12 Stunden = 72.000",
+   "Bildbreite 50,8 cm = Bahnbreite 508 mm, also reicht eine Kamera"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Geschwindigkeit und Laufzeit im Text, Scanfläche in M1",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Falle: mm, cm und m gemischt.",
+  "thema": "R5"
+ },
+ {
+  "id": "2022H-A2-ba",
+  "typ": "daten",
+  "verlangt": "Die Dateigröße eines Scans in MiB aus Fläche, dpi und Farbtiefe ausrechnen.",
+  "wissen": [
+   "cm in Zoll: durch 2,54 teilen (50,8 cm = 20 Zoll, 30,48 cm = 12 Zoll)",
+   "Pixel = Zoll x dpi, für Breite und Länge getrennt, dann malnehmen",
+   "Bit = Pixel x Farbtiefe; Byte = Bit / 8",
+   "MiB = Byte / 1.024 / 1.024"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Fläche, Auflösung, Farbtiefe und 1 Inch = 2,54 cm; keine Formel",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Rundungsfehler in der Musterlösung: 75.000 / 1.024 = 73,242, also 73,24 MiB statt 73,25 MiB. Punkte gibt es je Rechenschritt.",
+  "thema": "R5"
+ },
+ {
+  "id": "2022H-A2-bb",
+  "typ": "daten",
+  "verlangt": "Die Datenmenge pro Tag in TiB ausrechnen und auf volle TiB aufrunden.",
+  "wissen": [
+   "Tagesmenge = Bilder pro Tag x MiB pro Bild",
+   "MiB in GiB in TiB: zweimal durch 1.024",
+   "Aufrunden heißt immer nach oben: 5,03 wird 6"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Ersatzwerte 100.000 Scans und 70 MiB",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Falle: 5,03 kaufmännisch auf 5 gerundet ist falsch. Überschrift der Ersatzrechnung nennt falsch 100 MiB, gerechnet wird mit 70 MiB (Ergebnis 7 TiB).",
+  "thema": "R5"
+ },
+ {
+  "id": "2022H-A2-ca",
+  "typ": "backup",
+  "verlangt": "Die nutzbare Kapazität eines RAID 5 aus neun verschieden großen Platten ausrechnen.",
+  "wissen": [
+   "RAID 5 nutzt von jeder Platte nur so viel, wie die kleinste hat (2 TB)",
+   "Nettokapazität RAID 5 = (Anzahl Platten - 1) x kleinste Platte = 8 x 2 TB = 16 TB"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Liste der Platten, RAID-Level im Text",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "RAID gehört nach 2. Auflage 2024 zu Teil 2.",
+  "thema": "D6"
+ },
+ {
+  "id": "2022H-A2-cb",
+  "typ": "backup",
+  "verlangt": "Die Kapazität ausrechnen, wenn alle Platten einfach zusammengefasst werden (JBOD).",
+  "wissen": [
+   "JBOD: Kapazitäten aller Platten werden einfach addiert (2 x 3 + 7 x 2 = 20 TB)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "JBOD ist in der Aufgabe erklärt",
+  "heute": "unsicher",
+  "katalog": "",
+  "notiz": "Unsicher: JBOD ist kein RAID, kommt hier aber nur als Vergleich zu RAID vor und steht nicht im AP1-Katalog. Einheitenfehler: Aufgabe fragt TB, Antwortfeld und Musterlösung schreiben TiB (20 TB sind nur etwa 18,2 TiB).",
+  "thema": "D6"
+ },
+ {
+  "id": "2022H-A2-cc",
+  "typ": "backup",
+  "verlangt": "Zwei Vorteile von JBOD gegenüber RAID 0 beschreiben.",
+  "wissen": [
+   "JBOD nutzt verschieden große Platten voll aus, RAID 0 nur bis zur kleinsten",
+   "JBOD braucht keinen RAID-Controller",
+   "JBOD lässt sich leicht um weitere Platten erweitern"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "JBOD ist in cb) erklärt",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "Setzt Wissen über RAID 0 voraus, deshalb Teil 2.",
+  "thema": "D6"
+ },
+ {
+  "id": "2022H-A2-d",
+  "typ": "backup",
+  "verlangt": "Drei Vorteile eines SAN gegenüber NAS nennen.",
+  "wissen": [
+   "SAN ist ein eigenes schnelles Speichernetz mit Zugriff auf Blockebene",
+   "SAN ist schneller, gut für viele gleichzeitige Zugriffe",
+   "SAN lässt sich im laufenden Betrieb erweitern und zentral verwalten",
+   "NAS arbeitet dagegen auf Dateiebene im normalen Netzwerk"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "SAN ist ausgeschrieben (Storage Area Network)",
+  "heute": "unsicher",
+  "katalog": "06.04",
+  "notiz": "Unsicher: Im AP1-Katalog (Zeilen 234-625) steht nur NAS (06.04), SAN nicht. Im Raster ist SAN auch nicht als gestrichen genannt. Vorbemerkung und Teil 2 des Katalogs nicht geprüft.",
+  "thema": "D6"
+ },
+ {
+  "id": "2022H-A2-e",
+  "typ": "NEU:kennzeichnung",
+  "verlangt": "Je einen Vor- und Nachteil von QR-Code und RFID-Chip zur Kennzeichnung von Ware nennen.",
+  "wissen": [
+   "QR-Code: billig und schnell erstellt, fasst mehr Daten als ein Barcode",
+   "QR-Code: nicht lesbar, wenn verschmutzt oder verdeckt",
+   "RFID: lesbar ohne Sichtkontakt",
+   "RFID: teurer und aufwendiger"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Ausgefüllte Zeile zum Barcode, vieles gilt auch für QR",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Im Katalog nicht genannt, am nächsten sind Peripheriegeräte und Sensoren. 1 Punkt je Feld.",
+  "thema": "H3"
+ },
+ {
+  "id": "2022H-A3-a",
+  "typ": "netz-adresse",
+  "verlangt": "Zwei technische Vorteile von IPv6 gegenüber IPv4 nennen.",
+  "wissen": [
+   "Fast unbegrenzt viele Adressen (128 statt 32 Bit)",
+   "Jedes Gerät kann weltweit direkt erreichbar sein (kein NAT nötig)",
+   "IPsec ist vorgesehen, Header ist einfacher aufgebaut"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "",
+  "thema": "N4"
+ },
+ {
+  "id": "2022H-A3-b",
+  "typ": "netz-adresse",
+  "verlangt": "Eine gekürzte IPv6-Adresse in Standortpräfix und Teilnetz-ID zerlegen und ungekürzt schreiben.",
+  "wissen": [
+   "Ein IPv6-Block hat 4 Hex-Ziffern = 16 Bit",
+   "48 Bit = die ersten drei Blöcke, 16 Bit Teilnetz-ID = der vierte Block",
+   "Weggelassene führende Nullen je Block wieder auffüllen (da8 wird 0da8, 28 wird 0028)"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Adresse 2001:da8:5f2d:28::/64 und die Aufteilung 48 + 16 Bit",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Verlangt ist die ungekürzte Form, also die Nullen mitschreiben. 2 Punkte je Teil.",
+  "thema": "N4"
+ },
+ {
+  "id": "2022H-A3-c",
+  "typ": "netz-adresse",
+  "verlangt": "Angeben, wie viele Teilnetze mit einer 16-Bit-Teilnetz-ID möglich sind.",
+  "wissen": [
+   "Anzahl Teilnetze = 2 hoch Bits der Teilnetz-ID = 2^16 = 65.536"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "16 Bit steht in Aufgabe b)",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Schreibweise 2^16 reicht.",
+  "thema": "N4"
+ },
+ {
+  "id": "2022H-A3-d",
+  "typ": "netz-adresse",
+  "verlangt": "In einem Netzbild freie IPv6-Adressen und das Gateway für alle Geräte eintragen.",
+  "wissen": [
+   "Alle Geräte brauchen dasselbe Präfix (2001:da8:5f2d:29) und /64",
+   "Jede Adresse darf nur einmal vorkommen",
+   "Gateway ist bei allen Geräten, auch beim Switch, die Adresse des Routers (::1)",
+   "Endgeräte in einem eigenen Bereich nummerieren (nahe ::20), getrennt von Netzwerkgeräten (::1, ::2)"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Bild mit Adressen von Router, Switch und Industrie-PC",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Falle: Aufgabe b) nennt Teilnetz 28, das Bild benutzt 29. Es gilt das Bild. Sechs leere Felder, je 1 Punkt. Kein IPv4-Rechnen.",
+  "thema": "N4"
+ },
+ {
+  "id": "2022H-A3-e",
+  "typ": "netz-fehler",
+  "verlangt": "Die Befehle angeben, mit denen man Loopback und Gateway über IPv6 prüft.",
+  "wissen": [
+   "ping prüft die Erreichbarkeit",
+   "Loopback bei IPv6 ist ::1 (bei IPv4 127.0.0.1)",
+   "Gateway-Adresse aus dem Netzbild nehmen (2001:da8:5f2d:29::1), ohne /64"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Gateway-Adresse aus d)",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Aufgabe spricht von IoT-Gerät 1, das es im Bild nicht gibt. Spielt für die Lösung keine Rolle.",
+  "thema": "N6"
+ },
+ {
+  "id": "2022H-A3-f",
+  "typ": "netz-adresse",
+  "verlangt": "Erklären, warum eine nicht eingestellte fe80-Adresse angezeigt wird, und die Adressart nennen.",
+  "wissen": [
+   "fe80:: ist eine Link-Local-(Unicast-)Adresse",
+   "Der Rechner vergibt sie sich automatisch selbst"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Ausgabe von ip addr",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Gleiche Frage wie 2022F-A3-eb.",
+  "thema": "N4"
+ },
+ {
+  "id": "2022H-A3-g",
+  "typ": "nutzwert",
+  "typ2": "kosten",
+  "verlangt": "Bezugspreise ausrechnen, drei Angebote mit 1 bis 3 Punkten bewerten, gewichten und einen Lieferanten wählen.",
+  "wissen": [
+   "Bezugspreis = Bareinkaufspreis + Lieferkosten; frei Haus = keine Lieferkosten für den Käufer",
+   "Bestes Angebot je Merkmal bekommt 3, schwächstes 1 (niedriger Preis und kurze Lieferzeit sind gut)",
+   "Gewichtete Punkte = Gewichtung x Punkte, dann je Anbieter addieren",
+   "Höchste Summe gewinnt; Entscheidung ausdrücklich hinschreiben"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Angebotstabelle, Kriterien und Gewichte sind vorgegeben",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Musterlösung zeigt nur die Bewertungstabelle (64 / 57 / 77). Es fehlen die Bezugspreise (1.015, 1.110, 1.300 EUR) und der Satz mit der Entscheidung (PC-Genie KG), beides ist aber verlangt. Die 30 Stück braucht man nicht.",
+  "thema": "R4"
+ },
+ {
+  "id": "2022H-A4-aa",
+  "typ": "db-grundlagen",
+  "verlangt": "Eine SQL-Abfrage schreiben, die vier Spalten eines bestimmten Auftrags ausgibt.",
+  "wissen": [
+   "SELECT mit einzelnen Spalten statt *",
+   "FROM mit Tabellenname",
+   "WHERE Spalte = Wert zum Filtern"
+  ],
+  "tiefe": "code",
+  "gegeben": "Aufbau der Tabelle, SQL-Syntaxblatt",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL gehört nach 2. Auflage 2024 zu Teil 2.",
+  "thema": "C8"
+ },
+ {
+  "id": "2022H-A4-ab",
+  "typ": "db-grundlagen",
+  "verlangt": "Mit SQL zählen, wie viele Aufträge eine Dicke von 2 mm haben.",
+  "wissen": [
+   "COUNT(*) zählt Datensätze",
+   "Filtern mit WHERE Thickness = 2 (oder GROUP BY mit HAVING)"
+  ],
+  "tiefe": "code",
+  "gegeben": "Aufbau der Tabelle, SQL-Syntaxblatt",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL gehört nach 2. Auflage 2024 zu Teil 2. Musterlösung ist unnötig umständlich (GROUP BY mit HAVING), HAVING steht nicht einmal im Syntaxblatt. SELECT COUNT(*) FROM ProductionData WHERE Thickness = 2 reicht.",
+  "thema": "C8"
+ },
+ {
+  "id": "2022H-A4-ac",
+  "typ": "db-grundlagen",
+  "verlangt": "Mit SQL die Gesamtstückzahl für bestimmte Maße ausgeben.",
+  "wissen": [
+   "SUM(Spalte) addiert Werte, COUNT zählt nur Zeilen",
+   "Mehrere Bedingungen mit AND verbinden"
+  ],
+  "tiefe": "code",
+  "gegeben": "Aufbau der Tabelle, SQL-Syntaxblatt",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL gehört nach 2. Auflage 2024 zu Teil 2. Das GROUP BY in der Musterlösung ist überflüssig.",
+  "thema": "C8"
+ },
+ {
+  "id": "2022H-A4-b",
+  "typ": "code-schreiben",
+  "verlangt": "Ein Struktogramm mit eigenen Befehlen füllen: Maße setzen und so oft starten, wie bestellt ist, solange kein Notaus ausgelöst ist.",
+  "wissen": [
+   "Auf Array-Werte per Index zugreifen und als Parameter übergeben (setRollerDim(result[0], result[1], result[2]))",
+   "Kopfgesteuerte Schleife mit zwei Bedingungen: i < result[3] und emergencyStop = false",
+   "Notaus in jedem Durchlauf neu abfragen, nicht nur vor der Schleife",
+   "Zähler erhöhen (i = i + 1), sonst Endlosschleife"
+  ],
+  "tiefe": "code",
+  "gegeben": "Gerüst mit den ersten drei Zeilen, Beschreibung der drei Funktionen, Bedeutung der Indizes",
+  "heute": "teil2",
+  "katalog": "04.07",
+  "notiz": "Struktogramm ist als Form gestrichen, dieselbe Aufgabe geht aber als Pseudocode (04.07). Punkte: Schleifenkopf und erneute Notaus-Abfrage je 2, Rest je 1. Reihenfolge in der Schleife ist egal.",
+  "thema": "C2"
+ },
+ {
+  "id": "2022H-A4-c",
+  "typ": "er",
+  "verlangt": "Ein ER-Modell mit zwei Entitäten um Attribute, Primärschlüssel und Kardinalität ergänzen.",
+  "wissen": [
+   "Attribute aus dem Text herauslesen und der richtigen Entität zuordnen",
+   "Je Entität ein eindeutiges Attribut als Primärschlüssel unterstreichen (Maschinennummer, OrderID)",
+   "Kardinalität 1:n: eine Walzanlage hat viele Produktionsdaten, n steht bei Produktionsdaten",
+   "Chen-Notation: Rechteck Entität, Ellipse Attribut, Raute Beziehung"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Zwei Entitäten und Raute sind gezeichnet, Notationsblatt, Fremdschlüssel nicht verlangt",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "Fehler in der Musterlösung: Bei Produktionsdaten fehlt das Attribut Anzahl, obwohl der Text es verlangt. Der Name der Raute (liefern) ist frei. Punkte: Kardinalität 1, Schlüssel 2, Attribute 3.",
+  "thema": "C7"
+ },
+ {
+  "id": "2023F-A1-a",
+  "typ": "hardware",
+  "verlangt": "Zu Notebook, All-in-One, Thin Client und Desktop je einen Vor- und Nachteil nennen.",
+  "wissen": [
+   "Notebook: mobil, aber teuer",
+   "All-in-One: günstig und platzsparend, aber schlecht zu reparieren und zu erweitern",
+   "Thin Client: günstig, aber braucht ständig eine Verbindung zum Server",
+   "Desktop: gut erweiterbar, aber braucht Platz"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Modelle mit Daten und Preisen im Belegsatz",
+  "heute": "ja",
+  "katalog": "04.02",
+  "notiz": "Acht Felder für 4 Punkte, also 0,5 je Feld.",
+  "thema": "H3"
+ },
+ {
+  "id": "2023F-A1-b",
+  "typ": "nutzwert",
+  "verlangt": "In einer halb fertigen Nutzwertanalyse fehlende Punkte (1 bis 4) vergeben, gewichten und je Modell aufsummieren.",
+  "wissen": [
+   "Je Zeile jeden Punktwert nur einmal vergeben: schon eingetragene Zahlen schließen aus",
+   "4 = am besten: beim Preis und bei den Kosten bekommt der Billigste 4",
+   "Gewichtete Punkte = Punkte x Gewichtung (20 % = 0,2)",
+   "Summe der gewichteten Punkte je Modell bilden",
+   "Technische Daten vergleichen können (i5 mit 16 GB und SSD schlägt i3 mit 4 GB und HDD)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Vorbelegte Tabelle mit Gewichten, Modelldaten mit Preisen",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Punkte: 12 für die zwölf Punktwerte, 4 für die Summen, keine für die gewichteten Einzelwerte. Ergebnis 2,3 / 1,9 / 3,2 / 2,6. Preis: Zubehör dazugerechnet ändert die Reihenfolge nicht.",
+  "thema": "R4"
+ },
+ {
+  "id": "2023F-A1-c",
+  "typ": "nutzwert",
+  "verlangt": "Ein Modell auswählen und mit Blick auf das flexible Büro begründen.",
+  "wissen": [
+   "Entscheidung an das Ziel aus dem Text knüpfen (wechselnde Arbeitsplätze)",
+   "Höchste Punktzahl der Nutzwertanalyse als Argument nutzen",
+   "Thin Client: Daten und Programme liegen auf dem Server, man arbeitet an jedem Platz weiter"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Ergebnis aus b), Beschreibung des neuen Bürokonzepts",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Auch andere Modelle gelten bei guter Begründung. 4 Punkte, die Musterlösung hat aber nur einen Satz.",
+  "thema": "R4"
+ },
+ {
+  "id": "2023F-A1-d",
+  "typ": "nutzwert",
+  "verlangt": "Ein weiteres Vergleichsmerkmal für Arbeitsplatzrechner vorschlagen und begründen.",
+  "wissen": [
+   "Merkmal, das noch nicht in der Tabelle steht, z. B. Energieverbrauch oder Mobilität",
+   "Begründung mit Nutzen: spart Stromkosten, weniger CO2, passt zum flexiblen Büro"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Vorhandene Kriterien in der Tabelle",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "",
+  "thema": "R4"
+ },
+ {
+  "id": "2023F-A2-aa",
+  "typ": "kosten",
+  "verlangt": "Für drei Angebote den Bezugspreis je Notebook nach dem festen Schema ausrechnen.",
+  "wissen": [
+   "Listenpreis - Rabatt = Zieleinkaufspreis; - Skonto = Bareinkaufspreis; + Bezugskosten = Bezugspreis",
+   "Skonto wird vom Zieleinkaufspreis gerechnet, nicht vom Listenpreis (2 % von 856,80 EUR = 17,14 EUR)",
+   "Lieferbedingung deuten: frei Haus = Käufer zahlt nichts, ab Werk = Käufer zahlt alles, frachtfrei = Käufer zahlt nur ab Entladestation",
+   "Lieferkosten pro 100 Stück auf 1 Stück umrechnen (200 EUR / 100 = 2,00 EUR)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Tabelle mit fertigen Zeilenbezeichnungen, Schema der Lieferbedingungen, Lieferkosten",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "10 leere Felder, je 1 Punkt. Schema ist vorgegeben, die Rechenrichtung (Plus oder Minus) steht aber nicht dabei. Die Tabelle nennt den Listenpreis brutto.",
+  "thema": "R3"
+ },
+ {
+  "id": "2023F-A2-ab",
+  "typ": "nutzwert",
+  "verlangt": "Drei Gründe nennen, warum man nicht den billigsten Lieferanten nimmt.",
+  "wissen": [
+   "Zuverlässige und pünktliche Lieferung",
+   "Guter Service und Kulanz",
+   "Bessere Qualität, wenige Reklamationen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Wissen zum qualitativen Angebotsvergleich, keine Rechnung.",
+  "thema": "R4"
+ },
+ {
+  "id": "2023F-A2-ba",
+  "typ": "vertrag",
+  "verlangt": "Leasing erklären und sagen, wer Eigentümer und wer Besitzer ist.",
+  "wissen": [
+   "Leasing = Nutzung auf Zeit gegen regelmäßige Rate, per Vertrag geregelt",
+   "Eigentümer bleibt der Leasinggeber",
+   "Besitzer ist der Leasingnehmer"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Angebot mit Rate, Laufzeit und Kaufoption",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "Punkte: 2 für das Prinzip, je 1 für Eigentümer und Besitzer.",
+  "thema": "R2"
+ },
+ {
+  "id": "2023F-A2-bb",
+  "typ": "kosten",
+  "verlangt": "Gesamtkosten von Leasing über fünf Jahre ausrechnen und mit dem Kaufpreis vergleichen.",
+  "wissen": [
+   "Laufzeit in Monate umrechnen (5 Jahre = 60 Monate)",
+   "Leasingkosten = Monatsrate x Monate (360.000 EUR)",
+   "Differenz bilden und sagen, was teurer ist (Leasing um 60.000 EUR)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Kaufpreis, Rate und Laufzeit im Text",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Kaufpreis ist unrealistisch (300.000 EUR / 3.500 Notebooks = rund 86 EUR je Stück), nicht irritieren lassen.",
+  "thema": "R2"
+ },
+ {
+  "id": "2023F-A2-bc",
+  "typ": "vertrag",
+  "verlangt": "Drei Vorteile von Leasing nennen.",
+  "wissen": [
+   "Kein hoher Betrag am Anfang, Geld bleibt verfügbar",
+   "Feste Raten, gut planbar",
+   "Nach Vertragsende leicht auf neue Technik wechseln",
+   "Kreditspielraum bei der Bank bleibt erhalten"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "",
+  "thema": "R2"
+ },
+ {
+  "id": "2023F-A2-bd",
+  "typ": "vertrag",
+  "verlangt": "Den Begriff Kaufoption beim Leasing erklären.",
+  "wissen": [
+   "Nach Ablauf des Vertrags darf der Leasingnehmer das Gerät kaufen, muss aber nicht",
+   "Preis ist der Rest- oder Buchwert"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "Der Zeitpunkt (Vertragsende) und der Preis (Restwert) stehen beide in der Musterlösung.",
+  "thema": "R2"
+ },
+ {
+  "id": "2023F-A3-a",
+  "typ": "betriebssystem",
+  "verlangt": "Im Schalenmodell eines PCs die Ebene über und unter dem Betriebssystem benennen und je eine Aufgabe beschreiben.",
+  "wissen": [
+   "Darüber: Anwendungen, z. B. Textverarbeitung zum Schreiben von Dokumenten",
+   "Darunter: UEFI/BIOS oder Hardware",
+   "UEFI/BIOS verbindet Hardware und Betriebssystem; Hardware verarbeitet und speichert Daten"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Bild mit drei Ellipsen, das Betriebssystem steht in der Mitte",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Außen ist oben, innen ist unten.",
+  "thema": "S1"
+ },
+ {
+  "id": "2023F-A3-ba",
+  "typ": "schutzziel",
+  "verlangt": "Zwei allgemeine Aufgaben des BSI nennen.",
+  "wissen": [
+   "BSI = Bundesamt für Sicherheit in der Informationstechnik",
+   "Berät und warnt Firmen und Bürger zur IT-Sicherheit",
+   "Entwickelt Standards, z. B. den IT-Grundschutz",
+   "Schützt die IT des Bundes"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "BSI-Text zu Windows 10, enthält aber nur ein Beispiel",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D1"
+ },
+ {
+  "id": "2023F-A3-bb",
+  "typ": "massnahme",
+  "verlangt": "Den Begriff Härtung eines Betriebssystems erklären.",
+  "wissen": [
+   "Härten = Angriffsfläche verkleinern",
+   "Beispiel: nicht benötigte Dienste abschalten"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "BSI-Text nennt das Wort, erklärt es aber nicht",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D8"
+ },
+ {
+  "id": "2023F-A3-bc",
+  "typ": "massnahme",
+  "verlangt": "Zwei Beispiele für das Härten eines Betriebssystems nennen.",
+  "wissen": [
+   "Nicht benötigte Software und Dienste entfernen",
+   "Rechte auf das nötige Maß begrenzen",
+   "Nicht benötigte Benutzerkonten löschen",
+   "Nicht benötigte Ports schließen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Deckt sich fast mit bb).",
+  "thema": "D8"
+ },
+ {
+  "id": "2023F-A3-bd",
+  "typ": "massnahme",
+  "verlangt": "Zwei eingebaute Werkzeuge des Betriebssystems nennen, die die Sicherheit erhöhen.",
+  "wissen": [
+   "Firewall",
+   "Virenschutz",
+   "Datensicherung",
+   "Benutzerverwaltung"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D8"
+ },
+ {
+  "id": "2023F-A3-be",
+  "typ": "betriebssystem",
+  "verlangt": "Beschreiben, wofür man Gruppenrichtlinien einsetzt.",
+  "wissen": [
+   "Admin legt Einstellungen zentral für viele Rechner und Benutzer fest",
+   "Benutzer können diese Einstellungen nicht ändern",
+   "Beispiele: Passwortregeln erzwingen, Systemsteuerung sperren"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "BSI-Text nennt Gruppenrichtlinienobjekte zum Einspielen",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "4 Punkte: Zweck, Wirkung und ein Beispiel schreiben. Wort steht nicht im Katalog, passt zu Domäne (03.02) und Härtung (06.04).",
+  "thema": "S1"
+ },
+ {
+  "id": "2023F-A3-ca",
+  "typ": "massnahme",
+  "verlangt": "Beschreiben, wie das Mitschreiben von Ereignissen (Logging) die Sicherheit erhöht.",
+  "wissen": [
+   "Fehler und unerlaubte Zugriffe werden erkannt",
+   "Jedes Ereignis lässt sich Zeitpunkt und Benutzer zuordnen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Musterlösung ist für 4 Punkte sehr knapp, eine Aufteilung der Punkte fehlt.",
+  "thema": "D8"
+ },
+ {
+  "id": "2023F-A3-cb",
+  "typ": "datenschutz",
+  "verlangt": "Beschreiben, was der Datenschutz beim Protokollieren verlangt.",
+  "wissen": [
+   "Protokolle enthalten personenbezogene Daten (wer hat wann was getan)",
+   "Datensparsamkeit: nur speichern, was nötig ist",
+   "Speicherbegrenzung: nach festgelegter Frist löschen",
+   "Zweckbindung: nur für IT-Sicherheit auswerten, nicht zur Leistungskontrolle"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "Musterlösung nennt nur begrenzte Speicherung und Auswertung sowie Datensparsamkeit. Zweckbindung ist hier ergänzt.",
+  "thema": "D7"
+ },
+ {
+  "id": "2023F-A4-a",
+  "typ": "software",
+  "verlangt": "Vor- und Nachteile eines KI-Chatbots nach wirtschaftlichen und sozialen Gesichtspunkten in eine Tabelle eintragen.",
+  "wissen": [
+   "Wirtschaftlich gut: rund um die Uhr erreichbar, viele Anfragen gleichzeitig, entlastet Personal",
+   "Wirtschaftlich schlecht: hohe Anschaffungskosten, aufwendige Einbindung, Datenschutz",
+   "Sozial gut: keine Warteschleife, einfache Nutzung",
+   "Sozial schlecht: Missverständnisse, wenig Vertrauen, ungeeignet bei schwierigen Fällen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Tabelle mit Zeilen und Spalten",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Widerspruch im Punkteschema: 0,5 Punkte je Antwort bei vier Feldern ergibt nur 2, die Aufgabe hat aber 4 Punkte. Sicherheitshalber zwei Argumente je Feld schreiben.",
+  "thema": "S4"
+ },
+ {
+  "id": "2023F-A4-ba",
+  "typ": "bedarf",
+  "verlangt": "Zwei Unterschiede zwischen Lastenheft und Pflichtenheft beschreiben.",
+  "wissen": [
+   "Lastenheft schreibt der Auftraggeber: was er haben will",
+   "Pflichtenheft schreibt der Auftragnehmer: wie und womit er es umsetzt",
+   "Pflichtenheft baut auf dem Lastenheft auf"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "",
+  "thema": "K1"
+ },
+ {
+  "id": "2023F-A4-bb",
+  "typ": "bedarf",
+  "verlangt": "Zwei weitere Inhalte eines Lastenhefts nennen.",
+  "wissen": [
+   "Anforderungen",
+   "Rahmenbedingungen und Schnittstellen",
+   "Qualitätsziele",
+   "Termine und Budget"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Ausgangssituation als Beispiel",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Wie 2021H-A3-a, nur kürzer.",
+  "thema": "K1"
+ },
+ {
+  "id": "2023F-A4-c",
+  "typ": "klassendiagramm",
+  "verlangt": "Ein Klassendiagramm mit Oberklasse und zwei Unterklassen zeichnen.",
+  "wissen": [
+   "Gemeinsame Attribute und Methoden in die Oberklasse (Neupreis, Baujahr, Schadenshöhe, auszahlen())",
+   "Besonderes bleibt in der Unterklasse",
+   "restwertBerechnen() steht in beiden Unterklassen, weil sie verschieden rechnet",
+   "Vererbungspfeil: leeres Dreieck an der Oberklasse",
+   "Klasse = Kasten mit Name, Attributen, Methoden"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Alle Attribute und Methoden, Name der Oberklasse, Notationsblatt zu UML",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "Punkte: 2 je Klasse, 2 für die Vererbung. restwertBerechnen() darf zusätzlich in der Oberklasse stehen. Sichtbarkeit ist nicht nötig.",
+  "thema": "C5"
+ },
+ {
+  "id": "2023F-A4-da",
+  "typ": "db-grundlagen",
+  "verlangt": "Mit SQL die durchschnittliche Versicherungssumme ausgeben.",
+  "wissen": [
+   "AVG(Spalte) bildet den Durchschnitt",
+   "Richtige Tabelle und Spalte aus dem ER-Modell heraussuchen"
+  ],
+  "tiefe": "code",
+  "gegeben": "ER-Modell, SQL-Syntaxblatt",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL gehört nach 2. Auflage 2024 zu Teil 2.",
+  "thema": "C8"
+ },
+ {
+  "id": "2023F-A4-db",
+  "typ": "db-grundlagen",
+  "verlangt": "Mit SQL Verträge nach Monat, Mindestsumme und ohne Garage filtern.",
+  "wissen": [
+   "Mehrere Bedingungen mit AND verbinden",
+   "YEAR() und MONTH() auf ein Datum anwenden (oder Datumsbereich)",
+   "Über 100.000 heißt >, nicht >=",
+   "Wahrheitswert prüfen: Garage = FALSE"
+  ],
+  "tiefe": "code",
+  "gegeben": "ER-Modell, SQL-Syntaxblatt mit YEAR und MONTH",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL gehört nach 2. Auflage 2024 zu Teil 2. Falle: Fahrzeuge in der Garage sollen gerade nicht erscheinen.",
+  "thema": "C8"
+ },
+ {
+  "id": "2023H-A1-a",
+  "typ": "usecase",
+  "verlangt": "In ein vorgezeichnetes Use-Case-Diagramm vier Anwendungsfälle und zwei Akteure aus einem kurzen Prozesstext eintragen.",
+  "wissen": [
+   "Akteur = Strichfigur außerhalb der Systemgrenze, steht für eine Rolle (Kunde, IT-Abteilung)",
+   "Anwendungsfall = Ellipse innerhalb der Systemgrenze, benannt mit einer Tätigkeit (Störungsmeldung senden)",
+   "«include»: der eingebundene Fall läuft immer mit; der Pfeil zeigt vom Hauptfall auf den eingebundenen Fall",
+   "Signalwort im Text „beinhaltet immer“ = include (Arbeitsplanung → Priorisierung, Arbeitsauftrag bearbeiten → Rückmeldung)"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Diagramm mit allen Linien, zwei fertigen Anwendungsfällen und einem Akteur; Prozesstext mit vier Stichpunkten",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "1 Punkt je Feld (4 Fälle, 2 Akteure). Über die vorgegebenen Linien lässt sich jedes Feld eindeutig herleiten.",
+  "thema": "C4"
+ },
+ {
+  "id": "2023H-A1-ba",
+  "typ": "service",
+  "verlangt": "Zwei Schwachstellen eines Störungsprozesses (nur E-Mail, Tabellenkalkulation, Planung nur freitags, Service nur Mo–Fr) mit Folge beschreiben.",
+  "wissen": [
+   "Planung nur einmal pro Woche: dringende Störungen bleiben tagelang liegen",
+   "Nur ein Meldeweg (E-Mail): bei Ausfall oder Eile ist kein schneller Kontakt möglich",
+   "Tabellenkalkulation ist kein Ticketsystem: Bearbeitungsstand nicht für alle sichtbar, Änderungen nicht nachvollziehbar (nicht revisionssicher)"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Beschreibung des Ist-Ablaufs in drei Sätzen",
+  "heute": "ja",
+  "katalog": "01.03",
+  "notiz": "4 Punkte für 2 Kritikpunkte: also Schwachstelle plus Folge nennen, nicht nur ein Stichwort.",
+  "thema": "K3"
+ },
+ {
+  "id": "2023H-A1-bb",
+  "typ": "service",
+  "verlangt": "Zwei Maßnahmen nennen, die den Service schneller oder besser machen.",
+  "wissen": [
+   "Ticketsystem: Störungen erfassen, priorisieren, Status verfolgen",
+   "CRM-System: Kundendaten und Kontakte zentral verwalten",
+   "Schnellere Reaktion durch Priorisierung, Premiumservice oder Schichtdienst (24/7)"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.03",
+  "notiz": "",
+  "thema": "K3"
+ },
+ {
+  "id": "2023H-A1-c",
+  "typ": "bedarf",
+  "verlangt": "Drei Methoden nennen, mit denen man Kundenbedürfnisse ermittelt.",
+  "wissen": [
+   "Interview / persönliches Gespräch",
+   "Schriftliche Befragung (Fragebogen, online oder per Post)",
+   "Fokusgruppe (moderierte Gruppe ausgewählter Kunden)",
+   "Vorhandene Daten auswerten, z. B. Beschwerden oder Medien"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "02.02",
+  "notiz": "",
+  "thema": "K1"
+ },
+ {
+  "id": "2023H-A1-da",
+  "typ": "englisch",
+  "verlangt": "Aus einem kurzen englischen Text auf Deutsch die Gefahr zu hoher Preise angeben.",
+  "wissen": [
+   "Englischen Fachtext sinngemäß verstehen: „rejected by customers“ = Kunden lehnen ab / gehen verloren",
+   "Antwort auf Deutsch geben"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Englischer Artikel (ein Absatz und vier Stichpunkte)",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "",
+  "thema": "T3"
+ },
+ {
+  "id": "2023H-A1-db",
+  "typ": "englisch",
+  "verlangt": "Aus demselben englischen Text auf Deutsch die Gefahr zu niedriger Preise angeben.",
+  "wissen": [
+   "Englischen Fachtext sinngemäß verstehen: „not cover your costs“ = Kosten werden nicht gedeckt",
+   "Antwort auf Deutsch geben"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Englischer Artikel (ein Absatz und vier Stichpunkte)",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "",
+  "thema": "T3"
+ },
+ {
+  "id": "2023H-A1-dc",
+  "typ": "englisch",
+  "verlangt": "Die vier Stichpunkte des englischen Textes zur Preisfindung auf Deutsch wiedergeben.",
+  "wissen": [
+   "Vokabeln: calculate costs = Kosten kalkulieren, know your customers = Kunden kennen, look at the market = Markt beobachten, pricing model = Preismodell",
+   "Antwort auf Deutsch geben"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Englischer Artikel, die vier Punkte stehen dort als Liste",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "4 leichte Punkte: reine Übersetzung der Liste.",
+  "thema": "T3"
+ },
+ {
+  "id": "2023H-A1-e",
+  "typ": "bedarf",
+  "verlangt": "Einen Kundensatz nach den vier Seiten des 4-Ohren-Modells als je einen passenden Satz ausformulieren.",
+  "wissen": [
+   "Sachaspekt: die reine Information / Behauptung",
+   "Selbstaussage: was der Sprecher über sich verrät (Ich-Satz, z. B. Unzufriedenheit)",
+   "Beziehungsaspekt: was der Sprecher vom Empfänger hält / wie er sich behandelt fühlt",
+   "Appell: wozu der Sprecher den Empfänger bringen will (z. B. Preis senken)"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Die Namen der vier Seiten sind vorgegeben",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "Operator „beurteilen“, verlangt wird aber nur je ein Satz pro Seite. Der Sachaspekt in der Musterlösung wiederholt einfach die Kundenaussage.",
+  "thema": "K2"
+ },
+ {
+  "id": "2023H-A2-a",
+  "typ": "hardware",
+  "typ2": "ergonomie",
+  "verlangt": "Zwei Dinge oder Maßnahmen für einen Telearbeitsplatz neben dem PC nennen und jeweils begründen, wofür sie nötig sind.",
+  "wissen": [
+   "Headset/Kamera für Videokonferenzen",
+   "Telefon oder Drucker für betriebliche Gespräche bzw. Ausdrucke",
+   "Ergonomischer Stuhl / blendfreies Licht gegen gesundheitliche Schäden",
+   "Gesicherter Internetanschluss (z. B. VPN) für datenschutzkonforme Kommunikation"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.02",
+  "notiz": "Je 1 Punkt fürs Nennen und 1 für den Zweck ist wahrscheinlich, im Schema nicht aufgeschlüsselt.",
+  "thema": "H3"
+ },
+ {
+  "id": "2023H-A2-b",
+  "typ": "ergonomie",
+  "typ2": "hardware",
+  "verlangt": "An zwei Aspekten erläutern, warum ein Tablet keinen vollwertigen Bildschirmarbeitsplatz ersetzt.",
+  "wissen": [
+   "Ergonomie: kleiner Bildschirm, Bildschirm und Eingabe nicht getrennt, keine richtige Tastatur",
+   "Wenige Anschlüsse für Monitor, Maus, Drucker",
+   "Nicht jede betriebliche Software läuft auf dem Tablet-Betriebssystem",
+   "Weniger Leistung als PC oder Notebook"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.02",
+  "notiz": "Musterlösung nennt nur vier Stichworte ohne Erläuterung; die Ausformulierungen unter „wissen“ sind sinngemäß ergänzt.",
+  "thema": "H5"
+ },
+ {
+  "id": "2023H-A2-c",
+  "typ": "ergonomie",
+  "verlangt": "Zwei Ergänzungen beschreiben, die das Arbeiten am Notebook ergonomischer machen.",
+  "wissen": [
+   "Externe ergonomische Tastatur und Maus: entspannte Handhaltung, Abstand zum Bildschirm",
+   "Externer größerer Monitor: richtige Höhe und richtiger Abstand",
+   "Dockingstation: alle Geräte mit einem Handgriff angeschlossen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.02",
+  "notiz": "",
+  "thema": "H5"
+ },
+ {
+  "id": "2023H-A2-d",
+  "typ": "NEU:homeoffice",
+  "verlangt": "Je zwei Vor- und Nachteile von Homeoffice aus Sicht der Beschäftigten eintragen.",
+  "wissen": [
+   "Vorteile: kein Pendeln (Zeit, Fahrtkosten), flexiblere Arbeitszeit, bessere Work-Life-Balance",
+   "Nachteile: Beruf und Privates vermischen sich, weniger soziale Kontakte, kein klares Arbeitsende, Selbstdisziplin nötig",
+   "Perspektive beachten: Beschäftigte, nicht Arbeitgeber"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Leere Tabelle mit zwei Spalten",
+  "heute": "ja",
+  "katalog": "",
+  "notiz": "Kein Katalogpunkt passt genau, am nächsten 07.02 (sozial, Arbeitsbedingungen). Mit Allgemeinwissen lösbar.",
+  "thema": "T2"
+ },
+ {
+  "id": "2023H-A2-e",
+  "typ": "kosten",
+  "verlangt": "Aus Bereitschafts- und Anrufkosten dreier Support-Level einen einheitlichen, kostendeckenden Minutenpreis berechnen.",
+  "wissen": [
+   "Dauer über Mitternacht: 20 bis 6 Uhr = 10 Stunden",
+   "Bereitschaftskosten = Summe der Stundensätze × Stunden (47 € × 10 = 470 €)",
+   "Anrufkosten = Minutensatz × Minuten je Level, dann addieren (250 €)",
+   "Kostendeckender Satz = Gesamtkosten ÷ Gesamtminuten (720 € ÷ 300 = 2,40 €)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Tabelle mit Stundensatz, Minutensatz und Minuten je Level",
+  "heute": "ja",
+  "katalog": "01.02",
+  "notiz": "1 Punkt je Schritt (5 Schritte). Ergebnis geht glatt auf, der Hinweis zum Aufrunden wird nicht gebraucht. Falle: Anrufe werden zusätzlich zur Bereitschaft bezahlt; einfacher Durchschnitt der Minutensätze ist falsch.",
+  "thema": "R1"
+ },
+ {
+  "id": "2023H-A2-f",
+  "typ": "service",
+  "verlangt": "Zwei überzeugende Argumente in ganzen Sätzen für eine Kunden-E-Mail schreiben, warum die Hotline Geld kostet.",
+  "wissen": [
+   "Zusatzleistung: Hotline außerhalb der Geschäftszeiten ist nicht im Softwarepreis enthalten",
+   "Kundennutzen: jederzeit qualifizierte Hilfe, weniger Ausfall beim Kunden",
+   "Verursacherprinzip: nur wer die Hotline nutzt, zahlt sie",
+   "Höflich und in ganzen Sätzen aus Kundensicht formulieren"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "2 × 2 Punkte. Stichworte reichen laut Aufgabe nicht.",
+  "thema": "K3"
+ },
+ {
+  "id": "2023H-A3-a",
+  "typ": "datenschutz",
+  "verlangt": "Zwei in Deutschland geltende gesetzliche Grundlagen zum Datenschutz nennen.",
+  "wissen": [
+   "DSGVO (EU-weit)",
+   "BDSG (Bundesdatenschutzgesetz)",
+   "Alternativ Landesdatenschutzgesetz, Grundgesetz Art. 10, Strafgesetzbuch (Ausspähen von Daten)"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D7"
+ },
+ {
+  "id": "2023H-A3-b",
+  "typ": "massnahme",
+  "verlangt": "Zu vier Bereichen der Telearbeit je eine technisch-organisatorische Maßnahme eintragen.",
+  "wissen": [
+   "Zutritt zum Raum: Türen/Fenster schließen, abschließbarer Raum oder Schrank",
+   "Anmeldung: sicheres Passwort, Zwei-Faktor-Authentifizierung",
+   "Datenübertragung: VPN, verschlüsselte Protokolle",
+   "Transport von Datenträgern: Verschlüsselung, Übergabe nur an Berechtigte, Protokoll",
+   "Zutritt (Raum), Zugang (Anmeldung) und Zugriff (Daten) auseinanderhalten"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Tabelle mit den vier Bereichen und einer Beispielzeile (SSD verschlüsseln)",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D5"
+ },
+ {
+  "id": "2023H-A3-ca",
+  "typ": "massnahme",
+  "verlangt": "Zwei Merkmale eines sicheren Passworts nennen.",
+  "wissen": [
+   "Ausreichende Länge (Musterlösung: mindestens 8 Zeichen)",
+   "Mischung aus Groß-/Kleinbuchstaben, Ziffern und Sonderzeichen",
+   "Kein Wort aus dem Wörterbuch, nichts Erratbares"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D2"
+ },
+ {
+  "id": "2023H-A3-cb",
+  "typ": "krypto",
+  "verlangt": "Für drei Aufbewahrungsorte des Wiederherstellungsschlüssels je einen Vor- und einen Nachteil notieren.",
+  "wissen": [
+   "Cloud: von überall erreichbar / fremder Anbieter, Datenschutz unsicher",
+   "USB-Stick: mobil, vom PC getrennt / geht leicht verloren oder kaputt",
+   "Ausdruck: ohne IT-Gerät lesbar / Drucker und sichere Ablage nötig",
+   "Wiederherstellungsschlüssel gehört nicht auf das verschlüsselte Gerät selbst"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Tabelle mit den drei Orten und einer Beispielzeile (Textdatei auf dem PC)",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "3 Punkte für 6 Felder, rechnerisch 0,5 je Feld. Operator „beurteilen“, Stichworte genügen.",
+  "thema": "D3"
+ },
+ {
+  "id": "2023H-A3-cc",
+  "typ": "schutzziel",
+  "verlangt": "Vertraulichkeit und Integrität auf die Daten einer verschlüsselten SSD bezogen beschreiben.",
+  "wissen": [
+   "Vertraulichkeit: nur Berechtigte können die Daten lesen",
+   "Integrität: unbemerkte Veränderung ist ausgeschlossen, Änderungen fallen auf"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "4 Punkte für zwei Definitionen mit Bezug auf die SSD. Falle: Integrität heißt nicht „Daten können nicht verändert werden“, sondern „Veränderung wird bemerkt“.",
+  "thema": "D1"
+ },
+ {
+  "id": "2023H-A3-cd",
+  "typ": "krypto",
+  "verlangt": "Beurteilen, ob die Daten auf der verschlüsselten SSD geschützt sind, wenn der ganze Laptop gestohlen wird.",
+  "wissen": [
+   "Ohne Passwort wird das Laufwerk nicht entschlüsselt, der Dieb kommt nicht an die Daten",
+   "Schlüssel liegt im TPM und wird erst nach Passworteingabe freigegeben"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Kontext erklärt TPM, Passwort beim Start und getrennt aufbewahrten Wiederherstellungsschlüssel",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Urteil und Grund nennen. Antwort steckt schon im Kontexttext.",
+  "thema": "D3"
+ },
+ {
+  "id": "2023H-A3-da",
+  "typ": "vpn",
+  "verlangt": "Den Sicherheitsvorteil eines VPN beschreiben.",
+  "wissen": [
+   "VPN baut einen verschlüsselten Tunnel auf",
+   "Daten sind damit auch über ein unsicheres Netz (Internet) sicher übertragbar"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "D5"
+ },
+ {
+  "id": "2023H-A3-db",
+  "typ": "krypto",
+  "verlangt": "Beschreiben, wie das persönliche digitale Zertifikat zur Identifizierung beim Firmenserver dient.",
+  "wissen": [
+   "Digitales Zertifikat = digitaler Ausweis, bindet eine Person an einen öffentlichen Schlüssel",
+   "Der Mitarbeiter weist sich damit gegenüber dem Server aus (Authentifizierung)"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Kontext: VPN und persönlich ausgestelltes Zertifikat",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "3 Punkte für einen Satz in der Musterlösung: wer (Mitarbeiter), wem gegenüber (Server im Firmennetz), was (Authentifizierung).",
+  "thema": "D3"
+ },
+ {
+  "id": "2023H-A4-aa",
+  "typ": "gantt",
+  "typ2": "netzplan",
+  "verlangt": "Je zwei typische Merkmale von Gantt-Diagramm und Netzplan nennen.",
+  "wissen": [
+   "Gantt: Balken auf einer Zeitachse, zeitlicher Ablauf auf einen Blick",
+   "Netzplan: zeigt die Abhängigkeiten der Vorgänge",
+   "Netzplan: enthält früheste und späteste Zeitpunkte (und damit Puffer, kritischen Weg)"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Puffer und kritischer Weg stehen nicht in der Musterlösung, sind aber fachlich richtig („andere Antworten möglich“).",
+  "thema": "P4"
+ },
+ {
+  "id": "2023H-A4-ab",
+  "typ": "db-grundlagen",
+  "verlangt": "Die sechs Schritte des Datenbankentwurfs nach der Anforderungsanalyse in die richtige Reihenfolge bringen.",
+  "wissen": [
+   "Reihenfolge der Entwürfe: konzeptionell (ER-Modell) → logisch (Tabellen) → physisch (Umsetzung im DBMS)",
+   "Verteilungsentwurf liegt zwischen logischem und physischem Entwurf",
+   "Danach Test/Validierung, zuletzt Anwendung und Wartung"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Alle sechs Schritte durchnummeriert, erster Schritt vorbelegt",
+  "heute": "unsicher",
+  "katalog": "04.08",
+  "notiz": "Unsicher: Katalog AP1 nennt bei Datenbanken nur noch „einfache ER-Modelle“, Entwurfsphasen stehen dort nicht; gestrichen sind sie aber auch nicht ausdrücklich. Kontext der Aufgabe sagt nicht, dass es um eine Datenbank geht. 0,5 Punkte je Feld.",
+  "thema": "C8"
+ },
+ {
+  "id": "2023H-A4-ba",
+  "typ": "gantt",
+  "verlangt": "Aus einem Fließtext mit Dauern und Nachfolgern sechs Balken in ein Tagesraster eintragen.",
+  "wissen": [
+   "Vorgang startet am Tag nach dem Ende seines letzten Vorgängers (A endet Tag 3 → B, D, E starten Tag 4)",
+   "Endtag = Starttag + Dauer − 1 (B: 4 + 6 − 1 = 9)",
+   "Bei mehreren Vorgängern zählt der späteste (F nach C, D, E → Start Tag 14)",
+   "Parallele Vorgänge beginnen gleichzeitig"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Leeres Raster Tage 1–22, Vorgang A schon eingetragen",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Aufgabe verlangt auch das Einzeichnen der Abhängigkeiten; die Musterlösung zeigt keine Pfeile und bepunktet nur die 6 Balken. Text nennt C → F doppelt, das ändert nichts.",
+  "thema": "P4"
+ },
+ {
+  "id": "2023H-A4-bb",
+  "typ": "gantt",
+  "verlangt": "Das früheste Projektende aus dem eigenen Gantt-Diagramm ablesen.",
+  "wissen": [
+   "Projektende = Endtag des letzten Vorgangs",
+   "Gleich der Länge des kritischen Wegs: A-B-C-F-G = 3+6+4+3+2 = 18"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Eigenes Diagramm aus Teilaufgabe ba",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Raster geht bis Tag 22 und verleitet zu falschen Enden.",
+  "thema": "P4"
+ },
+ {
+  "id": "2023H-A4-bc",
+  "typ": "gantt",
+  "verlangt": "Den Vorgang mit dem größten Puffer aus dem Diagramm bestimmen.",
+  "wissen": [
+   "Puffer = Tage zwischen eigenem Ende und Start des Nachfolgers",
+   "E endet Tag 8, F startet Tag 14 → 5 Tage; D nur 2 Tage; B und C 0"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Eigenes Diagramm aus Teilaufgabe ba",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "Musterlösung nennt nur „Vorgang E“, die 5 Tage sind selbst nachgerechnet.",
+  "thema": "P4"
+ },
+ {
+  "id": "2023H-A4-ca",
+  "typ": "er",
+  "verlangt": "In ein ER-Diagramm zu einer neuen Entität drei Attribute und die Kardinalitäten zweier Beziehungen eintragen.",
+  "wissen": [
+   "Attribute aus dem Text herauslesen (Start- und Endzeit der Tätigkeit)",
+   "1:n-Beziehung lesen: ein Ticket hat mehrere Tätigkeiten, eine Tätigkeit gehört zu einem Ticket",
+   "Kardinalität an die richtige Seite schreiben (1 bei Ticket/Mitarbeiter, n bei Tätigkeiten)",
+   "Fremdschlüssel steht auf der n-Seite (MitarbeiterID bei Tätigkeiten)"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "ER-Diagramm in Chen-Notation, neue Entität mit drei leeren Attributfeldern und zwei Beziehungen ohne Kardinalität; TicketID(FK) als Vorbild",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "1 Punkt je Beziehung (beide Kardinalitäten), 1 Punkt je Attribut. „(FK)“ darf fehlen. Im vorgegebenen Teil hat Kunde ein Attribut MitarbeiterID(FK), ohne dass eine Beziehung Kunde–Mitarbeiter gezeichnet ist.",
+  "thema": "C7"
+ },
+ {
+  "id": "2023H-A4-cb",
+  "typ": "db-grundlagen",
+  "verlangt": "Eine SQL-Abfrage schreiben, die die Tickets je Priorität zählt.",
+  "wissen": [
+   "SELECT Spalte, COUNT(…) FROM Tabelle",
+   "GROUP BY für „pro …“",
+   "Spalte aus dem SELECT ohne Zählfunktion gehört ins GROUP BY"
+  ],
+  "tiefe": "code",
+  "gegeben": "SQL-Syntaxblatt als Anlage, ER-Diagramm",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL.",
+  "thema": "C8"
+ },
+ {
+  "id": "2023H-A4-cc",
+  "typ": "db-grundlagen",
+  "verlangt": "Eine SQL-Abfrage schreiben, die zählt, wie viele verschiedene Kunden ein Ticket haben.",
+  "wissen": [
+   "COUNT(DISTINCT Spalte) zählt jeden Wert nur einmal",
+   "Fremdschlüssel KundenID in Ticket reicht, kein JOIN nötig"
+  ],
+  "tiefe": "code",
+  "gegeben": "SQL-Syntaxblatt als Anlage, ER-Diagramm",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL.",
+  "thema": "C8"
+ },
+ {
+  "id": "2023H-A4-cd",
+  "typ": "db-grundlagen",
+  "verlangt": "Eine fertige SQL-Abfrage lesen und beschreiben, was sie ausgibt.",
+  "wissen": [
+   "WHERE mit AND: beide Bedingungen müssen gelten",
+   "SELECT-Liste bestimmt die ausgegebenen Spalten",
+   "ORDER BY … ASC sortiert vom ältesten zum neuesten Datum"
+  ],
+  "tiefe": "code",
+  "gegeben": "Fertige Abfrage, SQL-Syntaxblatt",
+  "heute": "teil2",
+  "katalog": "",
+  "notiz": "SQL. Fachlicher Fehler, den die Musterlösung nicht erwähnt: Month(NOW())−Month(Datum) klappt nicht über den Jahreswechsel (Januar − November = −10), alte Tickets aus dem Vorjahr fehlen dann.",
+  "thema": "C8"
+ },
+ {
+  "id": "2024F-A1-aa",
+  "typ": "nutzwert",
+  "verlangt": "In einer Nutzwertanalyse für vier Anbieter fehlende Gewichte, Punkte und Summen ausrechnen und die Rangfolge angeben.",
+  "wissen": [
+   "Gewichteter Wert = Gewichtung × Punkte",
+   "Rückwärts rechnen: Punkte = gewichteter Wert ÷ Gewichtung (100 ÷ 25 = 4)",
+   "Gewichtungen ergeben zusammen 100 (Preis = 15)",
+   "Summe der gewichteten Werte je Anbieter bilden, höchste Summe = Rang 1"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Teilweise ausgefüllte Tabelle",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Schema unstimmig: 7 leere Felder × 0,5 = 3,5 Punkte, vergeben werden aber 3 Punkte plus 1 für die Rangfolge. Folgefehler zählen nicht doppelt. Falle: Rang nach gewichteter Summe, nicht nach ungewichteten Punkten.",
+  "thema": "R4"
+ },
+ {
+  "id": "2024F-A1-ab",
+  "typ": "nutzwert",
+  "typ2": "software",
+  "verlangt": "Den Anbieter bestimmen, der nach einer neuen Muss-Bedingung (nur on-premise) gewinnt.",
+  "wissen": [
+   "K.-o.-Kriterium: wer es nicht erfüllt, scheidet trotz höchster Punktzahl aus",
+   "SaaS läuft beim Anbieter in der Cloud, ist also nicht on-premise",
+   "Danach den nächstbesten Anbieter wählen"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Kontext: Unternehmen 3 bietet nur SaaS an",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "1 Punkt für Unternehmen 4, 1 Punkt für den begründeten Ausschluss von Unternehmen 3.",
+  "thema": "R4"
+ },
+ {
+  "id": "2024F-A1-b",
+  "typ": "kosten",
+  "verlangt": "Die monatlichen Gesamtkosten für fünf Arbeitsplätze aus Kauf, Leasing und Wartung berechnen.",
+  "wissen": [
+   "Stückpreis × 5 Arbeitsplätze",
+   "Rabatt 5 % nur auf die genannten Positionen (PC, Monitor) = × 0,95",
+   "Kaufpreis auf die Nutzungsdauer in Monaten verteilen (4 Jahre = 48, 3 Jahre = 36)",
+   "Jahrespauschale ÷ 12",
+   "Bezug lesen: „pro Arbeitsplatz“ × 5, „für alle Geräte“ nicht × 5"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Angebotstabelle mit Beträgen und Zusätzen",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Ergebnis 489,53 €. Falle: Leasing gilt pro Arbeitsplatz (250 €), Wartung für alle zusammen (100 €).",
+  "thema": "R1"
+ },
+ {
+  "id": "2024F-A1-c",
+  "typ": "anschluss",
+  "verlangt": "HDMI, USB-C, DVI und DisplayPort vier Symbolbildern zuordnen.",
+  "wissen": [
+   "HDMI: untere Ecken beidseitig abgeschrägt",
+   "DisplayPort: rechteckig, nur eine Ecke abgeschrägt",
+   "USB-C: flach, beide Enden ganz rund",
+   "DVI: breit, viele Kontakte, seitlich zwei Schrauben"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Vier Piktogramme von Buchse und Stecker, Namen der Anschlüsse",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Lösung: HDMI 3, USB-C 4, DVI 1, DP 2. Hauptverwechslung HDMI/DisplayPort: zwei schräge Ecken gegen eine.",
+  "thema": "H4"
+ },
+ {
+  "id": "2024F-A1-d",
+  "typ": "vertrag",
+  "verlangt": "Angeben und begründen, wann bei Bestellung ohne Auftragsbestätigung der Kaufvertrag zustande kommt.",
+  "wissen": [
+   "Kaufvertrag = zwei übereinstimmende Willenserklärungen (Antrag und Annahme)",
+   "Bestellung ist hier der Antrag",
+   "Ohne Auftragsbestätigung gilt die Lieferung als Annahme (schlüssiges Handeln)"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Drei Daten: Bestellung, Lieferung, Rechnung",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "Lösung: 7. Oktober (Lieferung). Falle: nicht das Bestell- oder Rechnungsdatum.",
+  "thema": "K6"
+ },
+ {
+  "id": "2024F-A1-e",
+  "typ": "vertrag",
+  "verlangt": "Drei Punkte nennen, die in einem Kaufvertrag inhaltlich geregelt werden.",
+  "wissen": [
+   "Kaufgegenstand (Art, Beschaffenheit) und Menge",
+   "Kaufpreis und Zahlungsbedingungen",
+   "Lieferbedingungen und Liefertermin"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Hinweis, dass Willenserklärungen nicht gemeint sind",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "",
+  "thema": "K6"
+ },
+ {
+  "id": "2024F-A1-fa",
+  "typ": "vertrag",
+  "verlangt": "Zwei Störungen eines Kaufvertrags nennen.",
+  "wissen": [
+   "Lieferverzug (Ware kommt zu spät)",
+   "Mangelhafte Lieferung"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "Musterlösung nennt nur diese zwei. Zahlungs- und Annahmeverzug sind fachlich auch Störungen, passen aber schlecht zur Folgeaufgabe fb (Kundensicht).",
+  "thema": "K7"
+ },
+ {
+  "id": "2024F-A1-fb",
+  "typ": "vertrag",
+  "verlangt": "Zu jeder genannten Störung eine Gegenmaßnahme des Kunden angeben.",
+  "wissen": [
+   "Lieferverzug: Mahnung, Lieferkette bzw. Termine überwachen",
+   "Mangelhafte Lieferung: Ware sofort prüfen, Lieferanten sorgfältig auswählen, Vertragsstrafe vereinbaren"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Eigene Antwort aus fa",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "Aufgabe fragt nach „vermeiden“, die Musterlösung zählt aber auch Reaktionen wie die Mahnung.",
+  "thema": "K7"
+ },
+ {
+  "id": "2024F-A2-a",
+  "typ": "netz-fehler",
+  "verlangt": "Deuten, was eine dauerhaft leuchtende und eine unregelmäßig blinkende LED an der Netzwerkbuchse bedeutet.",
+  "wissen": [
+   "Dauerlicht (Link): physische Verbindung zum Switch steht",
+   "Blinken (Activity): gerade werden Daten übertragen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Foto der Buchse",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Herstellerabhängige andere Deutungen (z. B. Geschwindigkeit) zählen auch.",
+  "thema": "N6"
+ },
+ {
+  "id": "2024F-A2-b",
+  "typ": "netz-modell",
+  "verlangt": "Vier OSI-Schichten benennen und vier Begriffe aus ipconfig /all zuordnen.",
+  "wissen": [
+   "Schichtnamen: 1 Bitübertragung, 2 Sicherung, 3 Vermittlung, 7 Anwendung",
+   "MAC-Adresse (Physische Adresse) = Schicht 2",
+   "IP-Adresse (auch IPv6) = Schicht 3",
+   "DHCP = Schicht 7",
+   "Buchse, Kabel, LED = Schicht 1"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Schichtnummern 7, 4, 3, 2, 1, Beispielzeile Transport/TCP, Liste der vier Begriffe",
+  "heute": "ja",
+  "katalog": "03.02",
+  "notiz": "4 Punkte für 8 Felder, rechnerisch 0,5 je Feld. Falle: „Physische Adresse“ klingt nach Schicht 1 (Physical), gehört aber zu Schicht 2.",
+  "thema": "N1"
+ },
+ {
+  "id": "2024F-A2-c",
+  "typ": "netz-adresse",
+  "verlangt": "Zu einer gekürzten IPv6-Adresse Länge, ungekürzte Form, Präfixlänge und Interface-Identifier angeben.",
+  "wissen": [
+   "IPv6-Adresse = 128 Bit = 8 Blöcke zu 4 Hexziffern",
+   "„::“ steht für so viele Nullblöcke, bis 8 Blöcke erreicht sind",
+   "Führende Nullen im Block wieder auffüllen",
+   "Präfix üblich /64, Interface-Identifier = die letzten 64 Bit (4 Blöcke)"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "IPv6-Adresse aus der ipconfig-Ausgabe",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Ausgeschriebene Adresse bringt 2 von 5 Punkten. Die Präfixlänge steht nicht in der Ausgabe, die 64 muss man wissen; „%5“ ist nur die Schnittstellennummer.",
+  "thema": "N4"
+ },
+ {
+  "id": "2024F-A2-d",
+  "typ": "netz-adresse",
+  "verlangt": "Aus der ipconfig-Ausgabe heraussuchen, welche Angaben vom DHCP-Server kommen.",
+  "wissen": [
+   "DHCP vergibt IPv4-Adresse und Subnetzmaske (allgemein auch Gateway und DNS)",
+   "MAC-Adresse steckt in der Netzwerkkarte, kommt nicht vom DHCP",
+   "Verbindungslokale IPv6-Adresse (fe80) bildet der PC selbst"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "ipconfig-Ausgabe (Abb. 1)",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Nur was in der Abbildung steht zählt; Gateway und DNS sind dort nicht zu sehen.",
+  "thema": "N5"
+ },
+ {
+  "id": "2024F-A2-e",
+  "typ": "netz-adresse",
+  "verlangt": "Am Beispiel einer arp-Ausgabe erläutern, wozu ARP im LAN dient.",
+  "wissen": [
+   "ARP ermittelt zu einer bekannten IPv4-Adresse die MAC-Adresse",
+   "Im LAN wird über die MAC-Adresse zugestellt, darum braucht man die Zuordnung"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Ausgabe von arp -a mit einem Eintrag",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Beispielwerte aus der Abbildung mit nennen. Abgebildet ist in der Befehlszeile nur „arp“, die Aufgabe sagt „arp -a“.",
+  "thema": "N5"
+ },
+ {
+  "id": "2024F-A2-f",
+  "typ": "netz-fehler",
+  "verlangt": "Einen vollständigen Konsolenbefehl zur Prüfung der Erreichbarkeit einer Adresse angeben.",
+  "wissen": [
+   "ping <IP-Adresse> prüft die Erreichbarkeit",
+   "tracert <IP-Adresse> geht auch (zeigt den Weg)",
+   "Zieladresse mitschreiben: 192.168.0.1"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "arp-Ausgabe mit der Zieladresse",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Falle: Adresse des anderen Geräts nehmen, nicht die eigene (192.168.0.52).",
+  "thema": "N6"
+ },
+ {
+  "id": "2024F-A2-g",
+  "typ": "netz-adresse",
+  "verlangt": "IP- und MAC-Adressen aus zwei Bildschirmausgaben dem eigenen und dem anderen PC zuordnen.",
+  "wissen": [
+   "ipconfig /all zeigt die Adressen des eigenen PCs",
+   "In der arp-Ausgabe steht hinter „Schnittstelle“ die eigene IP",
+   "Die Tabelle darunter zeigt IP und MAC der anderen Geräte"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Abb. 1 (ipconfig /all) und Abb. 2 (arp -a)",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Der „weitere PC“ hat die Adresse .1, die man sonst beim Router erwartet; für die Lösung egal.",
+  "thema": "N5"
+ },
+ {
+  "id": "2024F-A3-a",
+  "typ": "NEU:informationsquellen",
+  "verlangt": "Drei Wege nennen, um Informationen zu einem unbekannten Dateiformat zu bekommen.",
+  "wissen": [
+   "Suchmaschine, Foren / Online-Communities",
+   "Anfrage beim Hersteller, Handbuch, Fachliteratur",
+   "KI-Chatbot"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "02.04",
+  "notiz": "Mit Allgemeinwissen lösbar.",
+  "thema": "K2"
+ },
+ {
+  "id": "2024F-A3-b",
+  "typ": "software",
+  "verlangt": "Eine Möglichkeit nennen, Daten in einem nicht unterstützten Dateiformat trotzdem zu nutzen.",
+  "wissen": [
+   "Import-/Exportfunktion eines CAD-Programms nutzen",
+   "Datei mit einem Konverter ins passende Format umwandeln"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Ausgangs- und Zielformate genannt",
+  "heute": "ja",
+  "katalog": "04.03",
+  "notiz": "2 Punkte für eine einzige Nennung.",
+  "thema": "S3"
+ },
+ {
+  "id": "2024F-A3-c",
+  "typ": "daten",
+  "verlangt": "Den Unterschied zwischen einer ASCII-Datei und einer Binärdatei erläutern.",
+  "wissen": [
+   "ASCII-Datei: Daten als lesbare Zeichen, mit jedem Texteditor zu öffnen und zu ändern",
+   "Binärdatei: Daten als Bitfolge, nur mit passender Anwendung lesbar"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "",
+  "notiz": "2 Punkte je Format. Nicht ausdrücklich im Katalog, am nächsten 04.06 (Datentypen).",
+  "thema": "R6"
+ },
+ {
+  "id": "2024F-A3-da",
+  "typ": "daten",
+  "verlangt": "Den Speicherbedarf von 3.840 Punkten mit je drei 32-Bit-Werten in KiB berechnen.",
+  "wissen": [
+   "Anzahl × Werte je Punkt × Bit je Wert",
+   "8 Bit = 1 Byte (32 Bit = 4 Byte)",
+   "1 KiB = 1.024 Byte"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Anzahl der Punkte, drei Koordinaten, 32 Bit je Wert",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Ergebnis glatt 45 KiB. Falle: durch 1.024 teilen, nicht durch 1.000.",
+  "thema": "R5"
+ },
+ {
+  "id": "2024F-A3-db",
+  "typ": "daten",
+  "verlangt": "Die Anzahl darstellbarer Farben bei 8 Bit je RGB-Kanal berechnen.",
+  "wissen": [
+   "n Bit = 2^n verschiedene Werte (8 Bit = 256)",
+   "Drei Kanäle multiplizieren: 256³ = 2^24 = 16.777.216"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "8 Bit je Kanal, RGB",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Falle: Kanäle multiplizieren, nicht 3 × 256.",
+  "thema": "R6"
+ },
+ {
+  "id": "2024F-A3-dc",
+  "typ": "daten",
+  "verlangt": "Den prozentualen Mehrbedarf je Punkt berechnen, wenn RGB-Farbwerte dazukommen.",
+  "wissen": [
+   "Bisher 3 × 4 Byte = 12 Byte, Farbe 3 × 8 Bit = 3 Byte",
+   "Mehrbedarf in % = Zusatz ÷ alter Wert × 100 (3 ÷ 12 = 25 %)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Werte aus den vorigen Teilaufgaben",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Falle: Grundwert ist der alte Bedarf (12), nicht der neue (15; das ergäbe 20 %).",
+  "thema": "R5"
+ },
+ {
+  "id": "2024F-A3-e",
+  "typ": "strom",
+  "verlangt": "Die Leistung aller Komponenten addieren, 10 % Puffer aufschlagen und das passende Netzteil wählen.",
+  "wissen": [
+   "Leistung × Stückzahl je Komponente, dann addieren (560 W)",
+   "Puffer 10 % = × 1,1 (616 W)",
+   "Nächstgrößere lieferbare Stufe wählen (650 W), nie abrunden"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Tabelle mit Leistung und Anzahl, Netzteilstufen 400–1200 W in 50-W-Schritten",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "3 Punkte Rechnung, 1 Punkt Auswahl. Falle: Stückzahlen bei RAM (4), SSD (2) und Lüftern (2).",
+  "thema": "R7"
+ },
+ {
+  "id": "2024F-A3-f",
+  "typ": "strom",
+  "verlangt": "Die jährlichen Stromkosten eines PCs aus Netzteilleistung, Auslastung, Wirkungsgrad und Laufzeit berechnen.",
+  "wissen": [
+   "Watt ÷ 1.000 = Kilowatt",
+   "Aufgenommene Leistung = abgegebene Leistung ÷ Wirkungsgrad (÷ 0,9)",
+   "Auslastung 50 % = × 0,5",
+   "Energie (kWh) = Leistung (kW) × Zeit (h), Kosten = kWh × Preis"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Arbeitstage, Stunden, Wirkungsgrad, Auslastung, Strompreis; Ersatzwert 750 W",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Ergebnis 260,00 € (mit 750 W: 300,00 €). Fallen: durch den Wirkungsgrad teilen statt malnehmen; mit der Netzteilgröße 650 W rechnen, nicht mit 616 W.",
+  "thema": "R7"
+ },
+ {
+  "id": "2024F-A4-a",
+  "typ": "massnahme",
+  "verlangt": "Drei Maßnahmen zur Geheimhaltung beim Arbeiten unterwegs nennen und je eine Folge bei Nichtbeachtung dazuschreiben.",
+  "wissen": [
+   "Sicheres Passwort / Zugangsschutz – sonst können Fremde Gerät und Daten nutzen",
+   "Datenträger verschlüsseln – sonst Zugriff auf Daten bei Verlust oder Diebstahl",
+   "VPN nutzen – sonst kann die Übertragung im öffentlichen Netz abgehört werden",
+   "Lokale Daten sichern – sonst sind sie bei Verlust weg"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Tabelle mit einer Beispielzeile (Blickschutzfolie)",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Je 1 Punkt für Maßnahme und Folge wahrscheinlich, nicht aufgeschlüsselt. Die Datensicherung in der Musterlösung betrifft eher Verfügbarkeit als Geheimhaltung.",
+  "thema": "D5"
+ },
+ {
+  "id": "2024F-A4-b",
+  "typ": "vpn",
+  "verlangt": "Erklären, was ein VPN ist und wie es funktioniert.",
+  "wissen": [
+   "VPN = Virtual Private Network",
+   "Verschlüsselte Verbindung über das öffentliche Internet",
+   "Verbindet ein Gerät mit einem entfernten (Firmen-)Netz, für Unberechtigte nicht einsehbar"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "D5"
+ },
+ {
+  "id": "2024F-A4-c",
+  "typ": "backup",
+  "verlangt": "Drei Punkte nennen, die bei Tagesvollsicherungen auf mehrere externe Festplatten zu beachten sind.",
+  "wissen": [
+   "Sicherungsplatten verschlüsseln (Passwort)",
+   "Platten in fester Reihenfolge wechseln, damit es ältere Stände gibt",
+   "Nach der letzten Platte wieder die erste überschreiben (Rotation)",
+   "Generationenprinzip (Großvater-Vater-Sohn)"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Vorgabe: Tagesvollsicherung auf nummerierte externe Platten",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Getrennte Lagerung und Rücksicherung testen stehen nicht in der Musterlösung, zählen aber als andere Lösung vermutlich auch.",
+  "thema": "D6"
+ },
+ {
+  "id": "2024F-A4-da",
+  "typ": "angriff",
+  "verlangt": "Drei Arten von Schadsoftware nennen.",
+  "wissen": [
+   "Virus, Wurm, Trojaner",
+   "Ransomware, Spyware, Keylogger, Adware, Backdoor, Scareware"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "Katalog nennt Schadsoftware nur indirekt über „Virenschutz“. Nur Arten nennen, deren Merkmal man in db auch kennt.",
+  "thema": "D4"
+ },
+ {
+  "id": "2024F-A4-db",
+  "typ": "angriff",
+  "verlangt": "Zu jeder der drei genannten Schadsoftware-Arten ein typisches Merkmal angeben.",
+  "wissen": [
+   "Virus: hängt sich an ein Programm und verbreitet sich mit ihm",
+   "Wurm: verbreitet sich selbstständig, ohne Wirtsprogramm",
+   "Trojaner: als nützliches Programm getarnt",
+   "Ransomware: verschlüsselt Daten und fordert Lösegeld",
+   "Spyware / Keylogger: späht Nutzer bzw. Tastatureingaben aus"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Eigene Antwort aus da",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "Virus und Wurm sind in der Musterlösung unscharf getrennt („selbst verbreiten“ bei beiden); der Unterschied ist das Wirtsprogramm.",
+  "thema": "D4"
+ },
+ {
+  "id": "2024F-A4-e",
+  "typ": "massnahme",
+  "typ2": "angriff",
+  "verlangt": "Drei weitere Schutzmaßnahmen gegen Schadsoftware neben dem Virenscanner erläutern.",
+  "wissen": [
+   "Regelmäßig Updates für Betriebssystem und Programme (schließt Lücken)",
+   "Keine unbekannten Datenträger, keine Downloads aus unsicheren Quellen",
+   "Keine Makros oder unbekannten E-Mail-Anhänge ausführen",
+   "Mitarbeiter schulen / sensibilisieren"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D4"
+ },
+ {
+  "id": "2024F-A4-f",
+  "typ": "uebertragung",
+  "typ2": "daten",
+  "verlangt": "Die Upload-Dauer für 1 GiB aus einem Speedtest-Ergebnis berechnen und in Minuten und Sekunden angeben.",
+  "wissen": [
+   "1 GiB = 1.024³ Byte",
+   "1 Byte = 8 Bit",
+   "1 Mbps = 1.000.000 Bit/s (Tausenderschritte)",
+   "Zeit = Datenmenge in Bit ÷ Rate in Bit/s",
+   "172 s = 2 min 52 s"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Speedtest mit Download 75,78 und Upload 50,02 Mbps",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Je Schritt 1 Punkt. Fallen: Upload statt Download nehmen; GiB mit 1.024, Mbps mit 1.000; auf volle Sekunden aufrunden (171,73 → 172).",
+  "thema": "R5"
+ },
+ {
+  "id": "2024H-A1-a",
+  "typ": "massnahme",
+  "verlangt": "Drei technische Verfahren nennen, mit denen eine Tür automatisch nur Berechtigte einlässt.",
+  "wissen": [
+   "Biometrie: Fingerabdruck, Stimme",
+   "Zahlencode (PIN)",
+   "Karte / Transponder mit Lesegerät"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Merkhilfe: etwas sein, wissen, haben.",
+  "thema": "D2"
+ },
+ {
+  "id": "2024H-A1-b",
+  "typ": "schutzziel",
+  "verlangt": "Zu drei Situationen im Besprechungsraum das jeweilige Sicherheitsrisiko beschreiben.",
+  "wissen": [
+   "Externe Personen: vertrauliche Informationen gelangen nach außen",
+   "Lose Kabel: Stolpern unterbricht Netzwerk- oder Stromverbindung (Verfügbarkeit)",
+   "BYOD = private Geräte im Betrieb: Schadsoftware oder Ausspähen im Firmennetz"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Tabelle mit den Situationen und einer Beispielzeile",
+  "heute": "ja",
+  "katalog": "06.03",
+  "notiz": "Abkürzung BYOD ist in der Aufgabe ausgeschrieben.",
+  "thema": "D5"
+ },
+ {
+  "id": "2024H-A1-c",
+  "typ": "massnahme",
+  "verlangt": "Begründen, warum ein Präsentationsrechner minimal konfiguriert und vom Firmen-LAN getrennt wird.",
+  "wissen": [
+   "Minimalkonfiguration: weniger Software = weniger Angriffsfläche, weniger Fehler, leichter zu pflegen",
+   "Getrenntes Netz: vom Präsentationsrechner aus kein Zugriff auf Daten im Firmennetz"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Die beiden Maßnahmen sind vorgegeben",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "2 Punkte je Maßnahme.",
+  "thema": "D8"
+ },
+ {
+  "id": "2024H-A1-da",
+  "typ": "netz-adresse",
+  "verlangt": "Begründen, warum ein PC die Adresse 169.254.122.115 hat.",
+  "wissen": [
+   "169.254.x.x = selbst vergebene Adresse (APIPA)",
+   "PC steht auf „automatisch beziehen“ (DHCP)",
+   "Es wurde kein DHCP-Server erreicht"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Netzwerkvorgaben des Administrators",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Volle Punkte wohl nur mit beiden Gründen: DHCP eingestellt und Server nicht erreichbar. Das Wort APIPA kommt in der Musterlösung nicht vor.",
+  "thema": "N5"
+ },
+ {
+  "id": "2024H-A1-db",
+  "typ": "subnetz",
+  "verlangt": "In einer Windows-Eingabemaske eine feste IP-Adresse, Subnetzmaske und Gateway passend zu Vorgaben eintragen.",
+  "wissen": [
+   "Feste Adresse: Option „Folgende IP-Adresse verwenden“ markieren",
+   "/24 = 255.255.255.0",
+   "Freie Adresse im selben Netz, außerhalb des DHCP-Bereichs und nicht die des Routers (hier .2 bis .19)",
+   "Standardgateway = Adresse des Routers"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Netz mit /24, DHCP-Bereich, Router-Adresse, leere Maske",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Falle: DHCP-Bereich beginnt bei .20 und .1 ist der Router, richtig sind nur .2 bis .19.",
+  "thema": "N3"
+ },
+ {
+  "id": "2024H-A1-dc",
+  "typ": "netz-fehler",
+  "verlangt": "Schrittweise beschreiben, wie man mit PC, Patchkabel und Kommandozeile die richtige Netzwerkbuchse findet.",
+  "wissen": [
+   "PC mit einer Buchse verbinden und ping auf das Gateway (192.168.20.1) absetzen",
+   "Antwort kommt: richtige Buchse, beschriften",
+   "Keine Antwort: andere Buchse stecken und ping wiederholen",
+   "Vorgehen als vollständige Reihenfolge mit beiden Fällen aufschreiben"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Router-Adresse aus den Vorgaben, vorhandene Hilfsmittel",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "5 Punkte. Setzt voraus, dass der PC schon die feste Adresse aus db hat (wird in der Musterlösung nicht gesagt).",
+  "thema": "N6"
+ },
+ {
+  "id": "2024H-A1-dd",
+  "typ": "netz-adresse",
+  "verlangt": "Einen Befehl zum Anzeigen der MAC-Adresse und ein gültiges MAC-Beispiel angeben.",
+  "wissen": [
+   "ipconfig /all (Windows), getmac; ifconfig bzw. ip (Linux)",
+   "MAC-Adresse = 48 Bit = 6 Paare Hexziffern (0–9, A–F), getrennt mit - oder :"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "Falle: „ipconfig“ ohne /all zeigt keine MAC-Adresse. Beispiel nur mit Zeichen 0–9 und A–F.",
+  "thema": "N5"
+ },
+ {
+  "id": "2024H-A2-a",
+  "typ": "kosten",
+  "verlangt": "Zwei Argumente gegen die Vergabe der Softwareentwicklung an eine Fremdfirma nennen.",
+  "wissen": [
+   "Firmenwissen (Know-how) geht nach außen",
+   "Abhängigkeit vom Dienstleister",
+   "Mehr Abstimmungsaufwand",
+   "Risiken bei Sicherheit und Datenschutz"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.02",
+  "notiz": "Reine Argumente, keine Rechnung; Typ „kosten“ nur wegen „Eigen/Fremd“ im Raster. Im Katalog nicht ausdrücklich genannt, 01.02 ist die nächste Stelle.",
+  "thema": "R1"
+ },
+ {
+  "id": "2024H-A2-b",
+  "typ": "programm-wissen",
+  "verlangt": "Ein Kriterium für die Wahl einer Programmiersprache nennen und kurz begründen.",
+  "wissen": [
+   "Passt die Sprache zur Aufgabe / zum Projekt?",
+   "Können die eigenen Entwickler die Sprache?",
+   "Gibt es gute Werkzeuge, Bibliotheken und Frameworks?",
+   "Wird die Sprache weiter gepflegt?"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.06",
+  "notiz": "",
+  "thema": "C3"
+ },
+ {
+  "id": "2024H-A2-c",
+  "typ": "programm-wissen",
+  "verlangt": "Den Unterschied zwischen Compiler und Interpreter erläutern.",
+  "wissen": [
+   "Compiler übersetzt den ganzen Code vorab in Maschinencode, das Programm läuft danach schnell",
+   "Interpreter übersetzt und führt zeilenweise zur Laufzeit aus"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.06",
+  "notiz": "",
+  "thema": "C3"
+ },
+ {
+  "id": "2024H-A2-d",
+  "typ": "usecase",
+  "verlangt": "Ein angefangenes Use-Case-Diagramm um Akteur, drei Anwendungsfälle, Vererbung und include-Beziehungen ergänzen.",
+  "wissen": [
+   "Neuer Akteur Administrator außerhalb der Systemgrenze",
+   "„Kann alles, was der Mitarbeiter kann“ = Generalisierung: Pfeil mit leerem Dreieck vom Administrator zum Mitarbeiter",
+   "„Findet immer statt“ = «include», gestrichelter Pfeil vom Anwendungsfall zur Berechtigungsprüfung",
+   "Jede Tätigkeit als eigene Ellipse, Akteur mit Linie verbinden"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Vorlage mit Systemgrenze, einem Akteur und einem Anwendungsfall",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "Punkte: 1 Administrator, 1 Vererbung (oder Linien zu beiden Türfällen), 3 × 0,5 Anwendungsfälle, 3 × 0,5 include.",
+  "thema": "C4"
+ },
+ {
+  "id": "2024H-A2-e",
+  "typ": "schreibtischtest",
+  "verlangt": "Pseudocode mit zwei verschachtelten Schleifen über eine Tabelle für id = 3 und Raum 236 durchspielen und den Rückgabewert begründen.",
+  "wissen": [
+   "Zweidimensionales Array: keyData[Zeile][Spalte], Index beginnt bei 0",
+   "Spalte 0 enthält die Mitarbeiter-ID, darum läuft j ab 1",
+   "UND-Bedingung: ID und Raum müssen in derselben Zeile passen",
+   "Rückgabe False erst, wenn alle Schleifen ohne Treffer durch sind"
+  ],
+  "tiefe": "code",
+  "gegeben": "Pseudocode, Tabelle mit Daten, Hinweis zum Array-Aufbau",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "Ergebnis False. Falle: Raum 236 kommt bei ID 1 und 2 vor, nicht bei ID 3. Musterlösung ist nur ein Satz, für 6 Punkte besser den Ablauf kurz mit angeben.",
+  "thema": "C1"
+ },
+ {
+  "id": "2024H-A2-f",
+  "typ": "kosten",
+  "verlangt": "Netto- und Bruttokosten einer Schließanlage über fünf Jahre berechnen.",
+  "wissen": [
+   "Menge × Einzelpreis je Position",
+   "Einmalige und jährliche Kosten trennen: Lizenz × 5 Jahre",
+   "Netto addieren",
+   "Brutto = Netto × 1,19"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Mengen, Nettopreise, Steuersatz 19 %",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "1 Punkt je Zeile. Netto 40.445,00 €, brutto 48.129,55 €. Falle: nur die Lizenz fällt fünfmal an.",
+  "thema": "R1"
+ },
+ {
+  "id": "2024H-A3-a",
+  "typ": "kosten",
+  "verlangt": "Den Zahlungsplan eines Ratendarlehens über drei Jahre mit Zinsen, Tilgung und Gesamtzahlung ausfüllen.",
+  "wissen": [
+   "Ratendarlehen: jedes Jahr gleiche Tilgung (12.000 ÷ 3 = 4.000)",
+   "Zinsen = Restschuld zu Jahresbeginn × Zinssatz",
+   "Restschuld neu = Restschuld alt − Tilgung",
+   "Zahlung im Jahr = Zinsen + Tilgung (sinkt jedes Jahr)"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Tabelle mit Zeiträumen, Darlehensdaten, Summe Tilgung vorgegeben",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Zinsen 720 / 480 / 240, gesamt 13.440 €. Falle: Zinsen immer von der Restschuld, nicht von 12.000. Spalte „Restschuld“ meint den Stand am Anfang des Zeitraums.",
+  "thema": "R2"
+ },
+ {
+  "id": "2024H-A3-ba",
+  "typ": "hardware",
+  "verlangt": "Für drei Speicherriegel erklären, ob sie zum vorhandenen DDR4-3200-RAM passen.",
+  "wissen": [
+   "DDR-Generationen (DDR4/DDR5) passen nicht zusammen",
+   "Gleiche Generation, anderer Takt: läuft, aber alle mit dem langsameren Takt",
+   "Gleiche Generation und gleicher Takt: passt"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Daten des Laptops und der drei Riegel",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "1 Punkt je Riegel.",
+  "thema": "H1"
+ },
+ {
+  "id": "2024H-A3-bb",
+  "typ": "hardware",
+  "verlangt": "Einen der drei Speicherriegel empfehlen und die Wahl begründen.",
+  "wissen": [
+   "Passender und günstigster Riegel gewinnt (DDR4-3200)",
+   "Schnellerer Riegel bringt nichts, weil er auf 3.200 MHz heruntertaktet"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Preise und Daten der Riegel",
+  "heute": "ja",
+  "katalog": "04.02",
+  "notiz": "Musterlösung spricht vom „doppelten Preis“; tatsächlich ist es mehr als das Doppelte (75,70 € gegen 31,80 €).",
+  "thema": "H1"
+ },
+ {
+  "id": "2024H-A3-bc",
+  "typ": "hardware",
+  "verlangt": "Drei Vorteile einer SSD gegenüber einer HDD nennen.",
+  "wissen": [
+   "Schneller beim Lesen und Schreiben",
+   "Unempfindlich gegen Stöße (keine beweglichen Teile)",
+   "Lautlos",
+   "Weniger Stromverbrauch, kleinere Bauform"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "Musterlösung nennt „schneller lesen/schreiben“ und „spürbarer Leistungsschub“ getrennt; besser drei wirklich verschiedene Vorteile schreiben.",
+  "thema": "H2"
+ },
+ {
+  "id": "2024H-A3-ca",
+  "typ": "angriff",
+  "verlangt": "Eine Gefahr durch Phishing-Mails beschreiben.",
+  "wissen": [
+   "Phishing = gefälschte Mails, die Zugangsdaten abgreifen",
+   "Folge: Angreifer kommen an vertrauliche Daten oder Konten"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Gefahr und Folge nennen (2 Punkte). Phishing steht nicht wörtlich im Katalog, passt aber zum Sicherheitsbewusstsein der Mitarbeiter.",
+  "thema": "D4"
+ },
+ {
+  "id": "2024H-A3-cb",
+  "typ": "angriff",
+  "verlangt": "Drei Erkennungszeichen einer Phishing-Mail nennen.",
+  "wissen": [
+   "Rechtschreib- oder Formfehler",
+   "Unpersönliche Anrede",
+   "Zeitdruck / Drohung mit Fristen",
+   "Aufforderung, persönliche Daten einzugeben"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D4"
+ },
+ {
+  "id": "2024H-A3-cc",
+  "typ": "massnahme",
+  "typ2": "angriff",
+  "verlangt": "Zwei Maßnahmen nennen, mit denen das Unternehmen sich vor Phishing schützt.",
+  "wissen": [
+   "Guter Spamfilter",
+   "Mitarbeiter schulen",
+   "Phishing-Angriffe zur Übung simulieren"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Sicht des Unternehmens, nicht der einzelnen Person (siehe cd).",
+  "thema": "D4"
+ },
+ {
+  "id": "2024H-A3-cd",
+  "typ": "massnahme",
+  "typ2": "angriff",
+  "verlangt": "Zwei Verhaltensregeln für Mitarbeiter beim Empfang von Mails nennen.",
+  "wissen": [
+   "Keine Zugangsdaten per Mail weitergeben",
+   "Keine Links in verdächtigen Mails anklicken",
+   "Keine Anhänge von Unbekannten öffnen",
+   "Verdacht an die IT melden"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "Sicht der Mitarbeiter; Antworten aus cc zählen hier wahrscheinlich nicht.",
+  "thema": "D4"
+ },
+ {
+  "id": "2024H-A4-a",
+  "typ": "bedarf",
+  "verlangt": "Zweck von Lasten- und Pflichtenheft erklären und je ein Beispiel für den Inhalt geben.",
+  "wissen": [
+   "Lastenheft: vom Auftraggeber, beschreibt WAS gefordert wird",
+   "Pflichtenheft: vom Auftragnehmer, beschreibt WIE er es umsetzt",
+   "Inhalt Lastenheft z. B. geforderte Leistungen, Reaktionszeit, Datenschutz",
+   "Inhalt Pflichtenheft z. B. Zeitplan, Ansprechpartner, Testfälle und Abnahmekriterien"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Leere Tabelle (Zweck / Beispiel)",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "Je 2 Punkte für den Zweck, je 1 für das Beispiel.",
+  "thema": "K1"
+ },
+ {
+  "id": "2024H-A4-b",
+  "typ": "er",
+  "verlangt": "Ein ER-Modell um eine Entität Auftrag mit Attributen, Schlüssel und Kardinalität erweitern.",
+  "wissen": [
+   "Entität = Rechteck, Attribut = Ellipse, Beziehung = Raute (Chen-Notation)",
+   "1:n: ein Mitarbeiter bearbeitet viele Aufträge, jeder Auftrag hat genau einen Mitarbeiter",
+   "Jede Entität bekommt einen Primärschlüssel (Auftrag-ID selbst ergänzen)",
+   "Attribut gehört an die Entität, die es beschreibt (Vorname → Mitarbeiter, Beginn/Ende → Auftrag)"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Vorlage mit Mitarbeiter, ID, Name, Raute „bearbeitet“ und der 1 auf der Mitarbeiterseite",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "1 Punkt je Element: Entität, 4 Attribute, Kardinalität n. Falle: Auftrag-ID wird im Text nicht genannt, nur über „Primärschlüssel in jeder Entitätsmenge“.",
+  "thema": "C7"
+ },
+ {
+  "id": "2024H-A4-c",
+  "typ": "vertrag",
+  "typ2": "kosten",
+  "verlangt": "Drei Vorteile des Leasings gegenüber dem Kauf beschreiben.",
+  "wissen": [
+   "Liquidität bleibt erhalten: nur Raten statt voller Kaufpreis",
+   "Gleichbleibende, planbare Kosten",
+   "Leichter Austausch gegen neuere Technik",
+   "Wartung kann pauschal mitvereinbart werden",
+   "Raten sind als Betriebsausgabe steuerlich absetzbar"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "2 Punkte je Vorteil: mit Erklärung schreiben, nicht nur Stichwort.",
+  "thema": "R2"
+ },
+ {
+  "id": "2024H-A4-d",
+  "typ": "vertrag",
+  "verlangt": "Zwei Möglichkeiten beschreiben, was nach Ende eines Leasingvertrags mit dem Gerät passiert.",
+  "wissen": [
+   "Rückgabe an den Leasinggeber",
+   "Vertrag verlängern (meist mit angepasster Rate)",
+   "Gerät kaufen",
+   "Gegen ein neues Gerät tauschen (neuer Vertrag)"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "",
+  "thema": "R2"
+ },
+ {
+  "id": "2024H-A4-e",
+  "typ": "umwelt",
+  "verlangt": "Zwei ökologische Gesichtspunkte beschreiben, die beim Kauf einer neuen Maschine zählen.",
+  "wissen": [
+   "Weniger Energieverbrauch im Betrieb",
+   "Weniger Ausschuss = weniger Materialverbrauch",
+   "Geringere Emissionen (Lärm, Wärme, Staub)",
+   "Gegenseite: Herstellung verbraucht Ressourcen, Altgerät muss entsorgt werden"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Hinweis auf alte Maschine mit Störungen und viel Ausschuss",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Vor- und Nachteile für die Umwelt zählen beide. Kosten sind hier nicht gefragt.",
+  "thema": "H6"
+ },
+ {
+  "id": "2025F-A1-aa",
+  "typ": "nutzwert",
+  "verlangt": "Drei Drucker je Kriterium mit 1 bis 3 Punkten bewerten und addieren",
+  "wissen": [
+   "Rangpunkte vergeben: 3 = bester Wert",
+   "bei Kosten und Preis ist der kleinste Wert der beste",
+   "Spalten addieren"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Tabelle mit Werten, Skala erklärt",
+  "heute": "ja",
+  "katalog": "02.05",
+  "notiz": "ohne Gewichtung",
+  "thema": "R4"
+ },
+ {
+  "id": "2025F-A1-ab",
+  "typ": "nutzwert",
+  "verlangt": "Gerät mit höchster Punktzahl nennen",
+  "wissen": [
+   "höchste Summe gewinnt"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "02.05",
+  "notiz": "",
+  "thema": "R4"
+ },
+ {
+  "id": "2025F-A1-ac",
+  "typ": "kosten",
+  "verlangt": "Monatliche Kosten eines Druckers aus Preis, Laufzeit, Seitenpreisen und Wartung berechnen",
+  "wissen": [
+   "Anschaffung durch Monate teilen",
+   "variable Kosten = Menge × Stückpreis",
+   "fixe Monatskosten addieren",
+   "auf ganze Euro runden"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Seitenzahlen, Seitenpreise, 36 Monate",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "Folgefehler zählt nicht",
+  "thema": "R1"
+ },
+ {
+  "id": "2025F-A1-b",
+  "typ": "anschluss",
+  "verlangt": "Vier Buchsen Bildern zuordnen",
+  "wissen": [
+   "RJ45, USB-A, USB-C, Kaltgerätebuchse am Bild erkennen"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Bilder",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "",
+  "thema": "H4"
+ },
+ {
+  "id": "2025F-A1-c",
+  "typ": "anschluss",
+  "verlangt": "Zwei Symbole benennen",
+  "wissen": [
+   "Symbole WLAN und Bluetooth erkennen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Bilder",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "",
+  "thema": "H4"
+ },
+ {
+  "id": "2025F-A1-d",
+  "typ": "subnetz",
+  "verlangt": "Vorletzte nutzbare Adresse im Netz /26 eintragen",
+  "wissen": [
+   "/26 = 64 Adressen, Broadcast .63",
+   "letzte nutzbare = Broadcast − 1, vorletzte = − 2"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Netzadresse mit /26",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N3"
+ },
+ {
+  "id": "2025F-A1-ea",
+  "typ": "englisch",
+  "verlangt": "Vier Sicherheitsmaßnahmen aus englischem Text nennen",
+  "wissen": [
+   "englischen Fachtext nach Aufzählung absuchen",
+   "Antwort deutsch oder englisch"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "",
+  "typ2": "massnahme",
+  "thema": "T3"
+ },
+ {
+  "id": "2025F-A1-eb",
+  "typ": "massnahme",
+  "verlangt": "Einen Grund gegen Adminrechte für alle erläutern",
+  "wissen": [
+   "Schadsoftware bekommt die Rechte des Benutzers",
+   "Missbrauch und Fehlbedienung durch zu viele Rechte (nur nötige Rechte vergeben)"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D2"
+ },
+ {
+  "id": "2025F-A2-aa",
+  "typ": "datenschutz",
+  "verlangt": "Rechtsgrundlage für erhöhte Sicherheit bei E-Mails nennen",
+  "wissen": [
+   "DSGVO, BDSG"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D7"
+ },
+ {
+  "id": "2025F-A2-ab",
+  "typ": "datenschutz",
+  "verlangt": "Zweck der DSGVO beschreiben",
+  "wissen": [
+   "Schutz personenbezogener Daten"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D7"
+ },
+ {
+  "id": "2025F-A2-ba",
+  "typ": "krypto",
+  "verlangt": "Asymmetrische Verschlüsselung Anwalt → Mandant beschreiben",
+  "wissen": [
+   "verschlüsseln mit öffentlichem Schlüssel des Empfängers",
+   "entschlüsseln mit privatem Schlüssel des Empfängers"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Skizze ohne Zuordnung der Schlüssel",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D3"
+ },
+ {
+  "id": "2025F-A2-bb",
+  "typ": "schutzziel",
+  "verlangt": "Schutzziel der Verschlüsselung nennen",
+  "wissen": [
+   "Verschlüsselung schützt Vertraulichkeit"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D1"
+ },
+ {
+  "id": "2025F-A2-bc",
+  "typ": "krypto",
+  "verlangt": "Vor- und Nachteil asymmetrisch gegenüber symmetrisch nennen",
+  "wissen": [
+   "kein geheimer Schlüssel muss übertragen werden",
+   "mehr Rechenaufwand, langsamer"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D3"
+ },
+ {
+  "id": "2025F-A2-c",
+  "typ": "lizenz",
+  "verlangt": "Je zwei Vorteile von Open Source und proprietärer Software nennen",
+  "wissen": [
+   "Open Source: oft kostenlos, Quellcode prüfbar und änderbar",
+   "proprietär: Support, Zusammenspiel mit Herstellerprodukten, Zukunftssicherheit"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.03",
+  "notiz": "",
+  "thema": "K8"
+ },
+ {
+  "id": "2025F-A2-da",
+  "typ": "krypto",
+  "verlangt": "Zweck des Hashwerts beim Download erläutern",
+  "wissen": [
+   "Hashwert nach Download neu berechnen und vergleichen",
+   "gleich = unverändert (Integrität)"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "SHA-256-Wert",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D3"
+ },
+ {
+  "id": "2025F-A2-db",
+  "typ": "netz-modell",
+  "verlangt": "IMAP statt POP3 begründen",
+  "wissen": [
+   "IMAP: Mails bleiben auf dem Server, Zugriff von mehreren Geräten",
+   "POP3 lädt herunter"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.02",
+  "notiz": "",
+  "thema": "N1"
+ },
+ {
+  "id": "2025F-A3-aa",
+  "typ": "netzplan",
+  "verlangt": "Fehlende Knoten mit FAZ, FEZ, SAZ, SEZ, GP, FP ausfüllen",
+  "wissen": [
+   "vorwärts: FEZ = FAZ + Dauer, bei mehreren Vorgängern größter FEZ",
+   "rückwärts: SAZ = SEZ − Dauer, bei mehreren Nachfolgern kleinster SAZ",
+   "GP = SAZ − FAZ, FP = FAZ Nachfolger − FEZ",
+   "leeren Knoten den Vorgang über Pfeile zuordnen"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Vorgangsliste, Legende mit Formeln GP und FP",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "2 Punkte je vollständig richtigem Knoten",
+  "thema": "P3"
+ },
+ {
+  "id": "2025F-A3-ab",
+  "typ": "netzplan",
+  "verlangt": "Kritischen Pfad nennen",
+  "wissen": [
+   "Vorgänge mit GP 0"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "",
+  "thema": "P3"
+ },
+ {
+  "id": "2025F-A3-b",
+  "typ": "programm-wissen",
+  "verlangt": "Dynamische und statische Website unterscheiden",
+  "wissen": [
+   "dynamisch: Inhalte entstehen beim Aufruf (Eingaben, Datenbank)",
+   "statisch: vorher erstellte, feste Seiten"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.06",
+  "notiz": "steht nicht wörtlich im Katalog",
+  "thema": "C3"
+ },
+ {
+  "id": "2025F-A3-c",
+  "typ": "programm-wissen",
+  "verlangt": "Drei Programmiersprachen für dynamische Webinhalte nennen",
+  "wissen": [
+   "JavaScript, PHP, Python, Java, Ruby",
+   "HTML und CSS sind keine Programmiersprachen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.06",
+  "notiz": "",
+  "thema": "C3"
+ },
+ {
+  "id": "2025F-A3-d",
+  "typ": "schreibtischtest",
+  "verlangt": "Drei Rückgabewerte einer Python-Funktion berechnen",
+  "wissen": [
+   "Parameter der Reihe nach zuordnen",
+   "Formeln mit Werten rechnen, zwei Nachkommastellen",
+   "mehrere Rückgabewerte"
+  ],
+  "tiefe": "code",
+  "gegeben": "Code mit sprechenden Namen",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C1"
+ },
+ {
+  "id": "2025F-A3-e",
+  "typ": "schreibtischtest",
+  "verlangt": "Rückgabe einer verschachtelten Verzweigung für zwei Aufrufe bestimmen",
+  "wissen": [
+   "verschachteltes Wenn/Sonst verfolgen",
+   "Grenzfall: 80 ist nicht > 80",
+   "Wahrheitswerte als Bedingung"
+  ],
+  "tiefe": "code",
+  "gegeben": "Pseudocode",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "4 Punkte je Ergebnis, alles oder nichts",
+  "thema": "C1"
+ },
+ {
+  "id": "2025F-A4-a",
+  "typ": "software",
+  "verlangt": "Für drei Schritte eines Ablaufs einen KI-Einsatz beschreiben",
+  "wissen": [
+   "KI kann Daten erfassen, zusammenfassen, recherchieren, Termine vorschlagen, Texte entwerfen",
+   "auf den Schritt im Fall beziehen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Ablauf, Beispielzeile, englischer Satz",
+  "heute": "ja",
+  "katalog": "01.03",
+  "notiz": "",
+  "thema": "S4"
+ },
+ {
+  "id": "2025F-A4-b",
+  "typ": "software",
+  "verlangt": "Vorteil von KI für skeptische Mitarbeiter erläutern",
+  "wissen": [
+   "weniger Routine und Fehler, mehr Zeit für anspruchsvolle Aufgaben"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.05",
+  "notiz": "",
+  "typ2": "wandel",
+  "thema": "S4"
+ },
+ {
+  "id": "2025F-A4-c",
+  "typ": "kosten",
+  "verlangt": "Jahreskosten eines KI-Angebots für drei Anwälte mit Schulung und Umsatzausfall berechnen",
+  "wissen": [
+   "Monatskosten × 12",
+   "Kosten je Person × Personen",
+   "entgangener Umsatz = Stunden × Stundensatz"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "alle Preise",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "",
+  "thema": "R1"
+ },
+ {
+  "id": "2025F-A4-d",
+  "typ": "software",
+  "verlangt": "Vor- und Nachteil eines Chatbots auf der Homepage beschreiben",
+  "wissen": [
+   "Vorteil: rund um die Uhr, neue Kunden, kein Personal",
+   "Nachteil: falsche oder oberflächliche Auskunft, Image, kein persönlicher Kontakt"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "",
+  "thema": "S4"
+ },
+ {
+  "id": "2025F-A4-ea",
+  "typ": "netz-modell",
+  "verlangt": "Verbindungsformular mit IP, Port und SSH ausfüllen",
+  "wissen": [
+   "SSH = verschlüsselte Fernwartung, Port 22",
+   "Host = IP des Servers"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Porttabelle",
+  "heute": "ja",
+  "katalog": "03.02",
+  "notiz": "",
+  "thema": "N1"
+ },
+ {
+  "id": "2025F-A4-eb",
+  "typ": "netz-modell",
+  "verlangt": "Gegen Telnet und Serial begründen",
+  "wissen": [
+   "Telnet und serielle Verbindung sind unverschlüsselt"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Porttabelle",
+  "heute": "ja",
+  "katalog": "03.02",
+  "notiz": "",
+  "thema": "N1"
+ },
+ {
+  "id": "2025F-A4-fa",
+  "typ": "db-grundlagen",
+  "verlangt": "Redundanz erklären",
+  "wissen": [
+   "dieselben Daten mehrfach gespeichert"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "",
+  "thema": "C8"
+ },
+ {
+  "id": "2025F-A4-fb",
+  "typ": "db-grundlagen",
+  "verlangt": "Ein Problem durch Redundanz beschreiben",
+  "wissen": [
+   "Änderung an einer Stelle vergessen → Widerspruch (Inkonsistenz)",
+   "mehr Aufwand beim Ändern"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "",
+  "thema": "C8"
+ },
+ {
+  "id": "2025H-A1-a",
+  "typ": "rechnung",
+  "verlangt": "Schon geschehene Vorgänge mit Datum aus einer Rechnung nennen",
+  "wissen": [
+   "Bestell-, Liefer-, Rechnungsdatum unterscheiden von Zahlungsfristen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Rechnung",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "",
+  "thema": "R3"
+ },
+ {
+  "id": "2025H-A1-b",
+  "typ": "rechnung",
+  "verlangt": "Drei Kontrollen der Rechnungspositionen beschreiben",
+  "wissen": [
+   "Artikel, Menge, Einzelpreis, USt-Satz mit Bestellung und Lieferung vergleichen",
+   "nur Positionen, nicht den Rechnungskopf"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Rechnung",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "",
+  "thema": "R3"
+ },
+ {
+  "id": "2025H-A1-ca",
+  "typ": "rechnung",
+  "verlangt": "Skontobetrag berechnen",
+  "wissen": [
+   "2 % vom Bruttobetrag",
+   "kaufmännisch auf 2 Stellen runden"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Rechnung",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "",
+  "thema": "R3"
+ },
+ {
+  "id": "2025H-A1-cb",
+  "typ": "rechnung",
+  "verlangt": "Zwei Gründe für Rabatt beschreiben",
+  "wissen": [
+   "Mengen-, Treue-, Neukunden-, Zeitrabatt mit Grund"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "",
+  "thema": "R3"
+ },
+ {
+  "id": "2025H-A1-da",
+  "typ": "rechnung",
+  "verlangt": "Zwei Angaben im GiroCode nennen",
+  "wissen": [
+   "Empfänger, IBAN, BIC, Betrag, Verwendungszweck"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Bild QR-Code",
+  "heute": "ja",
+  "katalog": "",
+  "notiz": "",
+  "thema": "R3"
+ },
+ {
+  "id": "2025H-A1-db",
+  "typ": "rechnung",
+  "verlangt": "Zwei Erleichterungen durch den GiroCode nennen",
+  "wissen": [
+   "kein Abtippen, keine Tippfehler, Zahlung leichter zuzuordnen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "",
+  "notiz": "",
+  "thema": "R3"
+ },
+ {
+  "id": "2025H-A1-ea",
+  "typ": "wandel",
+  "verlangt": "Zwei Ursachen für Ablehnung nennen",
+  "wissen": [
+   "Angst um Arbeitsplatz, Überforderung, Gewohnheit, mehr Leistungsdruck, Kontrollverlust"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.05",
+  "notiz": "",
+  "thema": "K5"
+ },
+ {
+  "id": "2025H-A1-eb",
+  "typ": "wandel",
+  "verlangt": "Zwei Maßnahmen gegen Bedenken beschreiben",
+  "wissen": [
+   "früh informieren, einbeziehen, schulen, Multiplikatoren, Vorteile zeigen, Anleitungen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.05",
+  "notiz": "",
+  "thema": "K5"
+ },
+ {
+  "id": "2025H-A2-a",
+  "typ": "software",
+  "verlangt": "Je zwei Vor- und Nachteile digitaler Rechnungen nennen",
+  "wissen": [
+   "Vorteile: schneller, billiger, leicht auffindbar, kein Medienbruch",
+   "Nachteile: Einführungskosten, Schulung, Sicherheitsrisiken"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "",
+  "notiz": "Digitalisierung eines Ablaufs allgemein",
+  "typ2": "rechnung",
+  "thema": "S4"
+ },
+ {
+  "id": "2025H-A2-ba",
+  "typ": "aktivitaet",
+  "verlangt": "UML-Aktivitätsdiagramm aus Text zeichnen",
+  "wissen": [
+   "Aktion, Entscheidung mit Bedingung in eckigen Klammern, Zusammenführung",
+   "Gleichzeitiges mit Teilungs- und Synchronisationsbalken",
+   "Endknoten"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Notationshilfe, Startknoten und erste Aktion",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C6"
+ },
+ {
+  "id": "2025H-A2-bb",
+  "typ": "software",
+  "verlangt": "Zwei Argumente für KI-Rechnungsprüfung beschreiben",
+  "wissen": [
+   "Zeitersparnis, weniger Fehler, erkennt Muster, wächst mit"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.03",
+  "notiz": "",
+  "thema": "S4"
+ },
+ {
+  "id": "2025H-A2-ca",
+  "typ": "daten",
+  "verlangt": "Tagesbedarf in KiB aus kB und Stückzahl je Stunde",
+  "wissen": [
+   "Stückzahl × 24",
+   "kB → Byte ×1.000, Byte → KiB ÷1.024"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "R5"
+ },
+ {
+  "id": "2025H-A2-cb",
+  "typ": "daten",
+  "verlangt": "Jahresbedarf in GiB mit 30 % Komprimierung",
+  "wissen": [
+   "um 30 % verringern = × 0,7",
+   "KiB → GiB: zweimal ÷ 1.024",
+   "mit Ersatzwert weiterrechnen"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Ersatzwert 50.000 KiB",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "R5"
+ },
+ {
+  "id": "2025H-A2-cc",
+  "typ": "kosten",
+  "verlangt": "Speicherkosten über 10 Jahre bei Paketen zu 5 GiB",
+  "wissen": [
+   "benötigte Pakete × Jahre × Preis"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "",
+  "thema": "R1"
+ },
+ {
+  "id": "2025H-A3-a",
+  "typ": "datenschutz",
+  "verlangt": "Erhöhten Schutz von Gesundheitsdaten begründen, Grundlage nennen",
+  "wissen": [
+   "Gesundheitsdaten = besondere Kategorie, nur mit Einwilligung oder Erlaubnis",
+   "DSGVO, BDSG"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D7"
+ },
+ {
+  "id": "2025H-A3-b",
+  "typ": "massnahme",
+  "verlangt": "Vorteil und Risiko von Passwort und Chipkarte ergänzen",
+  "wissen": [
+   "Wissen, Besitz, Biometrie",
+   "Passwort: kein Gerät nötig / kann ausgespäht werden",
+   "Karte: speichert Daten / kann gestohlen werden"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Spalte Fingerabdruck als Beispiel",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D2"
+ },
+ {
+  "id": "2025H-A3-c",
+  "typ": "massnahme",
+  "verlangt": "Grund für Update vor Inbetriebnahme beschreiben",
+  "wissen": [
+   "Sicherheitslücken und Fehler werden geschlossen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D8"
+ },
+ {
+  "id": "2025H-A3-d",
+  "typ": "massnahme",
+  "verlangt": "Risiko manipulierter Geräte beschreiben",
+  "wissen": [
+   "eingebaute Abhörtechnik, abgeschaltete Schutzfunktionen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D8"
+ },
+ {
+  "id": "2025H-A3-ea",
+  "typ": "strom",
+  "verlangt": "Strom am USB-Port für gleiche Leistung berechnen",
+  "wissen": [
+   "P = U × I, erst Leistung, dann I = P ÷ U"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Formel P = U*I",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "R7"
+ },
+ {
+  "id": "2025H-A3-eb",
+  "typ": "strom",
+  "verlangt": "Störung mit Stromversorgung über USB begründen",
+  "wissen": [
+   "Port liefert weniger Strom als gebraucht → instabil"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "R7"
+ },
+ {
+  "id": "2025H-A3-f",
+  "typ": "subnetz",
+  "verlangt": "IP, Maske, Gateway für letzte Adresse im /24 eintragen",
+  "wissen": [
+   "/24 = 255.255.255.0",
+   "letzte nutzbare .254",
+   "Gateway = Router-Adresse"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Netzplan",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N3"
+ },
+ {
+  "id": "2025H-A3-g",
+  "typ": "netz-fehler",
+  "verlangt": "Passende Netzwerkdose wählen und begründen",
+  "wissen": [
+   "nur Ports, die im Patchfeld mit dem Switch verbunden (gepatcht) sind, funktionieren",
+   "Dosenbeschriftung = Patchfeldnummer"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Fotos",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N6"
+ },
+ {
+  "id": "2025H-A3-h",
+  "typ": "krypto",
+  "verlangt": "Erstellen und Prüfen einer Signatur beschreiben",
+  "wissen": [
+   "Hash mit privatem Schlüssel des Absenders signieren",
+   "mit öffentlichem Schlüssel des Absenders prüfen",
+   "Hash neu berechnen und vergleichen → Authentizität und Integrität"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Skizze",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "",
+  "thema": "D3"
+ },
+ {
+  "id": "2025H-A4-aa",
+  "typ": "db-grundlagen",
+  "verlangt": "Funktion des Primärschlüssels beschreiben",
+  "wissen": [
+   "kennzeichnet jeden Datensatz eindeutig"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "Antwort steht im Text",
+  "typ2": "englisch",
+  "thema": "C8"
+ },
+ {
+  "id": "2025H-A4-ab",
+  "typ": "db-grundlagen",
+  "verlangt": "Zweck des Fremdschlüssels beschreiben",
+  "wissen": [
+   "verweist auf Primärschlüssel einer anderen Tabelle und verknüpft"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "",
+  "typ2": "englisch",
+  "thema": "C8"
+ },
+ {
+  "id": "2025H-A4-ac",
+  "typ": "db-grundlagen",
+  "verlangt": "Vorteil verknüpfter Tabellen beschreiben",
+  "wissen": [
+   "weniger Redundanz, geordnete Daten"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "",
+  "typ2": "englisch",
+  "thema": "C8"
+ },
+ {
+  "id": "2025H-A4-b",
+  "typ": "er",
+  "verlangt": "ER-Modell in Chen-Notation um zwei Entitäten erweitern",
+  "wissen": [
+   "Entität, Attribut, Primärschlüssel unterstrichen",
+   "Kardinalität n:m und n:1 aus Text",
+   "Attribut an der Beziehung (Dosierung)"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Attributliste mit Bedeutung, erste Entität, zwei leere Rauten",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "",
+  "thema": "C7"
+ },
+ {
+  "id": "2025H-A4-ca",
+  "typ": "code-lesen",
+  "verlangt": "Drei Zeilen Pseudocode erläutern",
+  "wissen": [
+   "FOR EACH: jedes Element der Liste",
+   "IF mit Vergleich",
+   "PRINT mit Text und Variable",
+   "in Worten des Falls erklären"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C2"
+ },
+ {
+  "id": "2025H-A4-cb",
+  "typ": "schreibtischtest",
+  "verlangt": "Ausgabe für vier Datensätze bestimmen",
+  "wissen": [
+   "Liste von Datensätzen durchlaufen",
+   "25 < 25 ist falsch"
+  ],
+  "tiefe": "code",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C1"
+ },
+ {
+  "id": "2025H-A4-da",
+  "typ": "code-lesen",
+  "verlangt": "Logikfehler erklären (Summe mit * statt +)",
+  "wissen": [
+   "0 × etwas bleibt 0",
+   "Summe in Schleife: addieren"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C2"
+ },
+ {
+  "id": "2025H-A4-db",
+  "typ": "code-lesen",
+  "verlangt": "Fehlerhafte Zeile korrigieren",
+  "wissen": [
+   "summe = summe + preis * menge"
+  ],
+  "tiefe": "code",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C2"
+ },
+ {
+  "id": "2026F-A1-aa",
+  "typ": "massnahme",
+  "verlangt": "Zwei Folgen von „no default passwords“ beschreiben",
+  "wissen": [
+   "eigenes sicheres Passwort muss gesetzt werden",
+   "nicht überall dasselbe Standardpasswort"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "englisches Datenblatt",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D2"
+ },
+ {
+  "id": "2026F-A1-ab",
+  "typ": "anschluss",
+  "verlangt": "Zweck von Infrarot und Heizung einer Kamera nennen",
+  "wissen": [
+   "IR für Nachtaufnahmen, Heizung gegen Eis und Beschlag"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "englisches Datenblatt",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Alltagswissen + Englisch",
+  "thema": "H3"
+ },
+ {
+  "id": "2026F-A1-ac",
+  "typ": "strom",
+  "verlangt": "PoE-Standard wählen und Strom in mA berechnen",
+  "wissen": [
+   "Standard nach Leistung aus Tabelle",
+   "I = P ÷ U, A → mA × 1.000"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Tabelle, Formel",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "R7"
+ },
+ {
+  "id": "2026F-A1-ad",
+  "typ": "uebertragung",
+  "verlangt": "Datenrate eines Videostroms in Mbit/s",
+  "wissen": [
+   "Breite × Höhe × Farbtiefe × Bilder/s",
+   "auf 30 % komprimiert = × 0,3",
+   "bit → Mbit ÷ 1.000.000"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "„auf 30 %“ ist nicht „um 30 %“",
+  "thema": "R5"
+ },
+ {
+  "id": "2026F-A1-b",
+  "typ": "daten",
+  "verlangt": "Speicherbedarf von vier Kameras für 72 h in TiB",
+  "wissen": [
+   "Rate × Zeit in Sekunden × Anzahl",
+   "bit → Byte ÷ 8, dann viermal ÷ 1.024",
+   "aufrunden"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Ersatzwert",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "",
+  "thema": "R5"
+ },
+ {
+  "id": "2026F-A1-ca",
+  "typ": "anschluss",
+  "verlangt": "Vorteil von Daisy Chaining nennen",
+  "wissen": [
+   "weniger Kabel"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "",
+  "thema": "H4"
+ },
+ {
+  "id": "2026F-A1-cb",
+  "typ": "anschluss",
+  "verlangt": "Voraussetzung für Daisy Chaining erläutern",
+  "wissen": [
+   "DisplayPort oder Thunderbolt mit MST an PC und Monitoren"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Antwort steht im Text",
+  "thema": "H4"
+ },
+ {
+  "id": "2026F-A1-cc",
+  "typ": "anschluss",
+  "verlangt": "Monitore in Reihe einzeichnen",
+  "wissen": [
+   "DisplayPort- bzw. Thunderbolt-Buchse am Bild erkennen",
+   "PC → 1 → 2 → 3 → 4"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Skizze, Foto",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "",
+  "thema": "H4"
+ },
+ {
+  "id": "2026F-A2-a",
+  "typ": "subnetz",
+  "verlangt": "Maske, Anzahl Hosts, Netz- und Broadcastadresse zu /25",
+  "wissen": [
+   "/25 = 255.255.255.128",
+   "2^7 − 2 = 126",
+   "Netz .0, Broadcast .127"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N3"
+ },
+ {
+  "id": "2026F-A2-b",
+  "typ": "netz-fehler",
+  "verlangt": "Zu vier Netzwerkfehlern je Prüfung und Behebung angeben",
+  "wissen": [
+   "Kabel: LED prüfen, tauschen",
+   "IP: ipconfig, richtige Adresse",
+   "Dose: anderes Gerät testen, patchen",
+   "DNS: nslookup, DNS-Server"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Beispielzeile",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N6"
+ },
+ {
+  "id": "2026F-A2-c",
+  "typ": "netz-adresse",
+  "verlangt": "Zwei Unterschiede IPv4/IPv6 beschreiben",
+  "wissen": [
+   "32 zu 128 Bit, viel mehr Adressen",
+   "dezimal mit Punkten zu hexadezimal mit Doppelpunkten",
+   "SLAAC"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "",
+  "thema": "N4"
+ },
+ {
+  "id": "2026F-A2-d",
+  "typ": "netz-adresse",
+  "verlangt": "Eine Art erläutern, IPv4 und IPv6 zusammen zu betreiben",
+  "wissen": [
+   "Dual Stack: beide Adressen auf einem Gerät",
+   "Tunnel: IPv6-Pakete in IPv4 verpackt"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.01",
+  "notiz": "",
+  "thema": "N4"
+ },
+ {
+  "id": "2026F-A2-e",
+  "typ": "netzplan",
+  "verlangt": "Drei falsche Zahlen im Netzplan finden und berichtigen",
+  "wissen": [
+   "ganzen Plan vor- und rückwärts nachrechnen",
+   "GP nachrechnen"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Vorgangsliste, Legende mit Formeln, Beispielzeile",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "",
+  "thema": "P3"
+ },
+ {
+  "id": "2026F-A3-a",
+  "typ": "datenschutz",
+  "verlangt": "Eine Pflicht bei Videoaufnahmen beschreiben",
+  "wissen": [
+   "Hinweisschild, Speicherfrist, kein öffentlicher Raum, geschützte Speicherung"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "",
+  "thema": "D7"
+ },
+ {
+  "id": "2026F-A3-ba",
+  "typ": "software",
+  "verlangt": "Erläutern, wie Video-Erfassung Lieferungen unterstützt",
+  "wissen": [
+   "Fahrzeug erkennen, Bestellung zuordnen, Ladestelle zuweisen, Zeiten automatisch erfassen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "Fall durchdenken, kein Faktenwissen",
+  "thema": "S4"
+ },
+ {
+  "id": "2026F-A3-bb",
+  "typ": "markt",
+  "verlangt": "Zwei wirtschaftliche Vorteile des besseren Ablaufs nennen",
+  "wissen": [
+   "kürzere Standzeiten, bessere Auslastung, schnellere Lieferung"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.02",
+  "notiz": "Fall durchdenken",
+  "thema": "T2"
+ },
+ {
+  "id": "2026F-A3-ca",
+  "typ": "vertrag",
+  "verlangt": "Ein Recht bei Lieferverzug beschreiben",
+  "wissen": [
+   "auf Lieferung bestehen, Rücktritt, Schadensersatz"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.01",
+  "notiz": "",
+  "thema": "K7"
+ },
+ {
+  "id": "2026F-A3-cb",
+  "typ": "markt",
+  "verlangt": "Folge eines Imageverlusts beschreiben",
+  "wissen": [
+   "Kunden springen ab, Umsatz sinkt, schwerer neue Kunden oder Mitarbeiter"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.02",
+  "notiz": "Fall durchdenken",
+  "thema": "T2"
+ },
+ {
+  "id": "2026F-A3-da",
+  "typ": "netz-adresse",
+  "verlangt": "Erreichbarkeit privater Adressen beschreiben",
+  "wissen": [
+   "private Bereiche werden im Internet nicht geroutet"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N3"
+ },
+ {
+  "id": "2026F-A3-db",
+  "typ": "netz-fehler",
+  "verlangt": "Kritischen Wert in ping-Ausgabe nennen und Problem beschreiben",
+  "wissen": [
+   "Antwortzeit in ms lesen",
+   "hohe, schwankende Zeit → Ruckeln, Abbrüche"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Bildschirmausgabe",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "",
+  "thema": "N6"
+ },
+ {
+  "id": "2026F-A3-ea",
+  "typ": "englisch",
+  "verlangt": "Drei Beispiele aus englischem Text benennen",
+  "wissen": [
+   "Aufzählung nach „such as“ finden"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "",
+  "typ2": "wandel",
+  "thema": "T3"
+ },
+ {
+  "id": "2026F-A3-eb",
+  "typ": "wandel",
+  "verlangt": "Nachteil der Sofortumstellung gegenüber Parallelbetrieb beschreiben",
+  "wissen": [
+   "Störung trifft sofort den ganzen Betrieb, kein altes System als Rückfall"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "07.05",
+  "notiz": "",
+  "thema": "K5"
+ },
+ {
+  "id": "2026F-A3-ec",
+  "typ": "ergonomie",
+  "verlangt": "Vier Maßnahmen für ergonomischen Arbeitsplatz nennen",
+  "wissen": [
+   "höhenverstellbarer Tisch und Stuhl, großer separater Bildschirm, externe Tastatur und Maus"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Foto",
+  "heute": "ja",
+  "katalog": "03.01",
+  "notiz": "",
+  "thema": "H5"
+ },
+ {
+  "id": "2026F-A4-a",
+  "typ": "programm-wissen",
+  "verlangt": "Zwei Vorteile von OOP gegenüber prozedural nennen",
+  "wissen": [
+   "wiederverwendbar, leichter erweiterbar und wartbar, Vererbung, Kapselung"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.06",
+  "notiz": "",
+  "thema": "C3"
+ },
+ {
+  "id": "2026F-A4-ba",
+  "typ": "klassendiagramm",
+  "verlangt": "Klassenname und private Attribute mit Datentyp eintragen",
+  "wissen": [
+   "Aufbau: Name, Attribute, Methoden",
+   "- name: typ, Minus = private"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Methode mit + als Muster",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C5"
+ },
+ {
+  "id": "2026F-A4-bb",
+  "typ": "schreibtischtest",
+  "verlangt": "Paketpreise und Gesamtpreis mit Funktion berechnen",
+  "wissen": [
+   "Schleife über Liste von Datensätzen",
+   "Grenzen <= und >=",
+   "Zuschlag addieren, Rabatt × 0,875 am Ende"
+  ],
+  "tiefe": "code",
+  "gegeben": "Startwerte, Pseudocode",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "",
+  "thema": "C1"
+ },
+ {
+  "id": "2026F-A4-c",
+  "typ": "er",
+  "verlangt": "ER-Diagramm Artikel/LKW ergänzen",
+  "wissen": [
+   "Entität mit Primärschlüssel",
+   "n:m benennen",
+   "Attribute an der Beziehung (Zeit, Menge)"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "zwei Rechtecke, eins benannt",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "",
+  "thema": "C7"
+ },
+ {
+  "id": "2026H-A1-a",
+  "typ": "usecase",
+  "verlangt": "Anwendungsfalldiagramm um Akteur, Fälle, include und extend erweitern",
+  "wissen": [
+   "Generalisierung zwischen Akteuren",
+   "include: muss immer mit, Pfeil zum eingebundenen Fall",
+   "extend: nur bei Bedarf, Pfeil zum Basisfall"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Notationshilfe, begonnenes Diagramm",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "C4"
+ },
+ {
+  "id": "2026H-A1-b",
+  "typ": "projekt",
+  "verlangt": "Vier Sätze den SMART-Kriterien zuordnen",
+  "wissen": [
+   "Bedeutung der fünf Kriterien"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "SMART-Begriffe ausgeschrieben, Beispielzeile",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "P1"
+ },
+ {
+  "id": "2026H-A1-c",
+  "typ": "projekt",
+  "verlangt": "Vor- und Nachteil des Wasserfallmodells beschreiben",
+  "wissen": [
+   "feste Phasen nacheinander, gut planbar",
+   "Änderungen schwer, Ergebnis erst spät"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "P2"
+ },
+ {
+  "id": "2026H-A1-d",
+  "typ": "kosten",
+  "verlangt": "Kosten interne und externe Entwicklung in Tabelle",
+  "wissen": [
+   "Stunden × Satz",
+   "Übergabe kostet beide Seiten"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Tabelle",
+  "heute": "ja",
+  "katalog": "03.04",
+  "notiz": "zwei Ergebnisse gelten als richtig (810/725); nicht amtliche Lösung",
+  "thema": "R1"
+ },
+ {
+  "id": "2026H-A1-e",
+  "typ": "projekt",
+  "verlangt": "Zwei Reaktionen auf verfehlten Meilenstein beschreiben",
+  "wissen": [
+   "Ursache klären",
+   "Plan anpassen: Puffer, mehr Leute, Umfang kürzen, Kunde informieren"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "01.01",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "P4"
+ },
+ {
+  "id": "2026H-A2-a",
+  "typ": "daten",
+  "verlangt": "931 GiB bei 1.000 GB begründen und umrechnen",
+  "wissen": [
+   "Hersteller rechnet mit 1.000, Betriebssystem mit 1.024",
+   "1.000 × 10^9 ÷ 1.024^3"
+  ],
+  "tiefe": "rechnen",
+  "gegeben": "Bildschirmausgabe",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "R6"
+ },
+ {
+  "id": "2026H-A2-ba",
+  "typ": "hardware",
+  "verlangt": "Zwei Wege nennen, die RAM-Größe zu prüfen",
+  "wissen": [
+   "UEFI/BIOS, Task-Manager, Systeminformationen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "05.02",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "H1"
+ },
+ {
+  "id": "2026H-A2-bb",
+  "typ": "hardware",
+  "verlangt": "Vorgehen beschreiben, um defekten RAM-Riegel zu finden",
+  "wissen": [
+   "Strom trennen, ESD-Schutz",
+   "Riegel einzeln testen, tauschen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "H1"
+ },
+ {
+  "id": "2026H-A2-ca",
+  "typ": "netz-fehler",
+  "verlangt": "Abgebrochene Rastnase am RJ45 als Ursache beschreiben",
+  "wissen": [
+   "Stecker rastet nicht ein → Wackelkontakt → keine Verbindung"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Foto",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "N6"
+ },
+ {
+  "id": "2026H-A2-cb",
+  "typ": "netz-modell",
+  "verlangt": "S, FTP und UTP erklären",
+  "wissen": [
+   "S = Gesamtschirm, F = Folienschirm, U = ungeschirmt, TP = verdrillte Paare"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "Produkttabelle",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "nicht amtliche Lösung; S/FTP: vor dem Schrägstrich Gesamtschirm, dahinter Paarschirm",
+  "thema": "N7"
+ },
+ {
+  "id": "2026H-A2-cc",
+  "typ": "netz-modell",
+  "verlangt": "Günstigstes geeignetes Kabel wählen",
+  "wissen": [
+   "mindestens gleichwertig (geschirmt), dann Preis"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Produkttabelle",
+  "heute": "ja",
+  "katalog": "04.02",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "N7"
+ },
+ {
+  "id": "2026H-A2-cd",
+  "typ": "netz-modell",
+  "verlangt": "Tabelle zur Fehlersuche nach OSI ergänzen",
+  "wissen": [
+   "IP = Vermittlungsschicht (3), Ethernet = Sicherungsschicht (2), HTTPS/DNS = Anwendung",
+   "Test: Webseite aufrufen, nslookup liefert IP-Adresse"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Tabelle mit Schichtnamen auf Englisch",
+  "heute": "ja",
+  "katalog": "03.02",
+  "notiz": "nicht amtliche Lösung",
+  "typ2": "netz-fehler",
+  "thema": "N1"
+ },
+ {
+  "id": "2026H-A2-da",
+  "typ": "schutzziel",
+  "verlangt": "Schutzziele zu Begründungen in der Schutzbedarfsanalyse ergänzen",
+  "wissen": [
+   "personenbezogene Daten → Vertraulichkeit",
+   "Daten müssen da sein → Verfügbarkeit",
+   "Fehler im Inhalt → Integrität"
+  ],
+  "tiefe": "zuordnen",
+  "gegeben": "Kategorie und Begründung",
+  "heute": "ja",
+  "katalog": "06.02",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "D1"
+ },
+ {
+  "id": "2026H-A2-db",
+  "typ": "massnahme",
+  "verlangt": "Zwei Maßnahmen zum Schutzbedarf nennen",
+  "wissen": [
+   "Backup, Verschlüsselung, Zugriffsrechte"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "nicht amtliche Lösung",
+  "typ2": "backup",
+  "thema": "D8"
+ },
+ {
+  "id": "2026H-A3-a",
+  "typ": "lizenz",
+  "verlangt": "Zwei Grundgedanken der GPL beschreiben",
+  "wissen": [
+   "Copyleft: Weitergabe nur unter GPL",
+   "Quellcode offen, nutzen, ändern, weitergeben erlaubt"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.04",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "K8"
+ },
+ {
+  "id": "2026H-A3-ba",
+  "typ": "schreibtischtest",
+  "verlangt": "Ausgabe einer Funktion mit zwei Arrays bestimmen",
+  "wissen": [
+   "for-Schleife mit Index",
+   "Ganzzahldivision schneidet ab",
+   "if ohne Klammern gilt für eine Zeile"
+  ],
+  "tiefe": "code",
+  "gegeben": "Code mit Übersetzungshilfe",
+  "heute": "ja",
+  "katalog": "04.07",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "C1"
+ },
+ {
+  "id": "2026H-A3-bb",
+  "typ": "code-lesen",
+  "verlangt": "Fehler bei verschieden langen Arrays erläutern",
+  "wissen": [
+   "Index 0 bis Länge − 1",
+   "Zugriff auf fehlendes Element → Laufzeitfehler"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.06",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "C2"
+ },
+ {
+  "id": "2026H-A3-ca",
+  "typ": "er",
+  "verlangt": "ER-Modell Kunde/Heizung/Wartung ergänzen",
+  "wissen": [
+   "fehlende Primärschlüssel selbst anlegen",
+   "1:n zweimal",
+   "Attribute richtig zuordnen"
+  ],
+  "tiefe": "zeichnen",
+  "gegeben": "Rechtecke, eine Raute",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "C7"
+ },
+ {
+  "id": "2026H-A3-cb",
+  "typ": "db-grundlagen",
+  "verlangt": "Datentypen für Datum, PLZ, Minuten mit Begründung",
+  "wissen": [
+   "DATE, VARCHAR/CHAR, INTEGER",
+   "PLZ als Text wegen führender Null"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Beispielwerte",
+  "heute": "ja",
+  "katalog": "04.08",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "C8"
+ },
+ {
+  "id": "2026H-A4-a",
+  "typ": "netz-modell",
+  "verlangt": "Zwei Internetzugänge auf der Baustelle nennen",
+  "wissen": [
+   "Mobilfunk-Router (LTE/5G), Smartphone als Hotspot"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.02",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "N7"
+ },
+ {
+  "id": "2026H-A4-ba",
+  "typ": "betriebssystem",
+  "verlangt": "Vor- und Nachteil von FAT32 nennen",
+  "wissen": [
+   "läuft überall",
+   "Dateien höchstens 4 GB, keine Rechte"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "03.03",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "S1"
+ },
+ {
+  "id": "2026H-A4-bb",
+  "typ": "massnahme",
+  "verlangt": "Zwei Schutzmaßnahmen für Arbeitsplatz im Container nennen",
+  "wissen": [
+   "abschließen, Kensington-Schloss, Schutz vor Staub und Nässe"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "D8"
+ },
+ {
+  "id": "2026H-A4-c",
+  "typ": "massnahme",
+  "verlangt": "Zwei Maßnahmen für mobiles Arbeiten mit Grund und Folge",
+  "wissen": [
+   "Datenträger verschlüsseln",
+   "VPN in fremden Netzen",
+   "Bildschirmsperre, Sichtschutz",
+   "je Grund und Folge"
+  ],
+  "tiefe": "begründen",
+  "gegeben": "Tabelle",
+  "heute": "ja",
+  "katalog": "06.04",
+  "notiz": "nicht amtliche Lösung",
+  "typ2": "vpn",
+  "thema": "D5"
+ },
+ {
+  "id": "2026H-A4-d",
+  "typ": "angriff",
+  "verlangt": "Spyware, Scareware oder Ransomware beschreiben",
+  "wissen": [
+   "Ransomware verschlüsselt und fordert Lösegeld",
+   "Spyware späht aus, Scareware macht Angst mit falschen Meldungen"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "Begriffe zur Wahl",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "D4"
+ },
+ {
+  "id": "2026H-A4-ea",
+  "typ": "vpn",
+  "verlangt": "VPN erklären",
+  "wissen": [
+   "Virtual Private Network",
+   "verschlüsselter Tunnel durch das Internet ins Firmennetz"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "04.05",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "D5"
+ },
+ {
+  "id": "2026H-A4-eb",
+  "typ": "datenschutz",
+  "verlangt": "Datenschutz und Datensicherheit mit Beispiel unterscheiden",
+  "wissen": [
+   "Datenschutz: Personen und ihre Daten",
+   "Datensicherheit: alle Daten vor Verlust, Änderung, Ausfall"
+  ],
+  "tiefe": "beschreiben",
+  "gegeben": "",
+  "heute": "ja",
+  "katalog": "06.01",
+  "notiz": "nicht amtliche Lösung",
+  "thema": "D7"
+ },
+ {
+  "id": "2026H-A4-f",
+  "typ": "englisch",
+  "verlangt": "Zwei Lösungen gegen Ausfallzeit aus englischem Text auf Deutsch nennen",
+  "wissen": [
+   "backup availability, redundancy übersetzen"
+  ],
+  "tiefe": "nennen",
+  "gegeben": "englischer Text",
+  "heute": "ja",
+  "katalog": "02.03",
+  "notiz": "nicht amtliche Lösung",
+  "typ2": "backup",
+  "thema": "T3"
+ }
+]

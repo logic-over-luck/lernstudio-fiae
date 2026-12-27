@@ -1,0 +1,405 @@
+## T1
+Operatoren umsetzen: nennen = Stichwort, beschreiben = ganzer Satz, erläutern/begründen = Aussage plus Warum | 25FA1eb 25HA1eb 26HA4c | 2
+Aus Punkten und Zeilen ablesen, wie viel verlangt ist (4 Punkte für 2 Beschreibungen = je ein Satz mit Folge) | 26FA1aa 25HA1b | 1
+Mit einem Ersatzwert oder Folgefehler weiterrechnen, Rechenweg immer hinschreiben | 25HA2cb 26FA1b 25FA1ac | 1
+Rundungsvorgaben beachten: kaufmännisch, aufrunden, ganze Einheit; Einheit angeben | 26FA1b 25HA1ca | 0
+## T2
+Vorteile und Nachteile mit einem festen Raster finden: Zeit, Geld, Qualität/Fehler, Sicherheit, Mitarbeiter, Kunde/Image | 23FA4a 25HA2a 22HA1d 23HA2d | 2
+Richtige Sicht wählen: Betrieb, Kunde oder Beschäftigte | 23HA2d 25FA4b | 1
+Jedes Argument an den Fall binden statt Allgemeinplätze | 26FA3ba 26FA3bb 25FA4a | 1
+Folgen eines Imageschadens und wirtschaftliche Vorteile eines besseren Ablaufs nennen | 26FA3bb 26FA3cb | 1
+## T3
+In einem englischen Absatz die gefragten Stellen finden (Aufzählung, such as, first/further) | 25FA1ea 26FA3ea 26HA4f | 0
+Gefundenes auf Deutsch in eigenen Worten oder als Stichwort wiedergeben | 23HA1da 23HA1db 23HA1dc 25HA4aa | 0
+Englisches Datenblatt lesen und auf den Fall anwenden | 26FA1aa 26FA1ab | 0
+Englische Fachwörter kennen, gesammelt aus den Prüfungstexten | 22FA4a 23HA1dc 26HA4f 25FA1ea 26FA3ea k02.04 | 15
+## R1
+Kosten je Monat oder Jahr aus Kaufpreis, Laufzeit, Verbrauch und festen Kosten rechnen | 25FA1ac 24FA1b | 1
+Einmalige und laufende, fixe und variable Kosten trennen | 24HA2f 25FA1ac k03.04 | 2
+Kosten je Person, Paket oder Stück hochrechnen (ganze Pakete); Arbeitstage aus Stunden und Personen | 25FA4c 25HA2cc 21HA3ba 21HA3bb | 0
+Entgangenen Umsatz und interne Arbeitszeit als Kosten mitrechnen | 25FA4c 26HA1d | 1
+Eigene Arbeit gegen Fremdvergabe rechnen, einschließlich Übergabe; Gründe für und gegen Externe nennen | 26HA1d 24HA2a 22FA4c 22HA1d | 2
+Ab wann sich etwas lohnt: Mehrkosten durch Ersparnis, Gleichstand zweier Varianten, aufrunden | 21HA2b 22FA4c | 1
+Echten Stundensatz und kostendeckenden Preis je Einheit rechnen | 22HA1e 23HA2e | 1
+Prüfen, ob ein Vorhaben ins Budget passt; Vor- und Nachkalkulation mit Abweichung in Euro und Prozent | k01.02 k07.07 | 1
+## R2
+Kauf, Miete, Leasing: wer ist Eigentümer, wer Besitzer | 23FA2ba k07.01 | 2
+Vorteile von Leasing gegenüber Kauf beschreiben | 23FA2bc 24HA4c | 1
+Was nach Vertragsende möglich ist: Rückgabe, Verlängerung, Kaufoption | 24HA4d 23FA2bd | 1
+Leasing und Kauf über die Laufzeit rechnen und vergleichen | 23FA2bb k03.04 | 0
+Zahlungsplan eines Ratendarlehens ausfüllen: Tilgung, Zinsen, Restschuld | 24HA3a k03.04 | 2
+Pay-per-Use und Abo erklären und gegen Kauf rechnen | k03.04 k04.04 | 2
+Miete, Leasing, Finanzierung für einen Fall auswählen und begründen | k03.04 k07.01 | 1
+## R3
+Bezugspreis rechnen: Listenpreis − Rabatt − Skonto + Bezugskosten, in dieser Reihenfolge | 23FA2aa | 2
+Lieferbedingungen deuten: frei Haus, frachtfrei, ab Werk | 23FA2aa 22HA3g | 1
+Skonto- und Zahlbetrag rechnen, Zahlungsziel lesen | 25HA1ca | 2
+Umsatzsteuer 19 % und 7 % je Position und Rechnungsbetrag nachrechnen | 25HA1b 24HA2f | 1
+Rechnungspositionen mit Bestellung und Lieferung abgleichen | 25HA1b | 1
+Kaufmännische Zeitpunkte auf einem Beleg zuordnen | 25HA1a | 1
+Rabattarten mit ihrem Grund beschreiben | 25HA1cb | 1
+GiroCode: Inhalt und Nutzen | 25HA1da 25HA1db | 2
+## R4
+Punkte je Kriterium nach vorgegebener Skala vergeben (bei Kosten ist der kleinste Wert der beste) | 25FA1aa 23FA1b 22HA3g | 1
+Punkte mal Gewichtung rechnen und summieren, auch rückwärts fehlende Werte bestimmen | 23FA1b 24FA1aa | 1
+Rangfolge bilden und Auswahl mit dem Ziel des Falls begründen | 25FA1ab 23FA1c 24FA1aa | 0
+K.-o.-Bedingung anwenden | 24FA1ab | 1
+Weitere sinnvolle Kriterien und Gründe gegen den billigsten Anbieter nennen; Preis-Leistungs-Verhältnis | 23FA1d 23FA2ab k02.01 k03.04 | 1
+## R5
+Datenmenge = Anzahl mal Werte mal Bit; bei Bildern Pixel mal Farbtiefe, auch aus cm und dpi | 22HA2ba 24FA3da | 2
+Video-Datenrate rechnen: Breite × Höhe × Farbtiefe × Bilder je Sekunde | 26FA1ad | 1
+Komprimierung einrechnen: um 30 % = mal 0,7, auf 30 % = mal 0,3 | 25HA2cb 26FA1ad | 1
+Auf Tag, Jahr, mehrere Geräte hochrechnen | 25HA2ca 26FA1b 22HA2a 22HA2bb | 0
+Rate mit 1.000 rechnen (Mbit/s), Speicher mit 1.024 (GiB, TiB), und in einer Aufgabe wechseln | 26FA1ad 26FA1b 25HA2ca | 2
+Übertragungszeit = Datenmenge in Bit durch Rate; Upload oder Download wählen, in Minuten und Sekunden angeben | 22FA4e 24FA4f | 2
+Mehrbedarf in Prozent rechnen | 24FA3dc | 1
+## R6
+Dezimal- und Binärpräfixe unterscheiden und 1.000 GB = 931 GiB begründen (Tabelle im Kataloganhang) | 26HA2a | 2
+Bit und Byte umrechnen, Präfixe k, M, G, T | 24FA4f 22FA2gc | 1
+Anzahl darstellbarer Werte oder Teilnetze: 2 hoch Bitzahl | 24FA3db 22HA3c | 1
+Dezimal und binär bis 255 umrechnen, soweit für Subnetzmasken nötig | V | 1
+Zweierpotenzen bis 2^10 auswendig wissen | 26FA2a 25FA1d | 2
+Textdatei und Binärdatei unterscheiden, ASCII und Unicode einordnen | 24FA3c | 2
+## R7
+Leistung, Strom, Spannung mit P = U · I umstellen, W und mA | 25HA3ea 26FA1ac 21HA2d | 2
+Überlastung einer Steckdosenleiste nachweisen (230 V, 16 A) | 21HA2d | 1
+Energie in kWh und Stromkosten rechnen | 21HA2a 24FA3f | 1
+Wirkungsgrad einrechnen: aufgenommen = abgegeben durch Wirkungsgrad | 21HA2a 24FA3f | 1
+Netzteil auslegen: Leistungen addieren, Reserve, nächste Größe | 24FA3e | 1
+PoE-Standard nach Leistung aus einer Tabelle wählen | 26FA1ac | 1
+Störung durch zu schwache USB-Versorgung begründen | 25HA3eb | 1
+## P1
+Projektmerkmale nennen und an einem Vorhaben prüfen | 21HA1a k01.01 | 2
+SMART ausschreiben, auf Deutsch und Englisch | 21HA1b | 1
+Sätze den SMART-Kriterien zuordnen | 26HA1b | 3
+Ein ungenaues Ziel SMART formulieren | k01.01 | 1
+Stakeholder nennen und ihren Einfluss beschreiben | 22HA1c k01.02 | 2
+Risiko aus Eintrittswahrscheinlichkeit und Schaden einstufen (Matrix) | k01.02 k06.03 | 2
+Zu einem Risiko eine Gegenmaßnahme vorschlagen | k01.02 | 1
+## P2
+Wasserfallmodell mit Vor- und Nachteil beschreiben | 26HA1c k01.01 | 2
+Scrum: Sprint, Rollen, Ereignisse in einem Satz erklären | k01.01 | 3
+Wasserfall oder Scrum für einen Fall wählen und begründen | k01.01 | 1
+Projektphasen in Reihenfolge mit typischen Tätigkeiten beschreiben | 22HA1b k01.01 | 2
+## P3
+Vorwärts rechnen: FAZ, FEZ, bei mehreren Vorgängern der größte Wert | 25FA3aa 21HA1c | 1
+Rückwärts rechnen: SEZ, SAZ, bei mehreren Nachfolgern der kleinste Wert | 25FA3aa 21HA1c | 1
+Gesamtpuffer und freien Puffer rechnen und deuten | 25FA3aa 26FA2e 21HA1e | 2
+Kritischen Weg angeben | 25FA3ab 21HA1d | 1
+Fehler in einem fertigen Netzplan finden und berichtigen | 26FA2e | 0
+Leere Knoten nach Vorgangsliste zuordnen | 25FA3aa 21HA1c | 0
+## P4
+Gantt-Balken aus Vorgangsliste eintragen: Start am Tag nach dem Ende des Vorgängers | 23HA4ba | 1
+Projektende und Puffer aus dem Gantt ablesen | 23HA4bb 23HA4bc | 1
+Gantt und Netzplan an Merkmalen unterscheiden | 23HA4aa | 1
+Projektstrukturplan mit Teilaufgaben und Arbeitspaketen lesen und ergänzen | k01.01 | 2
+Meilenstein erklären | 26HA1e k01.01 | 1
+Reaktionen auf verfehlten Termin: Ursache klären, Puffer, mehr Leute, Umfang kürzen, Kunde informieren | 26HA1e k01.01 | 2
+## P5
+Teamphasen nach Tuckman zuordnen | k01.01 | 2
+Feedbackregeln nennen | k01.01 | 1
+Lessons Learned: Zweck und Ablauf | k01.01 k07.07 | 1
+Soll-Ist-Vergleich mit Abweichung und Ursache; Nachfolgeauftrag erkennen | k07.07 | 3
+## P6
+QM-System, Norm für QM-Systeme (z. B. ISO 9001) und Zertifizierung in je einem Satz erklären | k05.01 | 3
+PDCA-Schritte nennen und auf einen Fall anwenden | k05.02 | 2
+Qualitätsplanung und Qualitätslenkung unterscheiden | k05.02 | 1
+Testprotokoll für einen Arbeitsplatz aufstellen: Testfall, Beschreibung, erwartet, Ergebnis | 26HA2a k05.02 | 2
+Abweichung im Testprotokoll erklären und nächsten Prüfschritt nennen | 26HA2ba 26HA2a | 1
+Qualitätsziel messbar formulieren | k05.02 | 1
+## K1
+Methoden der Bedarfsermittlung nennen: Interview, Fragebogen, Beobachtung, vorhandene Daten | 23HA1c k02.02 | 2
+Lastenheft: Urheber, Zweck, Inhalte | 21HA3a 24HA4a 23FA4bb | 2
+Pflichtenheft: Urheber, Zweck, Inhalte, Unterschied zum Lastenheft | 23FA4ba 24HA4a | 2
+Ist-Analyse und Zeitrahmen als Grundlage eines Angebots erklären | 22FA1ca | 1
+Zielgruppe abgrenzen und Merkmale nennen | k02.01 | 2
+Anforderungen aus einer Beschreibung ziehen und ordnen | k02.02 | 1
+## K2
+Kundennutzen statt Technik beschreiben, in ganzen Sätzen | 22FA1aa 22FA1b | 1
+Kurze Stichpunkte für eine Folie schreiben und Präsentationsregeln nennen | 22FA1ab k02.04 | 2
+Formale Angaben eines Angebots nennen, Bindung an ein Angebot | 22FA1cb | 2
+4-Ohren-Modell: vier Seiten nennen und zu einem Satz formulieren | 23HA1e | 3
+Sender-Empfänger-Modell mit Störungen erklären | k02.03 | 2
+Unangenehmes dem Kunden sachlich und mit Nutzen begründen | 23HA2f | 1
+Quellen für Fachinformationen nennen und beurteilen | 24FA3a k02.04 | 1
+## K3
+First, Second, Third Level unterscheiden | k01.03 | 2
+Ticketsystem: Zweck, Angaben, Status | 23HA1bb k01.03 | 3
+Schwachstellen in einem Störungsablauf erkennen und Verbesserungen nennen | 23HA1ba 23HA1bb | 1
+Störung ordnen: aufnehmen, eingrenzen, beheben, dokumentieren; Priorität begründen | k01.03 | 2
+Fernwartung gegen Vor-Ort: Vor- und Nachteile | 21HA3c k07.03 | 2
+Kundenvorgaben prüfen: Termin, Ort, Technik, Budget | k07.03 | 1
+Inhalte eines Abnahmeprotokolls nennen | k07.06 | 1
+Übergabe und Einweisung planen | k07.06 | 2
+## K4
+Monopol, Oligopol, Polypol zuordnen; Käufer- und Verkäufermarkt | 22HA1aa 22HA1ab k02.01 | 2
+Direkter und indirekter Vertrieb mit Vorteil | k02.05 | 1
+Ökonomische, ökologische, soziale Ziele einem Leitbild entnehmen; Umsatz und Gewinn unterscheiden | k07.02 | 2
+Ein-, Mehrlinien- und Matrixorganisation am Bild erkennen, Vor- und Nachteil | k07.04 | 2
+Handlungsvollmacht und Prokura unterscheiden, eigene Grenzen erkennen | k07.04 | 1
+Wertschöpfung erklären | k03.04 | 1
+## K5
+Ursachen von Ablehnung nennen | 25HA1ea k07.05 | 2
+Maßnahmen gegen Bedenken beschreiben | 25HA1eb k07.05 | 2
+Promoter, Bremser, Skeptiker, Widerständler erkennen | k07.05 | 3
+Schulungsformen vergleichen: am Arbeitsplatz, Webinar, Video, Multiplikator, Blended Learning | 21HA3d k07.05 | 3
+Sofortumstellung und Parallelbetrieb vergleichen | 26FA3eb | 1
+Schritte einer Veränderung in Reihenfolge bringen | k07.05 | 1
+## K6
+Zustandekommen eines Kaufvertrags: Antrag und Annahme, auch durch Lieferung | 24FA1d | 2
+Inhalte eines Kaufvertrags nennen | 24FA1e k07.01 | 1
+Werkvertrag und Dienstvertrag unterscheiden und wählen | 22HA1f k07.01 | 3
+Service Level Agreement: Zweck und typische Werte | k07.01 | 2
+Vertragsstrafe erklären | k07.01 | 1
+Leistungsbeschreibung, Termin, Entgelt in einem Vertragstext finden | k07.01 | 1
+## K7
+Lieferverzug, Schlecht-, Falsch-, Minderlieferung zuordnen | 24FA1fa k07.01 k07.06 | 4
+Rechte des Käufers bei Lieferverzug: Lieferung verlangen, nach Frist Rücktritt, Schadensersatz | 26FA3ca | 2
+Rechte bei Mängeln: Nacherfüllung zuerst, dann Minderung, Rücktritt, Schadensersatz | k07.01 k07.06 | 2
+Vorbeugung und Gegenmaßnahme je Störung nennen | 24FA1fb | 1
+Zahlungsverzug: wann er eintritt (Musterrechnung im Kataloganhang) | k07.01 | 1
+## K8
+Urheberrecht: entsteht von selbst, Nutzung nur mit Lizenz | k04.04 | 2
+EULA, OEM, GNU erklären | k04.04 | 2
+Zwei Grundgedanken der GPL beschreiben (Copyleft, offener Quellcode) | 26HA3a | 2
+Vorteile von Open Source und von proprietärer Software; Open Source ist nicht gleich kostenlos | 25FA2c k04.03 | 3
+## H1
+Aufgabe von Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte, Netzteil | k03.01 | 3
+Kerne, logische Prozessoren, Takt, Cache erklären | 22FA2ga 22FA2gb k03.03 | 3
+Passenden RAM-Riegel wählen: gleiche DDR-Generation, langsamster Takt zählt | 24HA3ba 24HA3bb | 2
+Dual Channel richtig stecken | 22FA2c | 1
+Prozessor einbauen: Markierung, ohne Kraft, Wärmeleitpaste | 22FA2aa 22FA2ab 22FA2b | 2
+RAM-Größe prüfen (UEFI, Task-Manager) und defekten Riegel durch Tauschen finden | 26HA2ba 26HA2bb | 2
+Vor dem Öffnen: Strom trennen, ESD-Schutz | 26HA2bb | 1
+Ausstattung für einen Einsatzzweck wählen (Büro, CAD, Videoschnitt): Kerne, RAM, Grafik | k04.02 k03.03 | 1
+## H2
+Vorteile einer SSD gegenüber HDD, Vorteil der HDD | 24HA3bc k03.03 | 2
+M.2 (Bauform) mit NVMe (schnelles Protokoll) gegen SATA-SSD | 22FA2d | 2
+Speicher für einen Zweck wählen | k04.02 k03.03 | 2
+Arbeitsspeicher flüchtig, Datenträger dauerhaft | k03.01 | 1
+## H3
+Vor- und Nachteile von Desktop, Notebook, All-in-One, Thin Client, Tablet, Smartphone | 23FA1a k04.02 | 4
+Passendes Gerät für einen Arbeitsplatz wählen und begründen | 23FA1c k04.02 | 2
+Thin Client: Programme laufen auf dem Server | 23FA1a k04.02 | 1
+Ausstattung eines Telearbeitsplatzes begründen | 23HA2a | 1
+Warum ein Tablet keinen Bildschirmarbeitsplatz ersetzt | 23HA2b | 1
+Sensoren und ihre Aufgabe | k03.01 | 2
+QR-Code und RFID mit Vor- und Nachteil | 22HA2e | 2
+Kamera nach Einsatzort: Infrarot, Heizung | 26FA1ab | 1
+Monitor und Drucker nach Kenngrößen wählen (Auflösung, dpi, Seiten je Minute) | 25FA1aa k04.02 | 2
+## H4
+Buchsen am Bild erkennen: USB-A, USB-C, RJ45, HDMI, DisplayPort, DVI, Kaltgerät | 25FA1b 24FA1c 22FA2e 26FA1cc | 4
+Symbole WLAN, Bluetooth, USB, Thunderbolt erkennen | 25FA1c 26FA1cc | 2
+Vorteile von USB-C | 22FA2fb | 1
+Daisy Chaining: Nutzen, Voraussetzung MST, Skizze | 26FA1ca 26FA1cb 26FA1cc | 2
+## H5
+Maßnahmen für einen ergonomischen Arbeitsplatz nennen | 26FA3ec k03.01 | 3
+Notebook-Arbeitsplatz ergonomisch ergänzen | 23HA2c | 1
+Folgen schlechter Ergonomie nennen | V | 1
+Hardware für Barrierefreiheit | k04.02 | 2
+Einstellungen in Betriebssystem und Webseite für Barrierefreiheit | k03.03 | 2
+## H6
+Strom am Arbeitsplatz sparen | 21HA2c | 2
+Ökologische Gesichtspunkte beim Kauf beschreiben: Energie, Material, Nutzungsdauer, Recycling, aufrüsten statt neu | 24HA4e k03.01 | 3
+Gütesiegel und Energielabel: was sie sagen (80 PLUS, EU-Energielabel) | k03.03 21HA2a | 2
+## S1
+Schichten eines PCs: Hardware, UEFI, Betriebssystem, Anwendung | 23FA3a | 2
+BIOS und UEFI: Aufgabe, Unterschied, typische Einstellungen | 23FA3a k04.01 k03.03 | 2
+Partitionieren und Formatieren unterscheiden | k04.01 | 1
+FAT32, NTFS, APFS, ext4 einordnen; Vor- und Nachteil von FAT32 | 26HA4ba k03.03 | 4
+Schritte einer Betriebssysteminstallation ordnen | k04.05 | 1
+Freigabe und Zugriffsrechte vergeben | k04.03 | 2
+Gruppenrichtlinien: Zweck und Beispiel | 23FA3be | 1
+Betriebssystem für einen Zweck wählen (Programme, Lizenz, Support) | k04.03 | 1
+## S2
+Befehl lesen: Name, Parameter, Pfad | k04.05 | 1
+Dateibefehle: dir, ls, cd, mkdir, copy, cp, del, rm, mv | k04.05 | 3
+chmod-Zahl lesen und bilden | k04.05 | 2
+alias und einfache Skripte mit englischen Kommentaren deuten | k04.05 21HA2e | 1
+## S3
+Anwendungs-, System-, Standard-, Branchensoftware mit Beispiel | k03.01 | 3
+ERP, CRM, SCM in je einem Satz | k03.01 | 2
+Standard- oder Individualsoftware wählen; Anpassbarkeit, Wartbarkeit, Schnittstellen | k04.03 | 2
+Cloud gegen eigenen Server: Vor- und Nachteile | 22FA4b 24FA1ab | 2
+SaaS und Desktop as a Service, virtueller Desktop | k03.01 24FA1ab | 2
+Software anpassen und Dateiformate austauschen (Import, Export, Konverter) | 24FA3b k04.05 | 1
+Videokonferenz-, Social-Media- und andere Kommunikationssysteme zuordnen | k03.02 | 1
+Virtuelle Maschine: Zweck | k03.01 | 1
+## S4
+KI in einem Satz (lernt aus Daten, erkennt Muster) und ihr Einsatz in den Schritten eines Ablaufs | 25FA4a 26FA3ba 25HA2bb | 2
+Vor- und Nachteile von KI und Chatbots nennen | 23FA4a 25FA4d 25HA2bb 25FA4b | 2
+Vor- und Nachteile digitaler Abläufe, z. B. digitale Rechnung | 25HA2a | 1
+Grenzen von KI: Fehler, Datenschutz, Prüfung durch Menschen | k01.03 | 2
+Was vor dem Einsatz einer KI-Software zu klären ist (Kosten, Schulung, Daten) | 25FA4c k04.01 k04.03 | 2
+## S5
+Client-Server-Prinzip mit Beispiel | k03.02 | 2
+Domäne: zentrale Anmeldung und Verwaltung | k03.02 | 2
+Remote-Desktop: Zweck und Absicherung | k04.01 | 2
+Typische Server nach Dienst zuordnen (Datei, Druck, Web, DHCP, DNS) | k03.02 | 1
+## N1
+Sieben Schichten mit deutschem und englischem Namen; sicher: 1, 2, 3, 7 | 24FA2b 22FA3c 26HA2cd | 4
+Protokoll und Adresse der Schicht zuordnen (IP, MAC, Ethernet, HTTPS, DNS, DHCP) | 22FA3c 24FA2b 26HA2cd | 4
+Fehler oder Test je Schicht nennen | 22FA3c 26HA2cd | 2
+SSH wählen (Port 22) und begründen: Telnet und Serial sind unverschlüsselt | 25FA4ea 25FA4eb | 2
+IMAP gegen POP3 | 25FA2db | 1
+Aufgabe von HTTP(S), DNS, DHCP, SMTP, FTP | k03.02 | 3
+## N2
+Switch, Router/Gateway, Access Point, WLAN-Router, Firewall: Aufgabe und Symbol (Symbole im Kataloganhang) | k03.01 k03.03 | 4
+WLAN-Anmeldung: SSID, Pre-Shared Key, Enterprise mit RADIUS | 22FA3a 22FA3b k04.05 | 3
+WLAN-Standards und Frequenzbänder einordnen | k03.03 | 2
+Switch oder Netzwerkkarte nach Datenblatt wählen | k03.03 k04.02 | 1
+## N7
+Kupfer, Lichtwellenleiter, WLAN vergleichen | k03.03 | 2
+Abkürzungen der Schirmung erklären: S, FTP, UTP | 26HA2cb | 2
+Kabel nach Kategorie, Datenrate, Schirmung, Preis wählen | 26HA2cc | 2
+Ethernet-Standards nach Datenrate einordnen | k03.03 | 1
+Internet ohne Festnetz: Mobilfunk-Router, Hotspot | 26HA4a | 1
+## N3
+Präfix in Subnetzmaske umrechnen und zurück | 26FA2a 25HA3f 24HA1db | 3
+Netz-, Broadcastadresse und Zahl der Hosts rechnen | 26FA2a 22FA3fb | 2
+Erste, letzte, vorletzte nutzbare Adresse angeben | 25FA1d 25HA3f | 1
+IP, Maske, Gateway in ein Formular eintragen, freie Adresse außerhalb des DHCP-Bereichs | 24HA1db 25HA3f | 1
+Private Adressbereiche und was sie im Internet bedeuten | 26FA3da | 2
+Prüfen, ob zwei Geräte im selben Netz sind | 26FA2b k04.05 | 0
+Statisch oder per DHCP: wann was | k04.05 | 1
+## N4
+Aufbau: 128 Bit, 8 Blöcke, hexadezimal | 24FA2c 26FA2c | 2
+Kürzen und ausschreiben | 24FA2c 22HA3b | 2
+Präfix, Teilnetz-ID, Interface-Identifier ablesen | 22HA3b 24FA2c | 2
+Adressen und Gateway in einem /64-Netz vergeben | 22HA3d | 1
+Link-Local-Adresse fe80 und Loopback ::1 | 22FA3eb 22HA3f 22HA3e | 2
+Unterschiede zu IPv4: Länge, Schreibweise, automatische Vergabe, Header; Dual Stack und Tunnel | 26FA2c 26FA2d 22HA3a | 3
+## N5
+MAC-Adresse: 48 Bit, Aufbau, Herkunft | 22FA3ea 24HA1dd | 2
+Aufgabe von ARP | 24FA2e | 1
+Was DHCP vergibt | 24FA2d 22FA3fa | 2
+169.254.x.x deuten | 24HA1da | 1
+Eigene und fremde Adressen aus ipconfig /all und arp -a lesen | 24FA2g 24FA2d | 2
+Befehle für MAC-Adresse und neue IP-Adresse, Windows und Linux | 24HA1dd | 3
+## N6
+Passenden Befehl wählen, Windows und Linux: ipconfig/ip, ping, tracert/traceroute, nslookup | 24FA2f 22HA3e k04.05 | 4
+Vom Kabel zur Anwendung prüfen, in fester Reihenfolge | 22FA3d | 1
+Zu Fehlern Prüfung und Behebung angeben: Kabel, IP, Gateway, Dose, DNS | 26FA2b | 3
+ping-Ausgabe deuten: kritischen Wert nennen und die Folge beschreiben (Ruckeln, Abbruch) | 26FA3db 22FA3fc | 2
+LED an der Netzwerkbuchse und WLAN-Statuswerte deuten | 24FA2a 22FA3d | 1
+Richtige Dose finden: Patchfeld, Beschriftung, ping | 25HA3g 24HA1dc | 1
+Schaden am Stecker und Folge beschreiben | 26HA2ca | 1
+## D1
+Drei Schutzziele erklären und Vorfällen zuordnen | 25FA2bb 23HA3cc k06.01 | 3
+Maßnahme einem Schutzziel zuordnen und begründen | 21HA4a | 1
+Schutzbedarfskategorien normal, hoch, sehr hoch begründen | 21HA4c 26HA2da k06.03 | 2
+Schutzziel zur Begründung in der Schutzbedarfstabelle ergänzen | 26HA2da | 1
+Schutzbedarf für Anwendung, System, Raum, Verbindung feststellen | k06.02 | 1
+BSI, IT-Grundschutz-Kompendium, Baustein in je einem Satz | 23FA3ba k06.03 | 2
+ISMS erklären | k06.03 | 1
+IT-Sicherheitsbeauftragter und Datenschutzbeauftragter unterscheiden | k06.01 | 2
+## D2
+Sicheres Passwort: Merkmale mit Begründung, Passwort-Richtlinie bewerten | 21HA4e 23HA3ca k06.04 | 2
+Folgen von „no default passwords“ | 26FA1aa | 1
+Wissen, Besitz, Biometrie mit Vorteil und Risiko; Zwei-Faktor | 25HA3b k06.04 | 3
+Nur nötige Rechte: warum keine Adminrechte für alle | 25FA1eb 21HA4b | 1
+Zutritt, Zugang, Zugriff unterscheiden; Türsicherung | 24HA1a k06.04 | 2
+## D8
+Härten: Begriff und Beispiele, Minimalkonfiguration, getrenntes Netz | 23FA3bb 23FA3bc 24HA1c k06.04 | 2
+Updates vor und nach der Inbetriebnahme begründen | 25HA3c 21HA4b | 1
+Risiko manipulierter Geräte beschreiben, sichere Lieferkette begründen | 25HA3d | 1
+Bordmittel: Firewall, Virenschutz; Programm in der Personal Firewall sperren | 23FA3bd k06.04 | 2
+Diebstahl- und Umweltschutz am Einsatzort | 26HA4bb k06.04 | 1
+Technische, organisatorische, personelle Maßnahmen mit Beispiel | k06.01 26HA2db | 2
+Protokollierung: Nutzen für die Sicherheit | 23FA3ca | 1
+Security by Design und Security by Default erklären | k06.04 | 1
+## D3
+Symmetrisch, asymmetrisch, hybrid erklären | 25FA2ba k06.01 k06.04 | 3
+Verschlüsseln mit öffentlichem, entschlüsseln mit privatem Schlüssel des Empfängers | 25FA2ba | 2
+Vor- und Nachteil asymmetrisch gegen symmetrisch | 25FA2bc | 1
+Hashwert: Eigenschaften und Prüfung eines Downloads | 25FA2da k06.04 | 2
+Signatur erstellen und prüfen; belegt Absender und Unverändertheit | 25HA3h | 3
+Zertifikat: verbindet Person oder Server mit öffentlichem Schlüssel; Anmeldung damit beschreiben | 23HA3db k06.04 | 2
+Datenträgerverschlüsselung bei Diebstahl beurteilen | 23HA3cd | 1
+Aufbewahrung des Wiederherstellungsschlüssels abwägen | 23HA3cb | 1
+## D4
+Virus, Wurm, Trojaner mit Merkmal | 24FA4da 24FA4db | 3
+Ransomware, Spyware, Scareware beschreiben | 26HA4d | 3
+Phishing-Mail erkennen, Gefahr beschreiben | 24HA3cb 24HA3ca | 2
+Schutz im Betrieb (auch Schulung, Übungsmails) und Verhalten der Mitarbeiter nennen | 24HA3cc 24HA3cd 24FA4e k06.04 | 3
+## D5
+Maßnahmen unterwegs mit Grund und Folge | 26HA4c 24FA4a | 3
+Maßnahmen für Telearbeit je Bereich: Raum, Anmeldung, Übertragung, Papier | 23HA3b | 2
+VPN erklären: verschlüsselter Tunnel ins Firmennetz | 26HA4ea 24FA4b 23HA3da | 2
+Angaben für eine VPN-Verbindung nennen | k04.05 | 1
+Private Geräte und fremde Personen im Betrieb: Risiko | 24HA1b | 1
+## D6
+Schwächen einer Datensicherung erkennen und verbessern | 21HA4fa 21HA4fb | 2
+Regeln für Sicherungen auf wechselnde Platten: verschlüsseln, rotieren, auslagern | 24FA4c | 2
+Voll-, differenzielle, inkrementelle Sicherung unterscheiden | k06.04 | 3
+3-2-1-Regel | V | 1
+NAS und Redundanz für Verfügbarkeit | 26HA4f k06.04 | 2
+## D7
+DSGVO und BDSG: Zweck, personenbezogene Daten erkennen | 25FA2aa 25FA2ab 21HA4d 23HA3a k06.01 | 3
+Datenschutz und Datensicherheit mit Beispiel unterscheiden | 26HA4eb | 2
+Gesundheitsdaten: besonders geschützt, warum | 25HA3a 21HA4d | 1
+Rechte der Betroffenen nennen | k06.01 | 2
+Einwilligung: freiwillig, informiert, widerrufbar | 25HA3a k06.01 | 2
+Pflichten bei Videoaufnahmen | 26FA3a | 1
+Datensparsamkeit und Löschfrist beim Protokollieren | 23FA3cb | 2
+Anonymisieren und Pseudonymisieren unterscheiden | k06.01 | 2
+## C1
+Variablentabelle führen und Schleife Schritt für Schritt durchspielen | 26FA4bb 26HA3ba 24HA2e | 1
+Verschachtelte Verzweigung verfolgen, Grenzen < und <= beachten | 25FA3e 26FA4bb 25HA4cb | 2
+Funktion mit Parametern und Rückgabewert, auch mehrere Rückgabewerte | 25FA3d | 1
+Array und Index ab 0, zweidimensionales Array | 26HA3ba 24HA2e | 2
+Liste von Datensätzen mit Schlüsselzugriff, FOR EACH | 26FA4bb 25HA4cb | 1
+Ganzzahldivision und Prozent rechnen | 26HA3ba 25FA3d | 2
+Python-, C-artigen und englischen Pseudocode lesen | 25FA3d 26HA3ba 26FA4bb | 2
+Bedingungen mit UND und ODER auswerten | 24HA2e | 1
+## C2
+Codezeilen in Worten des Falls erläutern | 25HA4ca | 1
+Logikfehler begründen und Zeile berichtigen, z. B. falsche Summe | 25HA4da 25HA4db 21HA2e | 2
+Eingaben finden, die einen Laufzeitfehler auslösen (Index, Division durch 0) | 26HA3bb | 1
+Formale, Laufzeit- und logische Fehler unterscheiden | k04.06 | 2
+Kurzen Pseudocode mit Verzweigung und Schleife schreiben | k04.07 22HA4b | 1
+Anweisungen in die richtige Reihenfolge und Verschachtelung bringen | 22FA4d k04.07 | 0
+Zähler-, kopf- und fußgesteuerte Schleife unterscheiden | k04.06 | 2
+## C3
+Compiler und Interpreter unterscheiden, Linker in einem Satz | 24HA2c k04.06 | 3
+Vorteile der Objektorientierung gegenüber prozedural | 26FA4a k04.06 | 2
+Klasse, Objekt, Attribut, Methode, Sichtbarkeit | k04.06 | 3
+Statische und dynamische Webseite | 25FA3b | 1
+Sprachen für dynamische Webinhalte nennen; HTML und CSS zählen nicht | 25FA3c | 1
+Kriterien für die Wahl einer Sprache | 24HA2b | 1
+Bibliothek, Framework, IDE, Debugger, Skriptsprache erklären | k04.06 k04.03 | 3
+## C4
+Akteure und Anwendungsfälle aus dem Text eintragen, Systemgrenze | 26HA1a 23HA1a 24HA2d | 1
+Generalisierung zwischen Akteuren | 26HA1a 24HA2d | 1
+include: läuft immer mit, Pfeil zum eingebundenen Fall | 23HA1a 24HA2d 26HA1a | 1
+extend: nur bei Bedarf, Pfeil zum Basisfall, Erweiterungspunkt | 26HA1a | 2
+Begonnenes Diagramm vollständig erweitern | 26HA1a 24HA2d | 0
+## C5
+Klasse zeichnen: Name, Attribute, Methoden | 26FA4ba | 1
+Attribut und Methode mit Datentyp und Sichtbarkeit schreiben | 26FA4ba k04.06 | 2
+Gemeinsames in die Oberklasse ziehen, Vererbungspfeil | 23FA4c | 2
+Klassen aus einem Text ableiten | 23FA4c | 0
+Assoziation mit Multiplizität lesen | k04.07 | 1
+## C6
+Aktion, Start, Ende, Entscheidung mit Bedingung, Zusammenführung zeichnen | 25HA2ba | 2
+Gleichzeitiges mit Teilung und Synchronisation zeichnen | 25HA2ba | 1
+Ablauf aus Text vollständig zeichnen | 25HA2ba | 0
+Schwimmbahnen lesen, Ablaufende und Endknoten unterscheiden | k04.07 | 1
+EPK und BPMN als andere Ablaufdarstellungen erkennen (Symboltabellen im Kataloganhang) | k04.07 | 1
+## C7
+Chen-Notation zeichnen: Rechteck, benannte Raute, Ellipse, Primärschlüssel unterstrichen | 26HA3ca 25HA4b | 1
+Attribute der richtigen Entität zuordnen, nichts doppelt; Fremdschlüssel nur, wenn die Vorlage ihn zeigt | 25HA4b 24HA4b 22HA4c 23HA4ca | 2
+Primärschlüssel je Entität festlegen, notfalls selbst anlegen | 26HA3ca 26FA4c 22HA4c | 1
+Kardinalität 1:1, 1:n, n:m bestimmen, auch wenn der Text nur eine Richtung nennt | 25HA4b 26FA4c 23HA4ca | 2
+Attribut an die Beziehung setzen | 25HA4b 26FA4c | 1
+Vorlage erweitern und vor Abgabe gegen die Punkte prüfen | 25HA4b 26HA3ca 24HA4b | 1
+## C8
+Primärschlüssel und Fremdschlüssel: Funktion | 25HA4aa 25HA4ab | 2
+Vorteil verknüpfter Tabellen | 25HA4ac | 1
+Redundanz erklären und Folge beschreiben | 25FA4fa 25FA4fb | 2
+Datentyp wählen und begründen: DATE, INTEGER, DECIMAL, VARCHAR; PLZ als Text | 26HA3cb k04.06 | 4
+## C9
+Maske mit passenden Elementen skizzieren | k04.07 | 1
+Regeln der Softwareergonomie nennen | k04.07 | 2
+Corporate Identity in der Maske | k04.07 | 1
+Barrierefreiheit in der Maske: Kontrast, Beschriftung, Tastatur | k04.07 | 2
