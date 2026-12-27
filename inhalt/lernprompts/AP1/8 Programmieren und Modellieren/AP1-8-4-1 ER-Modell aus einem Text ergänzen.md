@@ -36,7 +36,7 @@ Ziel: Ein begonnenes ER-Modell nach einem Text ergänzen: Entitäten, Attribute,
 
 Das muss ich können:
 
-### K1 – Zeichen: Rechteck, Raute, Ellipse, Unterstrich (Stufe 3 Anwenden)
+### K1 – Die vier Zeichen der Chen-Notation (Stufe 3 Anwenden)
 Du kannst Entitäten als Rechteck, Beziehungen als Raute, Attribute als Ellipse und den Primärschlüssel unterstrichen zeichnen.
 
 Erklärung:
@@ -56,7 +56,6 @@ Geh den Text Satz für Satz durch:
 - Eigenschaft davon → **Ellipse**
 - Verb, das zwei Dinge verbindet → **Raute**
 Prüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert.
-**Fremdschlüssel:** Normalerweise lässt du ihn weg, die Raute zeigt die Verbindung schon. Ausnahme: Die Vorlage zeigt schon Fremdschlüssel „(FK)“ oder es bleibt eine leere Ellipse übrig. Dann trägst du auf der n-Seite den Primärschlüssel der anderen Entität ein. In 2023H gab es dafür einen Punkt.
 
 ### K3 – Primärschlüssel, notfalls selbst anlegen (Stufe 3 Anwenden)
 Du kannst für jede Entität einen Primärschlüssel festlegen und unterstreichen, auch wenn der Text keinen nennt.
@@ -80,6 +79,7 @@ Ergebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.
 - Zweimal „eins“ → **1:1**, z. B. Mitarbeiter und Dienstausweis.
 n und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.
 **Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.
+**Mehrzahl heißt nicht immer „viele“.** 2023H schrieb „Tätigkeiten, welche durch Mitarbeiter durchgeführt werden“. Gemeint war: Jede Tätigkeit macht ein Mitarbeiter, also 1:n. Einen Hinweis gab die Vorlage: Bei den Tätigkeiten war genau eine Ellipse für die Mitarbeiternummer frei.
 Typischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.
 
 ### K7 – Attribut an der Beziehung (Stufe 3 Anwenden)
@@ -87,10 +87,10 @@ Du kannst erkennen, wann ein Attribut zur Beziehung gehört, und es an die Raute
 
 Erklärung:
 Manche Angaben gehören zu keinem der beiden Rechtecke allein. Prüffrage: **Hängt der Wert davon ab, welche zwei zusammenkommen?**
-- Rezept und Zutat: Wie viel Mehl, hängt vom Rezept **und** von der Zutat ab → **Menge an die Raute**.
-- Der Name der Zutat ist in jedem Rezept gleich → **Name an die Zutat**.
+- Schüler und Kurs: Die Note hängt vom Schüler **und** vom Kurs ab → **Note an die Raute**.
+- Der Kursname ist für jeden Schüler gleich → **Name an den Kurs**.
 Das kommt fast immer bei **n:m** vor. In 2025H war es die Dosierung eines Wirkstoffs im Medikament, in 2026F die Verladezeit und die Menge je Artikel.
-Achtung bei Einheiten: Die Einheit (mg, ml) ist bei einem Wirkstoff immer dieselbe. In 2025H hing sie deshalb am Wirkstoff, nur die Dosierung an der Raute.
+Achtung bei Einheiten: In der Lösung zu 2025H hängt die Dosierungseinheit (mg, ml) am Wirkstoff, nur die Dosierung selbst an der Raute.
 
 ### K6 – Vorlage ergänzen und auf Punkte prüfen (Stufe 3 Anwenden)
 Du kannst eine begonnene Vorlage nach dem Text vollständig ergänzen und vor der Abgabe prüfen, ob jeder Bewertungspunkt drin ist.
@@ -103,6 +103,7 @@ Arbeite in dieser Reihenfolge:
 4. Was übrig bleibt, gehört oft an eine Raute.
 5. In jedem Rechteck den Primärschlüssel unterstreichen.
 6. An jede Raute auf beiden Seiten die Kardinalität schreiben.
+7. Ist noch eine Ellipse leer? Dann fehlt meist ein **Fremdschlüssel**: Bei 1:n trägst du auf der n-Seite den Primärschlüssel der anderen Entität ein. In 2023H gab das einen Punkt. Ohne leere Ellipse lässt du Fremdschlüssel weg, die Raute zeigt die Verbindung schon.
 So wurde in 2025H gepunktet (8 Punkte): zwei neue Entitäten 2, zwei Kardinalitäten 2, Attribute richtig zugeordnet 2, alle Primärschlüssel 1, Attribut an der Beziehung 1.
 
 ## Lehrnotiz: ER-Modell aus einem Text ergänzen
@@ -122,7 +123,7 @@ So wurde in 2025H gepunktet (8 Punkte): zwei neue Entitäten 2, zwei Kardinalit�
 - Wie aus dem Modell Tabellen werden, gehört nicht hierher.
 
 **So fragt die IHK:**
-- Es gab jedes Mal eine begonnene Vorlage. Sie sieht jedes Mal anders aus: Rechtecke mit oder ohne Namen, Rauten leer (2022H, 2025H, 2026H), benannt (2023H, 2024H) oder gar keine (2026F). Dazu ein Text mit allen Angaben. Operatoren: ergänzen, erweitern, vervollständigen, modellieren.
+- Es gab jedes Mal eine begonnene Vorlage. Sie sieht jedes Mal anders aus: Rechtecke mit oder ohne Namen, Rauten leer (2022H, 2025H, 2026H), benannt (2023H, 2024H) oder gar keine (2026F). Dazu ein Text mit den Angaben; Primärschlüssel (2022H, 2024H, 2026H) oder Fremdschlüssel (2023H) fehlen darin oft. Operatoren: ergänzen, erweitern, vervollständigen, modellieren.
 - 2025H, 8 Punkte: Medikament mit Attributen und zwei leere Rauten sind vorgegeben. Zu ergänzen sind Wirkstoff und Lieferant, eine n:m- und eine n:1-Beziehung. Die Dosierung gehört an die Raute. Bewertung: zwei Entitäten 2, zwei Kardinalitäten 2, Primärschlüssel in allen drei Entitäten 1, Attribute zugeordnet 2, Dosierung an der Beziehung 1.
 - 2026F, 8 Punkte: Artikel ist benannt, das zweite Rechteck leer, die Raute fehlt ganz. Verladezeit und Menge gehören an die Raute. Bewertung: Beziehung zeichnen und benennen 2, n:m 1, zwei Primärschlüssel 2, sechs weitere Attribute je 0,5.
 - 2026H, 9 Punkte: Kunde mit Attributen, ein leeres Rechteck, Wartung ohne alles. Kein Primärschlüssel steht im Text. Zwei 1:n-Beziehungen. Dafür gibt es keine amtliche Lösung.

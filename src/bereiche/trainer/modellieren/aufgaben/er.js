@@ -655,7 +655,7 @@ export const aufgaben = [
     raum: ['AP1'],
     sp: 'AP1-8-4-1',
     titel: 'Rechteck oder Raute?',
-    text: 'Eine Volkshochschule speichert **Kurse** und **Teilnehmer**. Ein Teilnehmer besucht mehrere Kurse, ein Kurs hat mehrere Teilnehmer. Wohin gehört die Angabe? Frag jedes Mal: Hängt der Wert davon ab, welcher Teilnehmer in welchem Kurs sitzt?',
+    text: 'Eine Volkshochschule speichert **Kurse** und **Teilnehmer**. Ein Teilnehmer besucht mehrere Kurse, ein Kurs hat mehrere Teilnehmer. Wohin gehören die Angaben a bis e, und welche Kardinalität hat die Beziehung? Frag bei jeder Angabe: Hängt der Wert davon ab, welcher Teilnehmer in welchem Kurs sitzt?',
     felder: [
       { id: 'a', label: 'Kurstitel', optionen: ['Kurs', 'Teilnehmer', 'Beziehung „besucht"'], erwartet: 'Kurs' },
       { id: 'b', label: 'Datum der Anmeldung zu einem Kurs', optionen: ['Kurs', 'Teilnehmer', 'Beziehung „besucht"'], erwartet: 'Beziehung „besucht"' },
@@ -703,7 +703,7 @@ export const aufgaben = [
         pk('zid', 10, 30, 'ZID'),
         att('namez', 118, 30, 'NameZ'),
         att('lager', 230, 30, 'Lagerbestand'),
-        att('einheit', 0, 230, 'Einheit', { hervor: true }),
+        att('einheit', 6, 230, 'Einheit', { hervor: true }),
         att('menge', 363, 230, 'Menge', { hervor: true }),
         pk('rid', 510, 30, 'RID', { hervor: true }),
         att('namer', 620, 30, 'NameR', { hervor: true }),

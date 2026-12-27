@@ -22998,7 +22998,7 @@
         "koennen": [
           {
             "id": "AP1-8-4-1-K1",
-            "kurz": "Zeichen: Rechteck, Raute, Ellipse, Unterstrich",
+            "kurz": "Die vier Zeichen der Chen-Notation",
             "stufe": 3,
             "herkunft": [
               "beleg:2026H-A3-ca",
@@ -23022,8 +23022,8 @@
               "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Geh den Text Satz für Satz durch:\n- Ding oder Person, über die mehrere Angaben gespeichert werden → **Rechteck**\n- Eigenschaft davon → **Ellipse**\n- Verb, das zwei Dinge verbindet → **Raute**\nPrüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert.\n**Fremdschlüssel:** Normalerweise lässt du ihn weg, die Raute zeigt die Verbindung schon. Ausnahme: Die Vorlage zeigt schon Fremdschlüssel „(FK)“ oder es bleibt eine leere Ellipse übrig. Dann trägst du auf der n-Seite den Primärschlüssel der anderen Entität ein. In 2023H gab es dafür einen Punkt.",
-            "karten": 2,
+            "erklaerung": "Geh den Text Satz für Satz durch:\n- Ding oder Person, über die mehrere Angaben gespeichert werden → **Rechteck**\n- Eigenschaft davon → **Ellipse**\n- Verb, das zwei Dinge verbindet → **Raute**\nPrüffrage für jede Angabe: **Wen beschreibt sie?** Der Name des Lieferanten beschreibt den Lieferanten, also hängt er nur dort. Stünde er auch bei der Ware, wäre er doppelt gespeichert.",
+            "karten": 1,
             "neu": null
           },
           {
@@ -23055,7 +23055,7 @@
               "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Stell immer **zwei** Fragen. Beispiel Regal und Buch:\n- Wie viele Bücher stehen in einem Regal? Viele → **n beim Buch**.\n- In wie vielen Regalen steht ein Buch? In einem → **1 beim Regal**.\nErgebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.\n- Zweimal „viele“ → **n:m**, z. B. Schüler und Kurs.\n- Zweimal „eins“ → **1:1**, z. B. Mitarbeiter und Dienstausweis.\nn und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.\n**Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.\nTypischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.",
+            "erklaerung": "Stell immer **zwei** Fragen. Beispiel Regal und Buch:\n- Wie viele Bücher stehen in einem Regal? Viele → **n beim Buch**.\n- In wie vielen Regalen steht ein Buch? In einem → **1 beim Regal**.\nErgebnis: Regal 1 : n Buch. Die Zahl steht also immer bei dem, was du zählst.\n- Zweimal „viele“ → **n:m**, z. B. Schüler und Kurs.\n- Zweimal „eins“ → **1:1**, z. B. Mitarbeiter und Dienstausweis.\nn und m heißen beide „viele“, welcher Buchstabe wo steht, ist egal.\n**Nennt der Text nur eine Richtung**, überlegst du die andere selbst. „Ein Auftrag wird von genau einem Mitarbeiter bearbeitet“: Ein Mitarbeiter bearbeitet im Alltag viele Aufträge, also Mitarbeiter 1 : n Auftrag.\n**Mehrzahl heißt nicht immer „viele“.** 2023H schrieb „Tätigkeiten, welche durch Mitarbeiter durchgeführt werden“. Gemeint war: Jede Tätigkeit macht ein Mitarbeiter, also 1:n. Einen Hinweis gab die Vorlage: Bei den Tätigkeiten war genau eine Ellipse für die Mitarbeiternummer frei.\nTypischer Fehler: „Eine Bestellung enthält viele Artikel“ klingt nach 1:n. Weil ein Artikel aber in vielen Bestellungen steht, ist es n:m.",
             "karten": 2,
             "neu": null
           },
@@ -23068,7 +23068,7 @@
               "beleg:2026F-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Manche Angaben gehören zu keinem der beiden Rechtecke allein. Prüffrage: **Hängt der Wert davon ab, welche zwei zusammenkommen?**\n- Rezept und Zutat: Wie viel Mehl, hängt vom Rezept **und** von der Zutat ab → **Menge an die Raute**.\n- Der Name der Zutat ist in jedem Rezept gleich → **Name an die Zutat**.\nDas kommt fast immer bei **n:m** vor. In 2025H war es die Dosierung eines Wirkstoffs im Medikament, in 2026F die Verladezeit und die Menge je Artikel.\nAchtung bei Einheiten: Die Einheit (mg, ml) ist bei einem Wirkstoff immer dieselbe. In 2025H hing sie deshalb am Wirkstoff, nur die Dosierung an der Raute.",
+            "erklaerung": "Manche Angaben gehören zu keinem der beiden Rechtecke allein. Prüffrage: **Hängt der Wert davon ab, welche zwei zusammenkommen?**\n- Schüler und Kurs: Die Note hängt vom Schüler **und** vom Kurs ab → **Note an die Raute**.\n- Der Kursname ist für jeden Schüler gleich → **Name an den Kurs**.\nDas kommt fast immer bei **n:m** vor. In 2025H war es die Dosierung eines Wirkstoffs im Medikament, in 2026F die Verladezeit und die Menge je Artikel.\nAchtung bei Einheiten: In der Lösung zu 2025H hängt die Dosierungseinheit (mg, ml) am Wirkstoff, nur die Dosierung selbst an der Raute.",
             "karten": 1,
             "neu": null
           },
@@ -23085,8 +23085,8 @@
               "beleg:2022H-A4-c"
             ],
             "vorgegeben": null,
-            "erklaerung": "Arbeite in dieser Reihenfolge:\n1. Fehlende Rechtecke einzeichnen und beschriften.\n2. Rauten einzeichnen und mit einem Verb benennen.\n3. Attribute anhängen und jede Angabe im Text durchstreichen, die du eingezeichnet hast.\n4. Was übrig bleibt, gehört oft an eine Raute.\n5. In jedem Rechteck den Primärschlüssel unterstreichen.\n6. An jede Raute auf beiden Seiten die Kardinalität schreiben.\nSo wurde in 2025H gepunktet (8 Punkte): zwei neue Entitäten 2, zwei Kardinalitäten 2, Attribute richtig zugeordnet 2, alle Primärschlüssel 1, Attribut an der Beziehung 1.",
-            "karten": 1,
+            "erklaerung": "Arbeite in dieser Reihenfolge:\n1. Fehlende Rechtecke einzeichnen und beschriften.\n2. Rauten einzeichnen und mit einem Verb benennen.\n3. Attribute anhängen und jede Angabe im Text durchstreichen, die du eingezeichnet hast.\n4. Was übrig bleibt, gehört oft an eine Raute.\n5. In jedem Rechteck den Primärschlüssel unterstreichen.\n6. An jede Raute auf beiden Seiten die Kardinalität schreiben.\n7. Ist noch eine Ellipse leer? Dann fehlt meist ein **Fremdschlüssel**: Bei 1:n trägst du auf der n-Seite den Primärschlüssel der anderen Entität ein. In 2023H gab das einen Punkt. Ohne leere Ellipse lässt du Fremdschlüssel weg, die Raute zeigt die Verbindung schon.\nSo wurde in 2025H gepunktet (8 Punkte): zwei neue Entitäten 2, zwei Kardinalitäten 2, Attribute richtig zugeordnet 2, alle Primärschlüssel 1, Attribut an der Beziehung 1.",
+            "karten": 2,
             "neu": null
           }
         ],
@@ -36885,13 +36885,6 @@
       "h": "Frag: Wen beschreibt die Angabe? Dort zeichnest du sie ein, und zwar nur einmal."
     },
     {
-      "id": "AP1-8-4-1-K2-3",
-      "sp": "AP1-8-4-1",
-      "k": "AP1-8-4-1-K2",
-      "v": "Alle Angaben aus dem Text sind im ER-Modell, aber in der Vorlage ist noch eine Ellipse leer. Was gehört vermutlich hinein?",
-      "h": "Ein Fremdschlüssel: der Primärschlüssel der Entität auf der anderen Seite der 1:n-Beziehung. Er steht auf der n-Seite."
-    },
-    {
       "id": "AP1-8-4-1-K3-3",
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K3",
@@ -36917,7 +36910,14 @@
       "sp": "AP1-8-4-1",
       "k": "AP1-8-4-1-K7",
       "v": "Woran erkennst du, dass ein Attribut an die Raute gehört?",
-      "h": "Sein Wert hängt davon ab, welche zwei zusammenkommen, z. B. die Menge einer Zutat in einem Rezept."
+      "h": "Sein Wert hängt davon ab, welche zwei zusammenkommen, z. B. die Note eines Schülers in einem Kurs."
+    },
+    {
+      "id": "AP1-8-4-1-K6-4",
+      "sp": "AP1-8-4-1",
+      "k": "AP1-8-4-1-K6",
+      "v": "Alle Angaben aus dem Text und alle Primärschlüssel sind eingetragen, aber bei einer 1:n-Beziehung ist auf der n-Seite noch eine Ellipse leer. Was gehört hinein?",
+      "h": "Der Fremdschlüssel, also der Primärschlüssel der Entität auf der 1-Seite."
     },
     {
       "id": "AP1-8-4-1-K6-3",
