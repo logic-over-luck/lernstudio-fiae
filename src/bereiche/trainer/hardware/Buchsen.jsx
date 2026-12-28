@@ -108,7 +108,7 @@ export const BUCHSEN = {
     ),
   },
   kaltgeraet: {
-    name: 'Kaltgeräteanschluss (Strom)',
+    name: 'Kaltgerätebuchse (Strom)',
     b: 106,
     h: 74,
     bild: (

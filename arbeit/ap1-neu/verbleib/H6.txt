@@ -1,0 +1,12 @@
+AP1-4-3-3-K1 -> K2
+AP1-4-3-3-K2 -> K3
+AP1-4-3-3-K3 -> K3 + nachschlagen | EU-Energielabel, 80 PLUS, Blauer Engel und TCO Certified stehen in K3. Der Energy Star war in keiner der elf Prüfungen verlangt und gilt in der EU seit 2018 nicht mehr offiziell.
+AP1-4-3-3-K4 -> K2
+AP1-4-3-3-K5 -> K1
+AP1-4-3-3-K6 -> K3 + R7-K3
+AP1-4-3-3-K8 -> K3 + nachschlagen | Dass Blauer Engel und TCO Certified mehr prüfen als den Strom, steht in K3. Der genaue Vergleich der Umweltzeichen war in keiner der elf Prüfungen verlangt, der Katalog nennt nur allgemein Gütesiegel für Energieeffizienz.
+AP1-4-3-3-K9 -> K2 + nachschlagen | Aufrüsten und Weitergeben statt Neukauf steht in K2. Refurbishing war in keiner der elf Prüfungen verlangt. Remarketing stand in 2022F in einer Liste von Leistungen und war dort dem Kunden in ganzen Sätzen zu beschreiben, das übst du beim Kundennutzen.
+AP1-4-3-3-K10 -> K1 + H5-K2 + nachschlagen | Dass ein Notebook weniger Strom braucht, steht in K1, die Dockingstation in H5-K2. Die Abwägung gegen einen Desktop-PC gehört zur Auswahl von Geräten.
+AP1-4-3-3-K11 -> K2 + K3 + nachschlagen | Altgeräte zur Sammelstelle und Daten löschen steht in K2, das Energielabel in K3. Die USB-C-Pflicht, die Angaben zur Reparierbarkeit und das ElektroG waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-3-3-K12 -> S3-K6 + nachschlagen | Mehrere Server als virtuelle Maschinen auf einem Gerät stehen in S3-K6. Stromsparen durch Virtualisierung und nachhaltige Software war in keiner der elf Prüfungen verlangt.
+AP1-4-3-3-K13 -> nachschlagen | Stromsparen bei Switches, Routern und Access Points war in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein den Energieverbrauch.

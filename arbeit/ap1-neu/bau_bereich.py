@@ -95,7 +95,7 @@ BEREICHE = {
         merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“, „Netzwerk“, „Projekt und Qualität“ und „Software und Betriebssystem“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
     ),
     'Hardware': dict(
-        id='AP1-17', titel='Hardware und Arbeitsplatz', basis='', nach='AP1-16',
+        id='AP1-17', titel='Hardware und Arbeitsplatz', basis='47caaacfdbaf7e76118a37590edb0d3d92694da0', nach='AP1-16',
         bloecke=[
             ('AP1-17-1', 'PC und Speicher', 'Bauteile auswählen, einbauen und prüfen, Datenträger vergleichen.', ['H1', 'H2']),
             ('AP1-17-2', 'Geräte und Anschlüsse', 'Anschlüsse und Symbole erkennen, Geräte für einen Arbeitsplatz auswählen.', ['H4', 'H3']),
@@ -103,6 +103,7 @@ BEREICHE = {
         ],
         alt={'H1': ['4-1-2', '4-1-5', '4-1-7', '4-1-8'], 'H2': ['4-1-3'], 'H3': ['4-1-1', '4-1-6'], 'H4': ['4-1-4'], 'H5': ['4-3-1', '4-3-2'], 'H6': ['4-3-3']},
         rest={},
+        uebernommen={'AP1-1-5-3-K6': 'H1-K8'},
         umbenannt={},
         rang='auto',
         merksatz='„Kunde und Betrieb“ und „Englisch“ haben noch den alten Stand und kommen später dran. Alle anderen Bereiche sind neu gebaut und stehen deshalb vorn.',

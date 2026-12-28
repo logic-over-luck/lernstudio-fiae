@@ -1,0 +1,12 @@
+AP1-4-1-4-K1 -> nachschlagen | Eine Einteilung in Ein- und Ausgabegeräte war in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das Wort Peripheriegeräte.
+AP1-4-1-4-K2 -> K1 + K2 + nachschlagen | Buchsen, Blitz und der Aufdruck „SS“ stehen in K1 und K2. Welche Datenrate zu Aufdrucken wie „SS10“ gehört, war in keiner der elf Prüfungen verlangt.
+AP1-4-1-4-K3 -> K2
+AP1-4-1-4-K4 -> K1
+AP1-4-1-4-K5 -> K4
+AP1-4-1-4-K6 -> K3 + nachschlagen | Die Vorteile von USB-C und der Unterschied zwischen Form und Version stehen in K3. Die Datenraten der einzelnen USB- und Thunderbolt-Versionen und die Wattzahlen von Power Delivery waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-4-K7 -> K4
+AP1-4-1-4-K8 -> K1 + nachschlagen | Was DVI, HDMI und DisplayPort übertragen, steht in K1. VGA war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-4-1-4-K9 -> K3 + nachschlagen | Dass ein USB-C-Kabel zur Dockingstation reicht, steht in K3. Einzelheiten zu Power Delivery und die EU-Regel zum Ladeanschluss waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-4-K10 -> K4 + nachschlagen | Das Verketten steht in K4. Bildausgänge zählen, Dockingstation oder USB-Grafikadapter für weitere Monitore wählen musste man in keiner der elf Prüfungen.
+AP1-4-1-4-K11 -> nachschlagen | Scannerarten waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur allgemein Peripheriegeräte.
+AP1-4-1-4-K12 -> nachschlagen | Tastaturen nach Bauart waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur eine breitere Tastatur als Hilfe zur Barrierefreiheit.

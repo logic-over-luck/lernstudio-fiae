@@ -335,7 +335,7 @@ export default {
         {
           nr: 'ab',
           punkte: 3,
-          sp: ['AP1-4-1-3'],
+          sp: ['AP1-17-1-2'],
           text: 'Für den Videorekorder stehen Überwachungsfestplatten (HDD) mit 1 TB, 2 TB und 4 TB zur Wahl.\n\nWählen Sie die passende Festplatte aus. Begründen Sie außerdem, warum für den Videorekorder eine HDD und keine SSD vorgesehen ist. Falls Sie aa) nicht lösen konnten, rechnen Sie mit 1,4 TB.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [
@@ -347,7 +347,7 @@ export default {
         {
           nr: 'ba',
           punkte: 3,
-          sp: ['AP1-4-1-4', 'AP1-14-1-2'],
+          sp: ['AP1-17-2-1', 'AP1-14-1-2'],
           text: 'Erklären Sie die Funktionsweise von Power over Ethernet (PoE) und nennen Sie zwei Vorteile für die Installation der Kameras.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [
@@ -359,7 +359,7 @@ export default {
         {
           nr: 'bb',
           punkte: 4,
-          sp: ['AP1-12-3-3', 'AP1-4-1-4'],
+          sp: ['AP1-12-3-3', 'AP1-17-2-1'],
           text: 'Der PoE-Switch hat 16 Ports, davon 12 PoE+-Ports nach IEEE 802.3at. Das gesamte PoE-Budget beträgt 130 W. Angeschlossen werden:\n- 6 Innenkameras mit je 5,8 W\n- 2 Außenkameras mit Heizung mit je 12,4 W\n- 3 WLAN-Access-Points mit je 16,5 W\n\nAlle Werte sind die maximale Leistungsaufnahme laut Datenblatt. Berechnen Sie den gesamten Leistungsbedarf, das verbleibende PoE-Budget und die Auslastung des Budgets in Prozent (eine Nachkommastelle).',
           antwort: {
             art: 'zahlen',
@@ -377,7 +377,7 @@ export default {
         {
           nr: 'bc',
           punkte: 2,
-          sp: ['AP1-4-1-4', 'AP1-12-3-3'],
+          sp: ['AP1-17-2-1', 'AP1-12-3-3'],
           text: 'Für die Hofeinfahrt soll zusätzlich eine schwenkbare Kamera mit einer maximalen Leistungsaufnahme von 24 W an einem freien PoE+-Port des Switches angeschlossen werden. Begründen Sie, ob das möglich ist, und schlagen Sie gegebenenfalls eine Lösung vor. Falls Sie bb) nicht lösen konnten, rechnen Sie mit einem Restbudget von 21 W.',
           antwort: { art: 'text', zeilen: 4 },
           loesung: [
@@ -389,7 +389,7 @@ export default {
         {
           nr: 'c',
           punkte: 4,
-          sp: ['AP1-4-1-4', 'AP1-4-3-1'],
+          sp: ['AP1-17-2-1', 'AP1-17-3-1'],
           text: 'Für die Werkstatt wurde ein Terminal mit folgenden Angaben im Datenblatt ausgewählt. Beschreiben Sie die Bedeutung jeder Angabe und ihren Nutzen in der Werkstatt. Die erste Zeile ist ein Beispiel.',
           antwort: {
             art: 'tabelle',
@@ -420,7 +420,7 @@ export default {
         {
           nr: 'd',
           punkte: 4,
-          sp: ['AP1-4-3-2'],
+          sp: ['AP1-17-3-1'],
           text: 'In der Filiale Fulda beginnt ein neuer Verkäufer, der stark sehbehindert ist; er hat noch ein geringes Restsehvermögen. Nennen Sie vier Hilfsmittel oder Einstellungen, die ihm die Arbeit am Kassen- und Beratungsarbeitsplatz erleichtern.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [

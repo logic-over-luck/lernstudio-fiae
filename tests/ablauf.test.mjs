@@ -134,7 +134,7 @@ test('Ganzer Lauf: start, weiter warten, einarbeiten – nur Freigegebenes lande
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ablauf-'));
   try {
     kopiereOhneAblaeufe(tmp);
-    const ids = Object.keys(prompts).filter((id) => id.startsWith('AP1-4-1-')).slice(0, 3);
+    const ids = Object.keys(prompts).filter((id) => id.startsWith('PB1-7-1-')).slice(0, 3);
     assert.equal(ids.length, 3);
     const k = Object.fromEntries(ids.map((id) => [id, aussagenIm(prompts[id].text)]));
     const api = falscheApi((modell, id, a) => {
@@ -149,7 +149,7 @@ test('Ganzer Lauf: start, weiter warten, einarbeiten – nur Freigegebenes lande
     }, { ersteAnmeldungScheitert: true });
     const zeilen = [];
     const umgebung = { wurzel: tmp, fetch: api.fetch, key: 'test-schluessel', log: (z) => zeilen.push(z), pause: async () => {} };
-    const filter = ids[0].split('-').slice(0, 3).join('-'); // Block AP1-4-1
+    const filter = ids[0].split('-').slice(0, 3).join('-'); // Block PB1-7-1
     assert.equal(await haupt(['start', filter], { ...umgebung, key: undefined }), 1); // ohne Schlüssel kein Start
     assert.equal(await haupt(['start', ids[0]], umgebung), 0);
     assert.equal(await haupt(['start', ids[1]], umgebung), 1); // ein Lauf ist offen
@@ -188,7 +188,7 @@ test('Direkter Lauf ohne Batch: gleiche Auswertung, voller Preis, Bericht sofort
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ablauf-'));
   try {
     kopiereOhneAblaeufe(tmp);
-    const ids = Object.keys(prompts).filter((id) => id.startsWith('AP1-4-1-')).slice(0, 2);
+    const ids = Object.keys(prompts).filter((id) => id.startsWith('PB1-7-1-')).slice(0, 2);
     const k = Object.fromEntries(ids.map((id) => [id, aussagenIm(prompts[id].text)]));
     const api = falscheApi((modell, id, a) => {
       assert.equal(a.params.max_tokens, 16000);
@@ -227,7 +227,7 @@ test('Prompts, die den Abschnitt schon haben: Entfernen und Einsetzen sind genau
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ablauf-'));
   try {
     kopiereOhneAblaeufe(tmp);
-    const [id, anderer] = Object.keys(prompts).filter((x) => x.startsWith('AP1-4-1-'));
+    const [id, anderer] = Object.keys(prompts).filter((x) => x.startsWith('PB1-7-1-'));
     const vorher = setzeAblaeufeEin(prompts[id].text, [eintrag(aussagenIm(prompts[id].text)[0])]);
     fs.writeFileSync(path.join(tmp, prompts[id].datei), vorher);
     const api = falscheApi(() => ({ ergaenzungen: [], urteile: [], uebersehen: [], stoffmeldungen: [] }), { direktIds: [id, anderer] });

@@ -38,7 +38,7 @@ test('Im Repo steht in jedem Prompt der Hinweis aus seiner JSON – oder keiner,
   assert.deepEqual(
     erg.map((e) => [e.raum, e.zahl, e.fehler, e.abweichler]),
     [
-      ['AP1', 80, [], []],
+      ['AP1', 75, [], []],
       ['PB1', 76, [], []],
       ['PB2', 23, [], []],
       ['WISO', 70, [], []],
@@ -46,8 +46,8 @@ test('Im Repo steht in jedem Prompt der Hinweis aus seiner JSON – oder keiner,
   );
   assert.ok(erg.every((e) => e.mit > 0 && e.mit <= e.zahl));
   // Stichprobe: Der Hinweis, der in der Sitzung vom 26.11.2026 fehlte, steht jetzt über der Aufteilung
-  const text = lies(wurzel, dateiVon(wurzel, 'AP1-4-1-2'));
-  assert.match(text, /\n## Lehrnotiz: [^\n]+\n\n\*\*Hinweis aus dem Lernplan:\*\* [^\n]*Speichercontroller in der CPU[^\n]*\n\n\*\*Aufteilung:\*\*\n/);
+  const text = lies(wurzel, dateiVon(wurzel, 'AP1-17-1-1'));
+  assert.match(text, /\n## Lehrnotiz: [^\n]+\n\n\*\*Hinweis aus dem Lernplan:\*\* [^\n]*heute ist er direkt mit dem Prozessor verbunden[^\n]*\n\n\*\*Aufteilung:\*\*\n/);
 });
 
 test('Zerlegen: davor + abschnitt + danach ergibt wieder den Prompt, mit und ohne Hinweis', () => {
@@ -68,7 +68,7 @@ test('Zerlegen: davor + abschnitt + danach ergibt wieder den Prompt, mit und ohn
 
 test('Einsetzen schreibt einen geänderten Hinweis, sonst bleibt jede Datei zeichengleich', () => {
   mitKopie((w) => {
-    const id = 'AP1-4-1-2';
+    const id = 'AP1-17-1-1';
     const datei = dateiVon(w, id);
     const vorher = lies(w, datei);
     const alle = Object.values(ladeLernprompts(w).prompts).map((p) => [p.datei, p.text]);
@@ -90,7 +90,7 @@ test('Einsetzen schreibt einen geänderten Hinweis, sonst bleibt jede Datei zeic
 
 test('Fällt der Hinweis in der JSON weg, verschwindet die Zeile; kommt einer dazu, wird sie angelegt', () => {
   mitKopie((w) => {
-    const mit = 'AP1-4-1-2';
+    const mit = 'AP1-17-1-1';
     setzeHinweis(w, mit, undefined);
     assert.deepEqual(setzeHinweisEin(w, 'AP1').geaendert, [dateiVon(w, mit)]);
     const text = lies(w, dateiVon(w, mit));
@@ -109,7 +109,7 @@ test('Fällt der Hinweis in der JSON weg, verschwindet die Zeile; kommt einer da
 
 test('Fehler: Hinweis mit Zeilenumbruch oder Prompt ohne Lehrnotiz – dann wird nichts geschrieben', () => {
   mitKopie((w) => {
-    const id = 'AP1-4-1-2';
+    const id = 'AP1-17-1-1';
     const datei = dateiVon(w, id);
     const vorher = lies(w, datei);
     setzeHinweis(w, id, 'Zeile 1\nZeile 2');

@@ -1,0 +1,31 @@
+AP1-4-1-2-K1 -> K1
+AP1-4-1-2-K2 -> K2 + K3
+AP1-4-1-2-K3 -> K3
+AP1-4-1-2-K6 -> K2
+AP1-4-1-2-K7 -> nachschlagen | Den Chipsatz musste man in keiner der elf Prüfungen erklären. Der AP1-Teil des Katalogs nennt das Motherboard, aber nicht den Chipsatz.
+AP1-4-1-2-K8 -> nachschlagen | Formfaktoren wie ATX waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-2-K9 -> nachschlagen | PCI Express und seine Lanes waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-2-K10 -> R7-K5 + R7-K4 + H6-K3 + nachschlagen | Leistung addieren, Reserve aufschlagen und das passende Netzteil wählen steht in R7-K5, der Wirkungsgrad in R7-K4, das Siegel 80 PLUS in H6-K3. Schutzschaltungen, Kühlung und Formfaktor des Netzteils waren in keiner der elf Prüfungen verlangt.
+AP1-4-1-2-K11 -> K4
+AP1-4-1-5-K1 -> K6
+AP1-4-1-5-K2 -> K6
+AP1-4-1-5-K3 -> K6
+AP1-4-1-5-K4 -> K7
+AP1-4-1-5-K5 -> H4-K1
+AP1-4-1-5-K6 -> K5
+AP1-4-1-5-K7 -> K3 + K6
+AP1-4-1-5-K8 -> K5 + nachschlagen | Strom trennen und ESD-Schutz stehen in K5. Den Ablauf eines Hardwaretauschs beim Kunden mit Datensicherung und Übernahme der Daten musste man in keiner der elf Prüfungen beschreiben.
+AP1-4-1-7-K1 -> K2 + nachschlagen | Was Takt und Kerne bedeuten, steht in K2. Warum der Takt kaum noch steigt, war in keiner der elf Prüfungen verlangt.
+AP1-4-1-7-K2 -> K4
+AP1-4-1-7-K3 -> nachschlagen | TDP und Turbo-Takt waren in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein Kenngrößen einer CPU.
+AP1-4-1-7-K4 -> K4
+AP1-4-1-7-K5 -> nachschlagen | In 2026H stand das Wort Benchmark-Software in einem Testprotokoll, erklären musste man es nicht. Der AP1-Teil des Katalogs nennt den Begriff nicht.
+AP1-4-1-7-K6 -> K4
+AP1-4-1-7-K7 -> K3
+AP1-4-1-7-K8 -> K3 + nachschlagen | Wie du die Zahl hinter DDR4 oder DDR5 vergleichst, steht in K3. Die Umrechnung in den echten Takt und die Latenz waren in keiner der elf Prüfungen verlangt.
+AP1-4-1-7-K9 -> nachschlagen | ECC-Speicher und RDIMM waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-8-K1 -> K1 + nachschlagen | Was Peripheriegeräte sind, steht in K1. Das EVA-Prinzip war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-4-1-8-K4 -> H2-K1
+AP1-4-1-8-K5 -> K2 + nachschlagen | Die Stufen L1 bis L3 stehen in K2. Register und die Rangfolge aller Speicher waren in keiner der elf Prüfungen verlangt.
+AP1-4-1-8-K7 -> nachschlagen | RISC, ARM und x86 waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-8-K8 -> K2 + nachschlagen | Kerne und Threads stehen in K2. Pipelining, Coprozessor und Mehrprozessorsysteme waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.

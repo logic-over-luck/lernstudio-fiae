@@ -128,7 +128,7 @@ export default {
         {
           nr: 'd',
           punkte: 4,
-          sp: ['AP1-4-1-4'],
+          sp: ['AP1-17-2-1'],
           text: 'Auf der Rückseite des Mini-PCs befinden sich verschiedene Anschlüsse. Ordnen Sie den Beschreibungen die passende Bezeichnung zu.\n\nAuswahl: HDMI, DisplayPort, USB-A, USB-C, RJ45, VGA, Klinke 3,5 mm',
           antwort: {
             art: 'tabelle',
@@ -158,7 +158,7 @@ export default {
         {
           nr: 'e',
           punkte: 3,
-          sp: ['AP1-12-3-3', 'AP1-4-3-3'],
+          sp: ['AP1-12-3-3', 'AP1-17-3-2'],
           text: 'Die alten Tower-PCs nehmen im Betrieb durchschnittlich 85 W auf, die neuen Mini-PCs 18 W. Alle 25 Arbeitsplätze laufen an 220 Arbeitstagen je 8 Stunden. Die Kanzlei zahlt 0,34 € je kWh.\n\nBerechnen Sie die jährliche Einsparung an elektrischer Energie in kWh und an Stromkosten in €.',
           antwort: {
             art: 'zahlen',

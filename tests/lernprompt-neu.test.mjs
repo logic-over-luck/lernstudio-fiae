@@ -26,7 +26,7 @@ const mitFest = ['AP1', 'PB1', 'PB2', 'WISO'].filter((r) => alle.some((s) => s.r
 const ohneFest = ['PB1', 'PB2', 'WISO'].filter((r) => !mitFest.includes(r));
 
 test('Jeder Stichpunkt eines Raums mit festen Prompts hat genau seinen Prompt, Wort für Wort wie die Datei', () => {
-  assert.equal(ap1.length, 80);
+  assert.equal(ap1.length, 75);
   assert.ok(mitFest.includes('AP1'));
   for (const r of mitFest) {
     for (const sp of alle.filter((s) => s.raum === r)) {
@@ -116,7 +116,7 @@ test('Wiederholung: Die Zahl der Aufgaben wächst mit der Zahl der Stichpunkte, 
   assert.ok(!einzeln.includes('mindestens zwei Aufgaben'));
   const groessen = new Set();
   for (const block of index.bloecke.values()) {
-    if (block.raum !== 'AP1' || block.sp.length < 2) continue;
+    if (!['AP1', 'PB1'].includes(block.raum) || block.sp.length < 2) continue;
     const { text, was } = promptBlock(block, index, stand(block.sp));
     assert.equal(was, 'Wiederholungs-Prompt', block.id);
     const zahl = Math.max(10, 2 * block.sp.length);
@@ -124,7 +124,7 @@ test('Wiederholung: Die Zahl der Aufgaben wächst mit der Zahl der Stichpunkte, 
     assert.ok(text.includes('Ein Urteil gibst du nur zu Stichpunkten ab, zu denen ich mindestens zwei Aufgaben beantwortet habe'), block.id);
     groessen.add(zahl);
   }
-  assert.ok(groessen.has(10) && groessen.has(16), [...groessen].join(','));
+  assert.ok(groessen.has(10) && groessen.has(12), [...groessen].join(','));
 });
 
 test('Wiederholung wie der Regelblock vom 26.11.2026: geprüft wird der Können-Satz, bewertet mit Punkten (WiSo: ganz oder gar nicht)', () => {

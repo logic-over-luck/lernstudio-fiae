@@ -93,6 +93,22 @@ export const TRAINER = [
     ],
   },
   {
+    id: 'hardware',
+    name: 'Hardware wie in der Prüfung',
+    kurz: 'Hardware',
+    icon: 'hard-drive',
+    text: 'PC-Bauteile, SSD, Anschlüsse, Geräteauswahl, Ergonomie, Umwelt',
+    modi: [
+      // Feste Aufgaben zum Bereich „Hardware und Arbeitsplatz“ (trainer/feste/hardware/); auch die Wiederholung über Aufgaben zieht daraus.
+      { id: 'pcteile', name: 'PC-Bauteile', sp: ['AP1-17-1-1'] },
+      { id: 'datentraeger', name: 'SSD & HDD', sp: ['AP1-17-1-2'] },
+      { id: 'anschluesse', name: 'Anschlüsse & Monitore', sp: ['AP1-17-2-1'] },
+      { id: 'geraetewahl', name: 'Geräte auswählen', sp: ['AP1-17-2-2'] },
+      { id: 'ergonomie', name: 'Ergonomie & Barrierefreiheit', sp: ['AP1-17-3-1'] },
+      { id: 'umwelt', name: 'Energie & Umwelt', sp: ['AP1-17-3-2'] },
+    ],
+  },
+  {
     id: 'zahlen',
     name: 'Zahlen & IT-Rechnen',
     kurz: 'Zahlen',

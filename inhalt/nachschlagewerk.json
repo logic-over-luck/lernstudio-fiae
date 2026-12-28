@@ -2718,12 +2718,543 @@
     "grund": "War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt als Zyklus nur PDCA."
   },
   {
-    "id": "AP1-1-5-3-K6",
+    "id": "AP1-4-1-2-K7",
     "raum": "AP1",
-    "titel": "Fehlersuche durch Austauschen von Komponenten",
-    "text": "Zuerst die Sicherheit: Rechner **ausschalten, vom Stromnetz trennen** und auf **ESD-Schutz** achten (ESD = elektrostatische Entladung, die Bauteile zerstören kann; deshalb Armband oder Erdung, Bauteile nur am Rand anfassen).\nDann gilt: **Immer nur eine Komponente ändern, danach testen.** Sonst weißt du nicht, welche Änderung geholfen hat.\nBeispiel mit zwei Speicherriegeln, der Rechner stürzt ab:\n- Nur Riegel 1 einsetzen, starten, testen.\n- Nur Riegel 2 einsetzen, starten, testen.\n- Tritt der Fehler nur mit Riegel 2 auf, ist er defekt.\n**Gegenprobe:** Riegel 2 in einem anderen Steckplatz oder Rechner testen – tritt der Fehler wieder auf, ist es sicher der Riegel und nicht der Steckplatz.",
-    "thema": "AP1-15-3-2",
-    "aus": "Testprotokoll für einen eingerichteten Arbeitsplatz",
-    "grund": "Den defekten Speicherriegel durch Tauschen zu finden brachte in 2026H 2 Punkte. Das gehört zum Arbeitsspeicher und steht deshalb nicht mehr bei der Qualität."
+    "titel": "Chipsatz auf dem Mainboard",
+    "text": "Der Chipsatz ist der **Verkehrsknoten des Mainboards**. Arbeitsspeicher und Grafikkarte hängen heute meist direkt am Prozessor, oft auch ein M.2-Steckplatz und einzelne USB-Anschlüsse; alles andere – SATA-Laufwerke, weitere PCIe-Steckplätze, USB, Netzwerk, Audio – läuft über den Chipsatz.\n- Er gibt den **Rahmen für die Ausstattung** vor: wie viele Anschlüsse höchstens möglich sind, welche Standards unterstützt werden, teils Übertaktung. Wie viele davon verbaut sind, entscheidet der Hersteller des Mainboards; er kann mit Zusatzchips weitere ergänzen.\n- Eingestellt wird er über das **BIOS/UEFI**, z. B. SATA-Modus oder abgeschaltete Anschlüsse.\n- Prozessor und Chipsatz müssen zueinander passen.\nBeispiel: Braucht ein Rechner mehr USB-Anschlüsse, als das Mainboard hat, hilft ein USB-Hub oder eine USB-Erweiterungskarte.",
+    "thema": "AP1-17-1-1",
+    "aus": "Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte und Netzteil",
+    "grund": "Den Chipsatz musste man in keiner der elf Prüfungen erklären. Der AP1-Teil des Katalogs nennt das Motherboard, aber nicht den Chipsatz."
+  },
+  {
+    "id": "AP1-4-1-2-K8",
+    "raum": "AP1",
+    "titel": "Formfaktor: Normmaße und Auswahl",
+    "text": "Ein **Formfaktor** ist eine am Markt durchgesetzte Norm für Maße, Form und Anschlüsse. Nur deshalb passt ein Mainboard von Hersteller A in ein Gehäuse von Hersteller B.\n- **ATX:** groß, viele Steckplätze für Speicher und Erweiterungskarten\n- **Micro-ATX:** etwas kleiner, weniger Steckplätze\n- **Mini-ITX:** sehr kompakt für kleine Rechner, meist nur ein Erweiterungssteckplatz\nAuch Netzteile haben Formfaktoren (ATX, kleiner SFX), die zum Gehäuse passen müssen.\nBeispiel: Für einen kleinen Rechner hinter dem Empfangstresen passt Mini-ITX – eine zweite Erweiterungskarte geht dann aber nicht mehr.",
+    "thema": "AP1-17-1-1",
+    "aus": "Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte und Netzteil",
+    "grund": "Formfaktoren wie ATX waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-2-K9",
+    "raum": "AP1",
+    "titel": "PCI Express und seine Lanes",
+    "text": "PCIe ist **kein gemeinsamer Bus**, sondern jedes Gerät bekommt eigene Leitungspaare (**Lanes**). Mehr Lanes heißt mehr Datenrate – bei gleicher Generation. Jede neue PCIe-Generation verdoppelt etwa die Rate je Lane, x4 mit PCIe 4.0 schafft also ungefähr so viel wie x8 mit PCIe 3.0.\n- **x16:** Grafikkarte\n- **x4:** NVMe-SSD (im M.2-Steckplatz)\n- **x1:** Netzwerk- oder Soundkarte\nEine x1-Karte läuft auch im x16-Steckplatz; umgekehrt nicht. Der Steckplatz liefert begrenzt Strom, starke Grafikkarten brauchen zusätzlich Stromkabel vom Netzteil.\nBeispiel: Eine 10-Gbit-Netzwerkkarte mit x4 braucht für die volle Datenrate einen freien Steckplatz, der mindestens x4 elektrisch anbindet (mit weniger Lanes läuft sie, aber langsamer) – ein langer Steckplatz kann elektrisch auch nur mit x1 oder x4 angeschlossen sein (steht im Handbuch).",
+    "thema": "AP1-17-1-1",
+    "aus": "Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte und Netzteil",
+    "grund": "PCI Express und seine Lanes waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-2-K10",
+    "raum": "AP1",
+    "titel": "Netzteilauswahl: Leistung, Wirkungsgrad, Schutz",
+    "text": "Das Netzteil versorgt alles – ein billiges kann bei einem Fehler die ganzen Komponenten beschädigen.\n- **Leistung mit Reserve:** Der Wirkungsgrad ist um etwa **50 % Last** am besten; dauernd an der Grenze wird das Netzteil ineffizient, warm und laut.\n- **Anschlüsse und Formfaktor** passend zu Mainboard, Grafikkarte und Gehäuse\n- **Wirkungsgrad:** hoch = weniger Abwärme und Stromkosten (Siegel 80 PLUS)\n- **Schutzschaltungen** gegen Überspannung, Überlast, Kurzschluss, Übertemperatur\n- **Kühlung:** aktiv mit Lüfter (oft erst ab Teillast), passiv lautlos, aber nur für kleinere Leistungen\nBeispiel: Komponenten brauchen 300 W → ein Netzteil um 500–600 W ist zu 50–60 % ausgelastet (300 ÷ 600 = 50 %) und läuft im effizienten Bereich.",
+    "thema": "AP1-17-1-1",
+    "aus": "Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte und Netzteil",
+    "grund": "Leistung addieren, Reserve aufschlagen und das passende Netzteil wählen steht in R7-K5, der Wirkungsgrad in R7-K4, das Siegel 80 PLUS in H6-K3. Schutzschaltungen, Kühlung und Formfaktor des Netzteils waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-1-2-Z1",
+    "raum": "AP1",
+    "titel": "Harvard-Architektur mit getrennten Speichern",
+    "text": "Harvard-Architektur (getrennte Speicher für Befehle und Daten).",
+    "thema": "AP1-17-1-1",
+    "aus": "Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte und Netzteil",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-2-Z2",
+    "raum": "AP1",
+    "titel": "KI-PC mit NPU",
+    "text": "KI-PC (Stand 10/2026): Eine NPU (Neural Processing Unit) ist ein stromsparender KI-Beschleuniger im Prozessor; für lokale KI-Anwendungen zählen NPU-Leistung (in TOPS), Arbeitsspeicher und Grafikspeicher (VRAM). Microsoft verlangt für „Copilot+-PCs“ eine NPU mit mindestens 40 TOPS, 16 GB RAM und 256 GB SSD.",
+    "thema": "AP1-17-1-1",
+    "aus": "Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte und Netzteil",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-5-K8",
+    "raum": "AP1",
+    "titel": "Hardwaretausch beim Kunden planen",
+    "text": "Ein Hardwaretausch geht schief, wenn man ohne Plan schraubt. Feste Reihenfolge:\n- **vorher:** Passt die neue Komponente (Sockel, Speichertyp, Anschlüsse, Treiber)? Daten des Kunden sichern – ein Datenverlust ist schlimmer als jede kaputte Hardware.\n- **tauschen:** Gerät stromlos machen, ESD-Schutz, Komponente einbauen und anschließen\n- **danach:** Startet das Gerät, kommen Strom und Netzwerk an, wird die Hardware erkannt?\n- **zum Schluss:** Daten übernehmen bzw. zurückspielen, Ergebnis mit dem Kunden abnehmen\nBeispiel: Vor dem Tausch der Festplatte eines Kunden-PCs sicherst du sein Benutzerprofil auf ein externes Laufwerk.",
+    "thema": "AP1-17-1-1",
+    "aus": "Hardware einbauen: Prozessor, Kühler, Arbeitsspeicher",
+    "grund": "Strom trennen und ESD-Schutz stehen in K5. Den Ablauf eines Hardwaretauschs beim Kunden mit Datensicherung und Übernahme der Daten musste man in keiner der elf Prüfungen beschreiben."
+  },
+  {
+    "id": "AP1-4-1-5-Z1",
+    "raum": "AP1",
+    "titel": "Stromanschlüsse am Mainboard",
+    "text": "Stromanschlüsse am Mainboard: 24-poliger ATX-Hauptstecker, 8-poliger (älter 4-poliger) Zusatzstecker für die CPU, 3- oder 4-polige Lüfteranschlüsse (4-polig mit Drehzahlregelung).",
+    "thema": "AP1-17-1-1",
+    "aus": "Hardware einbauen: Prozessor, Kühler, Arbeitsspeicher",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-7-K1",
+    "raum": "AP1",
+    "titel": "Mehr Kerne statt mehr Takt",
+    "text": "Ein **Taktgeber** gibt den Rhythmus vor; je Takt erledigt der Prozessor einen Arbeitsschritt. Die Taktfrequenz ist deshalb eine Kenngröße – aber nicht die einzige: Kerne, Cache und Architektur zählen genauso, ein neuerer Prozessor schafft je Takt mehr.\nDen Takt immer weiter zu erhöhen lohnt kaum: Energiebedarf und Abwärme steigen stark, Kühlung und Lüfterlärm werden zum Problem. Selbst im Turbo erreichen aktuelle Desktop-Prozessoren nur etwa 5 bis 6 GHz.\nDarum wird Leistung heute durch **Parallelisierung** gewonnen: mehr Kerne, die gleichzeitig arbeiten.\nBeispiel: Zwei Prozessoren mit 3,5 GHz können sehr unterschiedlich schnell sein – einer hat 4, der andere 12 Kerne.",
+    "thema": "AP1-17-1-1",
+    "aus": "Leistung von Prozessor und Arbeitsspeicher beurteilen",
+    "grund": "Was Takt und Kerne bedeuten, steht in K2. Warum der Takt kaum noch steigt, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-1-7-K3",
+    "raum": "AP1",
+    "titel": "TDP und Turbo-Takt",
+    "text": "- **TDP (Thermal Design Power):** die Wärme, die die Kühlung dauerhaft abführen können muss. Der Kühler – Luft, Wasser oder geschlossene All-in-one-Wasserkühlung – sollte deutlich mehr schaffen, als die TDP angibt. Intel nennt seit der 12. Core-Generation statt der TDP eine **Basis-** und eine **maximale Turbo-Leistung**.\n- **Turbo-Takt:** Nutzt ein Programm nur wenige Kerne, bleibt Spielraum bei Strom und Wärme. Der Prozessor taktet diese Kerne dann von selbst höher, bis eine Grenze für Leistung oder Temperatur erreicht ist.\nFolge: Ein schwacher Kühler kostet Leistung, weil der Prozessor den Turbo früher drosselt.\nBeispiel: Ein Notebook wird bei langer Last heiß und langsamer – es nimmt den Turbo zurück, um die Temperatur zu halten.",
+    "thema": "AP1-17-1-1",
+    "aus": "Leistung von Prozessor und Arbeitsspeicher beurteilen",
+    "grund": "TDP und Turbo-Takt waren in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein Kenngrößen einer CPU."
+  },
+  {
+    "id": "AP1-4-1-7-K5",
+    "raum": "AP1",
+    "titel": "Benchmark als Leistungsvergleich",
+    "text": "Datenblattwerte wie Takt oder Kernzahl sagen wenig über die echte Leistung. Vergleichbar wird sie durch **gleiche Tests unter gleichen Bedingungen**.\n- **Benchmark:** standardisierte Aufgabe, Ergebnis als Punktzahl oder Zeit – vergleichbar mit anderen Geräten derselben Klasse\nBeispiel: Zwei Notebook-Angebote vergleichst du über denselben Benchmark statt über die GHz-Angabe.",
+    "thema": "AP1-17-1-1",
+    "aus": "Leistung von Prozessor und Arbeitsspeicher beurteilen",
+    "grund": "In 2026H stand das Wort Benchmark-Software in einem Testprotokoll, erklären musste man es nicht. Der AP1-Teil des Katalogs nennt den Begriff nicht."
+  },
+  {
+    "id": "AP1-4-1-7-K8",
+    "raum": "AP1",
+    "titel": "DDR-Datenrate in MT/s und Latenz",
+    "text": "Die Datenrate von DDR-Speicher wird in MT/s angegeben (DDR überträgt zweimal je Takt, DDR5-4800 = 4.800 Millionen Transfers je Sekunde); die Latenz ist die Wartezeit bis zur Antwort, eine höhere Datenrate kann eine etwas höhere Latenz ausgleichen.\nBeispiel: DDR5-4800 mit CL40 und DDR5-6000 mit CL48 – die CL-Zahl (CAS-Latenz: Wartezeit in Takten) ist bei 6000 höher, die tatsächliche Wartezeit aber fast gleich (CL ÷ echter Takt, der die halbe Datenrate ist: 40 ÷ 2.400 MHz ≈ 16,7 ns, 48 ÷ 3.000 MHz = 16 ns). Der schnellere Riegel bringt also mehr Datenrate bei kaum anderer Wartezeit.",
+    "thema": "AP1-17-1-1",
+    "aus": "Leistung von Prozessor und Arbeitsspeicher beurteilen",
+    "grund": "Wie du die Zahl hinter DDR4 oder DDR5 vergleichst, steht in K3. Die Umrechnung in den echten Takt und die Latenz waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-1-7-K9",
+    "raum": "AP1",
+    "titel": "ECC-Speicher und RDIMM",
+    "text": "ECC-Arbeitsspeicher erkennt und korrigiert einzelne Bitfehler selbst während des Betriebs; er ist teurer, braucht Unterstützung durch Prozessor und Mainboard und steckt deshalb vor allem in Servern und Workstations, dort oft als registriertes Modul (RDIMM: ein Register auf dem Riegel entlastet den Speichercontroller, so sind mehr Riegel je Kanal möglich).\nBeispiel für ein Urteil: Für einen Datenbankserver lohnt sich ECC, weil ein unbemerkter Bitfehler Daten verfälschen kann. Für einen Büro-PC meist nicht: Prozessor und Mainboard unterstützen es oft gar nicht, und der Speicher ist teurer.",
+    "thema": "AP1-17-1-1",
+    "aus": "Leistung von Prozessor und Arbeitsspeicher beurteilen",
+    "grund": "ECC-Speicher und RDIMM waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-7-Z1",
+    "raum": "AP1",
+    "titel": "Server-Prozessoren, Coprozessoren und Strukturgröße",
+    "text": "Server-Prozessoren haben mehr Kerne, Cache, Speicherkanäle und PCIe-Lanes und unterstützen ECC und mehrere Prozessoren; Mehrprozessorsysteme und Coprozessoren (Grafik-, KI-Einheit) entlasten die CPU, per GPGPU rechnet die Grafikkarte gut parallelisierbare Aufgaben. Die Strukturgröße in Nanometern sagt etwas über Packungsdichte und Effizienz, ist zwischen Herstellern aber nicht direkt vergleichbar.",
+    "thema": "AP1-17-1-1",
+    "aus": "Leistung von Prozessor und Arbeitsspeicher beurteilen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-8-K1",
+    "raum": "AP1",
+    "titel": "EVA-Prinzip und Peripherie",
+    "text": "Jede Datenverarbeitung folgt dem Schema **Eingabe – Verarbeitung – Ausgabe**.\n- **Eingabe:** Tastatur, Maus, Scanner, Mikrofon, Sensor\n- **Verarbeitung:** in der **Zentraleinheit** = Prozessor + Arbeitsspeicher, gesteuert vom Programm und vom Betriebssystem; ihre Leistung prägt die des ganzen Rechners\n- **Ausgabe:** Bildschirm, Drucker, Lautsprecher\nAlles um die Zentraleinheit herum ist **Peripherie**. Externe Speicher (USB-Stick, Speicherkarte, externe SSD) lesen und schreiben – sie sind Ein- und Ausgabe zugleich. Dasselbe gilt für die Netzwerkkarte, die sendet und empfängt (das Lehrbuch führt das Netzwerk nur bei der Ausgabe). Ein arbeitsfähiger Rechner braucht mindestens ein Ein- und ein Ausgabegerät.\nBeispiel Kassensystem: Scanner liest den Barcode (E), der Rechner sucht den Preis (V), Display und Bondrucker zeigen ihn (A).",
+    "thema": "AP1-17-1-1",
+    "aus": "Wie ein Computer arbeitet: EVA, von Neumann, Prozessor und Speicher",
+    "grund": "Was Peripheriegeräte sind, steht in K1. Das EVA-Prinzip war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-8-K5",
+    "raum": "AP1",
+    "titel": "Cache-Stufen L1 bis L3",
+    "text": "Der Prozessor ist viel schneller als der Arbeitsspeicher. Müsste er jedes Mal auf den RAM warten, stünde er die meiste Zeit still. Deshalb gibt es eine **Speicherhierarchie**:\n- **Register** im Rechenwerk – winzig, sofort verfügbar\n- **L1-Cache** je Kern – klein, fast Prozessortempo\n- **L2-Cache** – größer, etwas langsamer\n- **L3-Cache** – noch größer, von allen Kernen gemeinsam genutzt\n- **Arbeitsspeicher**, dann **SSD/HDD** – groß, aber immer langsamer\nDer Prozessor sucht zuerst im schnellsten Speicher. Weil Programme dieselben Daten oft wiederverwenden, findet er sie meist schon dort.",
+    "thema": "AP1-17-1-1",
+    "aus": "Wie ein Computer arbeitet: EVA, von Neumann, Prozessor und Speicher",
+    "grund": "Die Stufen L1 bis L3 stehen in K2. Register und die Rangfolge aller Speicher waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-1-8-K7",
+    "raum": "AP1",
+    "titel": "RISC wie ARM gegen x86",
+    "text": "- **CISC (x86):** großer Befehlssatz mit vielen komplexen Befehlen – der klassische PC- und Serverprozessor.\n- **RISC (z. B. ARM):** wenige, einfache Befehle, die schnell und **sparsam** ausgeführt werden – lange Akkulaufzeit, wenig Wärme.\nDarum stecken ARM-Prozessoren in fast allen Smartphones und Tablets, in eingebetteten Geräten und inzwischen auch in Notebooks und Rechenzentren.\nDer Haken: Programme sind für einen **Befehlssatz** übersetzt. Ein x86-Programm läuft auf ARM nur nach Neuübersetzung oder über eine Emulation; fehlende Treiber z. B. für einen älteren Drucker können den Umstieg verhindern.",
+    "thema": "AP1-17-1-1",
+    "aus": "Wie ein Computer arbeitet: EVA, von Neumann, Prozessor und Speicher",
+    "grund": "RISC, ARM und x86 waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-8-K8",
+    "raum": "AP1",
+    "titel": "Pipelining und Formen der Parallelisierung",
+    "text": "Pipelining: Die Phasen mehrerer Befehle (holen, entschlüsseln, ausführen) laufen überlappend in Stufen, sodass im Idealfall in jedem Takt ein Befehl fertig wird.\nAbgrenzung:\n- **Multi-Threading:** ein Kern bearbeitet mehrere Threads und nutzt seine Rechenwerke besser aus.\n- **Coprozessor:** zusätzlicher Prozessor für Spezialaufgaben, z. B. Gleitkomma- oder Grafikberechnung.\n- **Multi-Prozessor:** mehrere eigenständige Prozessoren in einem System.\n- **Multi-Core:** mehrere Kerne auf einem Prozessor.",
+    "thema": "AP1-17-1-1",
+    "aus": "Wie ein Computer arbeitet: EVA, von Neumann, Prozessor und Speicher",
+    "grund": "Kerne und Threads stehen in K2. Pipelining, Coprozessor und Mehrprozessorsysteme waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-8-Z1",
+    "raum": "AP1",
+    "titel": "DRAM, SDRAM und Bussysteme",
+    "text": "DRAM speichert jedes Bit als Ladung in einem winzigen Kondensator, der regelmäßig aufgefrischt werden muss; SDRAM arbeitet im Takt des Speicherbusses. Ein Bus ist ein gemeinsamer Übertragungsweg (Daten-, Adress-, Steuerbus); heute sind statt des früheren Front Side Bus Punkt-zu-Punkt-Verbindungen wie PCIe üblich, der Speichercontroller sitzt in der CPU.",
+    "thema": "AP1-17-1-1",
+    "aus": "Wie ein Computer arbeitet: EVA, von Neumann, Prozessor und Speicher",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-8-Z2",
+    "raum": "AP1",
+    "titel": "Programmabarbeitung im Prozessor",
+    "text": "Programmabarbeitung im Prozessor: Das Steuerwerk holt die Befehle nacheinander aus dem Speicher, entschlüsselt sie und lässt sie vom Rechenwerk (ALU) ausführen; die Speicherverwaltung (MMU) übersetzt Adressen für den Zugriff auf den Arbeitsspeicher, der Cache hält häufig gebrauchte Befehle und Daten bereit.",
+    "thema": "AP1-17-1-1",
+    "aus": "Wie ein Computer arbeitet: EVA, von Neumann, Prozessor und Speicher",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-3-K7",
+    "raum": "AP1",
+    "titel": "eMMC-Speicher gegen SSD und HDD",
+    "text": "Neben HDD und SSD findest du in günstigen Geräten **eMMC**:\n- Flash-Speicher wie in der SSD, aber **auf die Platine gelötet**\n- günstig, sparsam, klein – aber langsamer als eine SSD und mit wenig Kapazität\n- kein Tausch, kein Aufrüsten\nZum Vergleich: **HDD** günstig je Gigabyte, aber langsam und mit Mechanik; **SSD** schnell, leise, teurer je Gigabyte.\nBeispiel: Ein Billig-Notebook mit 64 GB eMMC ist nach einigen Updates voll – für den Büroalltag ist eine SSD die bessere Wahl.",
+    "thema": "AP1-17-1-2",
+    "aus": "Datenspeicher: HDD und SSD",
+    "grund": "eMMC-Speicher war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-3-K8",
+    "raum": "AP1",
+    "titel": "HDD-Leistung, Bauformen, Flash-Zelltypen",
+    "text": "HDD-Leistung hängt von Zugriffszeit (Kopfbewegung und Drehwartezeit, bis die gesuchte Stelle unter dem Kopf liegt), Drehzahl und Schnittstelle ab; Bauformen 3,5 Zoll (Desktop-HDD), 2,5 Zoll (Notebook-HDD, SATA-SSD), M.2; Hybridlaufwerke (SSHD) kombinieren eine HDD mit einem kleinen Flash-Speicher als Cache. Flash-Zellen speichern 1 bis 4 Bit (SLC 1, MLC 2, TLC 3, QLC 4): mehr Bit je Zelle heißt mehr Kapazität und günstiger, aber weniger Schreibzyklen und langsameres Schreiben.",
+    "thema": "AP1-17-1-2",
+    "aus": "Datenspeicher: HDD und SSD",
+    "grund": "Die Bauformen 2,5 Zoll und M.2 stehen in K3. Drehzahl, Zugriffszeit, Hybridlaufwerke und Flash-Zelltypen waren in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein Kenngrößen von SSD und HDD."
+  },
+  {
+    "id": "AP1-4-1-4-K1",
+    "raum": "AP1",
+    "titel": "Peripheriegeräte: Ein- oder Ausgabe",
+    "text": "**Peripheriegeräte** sind alle Geräte außerhalb der Zentraleinheit (Prozessor und Arbeitsspeicher). Frag: Geht die Information **in** den Rechner oder **heraus**?\n- **Eingabe:** Tastatur, Maus, Scanner, Mikrofon, Webcam.\n- **Ausgabe:** Monitor, Drucker, Lautsprecher.\n- **Beides:** Multifunktionsgerät (druckt und scannt), Touchscreen.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Eine Einteilung in Ein- und Ausgabegeräte war in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das Wort Peripheriegeräte."
+  },
+  {
+    "id": "AP1-4-1-4-K2",
+    "raum": "AP1",
+    "titel": "Anschlüsse und Logos am Bild erkennen",
+    "text": "- **RJ45:** rechteckig mit Rastnase, acht Kontakte – Netzwerkkabel.\n- **USB Typ A:** flach-rechteckig, passt nur in einer Richtung.\n- **USB Typ C:** klein, abgerundet, beidseitig steckbar.\n- **HDMI:** flach, an einer Längsseite **beide** Ecken abgeschrägt.\n- **DisplayPort:** flach, nur **eine** Ecke abgeschrägt.\n- **DVI:** breit, viele Kontakte in drei Reihen, wird verschraubt.\n- **Kaltgerätebuchse:** dreipolig, rechteckig mit abgeschrägten Ecken – Stromkabel von PC, Monitor, Drucker.\nAufgedruckte Zeichen helfen beim Erkennen:\n- **Blitz** neben einer USB-C-Buchse: **Thunderbolt** (Daten, Bild und Strom, z. B. zum Verketten von Monitoren).\n- **„SS“ mit Pfeil**: SuperSpeed-USB, „SS“ = 5 Gbit/s, **„SS10“** = 10 Gbit/s; neuere Logos nennen die Rate direkt („USB 40Gbps“).",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Buchsen, Blitz und der Aufdruck „SS“ stehen in K1 und K2. Welche Datenrate zu Aufdrucken wie „SS10“ gehört, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-1-4-K6",
+    "raum": "AP1",
+    "titel": "USB-C und USB-Versionen mit Datenraten",
+    "text": "**Typ-C ist nur die Steckerform** – klein und beidseitig steckbar. Was darüber läuft, bestimmt die **Version**:\n- USB 2.0: 480 Mbit/s\n- USB 3.2 Gen 1 / Gen 2 / Gen 2x2: 5 / 10 / 20 Gbit/s (Gen 2x2 nur mit Typ-C)\n- USB4: 40 Gbit/s, USB4 Version 2.0: 80 Gbit/s\n- Thunderbolt 3 und 4: 40 Gbit/s, Thunderbolt 5: 80 Gbit/s\n- Strom: USB 2.0 2,5 W, USB 3.x 4,5 W, **Power Delivery** über Typ-C bis 100 W, erweitert bis 240 W\nDeshalb die Vorteile von USB-C gegenüber USB 3 mit Typ-A-Stecker: **beidseitig steckbar**, **ermöglicht höhere Datenraten** (20 Gbit/s und mehr, USB4 und Thunderbolt ab Version 3 gibt es nur mit Typ-C) und **mehr Leistung** zur Stromversorgung, dazu das Bildsignal.\nAber: Ein Gerät mit Typ-C-Stecker kann trotzdem nur USB 2.0 können.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Die Vorteile von USB-C und der Unterschied zwischen Form und Version stehen in K3. Die Datenraten der einzelnen USB- und Thunderbolt-Versionen und die Wattzahlen von Power Delivery waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-4-K8",
+    "raum": "AP1",
+    "titel": "Bildanschlüsse VGA, DVI, HDMI, DisplayPort",
+    "text": "- **VGA:** analog, blauer 15-poliger Stecker – Bildqualität leidet, nur noch an alten Geräten\n- **DVI:** digital, nur Bild, kein Ton – an älteren Monitoren (die Variante DVI-I führt zusätzlich das analoge VGA-Signal mit)\n- **HDMI:** digital, Bild und Ton – Fernseher, Beamer, Monitore\n- **DisplayPort:** digital, Bild und Ton, hohe Auflösungen und Bildraten, **Verketten** mehrerer Monitore (Daisy Chaining); auch über USB-C übertragbar\nBeispiel: Ein Konferenzraum-Beamer mit Lautsprecher braucht HDMI oder DisplayPort, denn über DVI käme kein Ton an.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Was DVI, HDMI und DisplayPort übertragen, steht in K1. VGA war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-4-K9",
+    "raum": "AP1",
+    "titel": "Notebook-Arbeitsplatz über ein USB-C-Dock",
+    "text": "**USB-C** ist zunächst nur eine Steckerform (beidseitig steckbar). Was darüber läuft, hängt von der Ausführung ab:\n- **Daten** – bis zu USB4- bzw. Thunderbolt-Raten\n- **Bild** – DisplayPort-Signal für Monitore\n- **Strom** – per Power Delivery bis 100 W, erweitert 240 W\nEin **Hub** oder eine **Dockingstation** nimmt das eine Kabel und stellt viele Anschlüsse bereit: USB, HDMI/DisplayPort, LAN, Kartenleser – und lädt das Notebook zugleich.\nIn der EU ist USB-C als einheitlicher Ladeanschluss vorgeschrieben (Smartphones, Tablets usw. seit Ende 2024, Notebooks seit 2026).\nBeispiel: Ankommen, ein Kabel einstecken – Monitor, Tastatur, Netzwerk und Strom sind da.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Dass ein USB-C-Kabel zur Dockingstation reicht, steht in K3. Einzelheiten zu Power Delivery und die EU-Regel zum Ladeanschluss waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-4-K10",
+    "raum": "AP1",
+    "titel": "Mehrere Monitore an einem Rechner",
+    "text": "Prüfe in dieser Reihenfolge:\n- **Bildausgänge zählen:** Wie viele HDMI-, DisplayPort- oder USB-C-Ausgänge mit Bildsignal hat die Grafikkarte bzw. das Notebook? Unterstützt die Grafik so viele Monitore gleichzeitig?\n- **Dockingstation:** stellt zusätzliche Bildausgänge bereit – vorausgesetzt, der USB-C- bzw. Thunderbolt-Anschluss des Notebooks liefert ein Bildsignal (DisplayPort-Modus). Eine Dockingstation mit eigener USB-Grafik arbeitet dagegen wie ein USB-Grafikadapter.\n- **Verketten (Daisy Chaining):** über DisplayPort oder USB-C, wenn Grafik und Monitore es unterstützen.\n- **USB-Grafikadapter:** Notlösung, wenn sonst nichts geht.\nBeispiel: Ein Notebook mit einem HDMI-Ausgang soll zwei externe Monitore treiben – mit einer Dockingstation über USB-C klappt es.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Das Verketten steht in K4. Bildausgänge zählen, Dockingstation oder USB-Grafikadapter für weitere Monitore wählen musste man in keiner der elf Prüfungen."
+  },
+  {
+    "id": "AP1-4-1-4-K11",
+    "raum": "AP1",
+    "titel": "Scannerarten und ihre Funktionen",
+    "text": "Scanner: Flachbett für Einzelvorlagen, Dokumentenscanner mit Einzug und Duplex für große Mengen, mobile Scanner für den Außendienst; dazu Texterkennung und Netzwerkfähigkeit.\nBeispiel: Einzelne Vorlagen oder gebundene Bücher → Flachbett. Täglich Belegstapel in der Buchhaltung → Dokumentenscanner mit Einzug, Duplex (beide Seiten in einem Durchgang), Texterkennung (OCR) und Netzwerkanschluss. Außendienst → mobiler Scanner.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Scannerarten waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur allgemein Peripheriegeräte."
+  },
+  {
+    "id": "AP1-4-1-4-K12",
+    "raum": "AP1",
+    "titel": "Tastaturen nach Einsatz und Bauart",
+    "text": "Tastaturen nach Einsatz wählen (Nummernblock, Makrotasten; Kabel, Funk oder Bluetooth); Rubberdome-Tastaturen sind leise und günstig, mechanische haben je Taste einen Schalter und halten deutlich länger.\nBeispiel: In der Buchhaltung mit vielen Zahleneingaben eine Tastatur mit Nummernblock; im Großraumbüro eher eine leise Rubberdome-Tastatur.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "Tastaturen nach Bauart waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur eine breitere Tastatur als Hilfe zur Barrierefreiheit."
+  },
+  {
+    "id": "AP1-4-1-4-Z1",
+    "raum": "AP1",
+    "titel": "Druckerklassen und Spezialdrucker",
+    "text": "Druckerklassen: Arbeitsplatz- und Multifunktionsgerät, Abteilungsdrucker, Hochleistungssystem mit Freigabe per Code oder Karte. Tinte trocknet bei seltener Nutzung ein, Laser braucht Aufwärmzeit und erzeugt Feinstaub; Spezialdrucker sind Nadel- (Durchschläge), Thermotransfer- (Etiketten) und Großformatdrucker.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-4-Z2",
+    "raum": "AP1",
+    "titel": "Reaktionszeit, LCD- und OLED-Technik",
+    "text": "Monitore: Reaktionszeit (wie schnell ein Pixel umschaltet, wichtig bei schnellen Bewegungen); LCD-Pixel steuern das Licht einer LED-Hintergrundbeleuchtung, OLED-Pixel leuchten selbst.",
+    "thema": "AP1-17-2-1",
+    "aus": "Peripheriegeräte und Anschlüsse",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-1-K8",
+    "raum": "AP1",
+    "titel": "Desktop-PC gegen Workstation",
+    "text": "Beide stehen fest am Platz – der Unterschied liegt in der **Leistung für rechenintensive Fachanwendungen**.\n- **Desktop-PC:** Standardausstattung, integrierte Grafik, Arbeitsspeicher für Office, E-Mail, Warenwirtschaft.\n- **Workstation:** viele schnelle Kerne, deutlich mehr Arbeitsspeicher, oft ECC-Speicher gegen Rechenfehler, eine starke Grafikkarte, deren Treiber für CAD- oder Videoprogramme zertifiziert sind, dazu ein kräftiges Netzteil.\nBeispiel: Die Konstruktionsabteilung bekommt Workstations für CAD, die Buchhaltung Desktop-PCs.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "Das Wort Workstation war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Welche Ausstattung CAD und Videoschnitt brauchen, gehört zum Thema über Prozessor, Arbeitsspeicher und Mainboard."
+  },
+  {
+    "id": "AP1-4-1-1-K9",
+    "raum": "AP1",
+    "titel": "Thin Clients: Vorteile und Grenzen",
+    "text": "Der Thin Client arbeitet mit einem **Terminalserver**: Die Anwendung läuft dort (oft in einer virtuellen Maschine), der Thin Client schickt nur Eingaben und zeigt das Bild an.\nDaraus folgen die Vorteile:\n- **wenig Netzlast** – auch im Homeoffice mit langsamer Leitung nutzbar\n- **wenig Energie und Wartung** – Updates nur auf dem Server, Geräte schnell betriebsbereit\n- **Daten zentral** – besserer Datenschutz, zentrale Sicherung, ohne USB-Speicher kaum Angriffsfläche\n- **Altgeräte** lassen sich als Thin Client weiter betreiben (Green IT)\nNachteile: Fällt Netz oder Server aus, steht jeder Platz still; bei hoher Netzlast ruckelt die Bedienung.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "Vorteile und Nachteil eines Thin Clients stehen in K2. Alte PCs als Thin Client weiterzuverwenden und die Verzögerung bei hoher Netzlast waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-1-1-K11",
+    "raum": "AP1",
+    "titel": "Thin Client, Zero Client, Cloud Client",
+    "text": "Bei allen drei Varianten laufen Programme und Daten auf Servern; zum Arbeitsplatz wird nur die Benutzeroberfläche übertragen, das Gerät dient vor allem der Ein- und Ausgabe.\n- **Thin Client:** schlankes Gerät mit einem minimalen eigenen Betriebssystem, das die Verbindung zum Server herstellt.\n- **Zero Client:** noch weniger eigene Technik – kein eigenes Betriebssystem und kein lokaler Speicher, nur Firmware für die Verbindung zum Server.\n- **Cloud Client:** bezieht Anwendungen und Daten über das Internet von Servern in der Cloud statt von einem Server im eigenen Netz.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "Der Thin Client steht in K2. Zero Client und Cloud Client waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-1-K12",
+    "raum": "AP1",
+    "titel": "Begriff Konfiguration erklären",
+    "text": "Konfiguration: die auf einen Einsatzzweck abgestimmte Zusammenstellung und Einstellung von Hardware, Betriebssystem und Anwendungen.\n- **Ist-Konfiguration:** der vorgefundene Zustand.\n- **Soll-Konfiguration:** der für den Einsatzzweck geforderte Zustand.\nDer Abgleich von Ist und Soll zeigt, was geändert oder beschafft werden muss.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "Den Begriff Konfiguration und den Unterschied zwischen Ist- und Soll-Konfiguration musste man in keiner der elf Prüfungen erklären. Der AP1-Teil des Katalogs nennt das Konfigurieren nur als Tätigkeit."
+  },
+  {
+    "id": "AP1-4-1-1-Z1",
+    "raum": "AP1",
+    "titel": "Cloud Client und Thin-Client-Alternativen",
+    "text": "Zero Client (ohne lokalen Speicher, ganz vom Server abhängig) und Cloud Client (bezieht den Desktop als Dienst, DaaS). Als Thin Client taugen auch Mini-PC, PC-Stick oder Einplatinenrechner, alte PCs lassen sich per Software zum Thin Client umrüsten.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-1-Z2",
+    "raum": "AP1",
+    "titel": "Arbeitsplatztypen und ihre Anforderungen",
+    "text": "Arbeitsplatztypen (Büro, Großraum, Workstation, Homeoffice, Außendienst, Empfang) gewichten Leistung, Robustheit, Gesundheitsschutz, Umwelt und Sicherheit unterschiedlich.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-1-Z3",
+    "raum": "AP1",
+    "titel": "Mini-PC, Barebone und Business-Geräte",
+    "text": "Weitere stationäre Bauformen: Mini-PC und Barebone (ausbaufähiges Grundgerät). Business-Geräte bieten TPM-Chip als Schlüsselspeicher, Kensington-Schloss, Dockingstation und lange Garantie mit Vor-Ort-Service.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-1-Z4",
+    "raum": "AP1",
+    "titel": "Notebook-Arten und Kaufkriterien",
+    "text": "Notebook-Arten: Ultrabook (flach, lange Akkulaufzeit), Convertible und Detachable (Tablet-Modus), Chromebook, robustes Outdoor-Notebook, Workstation-Notebook. Beim Kauf zählen Gewicht, Akkulaufzeit, Display und ob der Speicher verlötet ist.",
+    "thema": "AP1-17-2-2",
+    "aus": "Geräteklassen und Arbeitsplatzsysteme auswählen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-1-6-K2",
+    "raum": "AP1",
+    "titel": "Kamera-Ausstattung nach Einsatzort",
+    "text": "- **Wetterfestes Gehäuse (z. B. IP66):** staubdicht und gegen starkes Strahlwasser geschützt – nötig für eine Kamera im Freien.\n- **Infrarot:** liefert auch bei **Dunkelheit** ein Bild – z. B. für die Überwachung nachts.\n- **Weitwinkelobjektiv:** überblickt einen großen Bereich, z. B. einen Hof; **Zoomobjektiv:** zeigt einen entfernten Bereich groß, z. B. eine Einfahrt.",
+    "thema": "AP1-17-2-2",
+    "aus": "Monitor, Drucker, Kameras, Sensoren und Kennzeichnung auswählen",
+    "grund": "Infrarot, Heizung und wetterfestes Gehäuse stehen in K9. Die Schutzart IP66 und die Wahl zwischen Weitwinkel und Zoom waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-1-6-K5",
+    "raum": "AP1",
+    "titel": "Monitor nach Kenngrößen auswählen",
+    "text": "Wähle den Monitor nach der **Arbeitsaufgabe** und vergleiche:\n- **Diagonale und Auflösung:** Full HD (FHD, 1.920 × 1.080) reicht fürs Büro bis etwa 24 Zoll; WQHD (2.560 × 1.440) oder 4K (3.840 × 2.160) für CAD, Grafik oder viele Fenster nebeneinander.\n- **Seitenverhältnis:** meist 16:9, für Tabellen und Code auch 16:10 oder breiter.\n- **Paneltyp:** IPS farbtreu mit weitem Blickwinkel, VA kontrastreich, TN schnell und günstig, aber blickwinkelabhängig, OLED selbstleuchtend mit echtem Schwarz.\n- **Bildwiederholrate:** 60 Hz fürs Büro, 120 Hz und mehr für schnelle Bewegungen.\n- **Helligkeit und Kontrast**, **Anschlüsse** (HDMI, DisplayPort, USB-C) und **Verstellbarkeit** (Höhe, Neigung, Drehung).\nBeispiel: Für CAD ein 27-Zoll-WQHD-Monitor mit IPS-Panel und Höhenverstellung statt eines kleinen Full-HD-Monitors mit TN-Panel.",
+    "thema": "AP1-17-2-2",
+    "aus": "Monitor, Drucker, Kameras, Sensoren und Kennzeichnung auswählen",
+    "grund": "Auflösung, Diagonale und Anschlüsse stehen in K6. Die Höhenverstellung gehört zur Ergonomie. Paneltypen, Bildwiederholrate, Helligkeit und Kontrast waren in keiner der elf Prüfungen verlangt. In 2023F stand „IPS“ nur im Material."
+  },
+  {
+    "id": "AP1-4-1-6-K6",
+    "raum": "AP1",
+    "titel": "Drucker und Multifunktionsgerät nach Kenngrößen",
+    "text": "Wähle Drucker oder Multifunktionsgerät nach **Menge und Art** der Dokumente:\n- **Geschwindigkeit:** Seiten je Minute beim Drucken und Scannen\n- **Auflösung:** in dpi\n- **Duplex:** beidseitig drucken bzw. scannen\n- **Netzwerk:** LAN oder WLAN, damit mehrere Plätze das Gerät nutzen\n- **Kosten:** Seitenpreis (Toner bzw. Tinte, Wartung) und **Gesamtkosten** über die Nutzungsdauer – nicht nur der Kaufpreis\n- **Drucktechnik:** Laser ist schnell und günstig je Seite, Tinte günstig in der Anschaffung und farbstark, aber teurer je Seite\nBeispiel: 1.000 Seiten im Monat über 36 Monate – Gerät A (400 €, 2 Cent je Seite) kostet 400 € + 1.000 × 36 × 0,02 € = 1.120 €, Gerät B (150 €, 6 Cent je Seite) 150 € + 1.000 × 36 × 0,06 € = 2.310 €.\nFragt die Aufgabe nach den Kosten je Monat: Kaufpreis ÷ Nutzungsmonate + Seiten je Monat × Seitenpreis + Wartung je Monat.",
+    "thema": "AP1-17-2-2",
+    "aus": "Monitor, Drucker, Kameras, Sensoren und Kennzeichnung auswählen",
+    "grund": "Tempo, dpi, Kosten und Drucktechnik stehen in K6, die Kostenrechnung in R1-K1. Duplex und Netzwerkanschluss als Merkmale eines Druckers waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-6-K7",
+    "raum": "AP1",
+    "titel": "NFC als RFID-Variante",
+    "text": "NFC ist eine RFID-Variante mit sehr kurzer Reichweite (etwa 10 cm, 13,56 MHz) für bewusst nahen Austausch wie kontaktloses Bezahlen oder Koppeln; RFID-Tags lassen sich je nach Bauart über Zentimeter bis viele Meter lesen.\nSo beurteilst du es: Soll der Austausch nur bei bewusstem Hinhalten passieren (Bezahlen, Zutritt, Koppeln), passt NFC. Sollen Dinge aus der Entfernung erfasst werden (Inventur, Lager), passt RFID mit größerer Reichweite.",
+    "thema": "AP1-17-2-2",
+    "aus": "Monitor, Drucker, Kameras, Sensoren und Kennzeichnung auswählen",
+    "grund": "NFC war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-1-6-Z1",
+    "raum": "AP1",
+    "titel": "Asset-Tag, Service-Tag, Industrie 4.0",
+    "text": "Asset-Tag und Service-Tag zur Inventarisierung; Industrie 4.0 und MQTT.",
+    "thema": "AP1-17-2-2",
+    "aus": "Monitor, Drucker, Kameras, Sensoren und Kennzeichnung auswählen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-3-1-K6",
+    "raum": "AP1",
+    "titel": "Ergonomische Monitoraufstellung und Halterung",
+    "text": "Ein Monitor ist nur ergonomisch, wenn er sich an den Menschen anpassen lässt – nicht umgekehrt.\n- **Höhe:** oberste Bildschirmzeile höchstens auf Augenhöhe\n- **Tilt:** nach vorn und hinten neigen, gegen Spiegelungen und für eine entspannte Kopfhaltung\n- **Swivel:** zur Seite drehen, etwa um Kollegen etwas zu zeigen\n- **Pivot:** ins Hochformat drehen – praktisch für lange Dokumente und Quellcode\n- **VESA-Halterung:** genormte Bohrungen für Monitorarm oder Wandhalter\n- **Sehabstand:** größer bei größerer Diagonale\nBeispiel: Ein starrer Monitor ohne Höhenverstellung auf einem niedrigen Tisch zwingt zu gebeugter Haltung – Monitorarm oder verstellbarer Fuß lösen das.",
+    "thema": "AP1-17-3-1",
+    "aus": "Ergonomie am Arbeitsplatz",
+    "grund": "Höhe und Aufstellung des Bildschirms stehen in K1. Die Fachwörter Tilt, Swivel, Pivot und VESA-Halterung waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-3-1-K7",
+    "raum": "AP1",
+    "titel": "Bildschirmgeräte nach ArbStättV Anhang 6",
+    "text": "Die **Arbeitsstättenverordnung** (Anhang 6) stellt Anforderungen an die Geräte eines Bildschirmarbeitsplatzes:\n- **Bildschirm:** frei und leicht dreh- und neigbar, reflexionsarm, scharfes und flimmerfreies Bild; Zeichengröße, Helligkeit und Kontrast einstellbar; Größe passend zur Aufgabe.\n- **Tastatur:** vom Bildschirm getrennt, neigbar, reflexionsarm, gut lesbar beschriftet.\n- **Tragbare Geräte:** reflexionsarmer Bildschirm; ohne getrennte Tastatur (z. B. Tablet) nur **kurzzeitig** oder wenn die Aufgabe mit **keinem anderen Bildschirmgerät** erledigt werden kann.\nDarum ist ein Tablet allein kein Bildschirmarbeitsplatz. Pflichten des Arbeitgebers und die Paragraphen selbst lernst du in WiSo.",
+    "thema": "AP1-17-3-1",
+    "aus": "Ergonomie am Arbeitsplatz",
+    "grund": "Warum ein Notebook eine getrennte Tastatur braucht, steht in K2. Warum ein Tablet als Bildschirmarbeitsplatz nicht reicht (2023H), steht in H3-K5. Den Wortlaut der Arbeitsstättenverordnung musste man dafür nicht kennen, und er steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-3-2-K5",
+    "raum": "AP1",
+    "titel": "Hilfsmittel für blinde Beschäftigte",
+    "text": "Wer den Bildschirm nicht sehen kann, braucht einen anderen Weg zu den Inhalten:\n- **Screenreader:** liest Bildschirminhalt, Menüs und Texte per Sprachausgabe vor\n- **Braillezeile:** Leiste unter der Tastatur, deren Stifte den Text der aktuellen Zeile in Blindenschrift (Braille) ertastbar machen\n- **Braille-Tastatur und Braille-Drucker:** Eingabe und Ausdruck in Blindenschrift\n- **Vergrößerung** (Bildschirmlupe) und Vorlesegeräte für stark Sehbehinderte\nVoraussetzung: Programme und Webseiten müssen barrierefrei gebaut sein, sonst kann der Screenreader nichts vorlesen.",
+    "thema": "AP1-17-3-1",
+    "aus": "Barrierefreiheit durch Hardware und Einstellungen",
+    "grund": "Braillezeile und Lautsprecher stehen in K4, der Screenreader in K5. Braille-Tastatur und Braille-Drucker waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-3-2-K6",
+    "raum": "AP1",
+    "titel": "Gesetzliche Grundlagen der Barrierefreiheit",
+    "text": "- **BITV 2.0** (Barrierefreie-Informationstechnik-Verordnung): deutsche Verordnung für barrierefreie IT öffentlicher Stellen\n- **EN 301 549:** europäische Norm mit den technischen Anforderungen\n- **WCAG 2.1:** internationale Richtlinien für barrierefreie Webinhalte\n- **Arbeitsstättenverordnung:** verlangt barrierefreie Arbeitsplätze, wenn Menschen mit Behinderung beschäftigt werden\nEN 301 549 und WCAG sind technische Standards, keine Gesetze; die BITV verweist auf sie.",
+    "thema": "AP1-17-3-1",
+    "aus": "Barrierefreiheit durch Hardware und Einstellungen",
+    "grund": "Gesetze und Normen zur Barrierefreiheit waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das Stichwort Barrierefreiheit, keine Vorschriften."
+  },
+  {
+    "id": "AP1-4-3-2-K7",
+    "raum": "AP1",
+    "titel": "Rechtsgrundlagen der Barrierefreiheit zuordnen",
+    "text": "Rechtsgrundlagen der Barrierefreiheit: Behindertengleichstellungsgesetz und BITV 2.0 für öffentliche Stellen (des Bundes; die Länder haben gleichartige eigene Regeln), Arbeitsstättenverordnung für barrierefreie Arbeitsplätze, WCAG bzw. die europäische Norm als technischer Maßstab. Seit 28.06.2025 verpflichtet außerdem das Barrierefreiheitsstärkungsgesetz (BFSG) viele private Anbieter, z. B. Onlineshops.",
+    "thema": "AP1-17-3-1",
+    "aus": "Barrierefreiheit durch Hardware und Einstellungen",
+    "grund": "Die Zuordnung der Rechtsgrundlagen war in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das Stichwort Barrierefreiheit, keine Vorschriften."
+  },
+  {
+    "id": "AP1-4-3-2-Z1",
+    "raum": "AP1",
+    "titel": "Barrierefreiheitsstärkungsgesetz (BFSG) und WCAG",
+    "text": "Barrierefreiheitsstärkungsgesetz (BFSG): Seit 28.6.2025 müssen viele Produkte und Dienste für Verbraucher barrierefrei sein; Maßstab für Webseiten sind die WCAG 2.1/2.2.",
+    "thema": "AP1-17-3-1",
+    "aus": "Barrierefreiheit durch Hardware und Einstellungen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-3-3-K3",
+    "raum": "AP1",
+    "titel": "Beispiele für Energie- und Umweltsiegel",
+    "text": "- **EU-Energielabel:** Pflicht, Effizienzklassen von A (sehr gut) bis G – z. B. für Monitore und seit 2025 auch für Smartphones und Tablets.\n- **Blauer Engel:** Umweltzeichen der Bundesregierung.\n- **TCO Certified:** berücksichtigt auch Ergonomie und soziale Verantwortung bei der Herstellung.\n- **80 PLUS:** für Netzteile mit mindestens 80 % Wirkungsgrad (Anteil der aufgenommenen Leistung, der beim Rechner ankommt; der Rest wird Wärme), Stufen wie Bronze, Silber, Gold, Platinum.\n- **Energy Star:** von der US-Umweltbehörde, für sparsame Bürogeräte; in der EU seit 2018 nicht mehr offiziell, weil das Abkommen zwischen EU und USA ausgelaufen ist.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "EU-Energielabel, 80 PLUS, Blauer Engel und TCO Certified stehen in K3. Der Energy Star war in keiner der elf Prüfungen verlangt und gilt in der EU seit 2018 nicht mehr offiziell."
+  },
+  {
+    "id": "AP1-4-3-3-K8",
+    "raum": "AP1",
+    "titel": "Umweltzeichen: was sie jeweils prüfen",
+    "text": "Siegel sind unterschiedlich **aussagekräftig** – frag, was geprüft wird und von wem.\n- **TCO Certified:** unabhängige Prüfung; Ergonomie, Energie, Schadstoffe, Recycling und Arbeitsbedingungen in der Herstellung – über den ganzen Lebenszyklus\n- **EU Ecolabel** (Blume) und **Blauer Engel:** umweltverträglich, geringe Belastung für Gesundheit und Umwelt\n- **Energy Star:** nur Energieverbrauch und Sparfunktionen; in der EU seit 2018 kaum noch von Bedeutung\n- **EU-Energielabel:** Pflichtkennzeichnung der Energieeffizienzklasse, z. B. bei Monitoren\nBeispiel: Bei einer Ausschreibung mit Nachhaltigkeitsanspruch ist TCO Certified aussagekräftiger als ein Energy-Star-Logo.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "Dass Blauer Engel und TCO Certified mehr prüfen als den Strom, steht in K3. Der genaue Vergleich der Umweltzeichen war in keiner der elf Prüfungen verlangt, der Katalog nennt nur allgemein Gütesiegel für Energieeffizienz."
+  },
+  {
+    "id": "AP1-4-3-3-K9",
+    "raum": "AP1",
+    "titel": "Aufrüsten, Weiterverwenden oder Neubeschaffen",
+    "text": "Bei Endgeräten wie Notebook und Smartphone entsteht die meiste Umweltlast bei der **Herstellung** (bei Servern im Dauerbetrieb überwiegt der Stromverbrauch). Jedes Jahr längere Nutzung spart deshalb Ressourcen.\n- **Aufrüsten:** mehr RAM oder SSD statt HDD – günstig, oft spürbar schneller (aufrüstbare Geräte schon beim Kauf bevorzugen)\n- **Weiterverwenden:** das Entwickler-Notebook wird Empfangsrechner\n- **Refurbishing / Remarketing:** generalüberholte Gebrauchtgeräte kaufen bzw. eigene Altgeräte verkaufen – oft deutlich günstiger, ressourcenschonend\n- **Recycling:** letzte Stufe, nur noch Rohstoffe zurückgewinnen\n- **Neubeschaffung:** wenn Leistung, Sicherheitsupdates oder Energieverbrauch nicht mehr reichen\nAbwägen: Zusatznutzen, Kosten, Risiko, Kompatibilität mit vorhandener Technik, Akzeptanz der Nutzer.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "Aufrüsten und Weitergeben statt Neukauf steht in K2. Refurbishing war in keiner der elf Prüfungen verlangt. Remarketing stand in 2022F in einer Liste von Leistungen und war dort dem Kunden in ganzen Sätzen zu beschreiben, das übst du beim Kundennutzen."
+  },
+  {
+    "id": "AP1-4-3-3-K10",
+    "raum": "AP1",
+    "titel": "Notebook mit Dock statt Desktop-PC",
+    "text": "Notebooks sind auf Akkulaufzeit gebaut und brauchen deshalb deutlich weniger Strom als ein Desktop-PC mit ähnlicher Leistung.\nMit **Dockingstation**, großem Monitor, Tastatur und Maus wird daraus ein ergonomischer Arbeitsplatz – ein Kabel einstecken genügt.\nZusatznutzen: Ein Gerät statt zwei (kein zweiter PC fürs Homeoffice), weniger Geräte in Beschaffung und Entsorgung.\nGrenze: Für sehr rechenintensive Arbeit (Rendering, große CAD-Modelle) bleibt die Workstation stärker und besser aufrüstbar.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "Dass ein Notebook weniger Strom braucht, steht in K1, die Dockingstation in H5-K2. Die Abwägung gegen einen Desktop-PC gehört zur Auswahl von Geräten."
+  },
+  {
+    "id": "AP1-4-3-3-K11",
+    "raum": "AP1",
+    "titel": "EU-Regeln: USB-C-Ladepflicht, Energielabel, ElektroG",
+    "text": "Die EU macht Geräte langlebiger und das Laden einheitlich:\n- **USB-C-Ladepflicht:** Smartphones, Tablets und weitere Kleingeräte seit 28.12.2024, **Notebooks seit 28.04.2026**; die Geräte müssen auch **ohne Netzteil** angeboten werden, ein Piktogramm zeigt, ob eines beiliegt.\n- **EU-Energielabel für Smartphones und Tablets** seit 20.06.2025: neben der Effizienzklasse auch **Reparierbarkeitsklasse** (A–E), Akku-Lebensdauer in **Ladezyklen**, **Sturzfestigkeit** und **IP-Schutzart**.\n- **ElektroG** (deutsches Gesetz, das die EU-Richtlinie über Elektro- und Elektronik-Altgeräte umsetzt): Altgeräte nicht in den Restmüll, sondern zurück an Handel, Hersteller oder Sammelstelle; vorher die Daten löschen.\nBeispiel: Bei der Beschaffung von Diensthandys lässt sich über das Energielabel ein gut reparierbares Gerät mit langer Akku-Lebensdauer wählen.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "Altgeräte zur Sammelstelle und Daten löschen steht in K2, das Energielabel in K3. Die USB-C-Pflicht, die Angaben zur Reparierbarkeit und das ElektroG waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-4-3-3-K12",
+    "raum": "AP1",
+    "titel": "Virtualisierung und nachhaltige Software",
+    "text": "Virtualisierung spart Energie, weil mehrere wenig ausgelastete Server als virtuelle Maschinen auf einem Gerät laufen. Nachhaltige Software stellt geringe Anforderungen an Hardware und Energie und läuft auch auf älteren Geräten.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "Mehrere Server als virtuelle Maschinen auf einem Gerät stehen in S3-K6. Stromsparen durch Virtualisierung und nachhaltige Software war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-4-3-3-K13",
+    "raum": "AP1",
+    "titel": "Energiesparen bei Netzwerkgeräten",
+    "text": "Netzwerkgeräte sparen Energie, indem sie ihre Leistung nach dem Datenaufkommen drosseln, ungenutzte Ports abschalten (das erhöht zugleich die Sicherheit) und die WLAN-Sendeleistung anpassen.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "Stromsparen bei Switches, Routern und Access Points war in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein den Energieverbrauch."
+  },
+  {
+    "id": "AP1-4-3-3-Z1",
+    "raum": "AP1",
+    "titel": "Energiesparen im Rechenzentrum und PUE",
+    "text": "Rechenzentren sparen Energie durch Virtualisierung und Abschalten ungenutzter Server (im Leerlauf brauchen sie noch rund 40 % ihrer Lastleistung), Kalt-/Warmgang-Einhausung, höhere Betriebstemperaturen und Abwärmenutzung, die bei Flüssigkühlung besser gelingt. Die Kennzahl PUE (Gesamtenergie durch Energie der IT) zeigt die Effizienz, 1,0 wäre ideal.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-4-3-3-Z2",
+    "raum": "AP1",
+    "titel": "Recht auf Reparatur in der EU",
+    "text": "Recht auf Reparatur (Richtlinie (EU) 2024/1799): Hersteller bestimmter Geräte, etwa Smartphones und Tablets, müssen auch nach Ablauf der Gewährleistung eine Reparatur zu angemessenem Preis anbieten. Die Mitgliedstaaten mussten die Richtlinie bis 31.07.2026 umsetzen – Stand 10/2026, unbestätigt, ob und seit wann sie in Deutschland gilt.",
+    "thema": "AP1-17-3-2",
+    "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
   }
 ]

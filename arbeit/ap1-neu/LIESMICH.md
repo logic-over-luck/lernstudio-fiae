@@ -10,7 +10,7 @@
 | Netzwerk | N1 bis N7 | `AP1-14` | fertig, geprüft (28.12.2026) |
 | Projekt und Qualität | P1 bis P6 | `AP1-15` | fertig, geprüft (28.12.2026) |
 | Software und Betriebssystem | S1 bis S5 | `AP1-16` | fertig, geprüft (28.12.2026) |
-| Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` geplant | offen |
+| Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` | fertig, geprüft (28.12.2026) |
 | Kunde, Betrieb und Verträge | K1 bis K8 | `AP1-18` geplant | offen |
 | Prüfungstechnik | T1 bis T3 | `AP1-19` geplant | offen |
 
@@ -25,7 +25,7 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 2. **Bauen mit `bau_bereich.py`**, nicht mit `bau.py` (gesperrt, würde „Code und Daten“ überschreiben). In `BEREICHE` einen Eintrag nach dem
    Vorbild „Rechnen“ ergänzen: `basis` = letzter Commit vor dem Bau, Blöcke, alte Themen, `rang` (`'auto'` rechnet die Reihenfolge
    aus Punkten und Voraussetzungen), `merksatz`. An fertigen Themen ändert das Skript nur `rang`. Solange im Bereich nichts von Hand geändert wurde, darf es mehrmals laufen.
-   Für „Rechnen“, „Sicherheit“, „Netzwerk“, „Software“ und „Projekt“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
+   Für „Rechnen“, „Sicherheit“, „Netzwerk“, „Software“, „Projekt“ und „Hardware“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
    Ordner bekommt einen neuen Namen), `bloeckeUm` (Verweis auf einen ganzen alten Block), `uebernommen` (früher Gestrichenes kommt zurück).
    Danach `python3 test_zahlen.py ALT NEU` für die Anzahlen in den Tests.
 3. **Reste alter Themen.** Dieses alte Thema ist nur zum Teil verbraucht und steht verkleinert weiter im Lernplan:
@@ -111,5 +111,12 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 - Der Trainer „Netzplan“ bleibt für Zufallsaufgaben; feste Aufgaben mit Netzplan und Gantt-Diagramm nutzen dieselben Zeichnungen
   (`trainer/netzplan/Netzplan.jsx`: `FestesNetz`, `FestesGantt`; Bausteine in `feste/projekt/netz.js`)
 - Fehlersuche durch Tauschen von Speicherriegeln (alt `AP1-1-5-3-K6`, 2026H-A2-bb) → H1
+
+**„Hardware“: Abweichungen von der Soll-Liste**
+
+- 2023H-A2-b (Tablet am Bildschirmarbeitsplatz, 4 Punkte) zählt jetzt zu H3 statt zu H5, dort steht auch der Stoff
+- H4-K1 nimmt die USB-Buchse für das BIOS-Update dazu (2022F-A2-fa fehlte in der Soll-Liste)
+- Feste Aufgaben können Buchsen zeigen: Feld `buchsen`, Zeichnungen in `trainer/hardware/Buchsen.jsx`. Symbole werden nur beschrieben
+- „Für PCs und Notebooks gibt es noch kein EU-Energielabel“ (H6-K3, h6-4): Stand Ende 2026, die EU bereitet eins vor
 
 Die Aufträge und Skripte nennen Pfade der Arbeitsumgebung (`/home/claude/arbeit`).

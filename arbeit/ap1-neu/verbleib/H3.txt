@@ -1,0 +1,19 @@
+AP1-4-1-1-K1 -> K1
+AP1-4-1-1-K2 -> K3
+AP1-4-1-1-K3 -> K1
+AP1-4-1-1-K4 -> K2
+AP1-4-1-1-K5 -> K1
+AP1-4-1-1-K6 -> K5
+AP1-4-1-1-K7 -> K4 + N7-K5
+AP1-4-1-1-K8 -> nachschlagen | Das Wort Workstation war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Welche Ausstattung CAD und Videoschnitt brauchen, gehört zum Thema über Prozessor, Arbeitsspeicher und Mainboard.
+AP1-4-1-1-K9 -> K2 + nachschlagen | Vorteile und Nachteil eines Thin Clients stehen in K2. Alte PCs als Thin Client weiterzuverwenden und die Verzögerung bei hoher Netzlast waren in keiner der elf Prüfungen verlangt.
+AP1-4-1-1-K10 -> K2
+AP1-4-1-1-K11 -> K2 + nachschlagen | Der Thin Client steht in K2. Zero Client und Cloud Client waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-1-K12 -> nachschlagen | Den Begriff Konfiguration und den Unterschied zwischen Ist- und Soll-Konfiguration musste man in keiner der elf Prüfungen erklären. Der AP1-Teil des Katalogs nennt das Konfigurieren nur als Tätigkeit.
+AP1-4-1-6-K1 -> K7
+AP1-4-1-6-K2 -> K9 + nachschlagen | Infrarot, Heizung und wetterfestes Gehäuse stehen in K9. Die Schutzart IP66 und die Wahl zwischen Weitwinkel und Zoom waren in keiner der elf Prüfungen verlangt.
+AP1-4-1-6-K3 -> K8
+AP1-4-1-6-K4 -> K7
+AP1-4-1-6-K5 -> K6 + nachschlagen | Auflösung, Diagonale und Anschlüsse stehen in K6. Die Höhenverstellung gehört zur Ergonomie. Paneltypen, Bildwiederholrate, Helligkeit und Kontrast waren in keiner der elf Prüfungen verlangt. In 2023F stand „IPS“ nur im Material.
+AP1-4-1-6-K6 -> K6 + R1-K1 + nachschlagen | Tempo, dpi, Kosten und Drucktechnik stehen in K6, die Kostenrechnung in R1-K1. Duplex und Netzwerkanschluss als Merkmale eines Druckers waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-4-1-6-K7 -> nachschlagen | NFC war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.

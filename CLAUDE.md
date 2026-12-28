@@ -7,7 +7,7 @@
   Es gibt keine weitere Quelle und keinen alten Stand. Beim Umbau der AP1 (seit 27.12.2026) kommen zwei Dinge dazu:
   `umleitung` in `AP1.json` (alte ID → neue ID) und `nachschlagewerk.json` (gestrichener Stoff), siehe „Umbau der AP1“.
 - **Lernprompts (alle vier Räume): `inhalt/lernprompts/<RAUM>/<Ordner>/`**, je Stichpunkt eine Datei `<ID> <Titel>.md`
-  (AP1 80, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
+  (AP1 75, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
   Drehbuch mehr). Der Build lädt sie über `tools/inhalt.mjs`;
   `src/bereiche/lernen/lernprompt-neu.js` wählt aus: neu lernen = feste Datei; abgehakt/Wiederholen = Kopf, Stoff und
   Lehrnotiz derselben Datei mit den Wiederholungs-Regeln aus `wiederholRegeln` (seit 12.11.2026; `lernprompt.js` ist
@@ -71,7 +71,7 @@
 
 Die AP1 wird bereichsweise neu zugeschnitten: weniger Themen, jede Aussage mit Fundstelle. `main` bleibt unverändert, bis
 Sebastian zustimmt. Fertig sind „Code und Daten“ (`AP1-11`, neun Themen), „Rechnen“ (`AP1-12`, sieben Themen), „Sicherheit und
-Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen), „Projekt und Qualität“ (`AP1-15`, sechs Themen) und „Software und Betriebssystem“ (`AP1-16`, fünf Themen), erkennbar am Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in
+Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen), „Projekt und Qualität“ (`AP1-15`, sechs Themen), „Software und Betriebssystem“ (`AP1-16`, fünf Themen) und „Hardware und Arbeitsplatz“ (`AP1-17`, sechs Themen), erkennbar am Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in
 `arbeit/ap1-neu/`; **vor dem nächsten Bereich `arbeit/ap1-neu/LIESMICH.md` lesen**, dort steht der Ablauf.
 
 - **Neue IDs:** Umgebaute Bereiche bekommen neue Ordnernummern ab 11 (geplant: 11 Code und Daten, 12 Rechnen, 13 Sicherheit,
@@ -94,7 +94,7 @@ Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen)
   (`tests/umbau.test.mjs`). Feste Aufgaben ohne Diagramm liegen in `src/bereiche/trainer/feste/`; Code mit Zahlenergebnis und jedes
   Zahlenfeld einer Rechenaufgabe brauchen `probe`, damit der Test nachrechnet. Die Aufgaben zu „Rechnen“ (`feste/rechnen/`) zeigt der
   Trainer „Rechnen wie in der Prüfung“ (Spickzettel in `trainer/rechnen/`), je Thema eine Übungsart; genauso die anderen
-  umgebauten Bereiche („Sicherheit …“, „Netzwerk …“, „Projekt …“, „Software wie in der Prüfung“), Aufgaben in `feste/<Bereich>/`. Zufallsaufgaben zu Adressen bleiben im Trainer „Subnetze“. Die Seite dazu ist für alle dieselbe: `trainer/rahmen/WieInDerPruefung.jsx`.
+  umgebauten Bereiche („Sicherheit …“, „Netzwerk …“, „Projekt …“, „Software …“, „Hardware wie in der Prüfung“), Aufgaben in `feste/<Bereich>/`. Zufallsaufgaben zu Adressen bleiben im Trainer „Subnetze“. Die Seite dazu ist für alle dieselbe: `trainer/rahmen/WieInDerPruefung.jsx`.
 
 ## IDs
 
