@@ -28,10 +28,10 @@ test('Datumsrechnung auf Tagesebene, auch über die Zeitumstellung', () => {
   assert.equal(tagVon(datumAusTag('2026-02-28')), '2026-02-28');
 });
 
-test('Inhalt: 4 Räume, 73 Blöcke, 269 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
+test('Inhalt: 4 Räume, 73 Blöcke, 262 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
   assert.equal(index.raeume.size, 4);
   assert.equal(index.bloecke.size, 73);
-  assert.equal(index.sp.size, 269);
+  assert.equal(index.sp.size, 262);
   for (const k of index.karten.values()) assert.ok(index.sp.has(k.sp), k.id);
 });
 
@@ -254,7 +254,7 @@ test('Heute im Fokus: AP1 folgt genau der Lernreihenfolge, auch wenn Blöcke ang
 test('Tempo bis zur Prüfung', () => {
   const s = ableiten([{ t: T0, e: 'termin', r: 'AP1', d: tagPlus(heute, 70) }], index, heute);
   const t = tempo(s, index, 'AP1');
-  assert.equal(t.offen, 100);
+  assert.equal(t.offen, 93);
   assert.equal(t.jeWoche, 10);
 });
 
@@ -297,7 +297,7 @@ test('Router: kaputte Prozent-Kodierung im Link verhindert den Start nicht', () 
 });
 
 // Offen: Diese Rechen- und Schreib-Stichpunkte haben noch keinen Trainer, der auf sie verweist.
-const OHNE_TRAINER = new Set(['AP1-2-3-3', 'AP1-6-1-5', 'PB1-7-1-2', 'PB2-1-1-3', 'PB2-2-1-4', 'PB2-5-1-5']);
+const OHNE_TRAINER = new Set(['AP1-2-3-3', 'PB1-7-1-2', 'PB2-1-1-3', 'PB2-2-1-4', 'PB2-5-1-5']);
 
 test('Trainer-Zuordnung: jeder Stichpunkt außer „Wissen" wird geübt; SQL nur in PB2', () => {
   for (const sp of index.sp.values()) {

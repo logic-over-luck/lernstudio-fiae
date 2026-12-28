@@ -3,7 +3,7 @@
 import { netz, maske, binaer, gleichesNetz, istPrivat, ipv6Voll, ipv6Kurz, gruppenVoll, istRichtigGekuerzt, aufteilen as vlsm, ipZuZahl, zahlZuIp, zerlege } from '../ip.js';
 import { pruefeStatisch } from '../verstehen/rechnen.js';
 
-const SP = { subnetting: 'AP1-6-2-2', konfig: 'AP1-6-2-1', ipv6: 'AP1-6-2-3', mac: 'AP1-6-2-4' };
+const SP = { subnetting: 'AP1-14-2-1', konfig: 'AP1-14-2-1', ipv6: 'AP1-14-2-2', mac: 'AP1-14-2-3' };
 
 function zufallsIp(r, praefix) {
   const art = r.wahl(['192.168', '192.168', '10', '172', 'oeff']);

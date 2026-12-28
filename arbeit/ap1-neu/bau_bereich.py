@@ -52,7 +52,7 @@ BEREICHE = {
         merksatz='„Code und Daten“, „Rechnen“ und „Sicherheit und Datenschutz“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
     ),
     'Netzwerk': dict(
-        id='AP1-14', titel='Netzwerk', basis='a2c92df4eadd4980e49ae9dfe314dd0f9f7a9ccc', nach='AP1-13',
+        id='AP1-14', titel='Netzwerk', basis='5635e45702d601610b70eef856fce1267902b837', nach='AP1-13',
         bloecke=[
             ('AP1-14-1', 'Schichten, Geräte und Leitungen', 'Schichten und Protokolle zuordnen, Netzwerkgeräte und Kabel auswählen.', ['N1', 'N2', 'N7']),
             ('AP1-14-2', 'Adressen', 'IPv4 rechnen und eintragen, IPv6 lesen und kürzen, Ausgaben von DHCP und ARP lesen.', ['N3', 'N4', 'N5']),
@@ -68,6 +68,36 @@ BEREICHE = {
               'AP1-11-2-2', 'AP1-13-3-1', 'N5', 'N2', 'AP1-13-2-3', 'AP1-12-1-2', 'AP1-11-3-3'],
         merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“ und „Netzwerk“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
     ),
+    'Software': dict(
+        id='AP1-16', titel='Software und Betriebssystem', basis='5635e45702d601610b70eef856fce1267902b837', nach='AP1-14',
+        bloecke=[
+            ('AP1-16-1', 'Software auswählen und einsetzen', 'KI und digitale Abläufe beurteilen, Software und Cloud-Angebote auswählen.', ['S4', 'S3']),
+            ('AP1-16-2', 'Betriebssystem und Server', 'Einen PC einrichten, Server und Domäne einordnen, Befehle in der Kommandozeile lesen.', ['S1', 'S5', 'S2']),
+        ],
+        alt={'S1': ['5-2-1', '5-2-2'], 'S2': ['5-2-3'], 'S3': ['5-1-1', '5-1-2', '5-1-3', '5-1-5', '5-2-4'], 'S4': ['1-3-3', '5-1-4', '3-1-6'], 'S5': ['5-2-5']},
+        rest={},
+        umbenannt={'AP1-3-1': ('Wertschöpfung', 'Was Wertschöpfung ist und wie sie entsteht.')},
+        rang=['AP1-11-1-1', 'AP1-11-3-1', 'S4', 'AP1-12-2-1', 'AP1-12-3-1', 'AP1-14-1-1', 'AP1-14-2-1', 'AP1-14-3-1', 'AP1-12-1-1', 'AP1-12-3-2', 'AP1-13-1-1',
+              'AP1-13-3-3', 'AP1-13-2-2', 'AP1-11-3-2', 'AP1-13-1-2', 'AP1-11-1-2', 'AP1-12-3-3', 'AP1-11-2-3', 'AP1-13-3-2', 'AP1-11-1-3', 'AP1-13-2-1', 'AP1-14-2-2',
+              'AP1-14-1-3', 'AP1-12-2-2', 'AP1-11-2-1', 'AP1-11-2-2', 'S1', 'AP1-13-3-1', 'AP1-14-2-3', 'S3', 'AP1-14-1-2', 'AP1-13-2-3', 'AP1-12-1-2', 'S5', 'S2', 'AP1-11-3-3'],
+        merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“, „Netzwerk“ und „Software und Betriebssystem“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
+    ),
+    'Projekt': dict(
+        id='AP1-15', titel='Projekt und Qualität', basis='5635e45702d601610b70eef856fce1267902b837', nach='AP1-14',
+        bloecke=[
+            ('AP1-15-1', 'Projekt starten', 'Projekt, Ziele, Beteiligte und Risiken beschreiben, ein Vorgehensmodell wählen.', ['P1', 'P2']),
+            ('AP1-15-2', 'Termine planen', 'Netzplan rechnen, Gantt-Diagramm und Projektstrukturplan lesen und ergänzen.', ['P3', 'P4']),
+            ('AP1-15-3', 'Team, Abschluss und Qualität', 'Im Team arbeiten, Soll und Ist vergleichen, Qualität planen und prüfen.', ['P5', 'P6']),
+        ],
+        alt={'P1': ['1-1-1', '1-1-3', '7-2-3'], 'P2': ['1-1-2'], 'P3': ['1-2-2'], 'P4': ['1-2-1', '1-2-3'], 'P5': ['1-1-4', '1-4-3'], 'P6': ['1-5-1', '1-5-2', '1-5-3']},
+        rest={},
+        umbenannt={},
+        rang=['AP1-11-1-1', 'AP1-11-3-1', 'AP1-16-1-1', 'AP1-12-2-1', 'AP1-12-3-1', 'AP1-14-1-1', 'AP1-14-2-1', 'AP1-14-3-1', 'P3', 'AP1-12-1-1', 'AP1-12-3-2', 'AP1-13-1-1',
+              'AP1-13-3-3', 'AP1-13-2-2', 'AP1-11-3-2', 'AP1-13-1-2', 'AP1-11-1-2', 'AP1-12-3-3', 'AP1-11-2-3', 'AP1-13-3-2', 'AP1-11-1-3', 'AP1-13-2-1', 'AP1-14-2-2',
+              'AP1-14-1-3', 'AP1-12-2-2', 'AP1-11-2-1', 'AP1-11-2-2', 'P4', 'P1', 'P2', 'AP1-16-2-1', 'AP1-13-3-1', 'AP1-14-2-3', 'P6', 'AP1-16-1-2', 'AP1-14-1-2', 'AP1-13-2-3',
+              'AP1-12-1-2', 'P5', 'AP1-16-2-2', 'AP1-16-2-3', 'AP1-11-3-3'],
+        merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“, „Netzwerk“, „Projekt und Qualität“ und „Software und Betriebssystem“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
+    ),
 }
 STUFE = {1: 'Wiedergeben', 2: 'Verstehen', 3: 'Anwenden', 4: 'Beurteilen'}
 KLASSE = {'Rechnen': 'A', 'Zeichnen': 'A', 'Schreiben': 'A', 'Wissen': 'B'}
@@ -75,6 +105,7 @@ KOPF = 'Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichte
 aus = {a['id']: a for a in json.load(open(f'{A}/auswertung.json'))}
 TA = {t['id']: t for t in json.load(open(f'{A}/teilaufgaben.json'))}
 ID = {c: f'{b[0]}-{i + 1}' for B in BEREICHE.values() for b in B['bloecke'] for i, c in enumerate(b[3])}
+ID.update(C1='AP1-11-1-1', C2='AP1-11-1-2', C3='AP1-11-1-3', C4='AP1-11-2-1', C5='AP1-11-2-2', C6='AP1-11-2-3', C7='AP1-11-3-1', C8='AP1-11-3-2', C9='AP1-11-3-3')  # gebaut mit bau.py
 bereich_von = {c: B for B in BEREICHE.values() for b in B['bloecke'] for c in b[3]}
 ganz = lambda x: int(x) if x == int(x) else x
 _basis = {}

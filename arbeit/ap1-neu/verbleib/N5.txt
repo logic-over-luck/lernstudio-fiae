@@ -1,0 +1,10 @@
+AP1-6-2-4-K1 -> K1
+AP1-6-2-4-K2 -> K4
+AP1-6-2-4-K3 -> K5
+AP1-6-2-4-K4 -> K2
+AP1-6-2-4-K5 -> K3
+AP1-6-2-4-K6 -> K6 + K1
+AP1-6-2-4-K7 -> nachschlagen | Was IPv6 statt ARP und Broadcast benutzt, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-6-2-4-K8 -> K4 + nachschlagen | Dass der PC für ein Ziel in einem anderen Netz die MAC-Adresse des Standardgateways ermittelt, steht in K4. Die Ablaufzeit der Einträge war in keiner der elf Prüfungen verlangt.
+AP1-6-2-4-K9 -> K6 + nachschlagen | Das Leeren des DNS-Zwischenspeichers mit ipconfig /flushdns war in keiner der elf Prüfungen verlangt.
+AP1-6-2-4-K10 -> K5 + nachschlagen | Die Broadcast-Adresse steht in K5. Die Kennbits im ersten Byte waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.

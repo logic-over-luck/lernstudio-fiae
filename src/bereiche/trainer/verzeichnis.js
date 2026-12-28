@@ -43,6 +43,24 @@ export const TRAINER = [
     ],
   },
   {
+    id: 'netzwerk',
+    name: 'Netzwerk wie in der Prüfung',
+    kurz: 'Netzwerk',
+    icon: 'router',
+    text: 'OSI-Modell, Geräte, Kabel, IPv4, IPv6, DHCP und ARP, Fehlersuche',
+    modi: [
+      // Feste Aufgaben zum Bereich „Netzwerk“ (trainer/feste/netzwerk/); auch die Wiederholung über Aufgaben zieht daraus.
+      // Zufallsaufgaben zu Adressen stehen im Trainer „Subnetze“.
+      { id: 'osi', name: 'OSI & Protokolle', sp: ['AP1-14-1-1'] },
+      { id: 'netzgeraete', name: 'Geräte & WLAN', sp: ['AP1-14-1-2'] },
+      { id: 'kabel', name: 'Kabel & Internetzugang', sp: ['AP1-14-1-3'] },
+      { id: 'ipv4', name: 'IPv4', sp: ['AP1-14-2-1'] },
+      { id: 'ipv6adressen', name: 'IPv6', sp: ['AP1-14-2-2'] },
+      { id: 'dhcparp', name: 'DHCP, ARP & MAC', sp: ['AP1-14-2-3'] },
+      { id: 'netzfehler', name: 'Fehlersuche', sp: ['AP1-14-3-1'] },
+    ],
+  },
+  {
     id: 'zahlen',
     name: 'Zahlen & IT-Rechnen',
     kurz: 'Zahlen',
@@ -68,11 +86,11 @@ export const TRAINER = [
     modi: [
       // Drei Räume (Feld bereich): verstehen (Lernweg), ueben (Aufgaben, nach Themen-Blöcken des Lernwegs: thema),
       // visualisieren (Visualizer). Eigener Rahmen in subnetz/Subnetz.jsx.
-      { id: 'verstehen', name: 'Lernweg', bereich: 'verstehen', sp: ['AP1-6-2-2', 'AP1-6-2-1', 'AP1-6-2-3', 'AP1-6-2-4'] },
-      { id: 'maske', name: 'Präfix und Subnetzmaske', bereich: 'ueben', thema: 'adresse', sp: ['AP1-6-2-2', 'AP1-6-2-1'] },
-      { id: 'hosts', name: 'Adressen, Hosts, Blockgröße', bereich: 'ueben', thema: 'subnetting', sp: ['AP1-6-2-2'] },
-      { id: 'analyse', name: 'Netz bestimmen', bereich: 'ueben', thema: 'subnetting', sp: ['AP1-6-2-2'] },
-      { id: 'gleich', name: 'Gleiches Netz?', bereich: 'ueben', thema: 'subnetting', sp: ['AP1-6-2-2'] },
+      { id: 'verstehen', name: 'Lernweg', bereich: 'verstehen', sp: ['AP1-14-2-1', 'AP1-14-2-2', 'AP1-14-2-3'] },
+      { id: 'maske', name: 'Präfix und Subnetzmaske', bereich: 'ueben', thema: 'adresse', sp: ['AP1-14-2-1'] },
+      { id: 'hosts', name: 'Adressen, Hosts, Blockgröße', bereich: 'ueben', thema: 'subnetting', sp: ['AP1-14-2-1'] },
+      { id: 'analyse', name: 'Netz bestimmen', bereich: 'ueben', thema: 'subnetting', sp: ['AP1-14-2-1'] },
+      { id: 'gleich', name: 'Gleiches Netz?', bereich: 'ueben', thema: 'subnetting', sp: ['AP1-14-2-1'] },
       {
         id: 'aufteilen',
         name: 'Netz aufteilen',
@@ -82,12 +100,12 @@ export const TRAINER = [
         zusatzIn: ['AP1'],
         hinweis: 'Für AP1 laut Rahmen nicht belegt – zum Vertiefen.',
       },
-      { id: 'privat', name: 'Private Adressen', bereich: 'ueben', thema: 'konfiguration', sp: ['AP1-6-2-1'] },
-      { id: 'konfig', name: 'Konfiguration prüfen', bereich: 'ueben', thema: 'konfiguration', sp: ['AP1-6-2-1', 'AP1-6-2-2'] },
-      { id: 'dhcp', name: 'DHCP und 169.254.x.x', bereich: 'ueben', thema: 'konfiguration', sp: ['AP1-6-2-4', 'AP1-6-2-1'] },
-      { id: 'mac', name: 'MAC-Adresse und ARP', bereich: 'ueben', thema: 'lokal', sp: ['AP1-6-2-4'] },
-      { id: 'ipv6', name: 'IPv6 kürzen & ausschreiben', bereich: 'ueben', thema: 'ipv6', sp: ['AP1-6-2-3'] },
-      { id: 'visual', name: 'Visualizer', bereich: 'visualisieren', sp: ['AP1-6-2-2', 'AP1-6-2-1'] },
+      { id: 'privat', name: 'Private Adressen', bereich: 'ueben', thema: 'konfiguration', sp: ['AP1-14-2-1'] },
+      { id: 'konfig', name: 'Konfiguration prüfen', bereich: 'ueben', thema: 'konfiguration', sp: ['AP1-14-2-1'] },
+      { id: 'dhcp', name: 'DHCP und 169.254.x.x', bereich: 'ueben', thema: 'konfiguration', sp: ['AP1-14-2-3', 'AP1-14-2-1'] },
+      { id: 'mac', name: 'MAC-Adresse und ARP', bereich: 'ueben', thema: 'lokal', sp: ['AP1-14-2-3'] },
+      { id: 'ipv6', name: 'IPv6 kürzen & ausschreiben', bereich: 'ueben', thema: 'ipv6', sp: ['AP1-14-2-2'] },
+      { id: 'visual', name: 'Visualizer', bereich: 'visualisieren', sp: ['AP1-14-2-1'] },
     ],
   },
   {

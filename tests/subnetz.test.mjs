@@ -142,7 +142,7 @@ import { TRAINER } from '../src/bereiche/trainer/verzeichnis.js';
 
 const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const inhalt = ladeDaten(WURZEL_INHALT);
-const STICHPUNKTE = ['AP1-6-2-1', 'AP1-6-2-2', 'AP1-6-2-3', 'AP1-6-2-4'];
+const STICHPUNKTE = ['AP1-14-2-1', 'AP1-14-2-2', 'AP1-14-2-3'];
 const KOMPETENZEN = Object.values(inhalt.sp).filter((s) => STICHPUNKTE.includes(s.id)).flatMap((s) => s.koennen.map(([id]) => id));
 
 test('Lernweg: Blöcke, Lektionen und Pflichtfelder', () => {
@@ -178,13 +178,11 @@ test('Lernweg: braucht zeigt nur auf frühere Lektionen', () => {
   for (const l of LEKTIONEN.slice(1)) assert.ok(l.braucht.length > 0, `${l.id}: braucht ist leer`);
 });
 
-test('Lernweg: jede Kompetenz von AP1-6-2-1 bis AP1-6-2-4 ist abgedeckt', () => {
+test('Lernweg: jede Kompetenz von AP1-14-2-1 bis AP1-14-2-3 ist abgedeckt', () => {
   assert.ok(KOMPETENZEN.length >= 20);
   const abgedeckt = new Set(LEKTIONEN.flatMap((l) => l.kompetenzen));
-  // Offen: Aussagen, die der Lernplan hat, der Lernweg aber noch nicht behandelt (NAT, Netzdoku, Teilnetze, IPv6-Vergleich, ARP/NDP, Befehle)
-  const ohneLektion = new Set(['AP1-6-2-1-K7', 'AP1-6-2-1-K9', 'AP1-6-2-1-K10', 'AP1-6-2-2-K7', 'AP1-6-2-3-K6', 'AP1-6-2-3-K7', 'AP1-6-2-4-K6', 'AP1-6-2-4-K7', 'AP1-6-2-4-K8', 'AP1-6-2-4-K9',
-    // seit 29.10.2026 aus der Kür hochgestuft, noch ohne Lektion: Adressklassen, besondere IPv4-Adressen, MAC-Broadcast
-    'AP1-6-2-1-K11', 'AP1-6-2-1-K12', 'AP1-6-2-4-K10']);
+  // Offen: Aussagen, die der Lernplan hat, der Lernweg aber nicht behandelt (IPv6: Teilnetze zählen, Adressen vergeben, Dual Stack; Befehle)
+  const ohneLektion = new Set(['AP1-14-2-2-K4', 'AP1-14-2-2-K5', 'AP1-14-2-2-K8', 'AP1-14-2-3-K6']);
   for (const k of KOMPETENZEN) if (!ohneLektion.has(k)) assert.ok(abgedeckt.has(k), `${k} gehört zu keiner Lektion`);
   for (const k of abgedeckt) assert.ok(KOMPETENZEN.includes(k), `${k} gibt es im Lernplan nicht`);
 });

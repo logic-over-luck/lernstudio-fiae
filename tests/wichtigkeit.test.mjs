@@ -187,7 +187,7 @@ test('Lernreihenfolge AP1: neu gebaute Themen vorn, dahinter A, B, C wie bisher,
   const alleSps = spIn('AP1');
   const neue = alleSps.filter((s) => s.aufgabenWdh);
   const sps = alleSps.filter((s) => !s.aufgabenWdh);
-  assert.equal(neue.length, 24);
+  assert.equal(neue.length, 31);
   assert.ok(neue.every((s) => s.rang <= neue.length));
   // in den neuen Themen jede Voraussetzung vor ihrem Thema, und nach Punkten: das stärkste Thema zuerst
   for (const s of neue) for (const v of s.neu.bautAuf) if (index.sp.get(v).raum === 'AP1') assert.ok(index.sp.get(v).rang < s.rang, `${v} vor ${s.id}`);
@@ -201,8 +201,6 @@ test('Lernreihenfolge AP1: neu gebaute Themen vorn, dahinter A, B, C wie bisher,
   const max = (k) => Math.max(...sps.filter((s) => s.klasse === k).map((s) => s.rang));
   const min = (k) => Math.min(...sps.filter((s) => s.klasse === k).map((s) => s.rang));
   assert.ok(max('A') < min('B') && max('B') < min('C'));
-  const rang = (titel) => sps.find((s) => s.titel.startsWith(titel)).rang;
-  assert.ok(rang('IPv4-Konfiguration') < rang('IPv4-Subnetting'));
   // Englisch als Fertigkeit in A, mit Hinweis
   const engl = sps.find((s) => s.titel.startsWith('Englische Fachtexte'));
   assert.equal(engl.klasse, 'A');

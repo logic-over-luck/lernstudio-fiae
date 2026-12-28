@@ -182,7 +182,7 @@ export default {
       art: 'netzwerk',
       titel: 'Netzwerk in den neuen Räumen',
       punkte: 25,
-      sp: ['AP1-6-2-1'],
+      sp: ['AP1-14-2-1'],
       situation:
         'In den neuen Räumen wird eine strukturierte Verkabelung mit Netzwerkdosen an jedem Arbeitsplatz installiert. Die Kanzlei erhält getrennte Netze für die Arbeitsplätze, für Server und Drucker, für die IP-Telefone und für ein Gäste-WLAN im Wartebereich.',
       vorgaben: [
@@ -203,7 +203,7 @@ export default {
         {
           nr: 'a',
           punkte: 4,
-          sp: ['AP1-6-2-2'],
+          sp: ['AP1-14-2-1'],
           text: 'Ermitteln Sie für das Netz der IP-Telefone die folgenden Werte.',
           antwort: {
             art: 'tabelle',
@@ -234,7 +234,7 @@ export default {
         {
           nr: 'ba',
           punkte: 2,
-          sp: ['AP1-6-2-1', 'AP1-6-2-4'],
+          sp: ['AP1-14-2-1', 'AP1-14-2-3'],
           text: 'An einem neu aufgestellten Arbeitsplatz-PC funktioniert der Zugriff auf das Netzwerk nicht. Der Befehl `ipconfig /all` liefert folgende Ausgabe (Auszug).\n\nErläutern Sie, wie die angezeigte IPv4-Adresse zustande gekommen ist.',
           vorgaben: [
             {
@@ -251,7 +251,7 @@ export default {
         {
           nr: 'bb',
           punkte: 4,
-          sp: ['AP1-6-3-2'],
+          sp: ['AP1-14-3-1'],
           text: 'Nachdem das Patchkabel an den richtigen Switch-Port umgesteckt wurde, wollen Sie die Verbindung schrittweise prüfen. Geben Sie zu jedem Prüfschritt einen passenden Befehl (Windows-Kommandozeile) mit Parameter an.',
           antwort: {
             art: 'tabelle',
@@ -281,7 +281,7 @@ export default {
         {
           nr: 'c',
           punkte: 4,
-          sp: ['AP1-6-1-1'],
+          sp: ['AP1-14-1-1'],
           text: 'Ordnen Sie die Begriffe der passenden Schicht des OSI-Modells zu. Geben Sie Nummer und Bezeichnung der Schicht an. Die erste Zeile ist ein Beispiel.',
           antwort: {
             art: 'tabelle',
@@ -363,7 +363,7 @@ export default {
         {
           nr: 'e',
           punkte: 2,
-          sp: ['AP1-6-3-1', 'AP1-13-2-1'],
+          sp: ['AP1-14-1-2', 'AP1-13-2-1'],
           text: 'Begründen Sie, warum das Gäste-WLAN im Wartebereich ein eigenes Netz erhält und nicht in das Netz der Arbeitsplätze eingebunden wird.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [

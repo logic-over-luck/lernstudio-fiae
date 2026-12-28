@@ -347,7 +347,7 @@ export default {
         {
           nr: 'ba',
           punkte: 3,
-          sp: ['AP1-4-1-4', 'AP1-6-1-3'],
+          sp: ['AP1-4-1-4', 'AP1-14-1-2'],
           text: 'Erklären Sie die Funktionsweise von Power over Ethernet (PoE) und nennen Sie zwei Vorteile für die Installation der Kameras.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [
@@ -437,14 +437,14 @@ export default {
       art: 'netzwerk',
       titel: 'Die Filialnetze einrichten',
       punkte: 25,
-      sp: ['AP1-6-2-3'],
+      sp: ['AP1-14-2-2'],
       situation:
         'Alle drei Filialen erhalten einen Glasfaseranschluss und neue Router. Der Provider stellt dem Radwerk das IPv6-Präfix **2001:db8:4a2c::/48** zur Verfügung. Intern laufen die Kassen und der Warenwirtschaftsserver weiterhin zusätzlich mit IPv4: Kassel nutzt 10.10.0.0/24, Göttingen 10.20.0.0/24 und Fulda 10.30.0.0/24. Der Warenwirtschaftsserver (10.10.0.20) und der interne DNS-Server (10.10.0.53) stehen in Kassel; die Filialen sind per VPN verbunden.',
       teile: [
         {
           nr: 'aa',
           punkte: 3,
-          sp: ['AP1-6-2-3'],
+          sp: ['AP1-14-2-2'],
           text: 'Geben Sie die IPv6-Adressen in der geforderten Schreibweise an.',
           antwort: {
             art: 'tabelle',
@@ -473,7 +473,7 @@ export default {
         {
           nr: 'ab',
           punkte: 4,
-          sp: ['AP1-6-2-3'],
+          sp: ['AP1-14-2-2'],
           text: 'Ordnen Sie den Adressen den passenden Adresstyp zu. Die erste Zeile ist ein Beispiel.\n\nAuswahl: Global Unicast, Link-Local, Unique Local, Multicast, Loopback',
           antwort: {
             art: 'tabelle',
@@ -505,7 +505,7 @@ export default {
         {
           nr: 'ac',
           punkte: 2,
-          sp: ['AP1-6-2-3', 'AP1-12-3-1'],
+          sp: ['AP1-14-2-2', 'AP1-12-3-1'],
           text: 'Das /48-Präfix soll in Subnetze mit dem Präfix /64 aufgeteilt werden. Berechnen Sie die Anzahl der möglichen /64-Subnetze und geben Sie an, wie viele Bit für die Interface-ID bleiben.',
           antwort: {
             art: 'zahlen',
@@ -520,7 +520,7 @@ export default {
         {
           nr: 'ba',
           punkte: 4,
-          sp: ['AP1-6-2-4'],
+          sp: ['AP1-14-2-3'],
           text: 'Die Kassen-PCs erhalten ihre IPv4-Konfiguration per DHCP vom Router der Filiale. Beschreiben Sie den Ablauf der Adressvergabe, indem Sie die Tabelle vervollständigen.',
           antwort: {
             art: 'tabelle',
@@ -550,7 +550,7 @@ export default {
         {
           nr: 'bb',
           punkte: 4,
-          sp: ['AP1-6-3-2', 'AP1-6-2-1'],
+          sp: ['AP1-14-3-1', 'AP1-14-2-1'],
           text: 'In der Filiale Göttingen meldet die Kassensoftware „Server wawi.radwerk.intern nicht erreichbar“. Sie führen am betroffenen Kassen-PC folgende Befehle aus. Die anderen Kassen der Filiale zeigen denselben Fehler.\n\nErmitteln Sie die Ursache des Fehlers und beschreiben Sie, wie Sie ihn dauerhaft für alle Kassen der Filiale beheben.',
           vorgaben: [
             {
@@ -568,7 +568,7 @@ export default {
         {
           nr: 'ca',
           punkte: 4,
-          sp: ['AP1-6-1-4'],
+          sp: ['AP1-14-1-3'],
           text: 'Für die Werkstätten werden neue WLAN-Access-Points beschafft. Vervollständigen Sie die Übersicht der WLAN-Generationen. Die erste Zeile ist ein Beispiel.',
           antwort: {
             art: 'tabelle',
@@ -600,7 +600,7 @@ export default {
         {
           nr: 'cb',
           punkte: 4,
-          sp: ['AP1-6-3-1'],
+          sp: ['AP1-14-1-2'],
           text: 'Für das Mitarbeiter-WLAN (Tablets der Werkstatt, Notebooks der Filialleitungen) schlägt Ihr Kollege WPA3-Personal mit einem gemeinsamen Schlüssel (Pre-shared Key) vor. Ihre Ausbilderin empfiehlt WPA3-Enterprise mit Anmeldung über einen RADIUS-Server.\n\nErläutern Sie den Unterschied der beiden Verfahren und begründen Sie, welches Verfahren für das Mitarbeiter-WLAN besser geeignet ist.',
           antwort: { art: 'text', zeilen: 6 },
           loesung: [

@@ -1,0 +1,31 @@
+AP1-6-1-3-K1 -> K1
+AP1-6-1-3-K2 -> K1
+AP1-6-1-3-K3 -> K1
+AP1-6-1-3-K4 -> K1
+AP1-6-1-3-K5 -> K2
+AP1-6-1-3-K6 -> N6-K5
+AP1-6-1-3-K7 -> K1
+AP1-6-1-3-K8 -> N6-K5
+AP1-6-1-3-K9 -> N4-K5
+AP1-6-1-3-K10 -> K2
+AP1-6-1-3-K11 -> nachschlagen | Hubs werden kaum noch eingesetzt. Sie kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs.
+AP1-6-1-3-K12 -> nachschlagen | Repeater und Hub kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs.
+AP1-6-1-5-K1 -> K4 + nachschlagen | Die Höchstraten je Standard in Mbit/s und Gbit/s waren in keiner der elf Prüfungen verlangt. Der Katalog nennt nur das Stichwort WLAN-Standards.
+AP1-6-1-5-K2 -> K5 + N7-K3
+AP1-6-1-5-K3 -> K5 + K4
+AP1-6-1-5-K4 -> R7-K6
+AP1-6-1-5-K5 -> R7-K6 + nachschlagen | Der Unterschied zwischen der Leistung am Switch-Port und am Gerät und die Kurznamen PoE+ und PoE++ stehen nur hier. In 2026F war die Tabelle mit den Standards vorgegeben.
+AP1-6-1-5-K6 -> K4
+AP1-6-1-5-K7 -> K4 + nachschlagen | Dass alle Geräte sich die Datenrate teilen, steht in K4. Der Faustwert von der Hälfte und die Technik dahinter waren in keiner der elf Prüfungen verlangt.
+AP1-6-1-5-K8 -> N7-K3 + nachschlagen | Datenrate und T stehen in N7-K3. BASE und die Glasfaser-Kürzel S und L waren in keiner der elf Prüfungen verlangt.
+AP1-6-1-5-K9 -> K4 + nachschlagen | IEEE 802.11 für WLAN steht in K4. Eine Zuordnung der ganzen Normenfamilie war in keiner der elf Prüfungen verlangt.
+AP1-6-1-6-K1 -> K5
+AP1-6-1-6-K2 -> K5 + nachschlagen | Die wichtigsten Kriterien stehen in K5. Die Auswahl eines Routers im Einzelnen war in keiner der elf Prüfungen verlangt.
+AP1-6-1-6-K3 -> K5
+AP1-6-1-6-K4 -> K5 + nachschlagen | Dass alle Geräte zusammen ins PoE-Budget passen müssen, steht in K5. Das ausführliche Beispiel war in keiner der elf Prüfungen verlangt.
+AP1-6-1-6-K5 -> nachschlagen | Managebare Switches waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-6-3-1-K1 -> K3
+AP1-6-3-1-K2 -> K3
+AP1-6-3-1-K6 -> K3
+AP1-6-3-1-K7 -> K3 + nachschlagen | Aufgabe des RADIUS-Servers und des Access Points stehen in K3. Der Standard IEEE 802.1X war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-6-3-1-K8 -> K3 + nachschlagen | Dass es beide Verfahren mit WPA2 und WPA3 gibt, steht in K3. Die Unterschiede zu WEP und zum ersten WPA waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.

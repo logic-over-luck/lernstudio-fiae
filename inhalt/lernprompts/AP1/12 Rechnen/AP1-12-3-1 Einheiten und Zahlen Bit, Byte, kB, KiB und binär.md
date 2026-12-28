@@ -137,7 +137,7 @@ Typischer Fehler: nur schreiben „Die eine ist lesbar, die andere nicht“. Es 
 
 ## Lehrnotiz: Einheiten und Zahlen: Bit, Byte, kB, KiB und binär
 
-**Hinweis aus dem Lernplan:** Hexadezimalzahlen stehen im Nachschlagewerk. Du brauchst sie erst bei IPv6 und bei der MAC-Adresse, gerechnet wurde damit in keiner der elf Prüfungen.
+**Hinweis aus dem Lernplan:** Hexadezimalzahlen lernst du bei IPv6, mehr als das Lesen war in keiner der elf Prüfungen nötig. Das Umrechnen steht im Nachschlagewerk.
 
 **Aufteilung:**
 - Einheiten: K1, K2 – danach ist eine Pause möglich

@@ -7,5 +7,6 @@ import sprachen from './sprachen.js';
 import datenbank from './datenbank.js';
 import { RECHNEN } from './rechnen/index.js';
 import { SICHERHEIT } from './sicherheit/index.js';
+import { NETZWERK } from './netzwerk/index.js';
 
-export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT };
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK };

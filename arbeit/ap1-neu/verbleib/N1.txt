@@ -1,0 +1,11 @@
+AP1-6-1-1-K1 -> K1
+AP1-6-1-1-K2 -> K3
+AP1-6-1-1-K3 -> K4
+AP1-6-1-1-K4 -> K1 + nachschlagen | Dass man damit Fehler Schicht für Schicht sucht, steht in K1. Der übrige Nutzen, z. B. dass Geräte verschiedener Hersteller zusammenarbeiten, war in keiner der elf Prüfungen verlangt.
+AP1-6-1-1-K5 -> N6-K4
+AP1-6-1-1-K6 -> K1 + nachschlagen | K1 nennt zu den Schichten 1, 2, 3, 4 und 7 ein Stichwort. Die Aufgaben aller sieben Schichten zu beschreiben war in keiner der elf Prüfungen verlangt.
+AP1-6-1-2-K2 -> K5
+AP1-6-1-2-K3 -> K6
+AP1-6-1-2-K4 -> K6
+AP1-6-1-2-K5 -> K2
+AP1-6-1-2-K6 -> K2 + nachschlagen | FTP und SFTP stehen in K2. NTP und LDAP waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.

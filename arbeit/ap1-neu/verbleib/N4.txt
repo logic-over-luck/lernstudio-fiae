@@ -1,0 +1,14 @@
+AP1-6-2-3-K1 -> K1
+AP1-6-2-3-K2 -> K2
+AP1-6-2-3-K3 -> K3
+AP1-6-2-3-K4 -> K6
+AP1-6-2-3-K5 -> K7
+AP1-6-2-3-K6 -> K7
+AP1-6-2-3-K7 -> K6 + nachschlagen | Link-Local, Loopback und globale Adressen stehen in K6. Die übrigen Bereiche waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-6-2-5-K1 -> K3
+AP1-6-2-5-K2 -> K4
+AP1-6-2-5-K3 -> K5
+AP1-6-2-5-K4 -> K6
+AP1-6-2-5-K5 -> K8
+AP1-6-2-5-K6 -> K1 + nachschlagen | Die Hexadezimalziffern stehen in K1. Eine Teilnetz-Nummer von dezimal in hexadezimal umrechnen musste man in keiner der elf Prüfungen.
+AP1-6-2-5-K7 -> K7

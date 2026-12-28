@@ -465,6 +465,11 @@
 .nk__wert {
   color: var(--text);
 }
+/* berichtigter Wert, wenn eine feste Aufgabe einen Fehler im Netzplan suchen lässt */
+.nk__wert--korrigiert {
+  color: var(--gut);
+  font-weight: 700;
+}
 .nk__dauer {
   color: var(--text-2);
   background: var(--flaeche-3);
@@ -541,6 +546,7 @@
 }
 .gantt__name {
   grid-column: 1;
+  grid-row: 1;
   padding-right: var(--s-3);
   white-space: nowrap;
   overflow: hidden;

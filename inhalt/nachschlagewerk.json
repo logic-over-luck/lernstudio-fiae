@@ -1323,15 +1323,6 @@
     "grund": "Wie HTTPS mit TLS den Sitzungsschlüssel vereinbart, war in keiner der elf Prüfungen verlangt. Hybride Verschlüsselung selbst steht in K1."
   },
   {
-    "id": "AP1-7-3-1-K8",
-    "raum": "AP1",
-    "titel": "SSH statt Telnet für Fernzugriff",
-    "text": "- **Telnet** und eine **serielle Verbindung** (direktes Kabel zum Gerät) übertragen Benutzername, Passwort und alle Befehle **unverschlüsselt**. Wer die Verbindung mitliest, sieht alles im Klartext und kann sich selbst anmelden.\n- **SSH** verschlüsselt die **gesamte Verbindung**.\nDeshalb: Für einen Fernzugriff über ein Netz immer SSH.",
-    "thema": "AP1-13-2-2",
-    "aus": "Symmetrische, asymmetrische und hybride Verschlüsselung",
-    "grund": "Kam in 2025F mit 2 Punkten dran, gehört aber zum Fernzugriff mit SSH und kommt mit dem Bereich Netzwerk wieder in den Lernplan."
-  },
-  {
     "id": "AP1-7-3-2-K8",
     "raum": "AP1",
     "titel": "Zweistufige Prüfung eines Installationsabbilds",
@@ -1591,5 +1582,500 @@
     "thema": "AP1-13-3-3",
     "aus": "Datenschutz in der Praxis: Protokollierung, Videoaufnahmen, Gesundheitsdaten",
     "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-1-1-K4",
+    "raum": "AP1",
+    "titel": "Nutzen eines Schichtenmodells",
+    "text": "- **Aufgaben trennen:** Jede Schicht hat eine klar umrissene Aufgabe und nutzt nur die Dienste der Schicht darunter.\n- **Fehler eingrenzen:** Man prüft Schicht für Schicht – funktioniert Schicht 3, kann der Fehler nicht im Kabel liegen.\n- **Herstellerunabhängigkeit:** Für jede Schicht gibt es einheitliche Standards – deshalb arbeiten Geräte verschiedener Hersteller zusammen.",
+    "thema": "AP1-14-1-1",
+    "aus": "OSI-Modell und Zuordnung",
+    "grund": "Dass man damit Fehler Schicht für Schicht sucht, steht in K1. Der übrige Nutzen, z. B. dass Geräte verschiedener Hersteller zusammenarbeiten, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-1-K6",
+    "raum": "AP1",
+    "titel": "Aufgaben der sieben OSI-Schichten",
+    "text": "Jede Schicht löst **eine** Teilaufgabe und nutzt dafür nur die Schicht darunter. Wer die Aufgaben kennt, kann auch unbekannte Begriffe richtig einordnen.\n- **1 Bitübertragung:** Bits als elektrische, optische oder Funksignale – Kabel, Stecker, Funk.\n- **2 Sicherung:** Zustellung im eigenen Netzsegment an eine **MAC-Adresse**, Übertragungsfehler erkennen.\n- **3 Vermittlung:** **IP-Adressen** und der Weg über Router in andere Netze.\n- **4 Transport:** Daten an das richtige **Programm** (Port); TCP sorgt zusätzlich für vollständige, geordnete Übertragung.\n- **5 Sitzung / 6 Darstellung:** Verbindung zwischen Anwendungen steuern; Daten einheitlich darstellen, z. B. Zeichenkodierung, Kompression, Verschlüsselung.\n- **7 Anwendung:** Schnittstelle zum Programm, z. B. HTTP für den Browser.\nBeispiel: Der Browser (7) fordert eine Seite an, TCP (4) schickt die Anfrage an Port 443 des Webservers, IP (3) findet den Weg, Ethernet (2) und Kabel (1) tragen sie bis zum Router.",
+    "thema": "AP1-14-1-1",
+    "aus": "OSI-Modell und Zuordnung",
+    "grund": "K1 nennt zu den Schichten 1, 2, 3, 4 und 7 ein Stichwort. Die Aufgaben aller sieben Schichten zu beschreiben war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-2-K6",
+    "raum": "AP1",
+    "titel": "Weitere Protokolle: FTP, SFTP, NTP, LDAP",
+    "text": "- **FTP:** Dateiübertragung – unverschlüsselt.\n- **SFTP:** Dateiübertragung – verschlüsselt über SSH, deshalb auf Port 22 (nicht auf den FTP-Ports 20/21).\n- **NTP:** synchronisiert die Uhrzeit der Geräte.\n- **LDAP:** Zugriff auf Verzeichnisdienste, z. B. Benutzer und Gruppen im Active Directory.",
+    "thema": "AP1-14-1-1",
+    "aus": "Protokolle und ihre Aufgaben",
+    "grund": "FTP und SFTP stehen in K2. NTP und LDAP waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-1-2-Z1",
+    "raum": "AP1",
+    "titel": "Häufige Standardports zum Merken",
+    "text": "Häufige Standardports zum Merken: 22 SSH, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS – hilfreich, wenn eine Aufgabe einmal keine Porttabelle vorgibt.",
+    "thema": "AP1-14-1-1",
+    "aus": "Protokolle und ihre Aufgaben",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-1-3-K11",
+    "raum": "AP1",
+    "titel": "Hub als Vorläufer des Switches",
+    "text": "Hub als Vorläufer des Switches: Er arbeitet auf **OSI-Schicht 1**, wertet keine Adressen aus und leitet jedes Signal an **alle** Anschlüsse weiter. Der **Switch** arbeitet dagegen auf **Schicht 2**: Er merkt sich die MAC-Adressen und leitet gezielt nur an den Empfänger weiter – weniger Last im Netz, und die anderen Geräte bekommen die Daten nicht.",
+    "thema": "AP1-14-1-2",
+    "aus": "Netzwerkkomponenten: Switch, Router, Access Point, Patchfeld",
+    "grund": "Hubs werden kaum noch eingesetzt. Sie kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-1-3-K12",
+    "raum": "AP1",
+    "titel": "Repeater und Hub auf Schicht 1",
+    "text": "Ein Repeater frischt das Signal auf und verlängert so eine Leitung, ein Hub ist ein Repeater mit vielen Anschlüssen; beide arbeiten auf Schicht 1, werten keine Adressen aus und geben alles an alle Ports weiter.",
+    "thema": "AP1-14-1-2",
+    "aus": "Netzwerkkomponenten: Switch, Router, Access Point, Patchfeld",
+    "grund": "Repeater und Hub kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-1-3-Z1",
+    "raum": "AP1",
+    "titel": "Quality of Service (QoS)",
+    "text": "Quality of Service (QoS): Router oder Switch geben zeitkritischem Datenverkehr wie Telefonie Vorrang.",
+    "thema": "AP1-14-1-2",
+    "aus": "Netzwerkkomponenten: Switch, Router, Access Point, Patchfeld",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-1-5-K1",
+    "raum": "AP1",
+    "titel": "WLAN-Standards Wi-Fi 4 bis 7",
+    "text": "Die Generationen, jede schneller als die vorige (Brutto-Höchstraten, nur zur Größenordnung):\n- **Wi-Fi 4** = IEEE 802.11**n**: 2,4 und 5 GHz, etwa 600 Mbit/s\n- **Wi-Fi 5** = 802.11**ac**: **nur 5 GHz**, etwa 6,9 Gbit/s\n- **Wi-Fi 6** = 802.11**ax**: 2,4 und 5 GHz, etwa 9,6 Gbit/s; **Wi-Fi 6E** zusätzlich **6 GHz**\n- **Wi-Fi 7** = 802.11**be**: 2,4, 5 und 6 GHz, etwa 46 Gbit/s\nIn Datenblättern steht oft nur die IEEE-Bezeichnung – dann musst du sie der Generation zuordnen. Das Band entscheidet mit: Ein Wi-Fi-5-Gerät an einem reinen 2,4-GHz-Access-Point fällt auf Wi-Fi 4 zurück.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN- und Ethernet-Standards, Power over Ethernet",
+    "grund": "Die Höchstraten je Standard in Mbit/s und Gbit/s waren in keiner der elf Prüfungen verlangt. Der Katalog nennt nur das Stichwort WLAN-Standards."
+  },
+  {
+    "id": "AP1-6-1-5-K5",
+    "raum": "AP1",
+    "titel": "PoE-Standard nach Leistungsaufnahme",
+    "text": "Wähle den **kleinsten** Standard, dessen Leistung den Bedarf des Geräts deckt.\nBeispiel mit einer typischen Tabelle (Leistung am Gerät):\n- 802.3af (PoE): bis 12,95 W\n- 802.3at (**PoE+**): bis 25,5 W\n- 802.3bt (PoE++): bis 71 W (Typ 4; Typ 3 bis etwa 51 W)\nEin Access Point braucht 20 W → 802.3af reicht nicht, **802.3at** deckt ihn ab.\nAchtung: Manche Tabellen nennen die Leistung **am Switch-Port** (15,4 / 30 / 60 / 90 W) statt am Gerät – ein Teil geht im Kabel verloren. Ein Gerät mit 14 W ist deshalb mit 802.3af nicht gedeckt (am Gerät kommen nur 12,95 W an) und braucht 802.3at. Arbeite immer mit der Tabelle aus der Aufgabe.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN- und Ethernet-Standards, Power over Ethernet",
+    "grund": "Der Unterschied zwischen der Leistung am Switch-Port und am Gerät und die Kurznamen PoE+ und PoE++ stehen nur hier. In 2026F war die Tabelle mit den Standards vorgegeben."
+  },
+  {
+    "id": "AP1-6-1-5-K7",
+    "raum": "AP1",
+    "titel": "WLAN am Arbeitsplatz: reale Datenrate",
+    "text": "Die Datenrate auf dem Karton ist ein **theoretischer Höchstwert** unter Idealbedingungen. Im Alltag kommt deutlich weniger an:\n- Ein Teil geht für Verwaltung und Wiederholungen verloren; Abstand, Wände und Nachbarnetze drücken die Rate weiter – oft bleibt **etwa die Hälfte** oder weniger.\n- Alle Geräte einer Funkzelle **teilen sich Sendezeit und Kapazität** des Kanals. Neuere Standards (Wi-Fi 6 mit OFDMA und MU-MIMO) bedienen zwar mehrere Geräte zugleich, die Gesamtkapazität bleibt aber geteilt.\n- Ein Kabelanschluss gehört dagegen **einem** Gerät allein; der Switch-Port wird nicht geteilt.\nFrage für die Beurteilung: Wie viele Geräte, wie viel Datenvolumen, wie gleichmäßig muss es laufen? Videokonferenzen im Großraumbüro oder große CAD-Dateien sprechen für Kabel, E-Mail und Web reichen per WLAN.\nBeispiel: Ein Access Point mit 1,2 Gbit/s Nennrate liefert real vielleicht 600 Mbit/s; laden 20 Notebooks gleichzeitig, bleiben je Gerät etwa 30 Mbit/s.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN- und Ethernet-Standards, Power over Ethernet",
+    "grund": "Dass alle Geräte sich die Datenrate teilen, steht in K4. Der Faustwert von der Hälfte und die Technik dahinter waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-5-K8",
+    "raum": "AP1",
+    "titel": "Ethernet-Bezeichnungen wie 1000BASE-T",
+    "text": "Die Bezeichnung verrät, wie schnell und über welches Medium übertragen wird – nützlich beim Lesen von Datenblättern für Switches und Netzwerkkarten.\n- **Zahl:** Datenrate, ohne Zusatz in Mbit/s (100BASE-TX = 100 Mbit/s über Twisted Pair, das übliche Fast Ethernet), mit **G** in Gbit/s (10GBASE-T = 10 Gbit/s).\n- **BASE:** Basisband – das Kabel trägt nur dieses eine Signal.\n- **Kürzel:** das Medium. **T** = Twisted Pair (Kupfer, bis 100 m), **SX/SR** = Glasfaser mit **kurzer Wellenlänge** (Multimode, kurze Strecken), **LX/LR** = Glasfaser mit **langer Wellenlänge** (Singlemode, lange Strecken), **CR** = kurzes Kupfer-Direktkabel im Rack.\nBeispiel: Ein Switch mit 24 × 1000BASE-T und 2 × 10GBASE-SR hat 24 Kupferports mit 1 Gbit/s und zwei Glasfaserports mit 10 Gbit/s, etwa für die Verbindung zum Serverraum.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN- und Ethernet-Standards, Power over Ethernet",
+    "grund": "Datenrate und T stehen in N7-K3. BASE und die Glasfaser-Kürzel S und L waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-5-K9",
+    "raum": "AP1",
+    "titel": "Normenfamilie IEEE 802: 802.3, 802.11, 802.15",
+    "text": "Das Normungsgremium **IEEE** legt mit der Familie **802** fest, wie lokale Netze auf **Schicht 1 und 2** arbeiten. Die Nummer verrät die Netzart, angehängte Buchstaben die einzelne Erweiterung:\n- **802.3 – Ethernet** über Kabel, z. B. 802.3ab für Gigabit über Twisted Pair, 802.3af/at/bt für **PoE**.\n- **802.11 – WLAN**, z. B. 802.11ax = Wi-Fi 6.\n- **802.15 – Funk im Nahbereich** (WPAN), z. B. Bluetooth (802.15.1) und Zigbee (802.15.4).\nIn Datenblättern stehen oft nur diese Nummern. Wer die Familie kennt, sieht sofort, ob eine Angabe Kabel, WLAN oder PoE betrifft.\nBeispiel: „IEEE 802.3at“ im Datenblatt eines Access Points heißt: Er kann per PoE über das Netzwerkkabel versorgt werden.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN- und Ethernet-Standards, Power over Ethernet",
+    "grund": "IEEE 802.11 für WLAN steht in K4. Eine Zuordnung der ganzen Normenfamilie war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-5-Z1",
+    "raum": "AP1",
+    "titel": "MIMO und breitere Funkkanäle",
+    "text": "MIMO (mehrere Antennen gleichzeitig) und breitere Funkkanäle als Gründe für höhere WLAN-Datenraten.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN- und Ethernet-Standards, Power over Ethernet",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-1-6-K2",
+    "raum": "AP1",
+    "titel": "Router-Auswahl fürs kleine Büro",
+    "text": "Im kleinen Büro ist der Router meist zugleich Switch und Access Point – deshalb zählen mehrere Eigenschaften:\n- **WAN-Anschluss:** muss zur Leitung des Providers passen, bei DSL z. B. mit (Super-)Vectoring (einer schnelleren DSL-Technik, die der Router beherrschen muss), sonst ein Kabel- oder Glasfasermodell.\n- **LAN-Ports:** Reichen sie nicht für alle Kabelgeräte, kommt ein Switch dazu.\n- **PoE:** Soll der Router z. B. ein IP-Telefon versorgen, braucht er PoE-fähige Ports.\n- **WLAN:** aktueller Standard (z. B. Wi-Fi 6 oder 7) und genug Reichweite für alle Räume, sonst zusätzliche Access Points.\nBeispiel: Büro mit Glasfaseranschluss, sechs PCs und zwei Etagen → Glasfaser-Router, 4 LAN-Ports plus 8-Port-Switch, Wi-Fi 6 und ein zweiter Access Point im Obergeschoss.",
+    "thema": "AP1-14-1-2",
+    "aus": "Netzwerkgeräte nach Leistungsdaten auswählen: Switch, Router, Netzwerkkarte, PoE",
+    "grund": "Die wichtigsten Kriterien stehen in K5. Die Auswahl eines Routers im Einzelnen war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-6-K4",
+    "raum": "AP1",
+    "titel": "PoE-Budget eines Switches",
+    "text": "Ein PoE-Switch ist die **Stromquelle** für alle angeschlossenen PoE-Geräte. Zwei Grenzen gelten gleichzeitig:\n- **Ports:** Es braucht genug PoE-fähige Ports (oft liefert nur ein Teil der Ports Strom), und jeder davon muss den Standard liefern, den sein Gerät braucht, z. B. 802.3at für einen Access Point mit 20 W.\n- **Insgesamt:** Das Netzteil des Switches stellt nur ein begrenztes **PoE-Budget** bereit. Die Summe aller Geräte muss hineinpassen, am besten mit Reserve.\nOft können nicht alle Ports gleichzeitig die volle Leistung liefern; reicht das Budget nicht, bleiben Geräte ohne Strom.\nBeispiel: 16 Kameras à 7 W und 4 Access Points à 20 W brauchen 192 W. Ein Switch mit 24 PoE-Ports, aber nur 150 W Budget reicht **nicht**, einer mit 370 W schon.",
+    "thema": "AP1-14-1-2",
+    "aus": "Netzwerkgeräte nach Leistungsdaten auswählen: Switch, Router, Netzwerkkarte, PoE",
+    "grund": "Dass alle Geräte zusammen ins PoE-Budget passen müssen, steht in K5. Das ausführliche Beispiel war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-6-K5",
+    "raum": "AP1",
+    "titel": "Managebarer oder nicht managebarer Switch",
+    "text": "- **Nicht managebar** (unmanaged): wird eingesteckt und arbeitet sofort mit festen Einstellungen. Günstig, aber man kann nichts einstellen und nichts auslesen.\n- **Managebar** (managed): bekommt eine eigene IP-Adresse und wird über eine Weboberfläche oder per SSH eingerichtet. Man kann z. B. Datenrate und Duplex je Port festlegen, Ports abschalten, Fehlerzähler je Port ansehen oder den Verkehr eines Ports auf einen Analyseport **spiegeln**.\nEntscheide nach dem Bedarf: Im kleinen Büro mit fünf PCs reicht meist ein nicht managebarer Switch. Soll das Netz überwacht oder bei Störungen gezielt untersucht werden, lohnt sich der Aufpreis für einen managebaren.",
+    "thema": "AP1-14-1-2",
+    "aus": "Netzwerkgeräte nach Leistungsdaten auswählen: Switch, Router, Netzwerkkarte, PoE",
+    "grund": "Managebare Switches waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-1-6-Z1",
+    "raum": "AP1",
+    "titel": "Pufferspeicher und MAC-Adresstabelle des Switches",
+    "text": "Weitere Leistungsdaten eines Switches: ausreichend Pufferspeicher für Daten, die mehrere Ports gleichzeitig an einen Port senden, und eine MAC-Adresstabelle, die groß genug für alle angeschlossenen Geräte ist; ist sie zu klein, schickt der Switch Frames an unbekannte Ziele an alle Ports (Flooding) und belastet das Netz.",
+    "thema": "AP1-14-1-2",
+    "aus": "Netzwerkgeräte nach Leistungsdaten auswählen: Switch, Router, Netzwerkkarte, PoE",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-3-1-K7",
+    "raum": "AP1",
+    "titel": "RADIUS-Server beim Enterprise-Verfahren",
+    "text": "Der RADIUS-Server ist die zentrale Prüfstelle: Er **prüft die Zugangsdaten jedes einzelnen Benutzers** und erlaubt oder verweigert den Zugang.\nDer Access Point fragt bei jeder Anmeldung beim RADIUS-Server nach; er reicht die Anmeldung nach **IEEE 802.1X** mit **EAP** weiter – deshalb heißt das Verfahren auch „EAP-Verfahren“. Wird ein Konto gesperrt, kommt dieser Benutzer nicht mehr ins WLAN – alle anderen merken nichts.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN-Zugang: Pre-shared Key und Enterprise",
+    "grund": "Aufgabe des RADIUS-Servers und des Access Points stehen in K3. Der Standard IEEE 802.1X war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-3-1-K8",
+    "raum": "AP1",
+    "titel": "WLAN-Verschlüsselung heute: WPA2 und WPA3",
+    "text": "Beim Einrichten eines WLANs stellst du heute **WPA3** ein – oder den **Übergangsmodus WPA2/WPA3**, solange ältere Geräte nur WPA2 können.\n- **WEP** und **WPA** (mit TKIP) gelten als **unsicher** und werden nicht mehr verwendet.\n- **WPA3-Personal** nutzt weiter ein **gemeinsames Kennwort**; der Anmeldevorgang (Handshake; bei WPA3 heißt er SAE) verhindert aber, dass ein Angreifer ein mitgeschnittenes Anmelden in Ruhe durchprobiert.\n- Im **6-GHz-Band** (Wi-Fi 6E/7) ist WPA3 vorgeschrieben.\nDen technischen Vergleich der Verfahren brauchst du für AP1 nicht.\nBeispiel: Neues Büro-WLAN, ein alter Scanner kann nur WPA2 → Übergangsmodus WPA2/WPA3, neue Geräte nutzen WPA3.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN-Zugang: Pre-shared Key und Enterprise",
+    "grund": "Dass es beide Verfahren mit WPA2 und WPA3 gibt, steht in K3. Die Unterschiede zu WEP und zum ersten WPA waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-3-1-Z1",
+    "raum": "AP1",
+    "titel": "Multi-SSID und WLAN-Controller",
+    "text": "Mehrere WLANs an einem Access Point (Multi-SSID), zum Beispiel ein getrenntes Gast-WLAN, und zentrale Verwaltung vieler Access Points über einen WLAN-Controller.",
+    "thema": "AP1-14-1-2",
+    "aus": "WLAN-Zugang: Pre-shared Key und Enterprise",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-1-4-K11",
+    "raum": "AP1",
+    "titel": "Singlemode und Multimode im Vergleich",
+    "text": "Lichtwellenleiter gibt es in zwei Grundarten:\n- **Singlemode:** sehr dünner Kern (etwa 9 µm), das Licht läuft auf **einem** Weg. Reicht **viele Kilometer** weit, Sender und Module sind aber teurer.\n- **Multimode:** dickerer Kern, das Licht läuft auf mehreren Wegen unterschiedlich lang. Das begrenzt die Strecke auf **einige hundert Meter**, dafür ist die Technik **günstiger**.\nAuswahl: im Gebäude und auf dem Gelände meist Multimode, zwischen Standorten und beim Provider Singlemode.\nBeispiel: Etagenverteiler im selben Haus → Multimode; zwei Firmengebäude 8 km auseinander → Singlemode.",
+    "thema": "AP1-14-1-3",
+    "aus": "Leitungen, Standards und Internetanbindung",
+    "grund": "Wofür man Singlemode und Multimode nimmt, steht in K1 in einem Satz. Der Vergleich von Kern, Lichtweg und Kosten war in keiner der elf Prüfungen verlangt, der Katalog nennt nur das Stichwort „LWL“."
+  },
+  {
+    "id": "AP1-6-1-4-K7",
+    "raum": "AP1",
+    "titel": "WAN- und LAN-Seite des Routers",
+    "text": "Ein Router für den Internetzugang verbindet **zwei verschiedene Netze** mit unterschiedlicher Technik:\n- **WAN-Seite (Wide Area Network):** die Leitung zum Provider. Jede Anschlussart nutzt ihre eigene Übertragungstechnik – deshalb gibt es DSL-, Kabel-, Glasfaser- und Mobilfunkrouter, oder ein passendes Modem bzw. einen Glasfaser-Netzabschluss davor.\n- **LAN-Seite (Local Area Network):** Ethernet-Anschlüsse für das lokale Netz. Reichen die Ports nicht, hängt man einen **Switch** an.\nWechselt eine Firma die Anschlussart, wird deshalb meist nur der Router oder sein Modem getauscht; das LAN dahinter bleibt, wie es ist.\nBeispiel: Ein Kabelrouter steckt mit dem Koaxialkabel in der Multimediadose, an seinen vier LAN-Ports hängt ein 24-Port-Switch für die Büros.",
+    "thema": "AP1-14-1-3",
+    "aus": "Leitungen, Standards und Internetanbindung",
+    "grund": "Die zwei Seiten eines Routers zu erklären war in keiner der elf Prüfungen verlangt. Im AP1-Teil des Katalogs stehen nur Gerätenamen wie „WLAN-Router“ und „Gateway/Router“."
+  },
+  {
+    "id": "AP1-6-1-4-K10",
+    "raum": "AP1",
+    "titel": "PowerLAN als Anbindung eines Arbeitsplatzes",
+    "text": "PowerLAN (Powerline) überträgt Netzwerkdaten über die 230-V-Leitungen im Gebäude. Nötig sind mindestens zwei Adapter: einer in einer Steckdose nahe dem Router, einer am Arbeitsplatz.\n- **Vorteil:** Räume ohne Netzwerkdose werden ohne neue Kabel und ohne Bauarbeiten angebunden.\n- **Nachteil:** Die Datenrate auf der Packung ist ein theoretischer Höchstwert. Lange Leitungen, mehrere Verteiler und Störer im Stromnetz senken sie oft stark.\nBeurteile nach dem Bedarf: Für E-Mail und Office im Nebenraum reicht PowerLAN meist; wer große Dateien bearbeitet, bekommt besser ein Netzwerkkabel.",
+    "thema": "AP1-14-1-3",
+    "aus": "Leitungen, Standards und Internetanbindung",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-1-4-K12",
+    "raum": "AP1",
+    "titel": "Lichtwege in Multimode- und Singlemode-Faser",
+    "text": "In der dicken Multimode-Faser läuft das Licht auf mehreren Wegen unterschiedlich lang, das begrenzt die Strecke; die dünne Singlemode-Faser (Kern etwa 9 µm) führt nur einen Lichtweg und reicht deshalb viele Kilometer weit.\nKlassen: Multimode **OM1 bis OM5** (je höher die Zahl, desto höhere Datenraten über längere Strecken), Singlemode **OS1 und OS2** (OS2 für sehr lange Strecken).",
+    "thema": "AP1-14-1-3",
+    "aus": "Leitungen, Standards und Internetanbindung",
+    "grund": "Die Reichweiten von Multimode und Singlemode stehen in K1. Der Grund mit den Lichtwegen und die Klassen OM und OS waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-4-K13",
+    "raum": "AP1",
+    "titel": "Verdrillte Adernpaare und Schirmung",
+    "text": "Verdrillte Adernpaare und Schirmung: Durch das Verdrillen heben sich Störungen, die beide Adern eines Paares gleich treffen, und die Abstrahlung des Paares weitgehend auf; ein Schirm aus Folie oder Geflecht hält zusätzlich Störfelder ab.\nSo beurteilst du es: Gibt es starke Störquellen (Maschinen, Motoren, Starkstromleitungen), nimmt man geschirmte Kabel, z. B. S/FTP; im normalen Büro reicht oft ein ungeschirmtes Kabel (U/UTP).",
+    "thema": "AP1-14-1-3",
+    "aus": "Leitungen, Standards und Internetanbindung",
+    "grund": "Dass Verdrillen und Schirm Störungen abhalten, steht in K2. Wie das Verdrillen genau wirkt, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-4-K14",
+    "raum": "AP1",
+    "titel": "Lichtwellenleiter und Totalreflexion",
+    "text": "Lichtwellenleiter und Totalreflexion: Das Licht läuft in einem Kern, der von einem Mantel mit geringerer Brechzahl (Maß dafür, wie stark ein Stoff Licht ablenkt) umgeben ist, und wird an dieser Grenze vollständig zurückgeworfen (Totalreflexion); so wird es mit sehr geringer Dämpfung (Signalverlust) über große Entfernungen geführt. Weil Licht statt Strom übertragen wird, beeinflussen elektrische Störungen es nicht.\nAufbau von innen nach außen: Kern, Mantel, Schutzhülle.",
+    "thema": "AP1-14-1-3",
+    "aus": "Leitungen, Standards und Internetanbindung",
+    "grund": "Licht statt Strom und die Unempfindlichkeit gegen elektrische Störungen stehen in K1. Totalreflexion und Aufbau der Faser waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-1-4-Z1",
+    "raum": "AP1",
+    "titel": "DSL-Varianten ADSL, SDSL und VDSL",
+    "text": "DSL-Varianten: ADSL (Download schneller als Upload), SDSL (beide Richtungen gleich schnell), VDSL (höhere Datenraten); das Modem verbindet mit dem Anschluss des Providers.",
+    "thema": "AP1-14-1-3",
+    "aus": "Leitungen, Standards und Internetanbindung",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-1-K9",
+    "raum": "AP1",
+    "titel": "Inhalt einer Netzwerkdokumentation",
+    "text": "Die Netzwerkdokumentation ist das **Gedächtnis** des Netzes: Nur wer weiß, was wo hängt, findet Fehler schnell und bindet Neues sauber ein.\n- **Pläne:** Lageplan mit Dosen und Verteilern, Netzwerkplan mit Geräten und Teilnetzen, Patchpläne.\n- **Adressen:** IP-Bereiche je Teilnetz, fest vergebene Adressen (Drucker, Server, Router), DHCP-Bereiche und Reservierungen.\n- **Messprotokolle:** belegen, dass die verlegten Strecken die geforderte Kategorie erreichen.\n- **Sofort pflegen:** Wer etwas ändert, trägt es gleich ein. Eine veraltete Doku ist gefährlich – man vergibt z. B. eine Adresse doppelt oder sucht an der falschen Dose.\nBeispiel: Ein neuer Drucker bekommt 192.168.10.30 – wer die Adresse vergibt, trägt sie sofort in die Adressliste ein.",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Konfiguration: Adresse, Subnetzmaske, Gateway, statisch oder per DHCP",
+    "grund": "Dass feste Adressen sofort in die Netzwerkdokumentation gehören, steht in K5. Was sonst noch hineingehört, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-2-1-K10",
+    "raum": "AP1",
+    "titel": "DHCP-Reservierung: wann sie sinnvoll ist",
+    "text": "Zwischen „statisch am Gerät“ und „irgendeine Adresse per DHCP“ gibt es einen dritten Weg: die **Reservierung** (auch statisches DHCP).\n- Am DHCP-Server wird die **MAC-Adresse** des Geräts (die fest eingebaute Hardwareadresse seiner Netzwerkkarte) mit einer festen IP-Adresse verknüpft, meist außerhalb des Bereichs für wechselnde Adressen.\n- Das Gerät bleibt auf „automatisch“ eingestellt und bekommt trotzdem **immer dieselbe Adresse**.\n- **Vorteil:** Alle Adressen werden an einer Stelle verwaltet; ändern sich Gateway oder DNS-Server, erfahren es alle Geräte automatisch, Tippfehler am Gerät entfallen.\n- **Grenze:** Ohne erreichbaren DHCP-Server bekommt auch dieses Gerät keine Adresse; Router und DHCP-Server selbst konfiguriert man deshalb statisch.\nBeispiel: Der Netzwerkdrucker erhält per Reservierung immer 192.168.10.30 – nach einem Wechsel des DNS-Servers muss niemand am Drucker etwas umstellen.",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Konfiguration: Adresse, Subnetzmaske, Gateway, statisch oder per DHCP",
+    "grund": "Was eine DHCP-Reservierung ist, steht in K6. Vorteile und Grenzen waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-2-1-K11",
+    "raum": "AP1",
+    "titel": "Adressklassen und CIDR",
+    "text": "Früher war die Netzgröße fest an die Adressklasse gebunden – das erste Oktett bestimmte die Standard-Subnetzmaske:\n- **A:** 0–127, 255.0.0.0 (/8)\n- **B:** 128–191, 255.255.0.0 (/16)\n- **C:** 192–223, 255.255.255.0 (/24)\n- **D:** 224–239, Multicast, keine Maske\n- **E:** 240–255, reserviert\nHeute gilt die Präfixlänge (die Zahl der Einsen der Subnetzmaske von links) nach **CIDR**: Die Klassen waren zu grob, viele Adressen blieben ungenutzt. Mit CIDR wird die Präfixlänge frei angegeben, z. B. /24 = 255.255.255.0, und passt zur benötigten Netzgröße.",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Konfiguration: Adresse, Subnetzmaske, Gateway, statisch oder per DHCP",
+    "grund": "Wie man Präfix und Maske umrechnet, steht in K1. Die alten Adressklassen waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-2-1-K12",
+    "raum": "AP1",
+    "titel": "Weitere besondere IPv4-Adressen",
+    "text": "Weitere besondere IPv4-Adressen: 0.0.0.0 steht für eine noch unbekannte eigene Adresse und als 0.0.0.0/0 für die Standardroute, 224.0.0.0/4 ist der Multicast-Bereich (die alte Klasse D), 240.0.0.0/4 ist reserviert (die alte Klasse E). 0.0.0.0 nutzt z. B. ein Client als Absender, bevor er per DHCP eine Adresse bekommen hat.",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Konfiguration: Adresse, Subnetzmaske, Gateway, statisch oder per DHCP",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-2-1-Z1",
+    "raum": "AP1",
+    "titel": "Eigener Server im Internet: Anschluss und Portweiterleitung",
+    "text": "Wer einen Server im eigenen Netz aus dem Internet erreichbar machen will, braucht eine feste öffentliche IP-Adresse (keine wechselnde und keine mit anderen Kunden hinter dem NAT des Providers geteilte), genug Upload, am besten symmetrisch, und am Router eine Portweiterleitung (Destination NAT), die Anfragen an den Dienst im lokalen Netz weiterreicht.",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Konfiguration: Adresse, Subnetzmaske, Gateway, statisch oder per DHCP",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-1-Z2",
+    "raum": "AP1",
+    "titel": "Einbindung eines neuen Clients in Schritten",
+    "text": "Ein neuer Client wird in festen Schritten eingebunden: Anforderungen klären, Ist-Zustand des Netzes aufnehmen (Dosen und Verteiler, Kabelkategorien, Patchpläne, Messprotokolle, Unterlagen vor Ort abgleichen), IP-Konfiguration festlegen, anschließen, testen und dokumentieren.",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Konfiguration: Adresse, Subnetzmaske, Gateway, statisch oder per DHCP",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-2-K7",
+    "raum": "AP1",
+    "titel": "Aufteilung in gleich große Teilnetze",
+    "text": "Für **2ⁿ** gleich große Teilnetze addierst du **n Bits** zum Präfix.\nBeispiel: 192.168.1.0/24 in **4** Teilnetze → 2² → +2 Bits → **/26**, Blockgröße 64:\n- .0 bis .63 (Broadcast .63)\n- .64 bis .127 (Broadcast .127)\n- .128 bis .191 (Broadcast .191)\n- .192 bis .255 (Broadcast .255)\nIn 8 Teilnetze → +3 Bits → /27, Blockgröße 32.",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Subnetting: Netzadresse, Broadcastadresse und Hostbereich",
+    "grund": "Ein IPv4-Netz aufteilen war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Üben kannst du es trotzdem im Trainer „Subnetze“."
+  },
+  {
+    "id": "AP1-6-2-2-Z1",
+    "raum": "AP1",
+    "titel": "Unicast, Multicast, Broadcast und Anycast",
+    "text": "Nach der Zahl der Empfänger unterscheidet man Unicast (genau einer), Multicast (eine angemeldete Gruppe), Broadcast (alle im Netz, z. B. die ARP-Anfrage) und Anycast (der nächste aus einer Gruppe gleichwertiger Server, z. B. zur Lastverteilung).",
+    "thema": "AP1-14-2-1",
+    "aus": "IPv4-Subnetting: Netzadresse, Broadcastadresse und Hostbereich",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-3-K7",
+    "raum": "AP1",
+    "titel": "IPv6-Gegenstücke zu IPv4-Adressarten",
+    "text": "- **Loopback:** ::1 statt 127.0.0.1\n- **Verbindungslokal:** fe80::/10 statt 169.254.0.0/16 (dem Bereich, aus dem sich ein IPv4-Gerät ohne DHCP-Server selbst eine Adresse gibt)\n- **Unique Local** (wie privat): fc00::/7 statt 10.x, 172.16.x, 192.168.x\n- **Global Unicast** (öffentlich): 2000::/3 statt öffentlicher IPv4-Adressen\nErkennungstipp: Beginnt eine Adresse mit 2 oder 3, ist sie global; mit fe80 lokal; mit fc oder fd Unique Local.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6-Adressen lesen und schreiben",
+    "grund": "Link-Local, Loopback und globale Adressen stehen in K6. Die übrigen Bereiche waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-2-3-Z1",
+    "raum": "AP1",
+    "titel": "Anycast und unspezifizierte Adresse ::",
+    "text": "Weitere Adressarten: Anycast und die unspezifizierte Adresse ::.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6-Adressen lesen und schreiben",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-3-Z2",
+    "raum": "AP1",
+    "titel": "Weitere IPv6-Adressen und fester Grundkopf",
+    "text": "Weitere IPv6-Adressen: ::/0 ist die Standardroute, ff00::/8 der Multicast-Bereich, und von den Unique Local Addresses wird praktisch nur fd00::/8 genutzt. Router werden entlastet, weil der IPv6-Grundkopf eine feste Länge hat und unterwegs nicht mehr zerlegt wird – das darf nur der Absender.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6-Adressen lesen und schreiben",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-5-K6",
+    "raum": "AP1",
+    "titel": "Das n-te /64-Teilnetz eines /48-Präfixes",
+    "text": "Schreib die Nummer des Teilnetzes **hexadezimal** in den vierten Block:\n- Teilnetz 5 → **2001:db8:abcd:5::/64**\n- Teilnetz 10 → 10 = a → 2001:db8:abcd:a::/64\n- Teilnetz 26 → 26 = 1a → **2001:db8:abcd:1a::/64**\nFalle: dezimal 26 nicht einfach als „26“ in den Block schreiben – das wäre hexadezimal 38.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "Die Hexadezimalziffern stehen in K1. Eine Teilnetz-Nummer von dezimal in hexadezimal umrechnen musste man in keiner der elf Prüfungen."
+  },
+  {
+    "id": "AP1-6-2-5-Z1",
+    "raum": "AP1",
+    "titel": "Ablauf von SLAAC",
+    "text": "Ablauf von SLAAC: Router Solicitation, Router Advertisement, Adresse aus Präfix und Interface-ID bilden, Duplikatprüfung (DAD).",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-5-Z2",
+    "raum": "AP1",
+    "titel": "Interface-ID nach EUI-64",
+    "text": "Interface-ID nach EUI-64 aus der MAC-Adresse bilden: ff:fe in der Mitte einfügen, 7. Bit kippen.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-5-Z3",
+    "raum": "AP1",
+    "titel": "IPv6-Multicast-Adressen ff02::1 und ff02::2",
+    "text": "Multicast-Adressen: Bereich ff00::/8, ff02::1 alle Knoten, ff02::2 alle Router.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-5-Z4",
+    "raum": "AP1",
+    "titel": "Privacy Extensions für Interface-IDs",
+    "text": "Privacy Extensions: zufällige, wechselnde Interface-IDs zum Schutz der Privatsphäre.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-5-Z5",
+    "raum": "AP1",
+    "titel": "IPv6-Standardgateway aus dem Router Advertisement",
+    "text": "Standardgateway unter IPv6: die verbindungslokale Adresse des Routers aus dem Router Advertisement.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-5-Z6",
+    "raum": "AP1",
+    "titel": "DS-Lite als Übergangstechnik",
+    "text": "DS-Lite als Übergangstechnik beim Provider: private IPv4-Adresse, im IPv6-Netz getunnelt.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-5-Z7",
+    "raum": "AP1",
+    "titel": "ping auf Namen: IPv4 oder IPv6",
+    "text": "Ein ping auf einen Namen zeigt die per DNS aufgelöste Adresse; hat das Ziel IPv4 und IPv6, wird meist IPv6 bevorzugt, und mit einer Option wie -4 bzw. -6 erzwingt man die gewünschte Version.",
+    "thema": "AP1-14-2-2",
+    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-6-2-4-K7",
+    "raum": "AP1",
+    "titel": "NDP und Multicast statt ARP",
+    "text": "- Statt **ARP** nutzt IPv6 das **Neighbor Discovery Protocol (NDP)**, um zur IP-Adresse die MAC zu finden.\n- Statt **Broadcast** nutzt IPv6 **Multicast** – die Anfrage geht nur an eine Gruppe von Geräten, nicht an alle.",
+    "thema": "AP1-14-2-3",
+    "aus": "MAC-Adresse, ARP und DHCP",
+    "grund": "Was IPv6 statt ARP und Broadcast benutzt, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-2-4-K8",
+    "raum": "AP1",
+    "titel": "ARP: MAC des Ziels oder Gateways",
+    "text": "Ethernet stellt Frames nur innerhalb des **eigenen Netzes** zu. Deshalb prüft der Rechner zuerst mit der Subnetzmaske, ob das Ziel im eigenen Netz liegt:\n- **Ziel im eigenen Netz:** ARP fragt per Broadcast nach der IP des Ziels; das Ziel antwortet direkt (Unicast) mit seiner MAC.\n- **Ziel in einem anderen Netz:** Der Rechner fragt nach der MAC des **Standardgateways** und schickt den Frame dorthin; die IP-Zieladresse im Paket bleibt die des eigentlichen Ziels.\n- Einträge der **ARP-Tabelle** haben eine **Ablaufzeit**; danach wird neu gefragt, damit z. B. ein getauschtes Gerät gefunden wird.\nDarum zeigt `arp -a` nach dem Aufruf einer Internetseite nur die MAC des Routers, nie die des Webservers.\nBeispiel: PC 192.168.1.20/24 will zu 8.8.8.8 → ARP fragt nach 192.168.1.1 (Gateway), nicht nach 8.8.8.8.",
+    "thema": "AP1-14-2-3",
+    "aus": "MAC-Adresse, ARP und DHCP",
+    "grund": "Dass der PC für ein Ziel in einem anderen Netz die MAC-Adresse des Standardgateways ermittelt, steht in K4. Die Ablaufzeit der Einträge war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-2-4-K9",
+    "raum": "AP1",
+    "titel": "Befehle: IP erneuern, DNS-Cache, ip neigh",
+    "text": "Ein paar Befehle braucht man bei der Fehlersuche immer wieder:\n- `ipconfig /release` gibt die per DHCP bezogene Adresse frei, `ipconfig /renew` fordert beim DHCP-Server eine **neue** an – nützlich nach einer Änderung im Netz oder bei einer 169.254-Adresse.\n- `ipconfig /flushdns` leert den **DNS-Zwischenspeicher**; danach fragt der PC Namen neu beim DNS-Server an.\n- Linux (iproute2): `ip a` zeigt die eigenen Adressen (wie `ipconfig`), `ip neigh` die Zuordnung IP ↔ MAC (wie `arp -a`).\nBeispiel: Ein Server hat eine neue IP-Adresse, ein PC landet aber noch bei der alten → `ipconfig /flushdns`, dann erneut aufrufen.",
+    "thema": "AP1-14-2-3",
+    "aus": "MAC-Adresse, ARP und DHCP",
+    "grund": "Das Leeren des DNS-Zwischenspeichers mit ipconfig /flushdns war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-6-2-4-K10",
+    "raum": "AP1",
+    "titel": "Broadcast-MAC und Kennbits im ersten Byte",
+    "text": "ff-ff-ff-ff-ff-ff ist die Broadcast-MAC-Adresse für alle Geräte im Netz; zwei Kennbits im ersten Byte zeigen an, ob eine Adresse für eine Gruppe (Multicast) gilt und ob sie lokal vergeben statt vom Hersteller zugeteilt ist.\nEs sind die zwei niedrigsten Bits des ersten Bytes:\n- **Bit 0** (das niedrigstwertige): 0 = Unicast (ein Gerät), 1 = Multicast (Gruppe)\n- **Bit 1:** 0 = global (vom Hersteller), 1 = lokal vergeben\nBeispiel: 01-00-5e-… → erstes Byte 0000 0001, Bit 0 = 1 → Multicast. 02-… → 0000 0010, Bit 1 = 1 → lokal vergeben. 00-1a-… → beide 0 → Unicast, vom Hersteller.",
+    "thema": "AP1-14-2-3",
+    "aus": "MAC-Adresse, ARP und DHCP",
+    "grund": "Die Broadcast-Adresse steht in K5. Die Kennbits im ersten Byte waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-3-2-K8",
+    "raum": "AP1",
+    "titel": "Kabeltester: wie er prüft",
+    "text": "Ein einfacher Kabeltester besteht aus einem **Hauptgerät** und einem **Gegenstück**, je an einem Kabelende.\n- Das Hauptgerät legt nacheinander auf **jede der acht Adern** ein Signal; am Gegenstück leuchtet die zugehörige Anzeige.\n- **In Ordnung:** Die Anzeigen laufen auf beiden Seiten in derselben Reihenfolge 1 bis 8.\n- **Fehler:** Eine Anzeige bleibt dunkel (Ader unterbrochen) oder die Reihenfolge ist vertauscht (falsch aufgelegt oder gekreuzt).\n- **Verlegte Strecke:** Hauptgerät per Patchkabel an die Dose, Gegenstück per Patchkabel ans Patchfeld – die beiden Patchkabel vorher selbst prüfen.\nBeispiel: Ein Arbeitsplatz hat keinen Link, das Patchkabel ist in Ordnung → Strecke Dose–Patchfeld messen; Ader 3 bleibt dunkel → Dose neu auflegen lassen.",
+    "thema": "AP1-14-3-1",
+    "aus": "Netzwerkbefehle und systematische Fehlersuche",
+    "grund": "Dass man ein Kabel mit dem Kabeltester prüfen kann, steht in K7. Wie er die acht Adern einzeln durchgeht, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-6-3-4-K1",
+    "raum": "AP1",
+    "titel": "Funktionsweise von ping und RTT",
+    "text": "`ping` nutzt **ICMP**, das Protokoll der Schicht 3 für Kontroll- und Fehlermeldungen.\n- Der Rechner sendet eine **Echo-Anfrage** (Echo Request) an die Zieladresse.\n- Das Ziel antwortet sofort mit einer **Echo-Antwort** (Echo Reply).\n- `ping` zeigt für jede Antwort die **Round Trip Time** (RTT): Hin- **und** Rückweg zusammen, über alle Kabel, Switches und Router.\nDie RTT misst die **Verzögerung** (Latenz), nicht die Datenrate: Ein schneller Glasfaseranschluss zu einem Server in Übersee hat eine RTT über 100 ms und überträgt trotzdem viele Megabit pro Sekunde. Im kabelgebundenen LAN liegt die RTT meist unter 1 ms, im WLAN sind einige Millisekunden normal; steigt sie stark oder schwankt sie, ist die Strecke ausgelastet oder gestört.\nBeispiel: `ping 192.168.1.1` → „Antwort von 192.168.1.1: Zeit<1ms“ – das Gateway ist erreichbar und antwortet ohne merkliche Verzögerung.",
+    "thema": "AP1-14-3-1",
+    "aus": "Was Testbefehle zeigen: ping, traceroute, Routingtabelle, nslookup",
+    "grund": "Dass ping die Zeit für Anfrage und Antwort zusammen misst, steht in K6. Das Protokoll ICMP dahinter musste man in keiner der elf Prüfungen erklären."
+  },
+  {
+    "id": "AP1-6-3-4-K2",
+    "raum": "AP1",
+    "titel": "traceroute und die TTL",
+    "text": "**TTL** (Time to Live) ist ein Zähler im Kopf jedes IP-Pakets. Er verhindert, dass ein Paket bei einem Routingfehler **endlos im Kreis** läuft: Jeder Router zieht **1** ab; erreicht der Wert **0**, verwirft er das Paket und schickt dem Absender eine ICMP-Meldung „Zeit abgelaufen“.\n**traceroute** (Windows: `tracert`) nutzt das gezielt:\n- Erstes Paket mit TTL 1 → der **erste** Router meldet sich; TTL 2 → der **zweite**; und so weiter, bis das Ziel antwortet.\n- Jede Zeile der Ausgabe ist ein Router (Hop) mit seinen Antwortzeiten.\n- Endet die Liste mit `* * *`, kommt man ab dort nicht weiter – oder dieser Router beantwortet solche Anfragen nur nicht.\nBeispiel: Hop 1 (eigener Router) und Hop 2 (Provider) antworten, danach nur noch Sternchen → das Problem liegt beim Provider oder dahinter.",
+    "thema": "AP1-14-3-1",
+    "aus": "Was Testbefehle zeigen: ping, traceroute, Routingtabelle, nslookup",
+    "grund": "Wozu tracert und traceroute dienen, steht in K1. Wie sie dafür die TTL nutzen, war in keiner der elf Prüfungen verlangt, und der AP1-Teil des Katalogs nennt nur den Befehl."
+  },
+  {
+    "id": "AP1-6-3-4-K3",
+    "raum": "AP1",
+    "titel": "Routingtabelle und Standardroute",
+    "text": "Die Routingtabelle sagt dem Rechner, **wohin** er ein Paket schickt. Sie ist die erste Anlaufstelle, wenn ein Rechner im eigenen Netz arbeitet, aber nicht darüber hinaus.\n- **Direkt angeschlossene Netze**, z. B. `192.168.1.0/24 dev eth0`: Ziele darin werden direkt zugestellt. Steht in der Zeile `src 192.168.1.20`, ist das die eigene Adresse, nicht das Gateway.\n- **Standardroute**, z. B. `default via 192.168.1.1` (Windows: Ziel 0.0.0.0): Alles andere geht an dieses **Gateway**. Fehlt sie oder zeigt sie auf eine falsche Adresse, ist das Internet nicht erreichbar.\nBeispiel: `ip route` zeigt „default via 192.168.1.1 dev eth0“ – das Standardgateway ist 192.168.1.1.",
+    "thema": "AP1-14-3-1",
+    "aus": "Was Testbefehle zeigen: ping, traceroute, Routingtabelle, nslookup",
+    "grund": "Dass ip route das Gateway zeigt, steht in K1. Eine Routingtabelle musste man in keiner der elf Prüfungen lesen, und der AP1-Teil des Katalogs nennt nur iproute2 als Stichwort."
+  },
+  {
+    "id": "AP1-6-3-4-K5",
+    "raum": "AP1",
+    "titel": "nslookup-Ausgabe: befragter Server und Adressen",
+    "text": "`nslookup name` fragt einen DNS-Server nach der Adresse zu einem Namen. Die Ausgabe hat zwei Teile:\n- **Server / Address:** welcher DNS-Server gefragt wurde – normalerweise der aus der eigenen Konfiguration.\n- **Name / Addresses:** die gefundenen IPv4- und IPv6-Adressen; große Dienste liefern oft **mehrere**, um die Last zu verteilen. Die Zeile „Nicht autorisierende Antwort“ davor ist normal und kein Fehler.\nZum Eingrenzen fragst du gezielt einen **anderen** DNS-Server (`nslookup name <Server>`): Antwortet der richtig, der eigene aber nicht, liegt der Fehler beim eigenen DNS-Server.\nBeispiel: `nslookup intranet.firma.de` liefert nichts, mit dem internen DNS-Server als zweitem Argument schon → am PC ist der falsche DNS-Server eingetragen.",
+    "thema": "AP1-14-3-1",
+    "aus": "Was Testbefehle zeigen: ping, traceroute, Routingtabelle, nslookup",
+    "grund": "Was oben und was unten in der Ausgabe steht, steht in K1. Einen anderen DNS-Server gezielt zu fragen, war in keiner der elf Prüfungen verlangt."
   }
 ]

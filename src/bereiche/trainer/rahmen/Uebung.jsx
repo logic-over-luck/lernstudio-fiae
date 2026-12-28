@@ -459,7 +459,8 @@ export function Tabelle({ kopf, zeilen, rechtsbuendig = [], fuss }) {
             <tr key={i}>
               {z.map((c, j) => (
                 <td key={j} class={rechtsbuendig.includes(j) ? 'rechts' : ''}>
-                  {c}
+                  {/* Befehle in Zellen: `ipconfig` */}
+                  {typeof c === 'string' && c.includes('`') ? <Rich text={c} /> : c}
                 </td>
               ))}
             </tr>

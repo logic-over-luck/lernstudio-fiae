@@ -9,7 +9,7 @@ import { lernpromptBlock, lernpromptStichpunkt, blockAuswahl } from '../src/bere
 
 const wurzel = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const index = baueIndex(ladeDaten(wurzel));
-const block = index.bloecke.get('AP1-6-2');
+const block = index.bloecke.get('AP1-14-2');
 const stand = (erledigt = [], notizen = {}) => ({ spErledigt: new Map(erledigt.map((id) => [id, 1])), notizen: new Map(Object.entries(notizen)) });
 
 test('Block-Prompt enthält jede Können-Aussage aller offenen Stichpunkte', () => {
@@ -54,10 +54,10 @@ test('Alles abgehakt: Block-Prompt wird zur Wiederholung', () => {
 test('Zusatzschritt passt zur Art jedes Stichpunkts', () => {
   const text = lernpromptBlock(block, index);
   assert.ok(text.includes('- Rechnen: Gib mir zwei Rechenaufgaben'));
-  assert.ok(text.includes('- Wissen: Fasse den Stichpunkt'));
+  assert.ok(text.includes('- Schreiben: Gib mir eine kurze Schreibaufgabe'));
   assert.ok(!text.includes('- Zeichnen:'));
-  const ipv6 = lernpromptStichpunkt(index.sp.get('AP1-6-2-3'), index);
-  assert.ok(ipv6.includes('4. Fasse den Stichpunkt'));
+  const ipv6 = lernpromptStichpunkt(index.sp.get('AP1-14-2-2'), index);
+  assert.ok(ipv6.includes('4. Gib mir eine kurze Schreibaufgabe'));
   assert.ok(!ipv6.includes('Rechenaufgaben'));
 });
 

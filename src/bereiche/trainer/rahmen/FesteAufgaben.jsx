@@ -10,6 +10,7 @@ import { CodeBlock } from './CodeBlock.jsx';
 import { Icon, Knopf, Rich, Reiter, Haken, Marke, Aufklapp, Leer } from '../../../ui/bausteine.jsx';
 import { erfasse, useLernstand } from '../../../lernstand/store.js';
 import { Diagramm } from '../modellieren/diagramm.jsx';
+import { FestesNetz, FestesGantt } from '../netzplan/Netzplan.jsx';
 
 export const aufPapier = (a) => a.art === 'zeichnen' || a.art === 'schreiben';
 
@@ -76,8 +77,10 @@ export function lueckenFuer(aufgabe, eingaben, ergebnis, loesung) {
   return l;
 }
 
-// Was zwischen Aufgabentext und Feldern steht: Quelltext und/oder Diagramm
-export function AufgabenAnsicht({ aufgabe, eingaben, ergebnis, loesung }) {
+// Was zwischen Aufgabentext und Feldern steht: Quelltext, Netzplan, Gantt-Diagramm oder UML-Diagramm
+export function AufgabenAnsicht({ aufgabe, eingaben, setze, ergebnis, loesung }) {
+  if (aufgabe.netzplan) return <FestesNetz aufgabe={aufgabe} eingaben={eingaben ?? {}} setze={setze} ergebnis={ergebnis} loesung={loesung} />;
+  if (aufgabe.gantt) return <FestesGantt aufgabe={aufgabe} loesung={loesung} />;
   if (!aufgabe.diagramm) return aufgabe.code ? <CodeBlock code={aufgabe.code} /> : null;
   return (
     <div class="modell__bild">
@@ -134,6 +137,7 @@ export function PapierAufgabe({ a, trainerId, modus, weiter, onErgebnis }) {
       </div>
       {a.tabelle && <Tabelle {...a.tabelle} />}
       {a.code && <CodeBlock code={a.code} />}
+      {(a.netzplan || a.gantt) && <AufgabenAnsicht aufgabe={{ ...a, felder: a.felder ?? [] }} loesung={offen} />}
       {a.vorlage && (
         <div class="modell__bild">
           <div class="ueberschrift-klein">Vorlage</div>
@@ -222,6 +226,8 @@ export function Galerie({ aufgaben, notation }) {
           <Rich text={a.text} />
           {a.tabelle && <Tabelle {...a.tabelle} />}
           {a.code && <CodeBlock code={a.code} />}
+          {(a.netzplan || a.gantt) && <AufgabenAnsicht aufgabe={a} eingaben={{}} setze={() => {}} />}
+          {(a.netzplan || a.gantt) && a.felder && <AufgabenAnsicht aufgabe={a} eingaben={{}} setze={() => {}} loesung />}
           {a.diagramm && <Diagramm d={a.diagramm} />}
           {a.diagramm && a.felder && <Diagramm d={a.diagramm} luecken={lueckenFuer(a, {}, null, true)} marken={false} />}
           {a.vorlage && <Diagramm d={a.vorlage} marken={false} />}

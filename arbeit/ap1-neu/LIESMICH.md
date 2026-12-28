@@ -7,7 +7,7 @@
 | Code und Daten | C1 bis C9 | `AP1-11` | fertig, geprüft |
 | Rechnen | R1 bis R7 | `AP1-12` | fertig, geprüft (27.12.2026) |
 | Sicherheit und Datenschutz | D1 bis D8 | `AP1-13` | fertig, geprüft (28.12.2026) |
-| Netzwerk | N1 bis N7 | `AP1-14` geplant | offen |
+| Netzwerk | N1 bis N7 | `AP1-14` | fertig, geprüft (28.12.2026) |
 | Projekt und Qualität | P1 bis P6 | `AP1-15` geplant | offen |
 | Software und Betriebssystem | S1 bis S5 | `AP1-16` geplant | offen |
 | Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` geplant | offen |
@@ -25,7 +25,7 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 2. **Bauen mit `bau_bereich.py`**, nicht mit `bau.py` (gesperrt, würde „Code und Daten“ überschreiben). In `BEREICHE` einen Eintrag nach dem
    Vorbild „Rechnen“ ergänzen: `basis` = letzter Commit vor dem Bau, Blöcke, alte Themen, `rang` mit **allen** neu gebauten Themen,
    `merksatz`. An fertigen Themen ändert das Skript nur `rang`. Solange im Bereich nichts von Hand geändert wurde, darf es mehrmals laufen.
-   Für „Rechnen“ und „Sicherheit“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
+   Für „Rechnen“, „Sicherheit“ und „Netzwerk“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
    Ordner bekommt einen neuen Namen), `bloeckeUm` (Verweis auf einen ganzen alten Block), `uebernommen` (früher Gestrichenes kommt zurück).
    Danach `python3 test_zahlen.py ALT NEU` für die Anzahlen in den Tests.
 3. **Reste alter Themen.** Zwei alte Themen sind nur zum Teil verbraucht und stehen verkleinert weiter im Lernplan:
@@ -35,7 +35,7 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
    Wer S4 oder K6 baut, nimmt sie dort auf und leitet sie um. So geht es auch mit neuen Fällen dieser Art: `rest` in `BEREICHE`, Text in
    `reste_<Bereich>.json`.
 4. **Gestrichenes, das ein späteres Thema braucht** (steht im Nachschlagewerk): Zahlungsverzug (`AP1-3-1-4-K10`) → K7,
-   Lieferfähigkeit (`AP1-3-1-3-K13`) → K2, SSH statt Telnet (`AP1-7-3-1-K8`) → N1, Hexadezimalzahlen (`AP1-4-2-1-K1`, `-K9`) → N4 und N5, englischer Angebotstext (`AP1-3-2-2-K6`, `-K7`) → T3.
+   Lieferfähigkeit (`AP1-3-1-3-K13`) → K2, englischer Angebotstext (`AP1-3-2-2-K6`, `-K7`) → T3.
 5. **Alte IDs im Code.** Nach dem Einbau stehen in Trainern, Probeprüfungen und Tests noch alte IDs. Suchen mit
    `grep -rnE "AP1-7-" src tests` (Beispiel Sicherheit) und umstellen: `trainer/verzeichnis.js`, Aufgabenlisten der Trainer,
    `pruefung/saetze/ap1/`, Tests. PB1, PB2, WiSo und fertige Lernprompts **nicht** anfassen, die laufen über die Umleitung.
@@ -90,5 +90,13 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
   Richtwert der Aufsichtsbehörden, keine gesetzliche Frist
 - Zwei Prüfrunden: zusammen eine falsche Musterantwort und zwei unwahre Gründe im Verbleib, sonst zu strenge Prüflisten und fehlende Annahmen. Die
   häufigsten Fehler stehen jetzt in `BAUANLEITUNG.md`
+
+**„Netzwerk“: Abweichungen von der Soll-Liste**
+
+- N4 hat 8 statt 6 Aussagen: Die Zahl der Teilnetze (2022H-A3-c) fehlte in der Soll-Liste, Vergleich und Dual Stack/Tunnel sind getrennt. N2 hat 5 statt 4
+  (Aufgabe der Geräte und Symbole getrennt). Zusammen 44 Aussagen, 87 Karten, 76 Übungen mit `k`
+- SSH statt Telnet (`AP1-7-3-1-K8`) ist aus dem Nachschlagewerk zurück (N1-K6). Hexadezimalziffern stehen in N4-K1, das Umrechnen bleibt im Nachschlagewerk
+- 2026H hat keine amtliche Lösung, das betrifft fast alle Prüfungspunkte von N7
+- Der Lernweg im Trainer „Subnetze“ zeigt auf die neuen Aussagen; N4-K4, -K5, -K8 und N5-K6 haben dort keine Lektion
 
 Die Aufträge und Skripte nennen Pfade der Arbeitsumgebung (`/home/claude/arbeit`).

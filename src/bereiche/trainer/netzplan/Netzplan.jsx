@@ -3,7 +3,7 @@
 import { useCallback, useState } from 'preact/hooks';
 import { TrainerSeite, Uebung, Tabelle } from '../rahmen/Uebung.jsx';
 import { ERZEUGER, WERTE, WERT_NAME } from './aufgaben.js';
-import { anordnen, pfeile } from './plan.js';
+import { anordnen, berechne, pfeile } from './plan.js';
 
 const SPICKZETTEL = {
   berechnen:
@@ -56,9 +56,14 @@ function Netz({ aufgabe, eingaben, setze, ergebnis, loesung, alleGegeben }) {
     return { x: p.x * (KB + AX), y: p.y * (KH + AY) + versatz };
   };
 
+  // Nur in festen Aufgaben: einzelne vorgegebene Werte, absichtlich falsche Werte und Knoten ohne Namen
+  const { werte: einzeln = [], falsch = {}, leer = {} } = aufgabe.netzplan ?? {};
+  const felder = new Set(aufgabe.felder.map((f) => f.id));
   const wert = (v, w) => {
-    if (gegeben.has(v.id)) return <span class="nk__wert">{v[w]}</span>;
     const id = `${v.id}.${w}`;
+    if (id in falsch) return <span class={`nk__wert ${loesung ? 'nk__wert--korrigiert' : ''}`}>{loesung ? v[w] : falsch[id]}</span>;
+    if (gegeben.has(v.id) || einzeln.includes(id)) return <span class="nk__wert">{v[w]}</span>;
+    if (aufgabe.netzplan && !felder.has(id)) return <span class="nk__wert">{loesung ? v[w] : ''}</span>;
     const r = ergebnis?.[id];
     return (
       <NkFeld
@@ -97,13 +102,13 @@ function Netz({ aufgabe, eingaben, setze, ergebnis, loesung, alleGegeben }) {
                 {wert(v, "fez")}
               </div>
               <div class="nk__zeile nk__titel">
-                <span class="nk__nr">{v.id}</span>
-                <span class="nk__name" title={v.name}>
-                  <span>{v.name}</span>
+                <span class="nk__nr">{leer[v.id] && !loesung ? `[${leer[v.id]}]` : v.id}</span>
+                <span class="nk__name" title={leer[v.id] && !loesung ? undefined : v.name}>
+                  <span>{leer[v.id] && !loesung ? '' : v.name}</span>
                 </span>
               </div>
               <div class="nk__zeile nk__zeile--drei">
-                <span class="nk__wert nk__dauer">{v.dauer}</span>
+                <span class="nk__wert nk__dauer">{leer[v.id] && !loesung ? '' : v.dauer}</span>
                 {wert(v, "gp")}
                 {wert(v, "fp")}
               </div>
@@ -118,6 +123,18 @@ function Netz({ aufgabe, eingaben, setze, ergebnis, loesung, alleGegeben }) {
       {aufgabe.felder.some((f) => f.imBild) && <p class="netz__tipp gedaempft">Trage die Werte direkt in die leeren Knoten ein. Mit Tab springst du von Feld zu Feld.</p>}
     </div>
   );
+}
+
+// Für feste Aufgaben (../feste/): Feld `netzplan` { vorgaenge: [{ id, name, dauer, vorgaenger }], gegeben: ['A'], werte: ['C.faz'],
+// falsch: { 'D.saz': 7 }, leer: { G: '1' } } und Feld `gantt` { vorgaenge, verdeckt: 'D' oder ['D', 'E'], einheit }
+export function FestesNetz(props) {
+  const n = props.aufgabe.netzplan;
+  return <Netz {...props} aufgabe={{ ...props.aufgabe, plan: berechne(n.vorgaenge), gegeben: n.gegeben ?? [] }} />;
+}
+
+export function FestesGantt({ aufgabe, loesung }) {
+  const g = aufgabe.gantt;
+  return <Gantt plan={berechne(g.vorgaenge)} verdeckt={g.verdeckt} zeigeAlles={loesung} einheit={g.einheit} kritischZeigen={g.kritisch ?? false} />;
 }
 
 // Eingabe im Knoten. Bei gezeigter Lösung steht der richtige Wert (orange) drin –
@@ -175,8 +192,9 @@ function Legende() {
 
 // ---------- Gantt ----------
 
-function Gantt({ plan, verdeckt, zeigeAlles }) {
+function Gantt({ plan, verdeckt, zeigeAlles, einheit = 'Tage', kritischZeigen = true }) {
   const tage = plan.dauer;
+  const versteckt = [verdeckt].flat();
   return (
     <div class="gantt" style={{ '--tage': tage }}>
       <div class="gantt__kopf">
@@ -195,14 +213,14 @@ function Gantt({ plan, verdeckt, zeigeAlles }) {
           {Array.from({ length: tage }, (_, i) => (
             <span key={i} class="gantt__zelle" />
           ))}
-          {(v.id !== verdeckt || zeigeAlles) && (
-            <span class={`gantt__balken ${v.kritisch ? 'gantt__balken--kritisch' : ''} ${v.id === verdeckt ? 'gantt__balken--neu' : ''}`} style={{ gridColumn: `${v.faz + 2} / span ${v.dauer}` }}>
+          {(!versteckt.includes(v.id) || zeigeAlles) && (
+            <span class={`gantt__balken ${v.kritisch && kritischZeigen ? 'gantt__balken--kritisch' : ''} ${versteckt.includes(v.id) ? 'gantt__balken--neu' : ''}`} style={{ gridColumn: `${v.faz + 2} / span ${v.dauer}` }}>
               {v.dauer}
             </span>
           )}
         </div>
       ))}
-      <div class="gantt__fuss gedaempft">Tage · kritische Vorgänge sind hervorgehoben</div>
+      <div class="gantt__fuss gedaempft">{kritischZeigen ? `${einheit} · kritische Vorgänge sind hervorgehoben` : einheit}</div>
     </div>
   );
 }

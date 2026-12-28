@@ -4,7 +4,7 @@
 // Eine Lektion = ein Begriff oder eine Idee. Felder:
 //   id, block, begriff, leitfrage (kurz, für die Kachel)
 //   braucht: frühere Lektionen, deren Begriffe hier benutzt werden (ein Test prüft: nur rückwärts)
-//   kompetenzen: Können-IDs aus der Inhaltsdatei (AP1-6-2-1 … AP1-6-2-4), die diese Lektion abdeckt
+//   kompetenzen: Können-IDs aus der Inhaltsdatei (AP1-14-2-1 … AP1-14-2-3), die diese Lektion abdeckt
 //   definition: so, wie man es in der Prüfung sagt (Rich-Text: **fett**, `code`)
 //   merksatz, fehler: [{ falsch, richtig }] – wo sie helfen
 //   check: 2–3 Fragen (siehe CHECKS unten)
@@ -78,7 +78,7 @@ const L = [
     leitfrage: 'Wie schreibt man den Präfix als Adresse?',
     braucht: ['praefix'],
     grundlagen: ['zahlen:binaer'],
-    kompetenzen: ['AP1-6-2-2-K5'],
+    kompetenzen: ['AP1-14-2-1-K1'],
     definition:
       'Die **Subnetzmaske** gibt an, welcher Teil der IP-Adresse das Netz und welcher den Host bezeichnet: Jedes Netzbit ist 1, jedes Hostbit 0, geschrieben wie eine IP-Adresse. Präfix `/24` entspricht `255.255.255.0`, `/26` entspricht `255.255.255.192`.',
     merksatz: 'Ein Oktett der Subnetzmaske kann nur 0, 128, 192, 224, 240, 248, 252, 254 oder 255 sein.',
@@ -94,7 +94,7 @@ const L = [
     leitfrage: 'Wie viele Adressen hat ein Netz?',
     braucht: ['praefix'],
     grundlagen: ['zahlen:zweierpotenzen'],
-    kompetenzen: ['AP1-6-2-2-K1'],
+    kompetenzen: ['AP1-14-2-1-K2'],
     definition: 'Ein Netz mit Präfix /n hat 32 − n Hostbits und damit **2^(32 − n) Adressen**, z. B. `/26`: 2⁶ = 64 Adressen.',
     merksatz: 'Jedes Hostbit mehr verdoppelt das Netz. Ein Bit weniger halbiert es.',
     fehler: [{ falsch: '6 Hostbits → 6 × 2 = 12 Adressen', richtig: '2 hoch 6: 2 · 2 · 2 · 2 · 2 · 2 = 64 Adressen.' }],
@@ -106,7 +106,7 @@ const L = [
     begriff: 'Blockgröße',
     leitfrage: 'In welchen Schritten liegen die Netze?',
     braucht: ['subnetzmaske', 'netzgroesse'],
-    kompetenzen: ['AP1-6-2-2-K2'],
+    kompetenzen: ['AP1-14-2-1-K2'],
     definition:
       'Netze gleicher Größe liegen lückenlos hintereinander. Die **Blockgröße** ist der Abstand, in dem sie aufeinander folgen: **256 − Wert der Subnetzmaske** im Oktett, in dem der Netzanteil endet. Netze beginnen bei 0 und bei jedem Vielfachen der Blockgröße.',
     merksatz: '/26 → 256 − 192 = 64 → Netze beginnen bei 0, 64, 128, 192.',
@@ -119,7 +119,7 @@ const L = [
     begriff: 'Netzadresse',
     leitfrage: 'Mit welcher Adresse beginnt mein Netz?',
     braucht: ['blockgroesse'],
-    kompetenzen: ['AP1-6-2-2-K2'],
+    kompetenzen: ['AP1-14-2-1-K2'],
     definition: 'Die **Netzadresse** ist die erste Adresse eines Netzes: Alle Hostbits sind 0. Sie bezeichnet das Netz selbst und wird keinem Gerät zugewiesen.',
     merksatz: 'Netzadresse = größtes Vielfaches der Blockgröße, das nicht größer als die Zahl ist.',
     fehler: [{ falsch: '192.168.1.100/26 → Netzadresse 192.168.1.100', richtig: '100 liegt im Block 64–127. Netzadresse 192.168.1.64.' }],
@@ -131,7 +131,7 @@ const L = [
     begriff: 'Broadcastadresse',
     leitfrage: 'Wo endet mein Netz?',
     braucht: ['netzadresse'],
-    kompetenzen: ['AP1-6-2-2-K2'],
+    kompetenzen: ['AP1-14-2-1-K2'],
     definition:
       'Die **Broadcastadresse** ist die letzte Adresse eines Netzes: Alle Hostbits sind 1. Was an sie geschickt wird, erreicht alle Geräte im Netz; einem einzelnen Gerät wird sie nicht zugewiesen.',
     merksatz: 'Broadcast = nächste Netzadresse − 1.',
@@ -144,7 +144,7 @@ const L = [
     begriff: 'Hostbereich',
     leitfrage: 'Welche Adressen bekommen Geräte?',
     braucht: ['netzgroesse', 'broadcast'],
-    kompetenzen: ['AP1-6-2-2-K1', 'AP1-6-2-2-K3'],
+    kompetenzen: ['AP1-14-2-1-K2', 'AP1-14-2-1-K3'],
     definition:
       'Der **Hostbereich** umfasst alle Adressen zwischen Netzadresse und Broadcastadresse; nur sie können Geräte bekommen. Erste nutzbare Adresse = Netzadresse + 1, letzte = Broadcastadresse − 1. Anzahl nutzbarer Hosts = **2^(32 − n) − 2**.',
     merksatz: 'Hosts = Adressen − 2 (Netzadresse und Broadcast). Vorletzte = Broadcast − 2.',
@@ -157,7 +157,7 @@ const L = [
     begriff: 'Gleiches Netz?',
     leitfrage: 'Können zwei Geräte direkt miteinander reden?',
     braucht: ['netzadresse'],
-    kompetenzen: ['AP1-6-2-2-K6'],
+    kompetenzen: ['AP1-14-2-1-K4'],
     definition: 'Zwei IPv4-Adressen liegen **im selben Subnetz**, wenn sie mit derselben Subnetzmaske dieselbe Netzadresse ergeben. Nur dann erreichen sich die Geräte direkt.',
     merksatz: 'Nicht auf die Zahlen schauen – die Netzadressen vergleichen.',
     fehler: [
@@ -171,7 +171,7 @@ const L = [
     begriff: 'Entscheidendes Oktett',
     leitfrage: 'Was, wenn der Netzanteil im 3. Oktett endet?',
     braucht: ['hostbereich', 'gleiches-netz'],
-    kompetenzen: ['AP1-6-2-2-K2'],
+    kompetenzen: ['AP1-14-2-1-K2'],
     definition:
       'Das **entscheidende Oktett** ist das Oktett, in dem der Netzanteil endet – das erste Oktett der Subnetzmaske, das nicht 255 ist. Nur dort wird mit der Blockgröße gerechnet. Oktette davor werden abgeschrieben, Oktette danach sind in der Netzadresse 0 und in der Broadcastadresse 255.',
     merksatz: 'Davor abschreiben · im entscheidenden Oktett rechnen · dahinter 0 bzw. 255.',
@@ -184,7 +184,7 @@ const L = [
     begriff: 'Rechenweg',
     leitfrage: 'In welcher Reihenfolge rechne ich?',
     braucht: ['oktett3'],
-    kompetenzen: ['AP1-6-2-2-K1', 'AP1-6-2-2-K2', 'AP1-6-2-2-K3'],
+    kompetenzen: ['AP1-14-2-1-K2', 'AP1-14-2-1-K3'],
     definition:
       'Eine Subnetz-Aufgabe löst man immer in derselben Reihenfolge: **1.** Subnetzmaske · **2.** entscheidendes Oktett und Blockgröße · **3.** Netzadresse · **4.** Broadcastadresse · **5.** erste und letzte Hostadresse · **6.** Anzahl der Hosts.',
     merksatz: 'Erst die Blockgröße, dann ist alles andere Abschreiben, Abrunden und ±1.',
@@ -204,7 +204,7 @@ const L = [
     begriff: 'Standardgateway',
     leitfrage: 'Wohin schickt ein PC Pakete für fremde Netze?',
     braucht: ['hostbereich', 'gleiches-netz'],
-    kompetenzen: ['AP1-6-2-1-K1'],
+    kompetenzen: ['AP1-14-2-1-K5'],
     definition:
       'Ein **Router** verbindet verschiedene Netze. Das **Standardgateway** ist die Adresse des Routers im eigenen Netz: An sie schickt ein Gerät alle Pakete für Ziele außerhalb des eigenen Netzes. Es muss im selben Netz liegen wie das Gerät.',
     merksatz: 'Ziel im eigenen Netz → direkt. Ziel woanders → ans Standardgateway.',
@@ -217,7 +217,7 @@ const L = [
     begriff: 'Private Adressen',
     leitfrage: 'Welche Adressen darf jeder intern nutzen?',
     braucht: ['oktett3', 'standardgateway'],
-    kompetenzen: ['AP1-6-2-1-K5'],
+    kompetenzen: ['AP1-14-2-1-K7'],
     definition:
       '**Private IPv4-Adressen** sind für lokale Netze reserviert und dürfen dort frei verwendet werden; im Internet werden sie nicht weitergeleitet. Bereiche: `10.0.0.0/8`, `172.16.0.0/12` (172.16.0.0 bis 172.31.255.255) und `192.168.0.0/16`.',
     merksatz: '10 · 172.16 bis 172.31 · 192.168',
@@ -230,7 +230,7 @@ const L = [
     begriff: 'IPv4-Konfiguration',
     leitfrage: 'Was trägt man an einem PC ein?',
     braucht: ['standardgateway'],
-    kompetenzen: ['AP1-6-2-1-K1', 'AP1-6-2-1-K6'],
+    kompetenzen: ['AP1-14-2-1-K5'],
     definition:
       'Zur **IPv4-Konfiguration** eines Geräts gehören **IP-Adresse, Subnetzmaske, Standardgateway und DNS-Server**. Der **DNS-Server** übersetzt Namen wie www.beispiel.de in IP-Adressen. Dokumentiert werden zusätzlich die Art der Vergabe und der Anschluss (z. B. Netzwerkdose oder Switch-Port).',
     merksatz: 'Adresse, Maske, Gateway, DNS – vier Einträge, alle im passenden Netz.',
@@ -243,7 +243,7 @@ const L = [
     begriff: 'DHCP',
     leitfrage: 'Wer verteilt die Einstellungen automatisch?',
     braucht: ['broadcast', 'konfiguration'],
-    kompetenzen: ['AP1-6-2-1-K4', 'AP1-6-2-4-K4', 'AP1-6-2-4-K5'],
+    kompetenzen: ['AP1-14-2-1-K6', 'AP1-14-2-3-K2', 'AP1-14-2-3-K3'],
     definition:
       '**DHCP** (Dynamic Host Configuration Protocol) verteilt Netzwerkeinstellungen automatisch: Ein DHCP-Server teilt einem Client **IP-Adresse, Subnetzmaske, Standardgateway und DNS-Server** aus einem festgelegten Adressbereich zu. Erreicht der Client keinen DHCP-Server, gibt er sich selbst eine Adresse aus **169.254.x.x**.',
     merksatz: '169.254.x.x heißt: Kein DHCP-Server geantwortet – Kabel, WLAN und Server prüfen.',
@@ -261,7 +261,7 @@ const L = [
     begriff: 'Statische Adresse',
     leitfrage: 'Welche feste Adresse ist frei und erlaubt?',
     braucht: ['hostbereich', 'dhcp'],
-    kompetenzen: ['AP1-6-2-1-K2', 'AP1-6-2-1-K4', 'AP1-6-2-2-K4'],
+    kompetenzen: ['AP1-14-2-1-K5', 'AP1-14-2-1-K6', 'AP1-14-2-1-K3'],
     definition:
       'Eine **statische Adresse** wird von Hand fest eingetragen. Sinnvoll ist sie für Geräte, die immer unter derselben Adresse erreichbar sein müssen (Server, Drucker, Router). Sie muss **im richtigen Netz** liegen, **frei** sein, darf **weder Netz- noch Broadcastadresse** sein und muss **außerhalb des DHCP-Bereichs** liegen.',
     merksatz: 'Richtiges Netz · nicht Netz/Broadcast · nicht vergeben · nicht im DHCP-Bereich.',
@@ -282,7 +282,7 @@ const L = [
     leitfrage: 'Welche Adresse hat die Netzwerkkarte ab Werk?',
     braucht: ['netz-host'],
     grundlagen: ['zahlen:hex'],
-    kompetenzen: ['AP1-6-2-4-K1'],
+    kompetenzen: ['AP1-14-2-3-K1'],
     definition:
       'Die **MAC-Adresse** ist die vom Hersteller vergebene Hardware-Adresse einer Netzwerkschnittstelle: **48 Bit**, geschrieben als **sechs Bytes in Hexadezimalschreibweise**, z. B. `00:1A:2B:3C:4D:5E`. Die vordere Hälfte ist die **Herstellerkennung**.',
     merksatz: 'IP-Adresse = logisch, vom Netz vergeben. MAC-Adresse = physisch, ab Werk.',
@@ -295,7 +295,7 @@ const L = [
     begriff: 'ARP',
     leitfrage: 'Wie findet ein PC zur IP-Adresse die MAC-Adresse?',
     braucht: ['broadcast', 'standardgateway', 'mac'],
-    kompetenzen: ['AP1-6-2-4-K2', 'AP1-6-2-4-K3'],
+    kompetenzen: ['AP1-14-2-3-K4', 'AP1-14-2-3-K5'],
     definition:
       '**ARP** (Address Resolution Protocol) ermittelt zu einer IP-Adresse im lokalen Netz die zugehörige MAC-Adresse: Der PC fragt per Broadcast alle „Wer hat diese IP-Adresse?“, das Gerät mit dieser Adresse antwortet mit seiner MAC-Adresse. Die Zuordnung landet im **ARP-Cache**; `arp -a` zeigt ihn an.',
     merksatz: 'ARP: IP-Adresse bekannt → MAC-Adresse gesucht. Für fremde Netze fragt der PC nach der MAC-Adresse des Gateways.',
@@ -316,7 +316,7 @@ const L = [
     leitfrage: 'Warum IPv6, und wie sieht die Adresse aus?',
     braucht: ['ip-adresse'],
     grundlagen: ['zahlen:hex'],
-    kompetenzen: ['AP1-6-2-3-K1', 'AP1-6-2-3-K5'],
+    kompetenzen: ['AP1-14-2-2-K1', 'AP1-14-2-2-K7'],
     definition:
       '**IPv6** ist der Nachfolger von IPv4. Eine IPv6-Adresse ist **128 Bit** lang und wird in **acht Blöcken zu je vier Hexadezimalziffern** geschrieben, getrennt durch Doppelpunkte. Grund: Der IPv4-Adressraum (32 Bit, rund 4,3 Milliarden Adressen) ist erschöpft.',
     merksatz: '8 Blöcke × 4 Hex-Ziffern × 4 Bit = 128 Bit.',
@@ -329,7 +329,7 @@ const L = [
     begriff: 'Kurzschreibweise',
     leitfrage: 'Wie kürzt man eine IPv6-Adresse – und zurück?',
     braucht: ['ipv6'],
-    kompetenzen: ['AP1-6-2-3-K2'],
+    kompetenzen: ['AP1-14-2-2-K2'],
     definition:
       'Eine IPv6-Adresse kürzt man mit zwei Regeln: **1.** Führende Nullen in jedem Block weglassen (`0db8` → `db8`, `0000` → `0`). **2.** Eine zusammenhängende Folge von Nullblöcken **einmal** durch `::` ersetzen. Zum Ausschreiben füllt man `::` wieder mit Nullblöcken auf, bis es acht Blöcke sind.',
     merksatz: 'Nur vorne Nullen weg · :: nur einmal.',
@@ -345,7 +345,7 @@ const L = [
     begriff: 'Präfix und Interface-Identifier',
     leitfrage: 'Welcher Teil ist Netz, welcher Gerät?',
     braucht: ['praefix', 'mac', 'ipv6-kurz'],
-    kompetenzen: ['AP1-6-2-3-K3'],
+    kompetenzen: ['AP1-14-2-2-K3'],
     definition:
       'Auch bei IPv6 gibt die **Präfixlänge** an, wie viele Bits von links das Netz bezeichnen, meist `/64`. Die übrigen Bits sind der **Interface-Identifier**: Er bezeichnet die Netzwerkschnittstelle des Geräts in diesem Netz. Bei /64 sind das die ersten vier und die letzten vier Blöcke.',
     merksatz: '/64: vier Blöcke Netz, vier Blöcke Gerät.',
@@ -358,7 +358,7 @@ const L = [
     begriff: 'Verbindungslokale Adresse',
     leitfrage: 'Welche Adresse hat jedes Gerät von selbst?',
     braucht: ['dhcp', 'ipv6-praefix'],
-    kompetenzen: ['AP1-6-2-3-K4'],
+    kompetenzen: ['AP1-14-2-2-K6'],
     definition:
       'Eine **verbindungslokale Adresse** (Link-Local-Adresse) beginnt mit `fe80` (Bereich `fe80::/10`). Jedes IPv6-Gerät gibt sie sich selbst. Sie gilt nur im lokalen Netzabschnitt und wird von Routern nicht weitergeleitet.',
     merksatz: 'fe80 = nur hier im Netzabschnitt.',
