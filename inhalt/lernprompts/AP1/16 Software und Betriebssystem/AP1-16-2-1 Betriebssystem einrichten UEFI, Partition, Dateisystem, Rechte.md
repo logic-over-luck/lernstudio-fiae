@@ -169,7 +169,7 @@ Typischer Fehler: „ist am besten“ oder „kennt jeder“. Das ist kein Grund
 - Die Musterlösung beschreibt die Aufgabe des UEFI als einheitliche Schnittstelle. „Prüft die Hardware und startet das Betriebssystem“ ist fachlich genauso richtig. Bring beides bei.
 - Drei Dinge, die gern vermischt werden: Der Datenträger ist das Gerät, die Partition ein Bereich darauf, das Dateisystem die Ordnung in diesem Bereich.
 - 4 GiB sind etwa 4,29 GB. In der Prüfung zählt „4 GB“ ebenso. Bei Dateien knapp darüber oder darunter nicht spitzfindig werden.
-- Grund für die 2 TiB beim alten BIOS ist die alte Partitionstabelle MBR. UEFI nutzt GPT. Beides lernt er erst im Zusatzteil („Geräte und Daten schützen: Passkey, falscher Chef, MDM, sicher löschen“).
+- Grund für die 2 TiB beim alten BIOS ist die alte Partitionstabelle MBR. UEFI nutzt GPT. Beides steht im freiwilligen Thema „Extra: Pseudocode, Tabellen, Preis, Lizenzen“.
 - Nach dem Löschen einer Partition oder einer Schnellformatierung liegen die Daten oft noch auf dem Datenträger, nur nicht mehr erreichbar. Deshalb heißt es „verliert den Zugriff“. Für den Betrieb ist das trotzdem Datenverlust, für den Datenschutz ist es kein sicheres Löschen.
 - Ist jemand in mehreren Gruppen, addieren sich die erlaubten Rechte aus den Gruppen. Erst danach vergleicht man Freigabe und NTFS. Nur ansprechen, wenn der Lernende fragt.
 - Gruppenrichtlinien brauchen keine Domäne: Auf einem einzelnen Windows-PC gibt es lokale Richtlinien. „Zentral für viele Rechner“ geht mit einer Domäne.

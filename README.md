@@ -18,7 +18,7 @@ die Prüfungen meiner Umschulung. Öffentlich ist es, weil die App über GitHub 
 
 ## Was die App kann
 
-- **Lernplan** je Prüfungsteil: 231 Stichpunkte mit Ziel, Kurzfassung, Können-Aussagen mit Erklärung und Buchstellen
+- **Lernplan** je Prüfungsteil: 229 Stichpunkte mit Ziel, Kurzfassung, Können-Aussagen mit Erklärung und Buchstellen
 - **Lernprompts:** zu jedem Stichpunkt ein fertiger Auftrag für einen KI-Chat (Regeln, Stoff, Lehrnotiz); die KI
   erklärt, fragt nach und stellt am Ende eine Aufgabe im Stil der Prüfung
 - **Lernkarten:** rund 2.800 Karten mit Wiederholung in festen Abständen (Gewusst / Unsicher / Nicht gewusst) und einer
@@ -27,7 +27,7 @@ die Prüfungen meiner Umschulung. Öffentlich ist es, weil die App über GitHub 
   mindestens eine Woche später in einer geschafften Aufgabe vorkam; Ergebnisse einer KI-Sitzung lassen sich einfügen
 - **Nachschlagewerk** (AP1): gestrichener Stoff, findbar über die Suche, ohne Karten
 - **Lernreihenfolge** (AP1) und **Wichtigkeit** (PB1, PB2, WiSo): was zuerst gelernt wird und warum
-- **Trainer:** Rechnen, Sicherheit, Netzwerk, Projekt, Software, Hardware sowie Kunde und Betrieb wie in der Prüfung, Prüfungstechnik und Englisch, noch nie Gefragtes, Zahlen und IT-Rechnen, Subnetze, Kaufmännisch, Netzplan, Code, SQL-Labor, Modellieren (UML, ER,
+- **Trainer:** Rechnen, Sicherheit, Netzwerk, Projekt, Software, Hardware sowie Kunde und Betrieb wie in der Prüfung, Prüfungstechnik und Englisch, Extra, Zahlen und IT-Rechnen, Subnetze, Kaufmännisch, Netzplan, Code, SQL-Labor, Modellieren (UML, ER,
   Normalisierung, EPK/BPMN, Masken)
 - **Probeprüfungen** je Prüfungsteil und ein **Glossar**
 

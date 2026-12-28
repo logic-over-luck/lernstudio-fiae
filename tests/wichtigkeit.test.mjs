@@ -187,7 +187,7 @@ test('Lernreihenfolge: Hand-Beispiel', () => {
 test('Lernreihenfolge AP1: alle Themen neu gebaut, Voraussetzungen davor, Rang lückenlos', () => {
   const alleSps = spIn('AP1');
   const neue = alleSps.filter((s) => s.aufgabenWdh);
-  assert.equal(neue.length, 62);
+  assert.equal(neue.length, 60);
   assert.ok(neue.every((s) => s.rang <= neue.length));
   // in den neuen Themen jede Voraussetzung vor ihrem Thema, und nach Punkten: das stärkste Thema zuerst
   for (const s of neue) for (const v of s.neu.bautAuf) if (index.sp.get(v).raum === 'AP1') assert.ok(index.sp.get(v).rang < s.rang, `${v} vor ${s.id}`);

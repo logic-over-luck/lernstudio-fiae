@@ -1,5 +1,5 @@
 // Probeprüfung AP1 – eigene Aufgaben, fiktiver Betrieb (Format: ../../README.md)
-// Rund ein Drittel der Punkte sind Fragen, die in den elf echten Prüfungen so nicht vorkamen.
+// Gut ein Viertel der Punkte sind Fragen, die in den elf echten Prüfungen so nicht vorkamen. Ihr Oberthema steht im AP1-Teil des Katalogs.
 
 // ---------- ER-Modell Ticketshop: vorgegebener Anfang und Musterlösung ----------
 const breiteAttr = (t) => Math.max(84, Math.ceil(String(t).length * 7.9 + 22));
@@ -78,7 +78,7 @@ export default {
         {
           nr: 'a',
           punkte: 6,
-          sp: ['AP1-19-1-3', 'AP1-20-1-3'],
+          sp: ['AP1-19-1-3'],
           text: 'Für den Einlass ist ein Handscanner vorgeschlagen. Prüfen Sie mit dem Datenblatt, ob er die drei Anforderungen erfüllt. Nennen Sie jeweils die passende Angabe aus dem Datenblatt und begründen Sie Ihre Entscheidung auf Deutsch. Die erste Zeile ist ein Beispiel.',
           vorgaben: [
             {
@@ -102,7 +102,7 @@ export default {
             kopf: ['Anforderung', 'erfüllt? (ja/nein)', 'Angabe im Datenblatt und Begründung'],
             zeilen: [
               ['Das Gerät liest Karten auf Papier und auf dem Handy-Display.', 'ja', '„printed or on screen“: Es liest gedruckte Codes und Codes auf einem Display.'],
-              ['Das Gerät wird im Freien benutzt, auch bei starkem Regen.', null, null],
+              ['Das Gerät übersteht es, wenn es aus 1,20 m Höhe auf den Betonboden fällt.', null, null],
               ['Der Akku hält einen Abend mit 6 Stunden ohne Laden durch. Weil es dunkel ist, läuft das Display mit voller Helligkeit.', null, null],
               ['Fällt das WLAN aus, sollen die gescannten Daten über ein USB-Kabel auf den Kassen-PC übertragen werden.', null, null],
             ],
@@ -112,14 +112,14 @@ export default {
               tabelle: {
                 kopf: ['Anforderung', 'erfüllt?', 'Angabe und Begründung'],
                 zeilen: [
-                  ['starker Regen', 'ja', 'IP65: Die erste Ziffer (6) steht für den Schutz gegen Staub, das Gerät ist staubdicht. Die zweite Ziffer (5) steht für den Schutz gegen Wasser, das Gerät ist gegen Strahlwasser geschützt. Regen schadet ihm nicht.'],
+                  ['Sturz aus 1,20 m auf Beton', 'ja', '„up to 1.5 m onto concrete“: Das Gerät hält Stürze bis 1,5 m auf Beton aus, 1,20 m ist weniger.'],
                   ['6 Stunden mit voller Helligkeit', 'nein', '„display at maximum brightness: 5 h“: Bei voller Helligkeit hält der Akku nur 5 Stunden, gebraucht werden 6. Die 12 Stunden gelten nur bei üblicher Nutzung („typical“).'],
                   ['Daten über USB-Kabel', 'nein', '„charging only“: Über den USB-C-Anschluss lässt sich das Gerät nur laden. Daten überträgt er nicht.'],
                 ],
               },
             },
           ],
-          bewertung: ['je Zeile: richtige Entscheidung mit der passenden Angabe 1 P', 'je Zeile: Begründung mit Bezug zur Anforderung 1 P', 'Entscheidung ohne Angabe oder Begründung: 0 P', 'bei IP65 genügt der Schutz gegen Wasser als Begründung'],
+          bewertung: ['je Zeile: richtige Entscheidung mit der passenden Angabe 1 P', 'je Zeile: Begründung mit Bezug zur Anforderung 1 P', 'Entscheidung ohne Angabe oder Begründung: 0 P'],
         },
         {
           nr: 'ba',
@@ -187,7 +187,7 @@ export default {
         {
           nr: 'da',
           punkte: 2,
-          sp: ['AP1-20-1-2'],
+          sp: ['AP1-20-1-1'],
           text: 'Die Kassensoftware wird als Named-User-Lizenz oder als Concurrent-User-Lizenz angeboten.\n\nErläutern Sie den Unterschied zwischen den beiden Lizenzmodellen.',
           antwort: { art: 'text', zeilen: 4 },
           loesung: [
@@ -198,7 +198,7 @@ export default {
         {
           nr: 'db',
           punkte: 2,
-          sp: ['AP1-20-1-2'],
+          sp: ['AP1-20-1-1'],
           text: '24 Aushilfen wechseln sich an den fünf Kassenplätzen ab. Eine Named-User-Lizenz kostet 45,00 € je Saison, eine Concurrent-User-Lizenz 190,00 € je Saison.\n\nErmitteln Sie rechnerisch, welches Lizenzmodell für die Kasse günstiger ist.',
           antwort: { art: 'text', zeilen: 4 },
           loesung: [
@@ -484,25 +484,26 @@ export default {
         {
           nr: 'cb',
           punkte: 2,
-          sp: ['AP1-20-1-3', 'AP1-13-3-1'],
-          text: 'Beschreiben Sie eine Regel für die Buchhaltung, die verhindert, dass wegen so einer Nachricht Geld überwiesen wird.',
-          antwort: { art: 'text', zeilen: 4 },
+          sp: ['AP1-13-3-1'],
+          text: 'Nennen Sie eine Maßnahme des Betriebs und eine Verhaltensregel für die Beschäftigten, die vor solchen Betrugsversuchen schützen.',
+          antwort: { art: 'text', zeilen: 3 },
           loesung: [
-            'Mögliche Regeln (eine genügt):\n- **Rückruf:** Vor der Überweisung ruft die Buchhaltung die Person an, und zwar unter der Nummer, die im Betrieb schon bekannt ist. Die Nummer aus der Nachricht zählt nicht. So fällt eine falsche Absenderin auf.\n- **Vier-Augen-Prinzip:** Zahlungen ab einem festgelegten Betrag muss eine zweite Person prüfen und freigeben. So kann eine getäuschte Person allein kein Geld überweisen.\n- **Neue Bankverbindung prüfen:** Eine geänderte IBAN wird erst benutzt, wenn der Zahlungsempfänger sie über den bekannten Kontakt bestätigt hat.',
+            '**Betrieb**, z. B.:\n- Beschäftigte schulen, damit sie solche Nachrichten erkennen\n- Betrugsversuche zur Übung simulieren\n- festlegen, dass eine zweite Person jede größere Zahlung freigibt',
+            '**Beschäftigte**, z. B.:\n- bei einem Verdacht die IT oder die Leitung informieren\n- vor der Überweisung unter der schon bekannten Nummer zurückrufen\n- keine Links oder Anhänge aus unbekannten Quellen öffnen\n- keine Zugangsdaten verschicken',
           ],
-          bewertung: ['konkrete Regel genannt: 1 P', 'beschrieben, wie sie abläuft oder warum sie den Schaden verhindert: 1 P', '„besser aufpassen“ oder nur „Schulung“ ohne Inhalt: 0 P'],
+          bewertung: ['passende Maßnahme des Betriebs: 1 P', 'passende Verhaltensregel für die Beschäftigten: 1 P', 'nur „besser aufpassen“: 0 P', 'andere sinnvolle Antworten sind richtig'],
         },
         {
           nr: 'd',
           punkte: 3,
-          sp: ['AP1-20-1-3'],
-          text: 'Die Verwaltung des Ticketshops läuft im Browser. Die Festangestellten melden sich dort künftig mit einem Passkey statt mit einem Passwort an. Ein Passkey besteht aus einem privaten und einem öffentlichen Schlüssel.\n\nGeben Sie an, wo die beiden Schlüssel liegen. Begründen Sie außerdem, warum Betrüger mit einer gefälschten Anmeldeseite keinen Passkey erbeuten können.',
+          sp: ['AP1-13-1-2'],
+          text: 'Die Verwaltung des Ticketshops läuft im Browser. Die Festangestellten melden sich dort künftig mit ihrem Passwort und zusätzlich mit einem Code an, den eine App auf ihrem Smartphone anzeigt.\n\nGeben Sie an, zu welcher Art von Nachweis (Faktor) das Passwort und zu welcher der Code gehört. Erläutern Sie außerdem, warum sich ein Angreifer, der nur das Passwort kennt, nicht anmelden kann.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [
-            '- **Privater Schlüssel:** Er liegt bei der Person, z. B. auf dem Smartphone, im Notebook, im Passwortmanager oder auf einem Sicherheitsschlüssel. Benutzen kann ihn nur, wer das Gerät mit Fingerabdruck, Gesicht oder PIN freigibt.\n- **Öffentlicher Schlüssel:** Er liegt beim Anbieter, hier beim Ticketshop.',
-            '**Begründung:** Es gibt kein Passwort, das man auf der falschen Seite eintippen könnte. Der private Schlüssel wird nie an die Webseite übertragen, und die PIN bleibt auf dem Gerät. Außerdem gehört der Passkey fest zur echten Internetadresse: Auf einer gefälschten Seite mit anderer Adresse bietet das Gerät ihn gar nicht an.',
+            '- **Passwort:** Wissen\n- **Code aus der App:** Besitz, denn er zeigt, dass die Person das Smartphone hat',
+            '**Erläuterung:** Für die Anmeldung sind beide Nachweise nötig. Dem Angreifer fehlt das Smartphone und damit der Code. Das Passwort allein genügt nicht.',
           ],
-          bewertung: ['Speicherorte: je 0,5 P', 'Begründung: 2 P (z. B. es gibt kein Passwort zum Eintippen, der private Schlüssel wird nicht verschickt, der Passkey gilt nur für die echte Adresse; ein Gedanke gut erklärt genügt)'],
+          bewertung: ['Passwort = Wissen: 1 P', 'Code aus der App = Besitz: 1 P', 'Erläuterung (der zweite Nachweis fehlt dem Angreifer): 1 P'],
         },
         {
           nr: 'e',

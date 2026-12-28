@@ -13,7 +13,7 @@
 | Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` | fertig, geprüft (28.12.2026) |
 | Kunde, Betrieb und Verträge | K1 bis K8 | `AP1-18` | fertig, geprüft (28.12.2026) |
 | Prüfungstechnik und Englisch | T1 bis T3 | `AP1-19` | fertig, geprüft (28.12.2026) |
-| Könnte auch drankommen | Z1 bis Z3 | `AP1-20` | fertig, geprüft (28.12.2026), nicht aus alten Prüfungen |
+| Extra (freiwillig) | Z1 | `AP1-20` | fertig, geprüft (28.12.2026), nicht aus alten Prüfungen |
 
 Die AP1 ist damit fertig umgebaut, auf dem Branch `ap1-neu`. `main` erst nach Sebastians Ja. Alles Weitere hier ist Protokoll und
 Vorlage für PB1, PB2 und WiSo.

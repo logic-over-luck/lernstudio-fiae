@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: Könnte auch drankommen › Für neue Fragen › Größter Wert, Zwischentabelle, Verkaufspreis
+Thema: Extra › Freiwillig › Extra: Pseudocode, Tabellen, Preis, Lizenzen
 
 ## So läuft unsere Sitzung
 
@@ -30,9 +30,9 @@ Ein paar Fixpunkte:
 
 Antworte auf Deutsch.
 
-## Stoff: Größter Wert, Zwischentabelle, Verkaufspreis
+## Stoff: Extra: Pseudocode, Tabellen, Preis, Lizenzen
 
-Ziel: Den größten Wert eines Arrays mit Pseudocode suchen, eine n:m-Beziehung in Tabellen umsetzen und einen Verkaufspreis mit Zuschlägen berechnen.
+Ziel: Den größten Wert eines Arrays suchen, eine n:m-Beziehung in Tabellen umsetzen, einen Verkaufspreis berechnen, Lizenzmodell und Nutzungsrecht wählen und GPT statt MBR begründen.
 
 Das muss ich können:
 
@@ -86,17 +86,55 @@ Ohne Skonto lässt du die Zeile weg. Bei einer eigenen Leistung beginnst du mit 
 Der Katalog nennt nur die Vorkalkulation, gefragt war dieses Schema noch nie.
 Typischer Fehler: den Gewinn vom Bezugspreis rechnen. Er kommt auf die Selbstkosten.
 
-## Lehrnotiz: Größter Wert, Zwischentabelle, Verkaufspreis
+### K4 – Named User oder Concurrent User (Stufe 3 Anwenden)
+Du kannst Named User und Concurrent User unterscheiden, für einen Fall das passende Modell wählen und die Zahl der Lizenzen angeben.
 
-**Hinweis aus dem Lernplan:** Kurzen Pseudocode schreibst du bei „Code erklären, Fehler finden, Pseudocode schreiben“, n:m bestimmst du bei „ER-Modell aus einem Text ergänzen“, Schlüssel stehen bei „Datenbank-Grundlagen: Schlüssel, Redundanz, Datentypen“. Wie man vom Listenpreis zum Bezugspreis kommt, rechnest du bei „Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto“.
+Erklärung:
+- **Named User:** Jede Lizenz gehört fest zu **einer bestimmten Person**. Du zählst **alle**, die das Programm nutzen.
+- **Concurrent User:** Es zählt nur, wie viele **gleichzeitig** arbeiten, egal wer. Ist die Zahl erreicht, muss der Nächste warten.
+Beispiel Museum: 30 Leute nutzen das Kassenprogramm, nie mehr als 8 zur selben Zeit. Du brauchst 30 Named-User- **oder** 8 Concurrent-User-Lizenzen.
+**So wählst du:** Arbeiten viele nur ab und zu oder in Schichten, passt Concurrent User. Nutzen es fast alle den ganzen Tag, passt meist Named User, denn eine Concurrent-Lizenz kostet oft mehr. Stehen Preise da, rechne:
+- 30 × 50 € = 1.500 €
+- 8 × 150 € = 1.200 € → Concurrent User
+Eine **Volumenlizenz** ist **ein** Vertrag für viele Arbeitsplätze, je Platz meist günstiger und leichter zu verwalten.
+Lizenzarten nennt der Katalog, gefragt war dieser Unterschied noch nie.
+Typischer Fehler: bei Concurrent User alle Beschäftigten zählen.
+
+### K5 – Urheberrecht bleibt, Nutzungsrecht wird vergeben (Stufe 2 Verstehen)
+Du kannst erklären, warum niemand das Urheberrecht an einer Software kaufen kann, und einfaches und ausschließliches Nutzungsrecht unterscheiden.
+
+Erklärung:
+**Das Urheberrecht bleibt immer beim Urheber**, also bei dem Menschen, der das Programm geschrieben hat. Er kann es nicht verkaufen, nur vererben. Verkaufen kann er **Nutzungsrechte**:
+- **Einfaches Nutzungsrecht:** Du darfst die Software nutzen, **andere auch**. So ist es bei Standardsoftware.
+- **Ausschließliches Nutzungsrecht:** **Nur du** darfst sie nutzen. Auch der Urheber selbst darf es dann nicht mehr, außer ihr vereinbart etwas anderes.
+Beispiel: Eine Reederei lässt sich ein Programm für ihre Routen schreiben. Die Konkurrenz soll es nicht bekommen. Dann muss im Vertrag ein **ausschließliches** Nutzungsrecht stehen. Der Entwickler bleibt trotzdem der Urheber.
+Den Schutz der Urheber nennt der Katalog, eine Aufgabe dazu gab es noch nicht.
+Typischer Fehler: „Mit der Rechnung kaufen wir das Urheberrecht.“ Gekauft wird nur ein Recht zur Nutzung.
+
+### K6 – GPT statt MBR (Stufe 2 Verstehen)
+Du kannst begründen, warum ein großes Laufwerk mit GPT und nicht mit MBR eingerichtet wird.
+
+Erklärung:
+Auf jedem Laufwerk steht am Anfang eine **Partitionstabelle**. Sie sagt, wo welche Partition liegt. Beim Einrichten wählst du die Art:
+- **MBR** (alt): verwaltet nur Laufwerke bis etwa **2 TiB**. Der Rest bleibt ungenutzt.
+- **GPT** (neu): verwaltet **viel größere** Laufwerke und gehört zu **UEFI**.
+Beispiel: Ein PC mit UEFI bekommt eine Festplatte mit 8 TB. Mit MBR könntest du nur gut ein Viertel davon nutzen, also nimmst du **GPT**.
+Merk dir die Grenze: über 2 TiB immer GPT. Bei neuen PCs nimmst du es auch für kleinere Laufwerke.
+Partitionieren nennt der Katalog, MBR und GPT waren noch nie dran.
+Typischer Fehler: GPT für ein Dateisystem halten. Das Dateisystem, z. B. NTFS, kommt erst beim Formatieren in die Partition. Mit ChatGPT hat GPT hier auch nichts zu tun.
+
+## Lehrnotiz: Extra: Pseudocode, Tabellen, Preis, Lizenzen
+
+**Hinweis aus dem Lernplan:** Kurzen Pseudocode schreibst du bei „Code erklären, Fehler finden, Pseudocode schreiben“, n:m bestimmst du bei „ER-Modell aus einem Text ergänzen“, Schlüssel stehen bei „Datenbank-Grundlagen: Schlüssel, Redundanz, Datentypen“. Wie man vom Listenpreis zum Bezugspreis kommt, rechnest du bei „Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto“. EULA, OEM und GPL stehen bei „Urheberrecht, Lizenzen, Open Source“, das Partitionieren bei „Betriebssystem einrichten: UEFI, Partition, Dateisystem, Rechte“.
 
 **Aufteilung:**
-- Die drei Aussagen hängen nicht zusammen. Jede lässt sich einzeln in 10 bis 15 Minuten lernen, die Reihenfolge ist egal.
+- Die sechs Aussagen hängen nicht zusammen. Jede lässt sich einzeln in 5 bis 15 Minuten lernen, die Reihenfolge ist egal. Nach K3 ist eine Pause sinnvoll.
 - K1: Zuerst mit echten Zetteln oder fünf Zahlen durchspielen, dann erst schreiben.
 - K2: Vom ER-Modell ausgehen, das der Lernende schon kennt.
 - K3: Einmal vormachen, einmal mit neuen Zahlen selbst rechnen lassen.
+- K4 bis K6: kurze Wissensfragen, K4 mit einem kleinen Rechenbeispiel.
 
-**Schon geprüft:** Noch nie, in keiner von 11 Prüfungen. Verwandt sind kurzer Pseudocode (2022H, damals als Struktogramm), n:m im ER-Modell (2025H, 2026F; die Lösung zu 2025H lässt statt der Raute auch die Zwischentabelle gelten) und der Bezugspreis (2022H, 2023F). Der Katalog nennt für die AP1 Pseudocode, Grundlagen relationaler Datenbanken und Vorkalkulation, aber keins der drei Muster ausdrücklich.
+**Schon geprüft:** Noch nie, in keiner von 11 Prüfungen. Verwandt sind kurzer Pseudocode (2022H, damals als Struktogramm), n:m im ER-Modell (2025H, 2026F; die Lösung zu 2025H lässt statt der Raute auch die Zwischentabelle gelten) der Bezugspreis (2022H, 2023F), Open Source und proprietäre Software (2025F) und die GPL (2026H). Der Katalog nennt für die AP1 Pseudocode, Grundlagen relationaler Datenbanken, Vorkalkulation, Lizenzarten, den Schutz der Urheber und Partitionierung, aber keine dieser Aufgaben ausdrücklich.
 
 **Kerngedanken:**
 - K1: Merken, vergleichen, ersetzen. Wert und Position gehören zusammen und werden immer gemeinsam ersetzt.
@@ -108,12 +146,18 @@ Typischer Fehler: den Gewinn vom Bezugspreis rechnen. Er kommt auf die Selbstkos
 - Probe für das Skonto: Zieh es vom Nettoverkaufspreis wieder ab. Es muss genau der Barverkaufspreis herauskommen, hier 600 € − 12 € = 588 €.
 - In Wirklichkeit zieht der Kunde das Skonto vom Bruttobetrag ab. Für den Rechenweg ist das gleich, weil auch die Steuer im selben Verhältnis sinkt.
 - Der Nettoverkaufspreis heißt mit Skonto auch Zielverkaufspreis. Gibt es zusätzlich einen Kundenrabatt, wird danach noch einmal geteilt, das Ergebnis heißt Listenverkaufspreis. Das muss er nicht können.
+- K4: Named User zählt Köpfe, Concurrent User zählt Plätze. Entscheidend ist die höchste Zahl, die gleichzeitig vorkommt, nicht der Durchschnitt.
+- K5: Dass der Schutz von selbst entsteht, steht bei „Urheberrecht, Lizenzen, Open Source“. Hier geht es darum, dass er nicht verkäuflich ist. Schreibt ein Angestellter das Programm bei der Arbeit, bleibt er Urheber, die Rechte zur Nutzung hat in der Regel der Arbeitgeber.
+- K6: 2 TiB sind rund 2,2 TB. Ein Laufwerk mit 2 TB passt deshalb noch unter die Grenze.
 
 **So fragt die IHK:**
 Diese Aufgaben gab es nicht, sie sind erfunden. So könnten sie aussehen:
 - Pseudocode, etwa 6 Punkte: Ein Array mit n Werten ist gegeben, Index 0 bis n − 1. Verlangt sind größter oder kleinster Wert und Position, beides wird ausgegeben. Punkte gäbe es vermutlich für Startwert, Schleife mit richtigen Grenzen, Vergleich, Ersetzen von Wert und Position und Ausgabe.
 - Datenbank, etwa 3 bis 4 Punkte: Zwei Dinge aus einem Betrieb stehen in einer n:m-Beziehung. Verlangt ist, die Umsetzung in Tabellen zu beschreiben und die Schlüssel zu nennen, vielleicht auch ein Attribut, das nur zur Beziehung gehört.
 - Kalkulation, etwa 5 bis 6 Punkte: Bezugspreis oder Einzelkosten und alle Prozentsätze stehen im Text. Verlangt sind Selbstkosten, Nettoverkaufspreis und Bruttoverkaufspreis mit Rechenweg.
+- Lizenzen, etwa 4 Punkte: Ein Betrieb mit Schichten oder wechselnden Nutzern. Beide Modelle erläutern, das passende wählen und die Anzahl angeben. Stehen Preise dabei, wird gerechnet.
+- Nutzungsrecht, etwa 4 Punkte: Ein Kunde lässt sich Software schreiben und will „alle Rechte“. Erklären, warum er das Urheberrecht nicht bekommt, und die beiden Nutzungsrechte unterscheiden.
+- GPT, etwa 2 Punkte: Die Wahl für ein großes Laufwerk begründen.
 
 **Fallen:**
 - `max` mit 0 beginnen oder die Position nicht mit ersetzen.
@@ -123,8 +167,13 @@ Diese Aufgaben gab es nicht, sie sind erfunden. So könnten sie aussehen:
 - Nur „Zwischentabelle“ schreiben, ohne die Schlüssel zu nennen.
 - Alle Prozentsätze addieren und auf einmal aufschlagen.
 - Beim Kundenskonto × 1,02 rechnen.
+- Bei Concurrent User die Zahl der Beschäftigten statt der gleichzeitigen Nutzer nehmen.
+- „Ausschließlich“ so verstehen, dass der Kunde Urheber wird.
+- GPT für ein Dateisystem halten.
 
 **Antwort bewerten:**
 - Beim Pseudocode zählt die Logik, nicht die Schreibweise. Auch `for`, `if` und eine Solange-Schleife mit Zähler sind richtig.
 - Bei der Zwischentabelle verlange drei Dinge: eigene Tabelle, beide Schlüssel als Fremdschlüssel, Primärschlüssel genannt.
 - Beim Verkaufspreis gibt ein Folgefehler nur einmal Abzug. Prüf deshalb jede Zeile mit dem Ergebnis, das der Lernende davor hatte.
+- Bei Lizenzen gehören Modell **und** Anzahl in die Antwort, bei Preisen auch der Rechenweg.
+- Bei GPT reicht „ist neuer“ nicht. Verlange die Grenze von MBR.

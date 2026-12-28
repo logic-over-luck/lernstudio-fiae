@@ -146,7 +146,7 @@ Typischer Fehler: nur auf den Preis der Lizenz schauen.
 
 ## Lehrnotiz: KI und digitale Abläufe im Betrieb
 
-**Hinweis aus dem Lernplan:** Was eine E-Rechnung ist, steht bei „Cloudmodelle, Lizenzen, E-Rechnung und Prüfzeichen“. Was die KI-Verordnung der EU im Einzelnen regelt, steht im Nachschlagewerk, denn gefragt war es nie. Das Lehrbuch beschreibt die KI-Verordnung noch als Entwurf, sie ist aber seit August 2024 in Kraft. Die Kosten eines Chatbots rechnest du im Thema „Kosten rechnen und Varianten vergleichen“.
+**Hinweis aus dem Lernplan:** Was eine E-Rechnung ist, ab wann sie Pflicht ist und was die KI-Verordnung der EU im Einzelnen regelt, steht im Nachschlagewerk, denn gefragt war es nie. Das Lehrbuch beschreibt die KI-Verordnung noch als Entwurf, sie ist aber seit August 2024 in Kraft. Die Kosten eines Chatbots rechnest du im Thema „Kosten rechnen und Varianten vergleichen“.
 
 **Aufteilung:**
 - Erst digital, dann automatisch: K1, dann K3

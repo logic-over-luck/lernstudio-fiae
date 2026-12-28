@@ -141,15 +141,13 @@ export const TRAINER = [
   },
   {
     id: 'zusatz',
-    name: 'Könnte auch drankommen',
-    kurz: 'Neue Fragen',
+    name: 'Extra (freiwillig)',
+    kurz: 'Extra',
     icon: 'lightbulb',
-    text: 'Noch nie gefragt, aber gut möglich: erst üben, wenn die anderen Themen sitzen',
+    text: 'Noch nie gefragt, aber möglich: nur, wenn alles andere sitzt',
     modi: [
-      // Feste Aufgaben zum Bereich „Könnte auch drankommen“ (trainer/feste/zusatz/); auch die Wiederholung über Aufgaben zieht daraus.
-      { id: 'tabellenpreise', name: 'Array, Tabellen, Preis', sp: ['AP1-20-1-1'] },
-      { id: 'cloudlizenzen', name: 'Cloud, Lizenz, E-Rechnung', sp: ['AP1-20-1-2'] },
-      { id: 'geraeteschutz', name: 'Geräte und Daten schützen', sp: ['AP1-20-1-3'] },
+      // Feste Aufgaben zum Bereich „Extra“ (trainer/feste/zusatz/); auch die Wiederholung über Aufgaben zieht daraus.
+      { id: 'extra', name: 'Extra', sp: ['AP1-20-1-1'] },
     ],
   },
   {

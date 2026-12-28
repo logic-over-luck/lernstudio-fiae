@@ -1,7 +1,5 @@
-// Aufgaben im Stil der AP1, je Thema des Bereichs „Könnte auch drankommen“ (AP1-20) ein Modus des gleichnamigen Trainers.
+// Aufgaben zum freiwilligen Extra-Thema (AP1-20).
 
-import tabellenpreise from './tabellenpreise.js';
-import cloudlizenzen from './cloudlizenzen.js';
-import geraeteschutz from './geraeteschutz.js';
+import extra from './extra.js';
 
-export const ZUSATZ = { tabellenpreise, cloudlizenzen, geraeteschutz };
+export const ZUSATZ = { extra };

@@ -140,18 +140,17 @@ BEREICHE = {
         prioHinweis={'T1': 'Eigene Aufgaben gibt es dazu nicht, du brauchst es aber in jeder Aufgabe.'},
     ),
     'Zusatz': dict(
-        id='AP1-20', titel='Könnte auch drankommen', basis='6f5bd8be31c4ebf75fc705dc1a5b54ce5dc783fc', nach='AP1-19',
+        id='AP1-20', titel='Extra', basis='6f5bd8be31c4ebf75fc705dc1a5b54ce5dc783fc', nach='AP1-19',
         bloecke=[
-            ('AP1-20-1', 'Für neue Fragen', 'Noch nie gefragt, aber gut möglich. Lern das erst, wenn die 59 Themen davor sitzen.', ['Z1', 'Z2', 'Z3']),
+            ('AP1-20-1', 'Freiwillig', 'Noch nie gefragt, das Oberthema steht aber im Prüfungskatalog. Lern es nur, wenn die 59 Themen davor sitzen.', ['Z1']),
         ],
-        alt={'Z1': [], 'Z2': [], 'Z3': []},
+        alt={'Z1': []},
         rest={},
         umbenannt={},
-        uebernommen={'AP1-3-1-3-K14': 'Z1-K3', 'AP1-3-1-6-K5': 'Z2-K4', 'AP1-3-1-6-Z1': 'Z2-K4', 'AP1-3-4-1-K7': 'Z2-K3', 'AP1-5-1-3-K9': 'Z2-K1',
-                     'AP1-7-3-3-K8': 'Z3-K1', 'AP1-7-4-2-Z1': 'Z3-K2', 'AP1-7-4-2-Z2': 'Z3-K2'},
-        rang='hinten',  # fertige Reihenfolge bleibt, die neuen Themen kommen ans Ende
-        merksatz='Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben. Ganz hinten steht, was noch nie dran war, aber kommen könnte.',
-        prioHinweis={c: 'War noch nie dran, könnte aber kommen. Lern es erst, wenn die 59 Themen davor sitzen.' for c in ('Z1', 'Z2', 'Z3')},
+        uebernommen={'AP1-3-1-3-K14': 'Z1-K3', 'AP1-3-4-1-K7': 'Z1-K5'},
+        rang='hinten',  # fertige Reihenfolge bleibt, das Extra kommt ans Ende
+        merksatz='Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben. Ganz hinten steht ein freiwilliges Extra.',
+        prioHinweis={'Z1': 'Freiwillig: War noch nie dran, könnte aber kommen. Lern es nur, wenn die 59 Themen davor sitzen.'},
     ),
 }
 STUFE = {1: 'Wiedergeben', 2: 'Verstehen', 3: 'Anwenden', 4: 'Beurteilen'}

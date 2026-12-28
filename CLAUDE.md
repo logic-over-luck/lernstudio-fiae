@@ -7,7 +7,7 @@
   Es gibt keine weitere Quelle und keinen alten Stand. Beim Umbau der AP1 (seit 27.12.2026) kommen zwei Dinge dazu:
   `umleitung` in `AP1.json` (alte ID → neue ID) und `nachschlagewerk.json` (gestrichener Stoff), siehe „Umbau der AP1“.
 - **Lernprompts (alle vier Räume): `inhalt/lernprompts/<RAUM>/<Ordner>/`**, je Stichpunkt eine Datei `<ID> <Titel>.md`
-  (AP1 62, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
+  (AP1 60, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
   Drehbuch mehr). Der Build lädt sie über `tools/inhalt.mjs`;
   `src/bereiche/lernen/lernprompt-neu.js` wählt aus: neu lernen = feste Datei; abgehakt/Wiederholen = Kopf, Stoff und
   Lehrnotiz derselben Datei mit den Wiederholungs-Regeln aus `wiederholRegeln` (seit 12.11.2026; `lernprompt.js` ist
@@ -69,17 +69,16 @@
 
 ## Umbau der AP1 (seit 27.12.2026, Branch `ap1-neu`)
 
-Die AP1 ist neu zugeschnitten: 59 statt 124 Themen, jede Aussage mit Fundstelle, dazu drei Zusatzthemen (siehe „Könnte auch drankommen“). Alle neun Bereiche sind fertig. `main` bleibt
+Die AP1 ist neu zugeschnitten: 59 statt 124 Themen, jede Aussage mit Fundstelle, dazu ein freiwilliges Extra-Thema (siehe „Extra“). Alle neun Bereiche sind fertig. `main` bleibt
 unverändert, bis Sebastian zustimmt. Die Bereiche: „Code und Daten“ (`AP1-11`, neun Themen), „Rechnen“ (`AP1-12`, sieben Themen), „Sicherheit und
 Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen), „Projekt und Qualität“ (`AP1-15`, sechs Themen), „Software und Betriebssystem“ (`AP1-16`, fünf Themen), „Hardware und Arbeitsplatz“ (`AP1-17`, sechs Themen), „Kunde und Betrieb“ (`AP1-18`, acht Themen) und „Prüfungstechnik und Englisch“ (`AP1-19`, drei Themen), erkennbar am Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in
 `arbeit/ap1-neu/`; der Ablauf steht in `arbeit/ap1-neu/LIESMICH.md` und taugt als Vorlage für PB1, PB2 und WiSo.
 
 - **Neue IDs:** Die umgebauten Bereiche haben die Ordnernummern 11 bis 19, die alten (1 bis 10) gibt es nicht mehr. So kann alter Lernstand
   nichts verfälschen; er wird für die AP1 nicht übernommen.
-- **„Könnte auch drankommen“** (`AP1-20`, drei Themen, seit 28.12.2026): Stoff, der in keiner Prüfung vorkam, aber gut möglich ist (`rang`
-  60 bis 62, `prioHinweis`). Ausgewählt aus 145 selbst erfundenen Fragen: aufgenommen ist, was die App nicht beantworten konnte. Herkunft
-  meist `vermutung`, oft mit dem passenden Katalogpunkt. Klein halten: Neues kommt nur dazu, wenn dafür etwas spricht. Aufgaben in
-  `feste/zusatz/`, Trainer „Könnte auch drankommen“.
+- **„Extra“** (`AP1-20`, ein Thema, freiwillig, seit 28.12.2026): sechs Aussagen, die in keiner Prüfung vorkamen, deren Oberthema aber im
+  AP1-Teil des Katalogs steht (`rang` 60, `prioHinweis`). Sebastian will klar wissen, was er lernen soll: Die 59 Themen sind der Lernstoff,
+  geratene Themen kommen nicht dazu. Aufgaben in `feste/zusatz/`, Trainer „Extra“.
 - **Umleitung:** PB1, PB2, WiSo und Glossar nennen weiter die alten IDs. `src/daten/umleitung.js`
   schreibt sie beim Laden um, auch in Texten und Lernprompts (Thema, Aussage oder ganzer Block wie `AP1-7-3`). Diese Dateien deshalb nicht von Hand anpassen.
 - **Nachschlagewerk:** Gestrichenes wird nicht gelöscht, sondern steht mit Grund in `inhalt/nachschlagewerk.json`

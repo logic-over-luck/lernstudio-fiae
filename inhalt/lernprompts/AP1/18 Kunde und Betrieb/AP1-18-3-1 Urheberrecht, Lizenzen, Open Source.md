@@ -89,7 +89,7 @@ Typischer Fehler: „sicherer“ ohne Grund. Schreib: Alle können den Quellcode
 
 ## Lehrnotiz: Urheberrecht, Lizenzen, Open Source
 
-**Hinweis aus dem Lernplan:** Kauf, Abo und Pay-per-Use vergleichst du bei „Kauf, Miete, Leasing und Kredit“. Named User, Concurrent User und die zwei Arten von Nutzungsrecht stehen bei „Cloudmodelle, Lizenzen, E-Rechnung und Prüfzeichen“. Freeware, Shareware und weitere offene Lizenzen (LGPL, MIT, Apache) stehen im Nachschlagewerk, gefragt waren sie nie.
+**Hinweis aus dem Lernplan:** Kauf, Abo und Pay-per-Use vergleichst du bei „Kauf, Miete, Leasing und Kredit“. Named User, Concurrent User und die zwei Arten von Nutzungsrecht stehen im freiwilligen Thema „Extra: Pseudocode, Tabellen, Preis, Lizenzen“. Freeware, Shareware und weitere offene Lizenzen (LGPL, MIT, Apache) stehen im Nachschlagewerk, gefragt waren sie nie.
 
 **Aufteilung:**
 - Gekauft heißt nur: nutzen dürfen. K1

@@ -64,7 +64,7 @@ Protokoll lässt sich nichts vergleichen. Modell und Stufe gleich lassen (Opus 5
 
 ## 6. Umbau der AP1: gebaut, noch nicht erprobt (Branch `ap1-neu`)
 
-Alle neun Bereiche sind gebaut und geprüft (59 Themen), dazu drei Zusatzthemen „Könnte auch drankommen“ (`AP1-20`). PB1, PB2 und WiSo sind noch im alten Zuschnitt. Ablauf und
+Alle neun Bereiche sind gebaut und geprüft (59 Themen), dazu ein freiwilliges Extra-Thema (`AP1-20-1-1`). PB1, PB2 und WiSo sind noch im alten Zuschnitt. Ablauf und
 Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Lernen beobachten:
 
 - **Umfang:** Fehlt in einer Übung oder KI-Sitzung etwas, das der Stoff nicht erklärt? Dann Thema und Aussage notieren.
@@ -74,11 +74,10 @@ Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Le
   nach Thema zwei Wochen bis viereinhalb Monate („Kosten rechnen“, neun Aussagen). Deshalb liegen höchstens 21 Tage zwischen zwei Aufgaben,
   solange Nachweise fehlen (`STUFE_BIS_NACHWEIS` in `regeln.js`). Wer schneller will, startet in der Übersicht „Aufgaben“ selbst eine.
 - **KI-Zeilen:** Gibt die KI am Ende wirklich je Aussage eine Zeile aus, und wie streng ist sie bei „wackelt“?
-- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 62 neuen Lernprompts.
+- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 60 neuen Lernprompts.
 - **Buchstellen** der 59 Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.
-- **Probeprüfung 3** („Freilichtbühne Krähenholz“, `ap1-03`): Rund ein Drittel der Punkte sind neue Fragen. Reichen 90 Minuten?
+- **Probeprüfung 3** („Freilichtbühne Krähenholz“, `ap1-03`): Gut ein Viertel der Punkte sind neue Fragen. Reichen 90 Minuten?
 - **Folgefehler in Probeprüfung 1 und 2:** Reine Zahlenfelder prüft die App selbst, ein falsches Zwischenergebnis kostet dort auch die Punkte
   danach, obwohl die Bewertung „ohne Abzug“ sagt. In Probeprüfung 3 bewertet deshalb die KI den Rechenweg.
-- **Ändert sich mit der Zeit** (`AP1-20`): Fristen der E-Rechnung (AP1-20-1-2-K4, Stand Ende 2026).
 - **Herbst 2026** hat keine amtliche Lösung. Was darauf beruht, nach Erscheinen der Lösung vergleichen (vor allem Netzwerk AP1-14-3-1).
 - **Ohne Fundstelle** im Stoff: exFAT (AP1-16-2-1-K4). Kann sich ändern: EU-Energielabel für PCs (AP1-17-3-2-K3, Stand Ende 2026).

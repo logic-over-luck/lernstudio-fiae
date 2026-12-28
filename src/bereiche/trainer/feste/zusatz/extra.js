@@ -6,6 +6,8 @@ const SP = 'AP1-20-1-1';
 const RAUM = ['AP1'];
 const zeilen = (...z) => z.join('\n');
 
+const OPT_RECHT = ['einfaches Nutzungsrecht', 'ausschließliches Nutzungsrecht', 'Named-User-Lizenz', 'Concurrent-User-Lizenz', 'Volumenlizenz'];
+
 export default [
   {
     id: 'z1-1',
@@ -301,5 +303,153 @@ export default [
       const r = ct(l * 0.97);
       return { n, b: ct(n * 1.19), l, r, d: ct(9700 - r) };
     },
+  },
+  {
+    id: 'z1-8',
+    art: 'rechnen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K4'],
+    titel: 'Lizenzen für den Flugplatz',
+    text: 'Auf einem Flugplatz nutzen 75 Beschäftigte ein Programm für Wartungspläne. Sie arbeiten in Schichten, höchstens 28 sind gleichzeitig angemeldet. Der Hersteller bietet zwei Modelle an:\n- Named User: 96 € je Lizenz und Jahr\n- Concurrent User: 240 € je Lizenz und Jahr\nJeder Beschäftigte soll das Programm nutzen können, ohne warten zu müssen.',
+    felder: [
+      zahl('a', 'Nötige Named-User-Lizenzen', 75),
+      zahl('b', 'Nötige Concurrent-User-Lizenzen', 28),
+      euro('c', 'Kosten im Jahr mit Named User', 7200),
+      euro('d', 'Kosten im Jahr mit Concurrent User', 6720),
+      wahl('e', 'Welches Modell ist günstiger?', ['Named User', 'Concurrent User', 'beide kosten gleich viel'], 'Concurrent User'),
+      euro('g', 'Ersparnis im Jahr mit dem günstigeren Modell', 480),
+      wahl(
+        'h',
+        'Die Schichten überschneiden sich künftig, dann sind bis zu 32 gleichzeitig angemeldet. Welches Modell ist jetzt günstiger?',
+        ['Named User', 'Concurrent User', 'beide kosten gleich viel'],
+        'Named User',
+      ),
+    ],
+    loesung: [
+      'Named User gehört fest zu einer Person. Gezählt werden **alle**, also **75**.',
+      'Bei Concurrent User zählt nur die Höchstzahl gleichzeitig, also **28**.',
+      'Named User: 75 × 96 € = **7.200 €**. Concurrent User: 28 × 240 € = **6.720 €**.',
+      'Concurrent User spart 7.200 € − 6.720 € = **480 €** im Jahr.',
+      'Bei 32 gleichzeitig: 32 × 240 € = 7.680 €. Named User kostet weiter 7.200 € und ist dann **günstiger**.',
+    ],
+    probe: () => {
+      const c = 75 * 96;
+      const d = 28 * 240;
+      const guenstig = (n, k) => (n < k ? 'Named User' : n > k ? 'Concurrent User' : 'beide kosten gleich viel');
+      return {
+        a: 75,
+        b: 28,
+        c,
+        d,
+        e: guenstig(c, d),
+        g: Math.abs(c - d),
+        h: guenstig(c, 32 * 240),
+      };
+    },
+  },
+  {
+    id: 'z1-9',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K5'],
+    titel: 'Die Käserei will das Programm ganz für sich',
+    text: 'Eine Käserei lässt sich von einem selbstständigen Entwickler ein Programm schreiben. Es berechnet, wann ein Käse reif ist. Im Entwurf des Vertrags steht: „Der Entwickler überträgt der Käserei sein Urheberrecht.“ Die Käserei will vor allem, dass keine andere Käserei das Programm bekommt.\na) Beurteilen Sie den Satz aus dem Vertrag und begründen Sie Ihr Urteil.\nb) Erklären Sie den Unterschied zwischen einem einfachen und einem ausschließlichen Nutzungsrecht.\nc) Wählen Sie das Recht, das zum Wunsch der Käserei passt, und begründen Sie die Wahl.',
+    musterText:
+      'a) Der Satz geht so nicht. Das Urheberrecht bleibt immer beim Entwickler, er kann es nicht übertragen. Er kann der Käserei nur Nutzungsrechte geben.\nb) Bei einem einfachen Nutzungsrecht darf der Kunde das Programm nutzen, andere dürfen es auch. Bei einem ausschließlichen darf es nur dieser eine Kunde nutzen.\nc) Das ausschließliche Nutzungsrecht. Damit darf der Entwickler das Programm keiner anderen Käserei geben.',
+    pruefliste: [
+      'a) Klares Urteil: So geht es **nicht**',
+      'a) Begründet: Das Urheberrecht **bleibt beim Entwickler** oder ist nicht übertragbar',
+      'b) **Einfach**: Der Kunde darf nutzen, **andere auch**',
+      'b) **Ausschließlich**: **Nur** dieser eine Kunde darf nutzen',
+      'c) Gewählt ist das **ausschließliche** Nutzungsrecht',
+      'c) Begründet mit dem Fall: Keine **andere Käserei** bekommt das Programm',
+    ],
+    hinweise: 'Dass das Urheberrecht vererbt werden kann, ist richtig, aber hier nicht gefragt. „Die Käserei hat bezahlt“ ändert nichts an a).',
+  },
+  {
+    id: 'z1-10',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K4', 'K5'],
+    titel: 'Fünf Sätze aus fünf Verträgen',
+    text: 'Eine Beraterin für Softwareverträge hat fünf Sätze markiert. Welcher Begriff passt? Jeder kommt genau einmal vor.',
+    felder: [
+      wahl('a', '„Die Lizenz ist auf Frau Celik ausgestellt. Kollegen dürfen sie nicht mitbenutzen.“', OPT_RECHT, 'Named-User-Lizenz'),
+      wahl('b', '„Mit diesem einen Vertrag darf die Universität das Programm auf 900 Rechnern installieren, zu einem niedrigeren Preis je Rechner.“', OPT_RECHT, 'Volumenlizenz'),
+      wahl('c', '„Sie dürfen das Spiel nutzen. Der Hersteller verkauft es auch an andere Kunden.“', OPT_RECHT, 'einfaches Nutzungsrecht'),
+      wahl('d', '„Es können bis zu 12 beliebige Beschäftigte zur selben Zeit angemeldet sein.“', OPT_RECHT, 'Concurrent-User-Lizenz'),
+      wahl('e', '„Nur der Auftraggeber darf das Programm nutzen, auch der Entwickler selbst nicht mehr.“', OPT_RECHT, 'ausschließliches Nutzungsrecht'),
+      wahl(
+        'f',
+        'Wer ist im letzten Vertrag der **Urheber** des Programms?',
+        ['der Auftraggeber, weil er allein es nutzen darf', 'weiterhin der Entwickler, der es geschrieben hat', 'niemand mehr, das Recht ist mit dem Verkauf erloschen'],
+        'weiterhin der Entwickler, der es geschrieben hat',
+      ),
+    ],
+    loesung: [
+      'Eine Person mit Namen: **Named-User-Lizenz**.',
+      'Ein Vertrag für sehr viele Rechner mit günstigerem Preis: **Volumenlizenz**.',
+      'Andere dürfen es auch nutzen: **einfaches Nutzungsrecht**.',
+      'Es zählt nur, wie viele zur selben Zeit angemeldet sind: **Concurrent-User-Lizenz**.',
+      'Nur einer darf: **ausschließliches Nutzungsrecht**.',
+      'Auch mit dem ausschließlichen Nutzungsrecht bleibt der Entwickler **Urheber**. Verkauft hat er nur das Recht zur Nutzung.',
+    ],
+  },
+  {
+    id: 'z1-11',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K6'],
+    titel: 'Zwei Laufwerke für die Höhlenforscher',
+    text: 'Ein Institut für Höhlenforschung richtet an einem Notebook mit UEFI zwei neue, leere Laufwerke ein: Laufwerk A mit 6 TB für Messdaten und Laufwerk B mit 1 TB für Fotos.',
+    felder: [
+      wahl('a', 'Welche Partitionstabelle passt für Laufwerk A?', ['MBR', 'NTFS', 'GPT', 'UEFI'], 'GPT'),
+      wahl(
+        'b',
+        'Was wäre mit der älteren Partitionstabelle bei Laufwerk A passiert?',
+        ['Das Laufwerk wäre schneller, aber lauter.', 'Nur etwa 2 TiB wären nutzbar.', 'Alle Dateien wären automatisch verschlüsselt.', 'Nur Dateien bis 4 GB wären möglich.'],
+        'Nur etwa 2 TiB wären nutzbar.',
+      ),
+      wahl('c', 'Könnte man Laufwerk B auch mit der älteren Tabelle ganz nutzen?', ['ja', 'nein'], 'ja'),
+      wahl(
+        'd',
+        'Eine Forscherin sagt: „Dann nehmen wir NTFS statt GPT.“ Was stimmt?',
+        [
+          'NTFS und GPT sind zwei Namen für dasselbe.',
+          'NTFS ist die neuere Partitionstabelle.',
+          'NTFS ist ein Dateisystem und kommt erst beim Formatieren in die Partition.',
+          'NTFS ist die Firmware und startet das Notebook.',
+        ],
+        'NTFS ist ein Dateisystem und kommt erst beim Formatieren in die Partition.',
+      ),
+    ],
+    loesung: [
+      '6 TB sind mehr als 2 TiB, also **GPT**. NTFS ist ein Dateisystem, UEFI die Firmware des Notebooks.',
+      'Die ältere Partitionstabelle heißt MBR. Sie verwaltet nur etwa **2 TiB**, der Rest bliebe ungenutzt.',
+      '1 TB liegt unter der Grenze, das ginge auch mit **MBR**. Bei einem neuen Notebook nimmt man trotzdem GPT.',
+      'Erst kommt die Partitionstabelle, dann die Partition, dann das **Dateisystem**. Man braucht also GPT **und** z. B. NTFS.',
+    ],
+  },
+  {
+    id: 'z1-12',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K6'],
+    titel: 'Platz für Luftbilder',
+    text: 'Ein Betrieb für Luftbilder baut in einen PC mit UEFI eine neue Festplatte mit 12 TB ein. Beim Einrichten fragt das Betriebssystem: „MBR oder GPT?“\na) Entscheiden Sie sich und begründen Sie Ihre Wahl.\nb) Der Chef meint: „Dann ist die Platte ja schon mit einem Dateisystem fertig.“ Erklären Sie ihm, warum das nicht stimmt.',
+    musterText:
+      'a) GPT. MBR verwaltet nur Laufwerke bis etwa 2 TiB, der größte Teil der 12 TB wäre nicht nutzbar.\nb) GPT ist nur die Partitionstabelle. Sie sagt, wo welche Partition liegt. Das Dateisystem, z. B. NTFS, kommt erst beim Formatieren in die Partition.',
+    pruefliste: [
+      'a) Gewählt ist **GPT**',
+      'a) Begründet mit der Grenze von MBR: nur etwa **2 TiB** nutzbar',
+      'b) GPT ist eine **Partitionstabelle** oder legt fest, wo die Partitionen liegen',
+      'b) Das **Dateisystem** kommt erst mit dem **Formatieren** dazu',
+    ],
+    hinweise: '„GPT ist neuer“ reicht bei a) als Begründung nicht. „GPT gehört zu UEFI“ ist ein guter zweiter Grund, die Grenze sollte trotzdem dastehen.',
   },
 ];
