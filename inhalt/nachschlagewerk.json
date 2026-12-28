@@ -576,15 +576,6 @@
     "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
   },
   {
-    "id": "AP1-3-1-3-K14",
-    "raum": "AP1",
-    "titel": "Vorwärtskalkulation bis zum Barverkaufspreis",
-    "text": "Angebotspreis vom Bezugspreis aus (Vorwärtskalkulation im Handel): Bezugspreis (Einkaufspreis nach Nachlässen plus Bezugskosten) plus Zuschlag für Handlungskosten ergibt die Selbstkosten, plus Gewinnzuschlag den Barverkaufspreis (netto); ohne Kundenskonto und -rabatt kommt darauf die Umsatzsteuer, sonst erst auf den Listenverkaufspreis netto.",
-    "thema": "AP1-12-1-1",
-    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
-    "grund": "Die Handelskalkulation war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
-  },
-  {
     "id": "AP1-3-1-3-K15",
     "raum": "AP1",
     "titel": "Stundenverrechnungssatz netto und brutto berechnen",
@@ -1152,15 +1143,6 @@
     "grund": "Rechte nur nach Bedarf stehen in K4, die Zwei-Faktor-Anmeldung in K3, passende Maßnahmen zu einem Schutzbedarf in D8-K6. Gruppenrichtlinien als Werkzeug dafür waren in keiner der elf Prüfungen verlangt."
   },
   {
-    "id": "AP1-7-3-3-K8",
-    "raum": "AP1",
-    "titel": "Passkeys: Anmelden ohne Passwort",
-    "text": "Ein **Passkey** ersetzt das Passwort durch ein **Schlüsselpaar** – dieselbe Idee wie bei der asymmetrischen Verschlüsselung:\n- Der **öffentliche Schlüssel** wird beim Dienst gespeichert.\n- Der **private Schlüssel** bleibt geschützt auf deinem Gerät (Smartphone, PC oder FIDO2-Sicherheitsstick).\n- Beim Anmelden gibst du ihn mit **PIN, Fingerabdruck oder Gesicht** frei; das Gerät beweist damit, dass es den passenden privaten Schlüssel hat.\nWarum das sicherer ist:\n- **Phishing läuft ins Leere:** Der Passkey ist an die echte Domain gebunden und funktioniert auf einer gefälschten Seite nicht.\n- **Nichts zu stehlen:** Beim Dienst liegt nur der öffentliche Schlüssel; ein Datenleck verrät kein Passwort.\nDas BSI empfiehlt Passkeys seit 2024 ausdrücklich. Tipp: Ein Ersatzgerät oder zweiter Sicherheitsstick verhindert, dass man sich bei Verlust aussperrt.",
-    "thema": "AP1-13-1-2",
-    "aus": "Authentifizierung, Zwei-Faktor-Verfahren, Zugangs- und Zugriffskontrolle",
-    "grund": "War in keiner der elf Prüfungen verlangt. Der Katalog nennt bei der Authentifizierung nur Zweifaktor als Beispiel."
-  },
-  {
     "id": "AP1-7-1-2-K3",
     "raum": "AP1",
     "titel": "Schutzmaßnahmen für einen Arbeitsplatz",
@@ -1359,24 +1341,6 @@
     "grund": "Worauf es bei einer Adresse ankommt, steht kurz in K3. Alle Tricks mit gefälschten Adressen waren in keiner der elf Prüfungen verlangt."
   },
   {
-    "id": "AP1-7-4-2-Z1",
-    "raum": "AP1",
-    "titel": "Spear-Phishing und CEO-Betrug",
-    "text": "Spear-Phishing und CEO-Betrug.",
-    "thema": "AP1-13-3-1",
-    "aus": "Phishing erkennen und abwehren",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
-    "id": "AP1-7-4-2-Z2",
-    "raum": "AP1",
-    "titel": "Deepfake-Anruf und Rückruf",
-    "text": "Mit KI gefälschte Stimmen oder Videos (Deepfakes) geben sich am Telefon oder in Videokonferenzen als Chef oder Kollegin aus und fordern z. B. eine eilige Überweisung (CEO-Betrug). Schutz: ungewöhnliche Anweisungen über eine bekannte Nummer zurückrufen und das Vier-Augen-Prinzip einhalten.",
-    "thema": "AP1-13-3-1",
-    "aus": "Phishing erkennen und abwehren",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
     "id": "AP1-7-4-2-Z3",
     "raum": "AP1",
     "titel": "Prompt Injection bei KI-Assistenten",
@@ -1408,9 +1372,9 @@
     "raum": "AP1",
     "titel": "MDM und MAM für mobile Geräte",
     "text": "Mit Mobile Device Management (MDM) und Mobile Application Management (MAM) verwaltet ein Betrieb Smartphones, Tablets und Notebooks samt Apps zentral, setzt Sicherheitsvorgaben durch und trennt dienstliche von privaten Daten.\n- **MDM** verwaltet das **ganze Gerät**: z. B. Bildschirmsperre und Verschlüsselung erzwingen, Updates verteilen, bei Verlust aus der Ferne sperren oder löschen.\n- **MAM** verwaltet **einzelne Apps**: nur freigegebene Apps zulassen, dienstliche Apps und ihre Daten in einem eigenen, geschützten Bereich halten.\nBeispiel: Das dienstliche Tablet wird komplett per MDM verwaltet. Auf dem privaten Smartphone einer Mitarbeiterin verwaltet der Betrieb per MAM nur die dienstliche Mail-App – private Fotos und Apps bleiben außen vor.",
-    "thema": "AP1-13-3-2",
+    "thema": "AP1-20-1-3",
     "aus": "Sicher mobil und in Telearbeit arbeiten",
-    "grund": "War in keiner der elf Prüfungen verlangt. Der Katalog nennt mobile Geräte, aber nicht ihre zentrale Verwaltung."
+    "grund": "MDM steht in K3. MAM war nie gefragt und steht nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-7-4-3-Z1",
@@ -2061,24 +2025,6 @@
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
   },
   {
-    "id": "AP1-3-1-6-K5",
-    "raum": "AP1",
-    "titel": "E-Rechnung: Format, Empfangs- und Ausstellungspflicht",
-    "text": "Entscheidend an einer **E-Rechnung** ist nicht, wie sie aussieht, sondern der **strukturierte Datensatz** darin (z. B. XRechnung als XML oder ZUGFeRD als PDF mit eingebettetem XML). Die Software des Empfängers liest ihn ohne Abtippen, prüft ihn automatisch und verbucht ihn.\nEine **reine PDF per E-Mail** (ohne eingebetteten Datensatz) ist nur ein Bild für Menschen – keine E-Rechnung.\nPflichten im Geschäft zwischen Unternehmen:\n- **Empfangen** können: seit 1.1.2025 alle.\n- **Ausstellen**: ab 1.1.2027, wenn der Vorjahresumsatz über 800.000 € lag; ab 1.1.2028 auch alle übrigen.\n- **Ausgenommen** vom Ausstellen sind z. B. Kleinunternehmer, Rechnungen bis 250 € und Fahrausweise. Empfangen können müssen es trotzdem alle.\nStand 12/2026 – vor der Prüfung kurz gegenprüfen.",
-    "thema": "AP1-16-1-1",
-    "aus": "Digitale Rechnung und E-Rechnung",
-    "grund": "In 2025H waren nur Vor- und Nachteile digitaler Rechnungen verlangt. Format und Fristen der E-Rechnung waren nie gefragt und stehen nicht im AP1-Teil des Katalogs."
-  },
-  {
-    "id": "AP1-3-1-6-Z1",
-    "raum": "AP1",
-    "titel": "Ausnahmen von der E-Rechnungspflicht",
-    "text": "Ausnahmen von der E-Rechnungspflicht: Kleinbetragsrechnungen bis 250 € und Fahrausweise dürfen weiter auf Papier oder als PDF kommen; Rechnungen an Privatkunden sind nicht betroffen (Stand 10/2026).",
-    "thema": "AP1-16-1-1",
-    "aus": "Digitale Rechnung und E-Rechnung",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
     "id": "AP1-5-1-1-K10",
     "raum": "AP1",
     "titel": "Firmware: fest im Gerät gespeichert",
@@ -2140,15 +2086,6 @@
     "thema": "AP1-16-1-2",
     "aus": "Standard- oder Individualsoftware auswählen: Anpassbarkeit, Wartbarkeit, Schnittstellen",
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
-    "id": "AP1-5-1-3-K9",
-    "raum": "AP1",
-    "titel": "Servicemodelle IaaS, PaaS, SaaS und DaaS",
-    "text": "Die Servicemodelle unterscheiden sich darin, **wie viel der Anbieter betreibt**:\n- **IaaS** (Infrastructure as a Service): virtuelle Server, Speicher, Netz. Betriebssystem, Updates und Anwendungen betreut der Kunde selbst.\n- **PaaS** (Platform as a Service): zusätzlich Betriebssystem und Laufzeitumgebung – der Kunde bringt nur seine Anwendung und Daten.\n- **SaaS** (Software as a Service): die fertige Anwendung, z. B. Office im Browser.\n- **DaaS** (Desktop as a Service): ein kompletter Arbeitsplatz-Desktop.\nBeispiel: Ein gemieteter Cloud-Server mit vCPU, RAM und NVMe-SSD, auf dem man selbst installiert, ist IaaS.",
-    "thema": "AP1-16-1-2",
-    "aus": "Cloudlösungen, virtuelle Desktops und Kommunikationssysteme",
-    "grund": "SaaS und DaaS stehen in K7. IaaS und PaaS waren in keiner der elf Prüfungen verlangt, und der AP1-Teil des Katalogs nennt sie nicht."
   },
   {
     "id": "AP1-5-1-3-K8",
@@ -2281,9 +2218,9 @@
     "raum": "AP1",
     "titel": "Partitionstabellen MBR gegen GPT",
     "text": "- **MBR** (Master Boot Record): höchstens **vier primäre Partitionen** – oder drei primäre und eine **erweiterte** Partition, die mehrere **logische Laufwerke** enthält –, Datenträger bis **2 TiB**. Älter, mit BIOS.\n- **GPT** (GUID Partition Table): sehr große Datenträger und viele Partitionen (**unter Windows bis zu 128**). Wird mit **UEFI** genutzt.\nBeispiel: Eine 4-TB-Festplatte muss mit GPT eingerichtet werden, sonst sind nur 2 TiB nutzbar.",
-    "thema": "AP1-16-2-1",
+    "thema": "AP1-20-1-3",
     "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
-    "grund": "Dass bei UEFI das Startlaufwerk größer als 2 TiB sein darf, steht in K2. Die Partitionstabellen MBR und GPT dahinter waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+    "grund": "Warum GPT statt MBR, steht in K5. Die Zahl der Partitionen war nie gefragt und steht nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-5-2-2-K9",
@@ -2695,9 +2632,9 @@
     "raum": "AP1",
     "titel": "KI-PC mit NPU",
     "text": "KI-PC (Stand 10/2026): Eine NPU (Neural Processing Unit) ist ein stromsparender KI-Beschleuniger im Prozessor; für lokale KI-Anwendungen zählen NPU-Leistung (in TOPS), Arbeitsspeicher und Grafikspeicher (VRAM). Microsoft verlangt für „Copilot+-PCs“ eine NPU mit mindestens 40 TOPS, 16 GB RAM und 256 GB SSD.",
-    "thema": "AP1-17-1-1",
+    "thema": "AP1-20-1-3",
     "aus": "Prozessor, Mainboard, Arbeitsspeicher, Grafikkarte und Netzteil",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+    "grund": "Was eine NPU ist, steht in K6. Die Werte für „Copilot+-PCs“ sind Angaben eines Herstellers und waren nie gefragt."
   },
   {
     "id": "AP1-4-1-5-K8",
@@ -3708,15 +3645,6 @@
     "grund": "Die drei Begriffe stehen in K2. Dass man OEM-Lizenzen in der EU auch einzeln weiterverkaufen darf, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
   },
   {
-    "id": "AP1-3-4-1-K7",
-    "raum": "AP1",
-    "titel": "Entstehung des Urheberrechts und Nutzungsrechte",
-    "text": "- Das Urheberrecht **entsteht automatisch** mit der Erstellung des Werks – keine Anmeldung nötig.\n- Der Urheber behält es; wer die Rechte an der Software hat, kann anderen **Nutzungsrechte** einräumen:\n- **einfaches** Nutzungsrecht: der Berechtigte darf nutzen, der Urheber kann es auch anderen geben.\n- **ausschließliches** Nutzungsrecht: nur der Berechtigte darf nutzen.\n- Schreibt ein Angestellter Software im Rahmen seiner Arbeit, erhält der **Arbeitgeber** die Rechte zur Verwertung, sofern nichts anderes vereinbart ist.",
-    "thema": "AP1-18-3-1",
-    "aus": "Urheberrecht und Lizenzarten: EULA, OEM, GNU GPL",
-    "grund": "Entstehung, Nutzungsrecht und Arbeitgeber stehen in K1. Der Unterschied zwischen einfachem und ausschließlichem Nutzungsrecht war nie gefragt und steht nicht im AP1-Teil des Katalogs."
-  },
-  {
     "id": "AP1-3-4-1-K8",
     "raum": "AP1",
     "titel": "Strenges und schwaches Copyleft, freizügige Lizenzen",
@@ -3757,9 +3685,9 @@
     "raum": "AP1",
     "titel": "Lizenzmodelle nach der Bindung",
     "text": "- **Node-locked:** an ein Gerät gebunden, oft über eine Hardware-Kennung. Passt für Spezialsoftware an einem festen Messplatz.\n- **Named User:** an eine Person gebunden; sie darf die Software auf Notebook, PC und Tablet nutzen. Passt, wenn feste Personen viel damit arbeiten.\n- **Floating / Concurrent:** Ein **Lizenzserver** gibt z. B. 10 Lizenzen an beliebige Nutzer aus – der elfte muss warten, bis jemand das Programm schließt. Passt, wenn viele ein Programm nur gelegentlich brauchen.\nBeispiel: 40 Konstrukteure nutzen ein CAD-Programm, aber nie mehr als 12 gleichzeitig → 12 Floating-Lizenzen statt 40 Named-User-Lizenzen.",
-    "thema": "AP1-18-3-1",
+    "thema": "AP1-20-1-2",
     "aus": "Lizenzvertrag und Abrechnungsmodelle: Kauf, Abonnement, Pay-per-Use",
-    "grund": "Die Bindung an Gerät, Person oder Lizenzserver war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+    "grund": "Named User und Concurrent User lernst du in K2. Die Bindung an ein Gerät (Node-locked) war nie gefragt und steht nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-3-4-3-K5",

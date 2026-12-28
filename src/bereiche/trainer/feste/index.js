@@ -13,5 +13,6 @@ import { PROJEKT } from './projekt/index.js';
 import { HARDWARE } from './hardware/index.js';
 import { KUNDE } from './kunde/index.js';
 import { PRUEFUNGSTECHNIK } from './pruefungstechnik/index.js';
+import { ZUSATZ } from './zusatz/index.js';
 
-export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK, ...SOFTWARE, ...PROJEKT, ...HARDWARE, ...KUNDE, ...PRUEFUNGSTECHNIK };
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK, ...SOFTWARE, ...PROJEKT, ...HARDWARE, ...KUNDE, ...PRUEFUNGSTECHNIK, ...ZUSATZ };

@@ -2,7 +2,7 @@
   "raum": {
     "id": "AP1",
     "name": "AP1",
-    "merksatz": "Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben.",
+    "merksatz": "Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben. Ganz hinten steht, was noch nie dran war, aber kommen könnte.",
     "titel": "Einrichten eines IT-gestützten Arbeitsplatzes",
     "ordner": [
       {
@@ -282,6 +282,22 @@
               "AP1-19-1-1",
               "AP1-19-1-2",
               "AP1-19-1-3"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "AP1-20",
+        "titel": "Könnte auch drankommen",
+        "bloecke": [
+          {
+            "id": "AP1-20-1",
+            "titel": "Für neue Fragen",
+            "satz": "Noch nie gefragt, aber gut möglich. Lern das erst, wenn die 59 Themen davor sitzen.",
+            "sp": [
+              "AP1-20-1-1",
+              "AP1-20-1-2",
+              "AP1-20-1-3"
             ]
           }
         ]
@@ -3625,7 +3641,7 @@
       "aufgabenWdh": true,
       "neu": {
         "ziel": "Merkmale sicherer Passwörter begründen, Passwort-Regeln bewerten, Anmeldeverfahren mit Vorteil und Risiko vergleichen, knappe Rechte begründen und Zutritt, Zugang und Zugriff unterscheiden.",
-        "hinweis": "IHK-Lösungen zählen verschiedene Zeichenarten als Merkmal eines sicheren Passworts (2021H, 2023H). Neuere Empfehlungen setzen stärker auf die Länge. Nenn in der Prüfung beides und begründe es. Passkeys, die Anmeldung ohne Passwort, stehen im Nachschlagewerk.",
+        "hinweis": "IHK-Lösungen zählen verschiedene Zeichenarten als Merkmal eines sicheren Passworts (2021H, 2023H). Neuere Empfehlungen setzen stärker auf die Länge. Nenn in der Prüfung beides und begründe es. Passkeys, die Anmeldung ohne Passwort, stehen bei „Geräte und Daten schützen: Passkey, falscher Chef, MDM, sicher löschen“.",
         "kurz": "**Kurze Wissensfragen mit 2 bis 4 Punkten, die in sechs der elf Prüfungen drankamen.** Was macht ein Passwort sicher, und warum? Karte, Code oder Fingerabdruck? Warum bekommt nicht jeder Adminrechte? Oft zählt erst der zweite Halbsatz: das Warum.",
         "bautAuf": [],
         "koennen": [
@@ -6276,7 +6292,7 @@
       "aufgabenWdh": true,
       "neu": {
         "ziel": "Vor- und Nachteile digitaler Abläufe nennen, für einzelne Schritte eines Ablaufs beschreiben, wie KI oder automatische Erfassung hilft, Argumente für KI und Chatbots darstellen, Grenzen von KI begründen und klären, was vor dem Einsatz zu regeln ist.",
-        "hinweis": "Was eine E-Rechnung ist, ab wann sie Pflicht ist und was die KI-Verordnung der EU im Einzelnen regelt, steht im Nachschlagewerk, denn gefragt war es nie. Das Lehrbuch beschreibt die KI-Verordnung noch als Entwurf, sie ist aber seit August 2024 in Kraft. Die Kosten eines Chatbots rechnest du im Thema „Kosten rechnen und Varianten vergleichen“.",
+        "hinweis": "Was eine E-Rechnung ist, steht bei „Cloudmodelle, Lizenzen, E-Rechnung und Prüfzeichen“. Was die KI-Verordnung der EU im Einzelnen regelt, steht im Nachschlagewerk, denn gefragt war es nie. Das Lehrbuch beschreibt die KI-Verordnung noch als Entwurf, sie ist aber seit August 2024 in Kraft. Die Kosten eines Chatbots rechnest du im Thema „Kosten rechnen und Varianten vergleichen“.",
         "kurz": "**Wo hilft KI im Betrieb wirklich, und wo muss ein Mensch entscheiden?** Seit 2025 gab es dafür 23 Punkte in drei Prüfungen. Auswendig lernen musst du wenig. Du übst, zu einem Fall ganze Sätze mit Begründung zu schreiben.",
         "bautAuf": [],
         "koennen": [
@@ -9968,7 +9984,7 @@
       "aufgabenWdh": true,
       "neu": {
         "ziel": "Erklären, was das Urheberrecht für Software bedeutet, EULA, OEM-Lizenz und GNU GPL unterscheiden, zwei Grundgedanken der GPL beschreiben und Vorteile von Open-Source- und proprietärer Software nennen.",
-        "hinweis": "Kauf, Abo und Pay-per-Use vergleichst du bei „Kauf, Miete, Leasing und Kredit“. Freeware, Shareware, weitere offene Lizenzen (LGPL, MIT, Apache) und die Bindung an Gerät oder Person stehen im Nachschlagewerk, gefragt waren sie nie.",
+        "hinweis": "Kauf, Abo und Pay-per-Use vergleichst du bei „Kauf, Miete, Leasing und Kredit“. Named User, Concurrent User und die zwei Arten von Nutzungsrecht stehen bei „Cloudmodelle, Lizenzen, E-Rechnung und Prüfzeichen“. Freeware, Shareware und weitere offene Lizenzen (LGPL, MIT, Apache) stehen im Nachschlagewerk, gefragt waren sie nie.",
         "kurz": "**Du hast eine Software bezahlt. Darfst du sie auf jeden Rechner kopieren?** In 2 von 11 Prüfungen gab es zu Lizenzen zusammen 8 Punkte: 2025F 4 für die Vorteile von Open-Source- und proprietärer Software, 2026H 4 für zwei Grundgedanken der GPL. Urheberrecht, EULA und OEM nennt der Katalog, sie kamen noch nicht dran.",
         "bautAuf": [],
         "koennen": [
@@ -10736,6 +10752,363 @@
           "Englische Fachtexte auswerten (kein eigener Abschnitt)"
         ]
       }
+    },
+    "AP1-20-1-1": {
+      "id": "AP1-20-1-1",
+      "raum": "AP1",
+      "ordner": "AP1-20",
+      "block": "AP1-20-1",
+      "pos": 1,
+      "titel": "Größter Wert, Zwischentabelle, Verkaufspreis",
+      "art": "Rechnen",
+      "koennen": [
+        [
+          "AP1-20-1-1-K1",
+          "Du kannst in Pseudocode den größten oder kleinsten Wert eines Arrays und seine Position suchen."
+        ],
+        [
+          "AP1-20-1-1-K2",
+          "Du kannst eine n:m-Beziehung mit einer Zwischentabelle in Tabellen umsetzen und die Schlüssel dazu angeben."
+        ],
+        [
+          "AP1-20-1-1-K3",
+          "Du kannst aus dem Bezugspreis oder den Einzelkosten die Selbstkosten, den Nettoverkaufspreis und den Bruttoverkaufspreis berechnen."
+        ]
+      ],
+      "gewicht": 1,
+      "klasse": "A",
+      "punkte": 0,
+      "punkteNeu": 0,
+      "rang": 60,
+      "pruef": [],
+      "ta": [],
+      "quer": null,
+      "gegen": [
+        "PB1-6-1-2",
+        "PB2-6-1-7"
+      ],
+      "aufgabenWdh": true,
+      "neu": {
+        "ziel": "Den größten Wert eines Arrays mit Pseudocode suchen, eine n:m-Beziehung in Tabellen umsetzen und einen Verkaufspreis mit Zuschlägen berechnen.",
+        "hinweis": "Kurzen Pseudocode schreibst du bei „Code erklären, Fehler finden, Pseudocode schreiben“, n:m bestimmst du bei „ER-Modell aus einem Text ergänzen“, Schlüssel stehen bei „Datenbank-Grundlagen: Schlüssel, Redundanz, Datentypen“. Wie man vom Listenpreis zum Bezugspreis kommt, rechnest du bei „Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto“.",
+        "kurz": "**Drei kurze Aufgaben, die gut in die Prüfung passen würden.** Alle drei waren in elf Prüfungen noch nie gefragt. Du kennst aber schon fast alles, was du dafür brauchst: Schleifen, Schlüssel und Prozentrechnen.",
+        "bautAuf": [
+          "AP1-11-1-2",
+          "AP1-11-3-1",
+          "AP1-11-3-2",
+          "AP1-12-2-1"
+        ],
+        "koennen": [
+          {
+            "id": "AP1-20-1-1-K1",
+            "kurz": "Größten Wert im Array suchen",
+            "stufe": 3,
+            "herkunft": [
+              "katalog:AP1.04.07",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Denk an einen Stapel Zettel mit Zahlen. Du merkst dir die erste. Kommt eine größere, merkst du dir ab jetzt diese. Genauso geht der Pseudocode, `n` ist die Zahl der Werte:\n`max = werte[0]`\n`pos = 0`\n`Für i von 1 bis n - 1`\n`    Wenn werte[i] > max dann`\n`        max = werte[i]`\n`        pos = i`\n`    Ende Wenn`\n`Ende Für`\n`Ausgabe max, pos`\nDie Schleife beginnt bei 1, denn der Wert mit Index 0 ist schon gemerkt. Suchst du den **kleinsten** Wert, wird aus `>` ein `<`.\nBeispiel `[12, 31, 9]`: Gemerkt ist 12, bei Index 1 wird daraus 31, die 9 ändert nichts. Ausgabe: 31 und 1.\nPseudocode nennt der Katalog, diese Suche kam noch nie dran.\nTypische Fehler: mit `max = 0` beginnen. Sind alle Werte negativ, kommt 0 heraus, obwohl sie gar nicht vorkommt. Oder `pos = i` vergessen, dann stimmt die Position nicht.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-1-K2",
+            "kurz": "n:m mit einer Zwischentabelle auflösen",
+            "stufe": 3,
+            "herkunft": [
+              "katalog:AP1.04.08",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Eine Band spielt auf vielen Festivals, auf jedem Festival spielen viele Bands. Das ist **n:m**. In ein Feld gehört nur ein Wert. Eine Liste aller Festivals passt also nicht in die Tabelle Band. Deshalb legst du eine dritte Tabelle an, die **Zwischentabelle**:\n- Band: `BandNr`, Name\n- Festival: `FestivalNr`, Ort\n- Auftritt: `BandNr`, `FestivalNr`, Gage\nFür die Zwischentabelle gilt:\n- Die Primärschlüssel beider Tabellen stehen dort als **Fremdschlüssel**.\n- **Zusammen** sind sie der Primärschlüssel. Jedes Paar kommt also nur einmal vor.\n- Angaben zur Beziehung stehen auch dort. Die Gage hängt von Band **und** Festival ab.\nAus n:m werden so zwei 1:n-Beziehungen.\nn:m im ER-Modell kam 2025H und 2026F dran, direkt nach den Tabellen dazu hat noch keine Prüfung gefragt.\nTypischer Fehler: `FestivalNr` in die Tabelle Band schreiben. Dann hätte jede Band nur ein Festival.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-1-K3",
+            "kurz": "Verkaufspreis mit Zuschlägen berechnen",
+            "stufe": 3,
+            "herkunft": [
+              "katalog:AP1.01.02",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Du rechnest von oben nach unten. Die Prozentsätze stehen in der Aufgabe.\n- Bezugspreis: 400 €\n- + 40 % Handlungskosten (Miete, Löhne): 400 € × 1,40 = 560 € **Selbstkosten**\n- + 5 % Gewinn: 560 € × 1,05 = 588 € **Barverkaufspreis**\n- + 2 % Kundenskonto: 588 € ÷ 0,98 = 600 € **Nettoverkaufspreis**\n- + 19 % Umsatzsteuer: 600 € × 1,19 = 714 € **Bruttoverkaufspreis**\n**Warum teilen?** Der Kunde zieht seine 2 % von den 600 € ab. Also sind 600 € die 100 %, und 588 € sind nur 98 % davon. Mit 588 € × 1,02 = 599,76 € bliebe nach dem Abzug zu wenig übrig.\nOhne Skonto lässt du die Zeile weg. Bei einer eigenen Leistung beginnst du mit den **Einzelkosten**, z. B. Material und Arbeitszeit. Der erste Zuschlag heißt dann oft Gemeinkosten.\nDer Katalog nennt nur die Vorkalkulation, gefragt war dieses Schema noch nie.\nTypischer Fehler: den Gewinn vom Bezugspreis rechnen. Er kommt auf die Selbstkosten.",
+            "karten": 2,
+            "neu": null
+          }
+        ],
+        "kuer": [],
+        "buch": []
+      },
+      "prioHinweis": "War noch nie dran, könnte aber kommen. Lern es erst, wenn die 59 Themen davor sitzen."
+    },
+    "AP1-20-1-2": {
+      "id": "AP1-20-1-2",
+      "raum": "AP1",
+      "ordner": "AP1-20",
+      "block": "AP1-20-1",
+      "pos": 2,
+      "titel": "Cloudmodelle, Lizenzen, E-Rechnung und Prüfzeichen",
+      "art": "Wissen",
+      "koennen": [
+        [
+          "AP1-20-1-2-K1",
+          "Du kannst IaaS, PaaS und SaaS unterscheiden, einem Fall zuordnen und sagen, wer sich um Betriebssystem und Anwendung kümmert."
+        ],
+        [
+          "AP1-20-1-2-K2",
+          "Du kannst Named User und Concurrent User unterscheiden, für einen Fall das passende Modell wählen und die Zahl der Lizenzen angeben."
+        ],
+        [
+          "AP1-20-1-2-K3",
+          "Du kannst erklären, warum niemand das Urheberrecht an einer Software kaufen kann, und einfaches und ausschließliches Nutzungsrecht unterscheiden."
+        ],
+        [
+          "AP1-20-1-2-K4",
+          "Du kannst sagen, was eine E-Rechnung ist, warum eine reine PDF keine ist, und ein Format und einen Vorteil nennen."
+        ],
+        [
+          "AP1-20-1-2-K5",
+          "Du kannst den Unterschied zwischen CE-Zeichen und GS-Zeichen erklären."
+        ]
+      ],
+      "gewicht": 1,
+      "klasse": "B",
+      "punkte": 0,
+      "punkteNeu": 0,
+      "rang": 61,
+      "pruef": [],
+      "ta": [],
+      "quer": null,
+      "gegen": [
+        "PB1-12-2-3",
+        "PB1-7-1-5",
+        "WISO-3-3-2"
+      ],
+      "aufgabenWdh": true,
+      "neu": {
+        "ziel": "IaaS, PaaS und SaaS unterscheiden, ein Lizenzmodell mit passender Anzahl wählen, einfaches und ausschließliches Nutzungsrecht erklären, sagen, was eine E-Rechnung ist, und CE- und GS-Zeichen unterscheiden.",
+        "hinweis": "SaaS, DaaS und die Wahl zwischen Cloud und eigenem Server stehen bei „Software und Cloud auswählen“, EULA, OEM und GPL bei „Urheberrecht, Lizenzen, Open Source“. Vor- und Nachteile digitaler Rechnungen findest du bei „KI und digitale Abläufe im Betrieb“, 80 PLUS und das EU-Energielabel bei „Energie sparen und Umwelt“.",
+        "kurz": "**Wer spielt die Updates ein, wie viele Lizenzen braucht der Betrieb, und warum ist eine PDF keine E-Rechnung?** Fünf kleine Wissensfragen, die noch nie dran waren. Du musst nur wenige Sätze behalten.",
+        "bautAuf": [
+          "AP1-16-1-2",
+          "AP1-18-3-1"
+        ],
+        "koennen": [
+          {
+            "id": "AP1-20-1-2-K1",
+            "kurz": "IaaS, PaaS und SaaS zuordnen",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.03.01",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Frag dich: **Was ist fertig, was macht der Kunde selbst?**\n- **IaaS** (Infrastructure as a Service): gemietete **virtuelle Server**, Speicher und Netz. Betriebssystem und Anwendungen pflegt der **Kunde**.\n- **PaaS** (Platform as a Service): eine **fertige Umgebung für eigene Programme**, oft mit Datenbank. Das Betriebssystem pflegt der **Anbieter**, die Anwendung der **Kunde**.\n- **SaaS** (Software as a Service): eine **fertige Anwendung**, meist im Browser. Beides pflegt der **Anbieter**.\nBenutzer und Daten verwaltet immer der Kunde.\nBeispiel Zoo: Server mieten und Linux installieren → IaaS. Nur den Code der Zoo-App hochladen → PaaS. Fertiges Ticketprogramm im Browser → SaaS.\nIaaS und PaaS waren noch nie dran. Der Katalog nennt sie erst beim zweiten Teil der Prüfung, SaaS und DaaS bei der AP1.\nTypischer Fehler: PaaS und SaaS verwechseln. Bei PaaS bringst du das Programm selbst mit.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-2-K2",
+            "kurz": "Named User oder Concurrent User",
+            "stufe": 3,
+            "herkunft": [
+              "katalog:AP1.04.04",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "- **Named User:** Jede Lizenz gehört fest zu **einer bestimmten Person**. Du zählst **alle**, die das Programm nutzen.\n- **Concurrent User:** Es zählt nur, wie viele **gleichzeitig** arbeiten, egal wer. Ist die Zahl erreicht, muss der Nächste warten.\nBeispiel Museum: 30 Leute nutzen das Kassenprogramm, nie mehr als 8 zur selben Zeit. Du brauchst 30 Named-User- **oder** 8 Concurrent-User-Lizenzen.\n**So wählst du:** Arbeiten viele nur ab und zu oder in Schichten, passt Concurrent User. Nutzen es fast alle den ganzen Tag, passt meist Named User, denn eine Concurrent-Lizenz kostet oft mehr. Stehen Preise da, rechne:\n- 30 × 50 € = 1.500 €\n- 8 × 150 € = 1.200 € → Concurrent User\nEine **Volumenlizenz** ist **ein** Vertrag für viele Arbeitsplätze, je Platz meist günstiger und leichter zu verwalten.\nGefragt war das noch nie.\nTypischer Fehler: bei Concurrent User alle Beschäftigten zählen.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-2-K3",
+            "kurz": "Urheberrecht bleibt, Nutzungsrecht wird vergeben",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.04.04",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "**Das Urheberrecht bleibt immer beim Urheber**, also bei dem Menschen, der das Programm geschrieben hat. Er kann es nicht verkaufen, nur vererben. Verkaufen kann er **Nutzungsrechte**:\n- **Einfaches Nutzungsrecht:** Du darfst die Software nutzen, **andere auch**. So ist es bei Standardsoftware.\n- **Ausschließliches Nutzungsrecht:** **Nur du** darfst sie nutzen. Auch der Urheber selbst darf es dann nicht mehr, außer ihr vereinbart etwas anderes.\nBeispiel: Eine Reederei lässt sich ein Programm für ihre Routen schreiben. Die Konkurrenz soll es nicht bekommen. Dann muss im Vertrag ein **ausschließliches** Nutzungsrecht stehen. Der Entwickler bleibt trotzdem der Urheber.\nDen Schutz der Urheber nennt der Katalog, eine Aufgabe dazu gab es noch nicht.\nTypischer Fehler: „Mit der Rechnung kaufen wir das Urheberrecht.“ Gekauft wird nur ein Recht zur Nutzung.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-2-K4",
+            "kurz": "E-Rechnung: warum eine PDF nicht reicht",
+            "stufe": 2,
+            "herkunft": [
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Eine **E-Rechnung** ist ein **strukturierter Datensatz**: Jede Angabe steht in einem festen Feld. So können **Programme sie automatisch auslesen**.\n**Eine reine PDF ist keine E-Rechnung.** Sie zeigt die Rechnung nur an, die festen Felder fehlen.\nZwei Formate:\n- **XRechnung:** eine reine **XML-Datei** (Text mit festen Feldern)\n- **ZUGFeRD:** eine PDF mit **eingebetteter XML-Datei**, also auch für Menschen lesbar\n**Vorteile:** kein Abtippen, weniger Fehler, schneller.\nNur zum Verstehen (Stand Ende 2026, zwischen Betrieben in Deutschland): **Empfangen** können müssen sie alle seit 1.1.2025. **Ausstellen** müssen sie ab 1.1.2027 Betriebe mit mehr als 800.000 € Umsatz im Vorjahr, ab 1.1.2028 grundsätzlich alle. Ausgenommen sind u. a. Rechnungen bis 250 € brutto.\nDigitale Rechnungen kamen schon dran, die E-Rechnung noch nicht.\nTypischer Fehler: „Kam per E-Mail, also E-Rechnung.“",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-2-K5",
+            "kurz": "CE-Zeichen und GS-Zeichen",
+            "stufe": 2,
+            "herkunft": [
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Zwei Fragen trennen die Zeichen: **Wer steht dahinter? Ist es Pflicht?**\n- **CE:** Der **Hersteller erklärt selbst**, dass sein Produkt die Vorschriften der EU einhält. Für bestimmte Produktgruppen ist CE **Pflicht**, z. B. für Elektrogeräte. Ohne CE dürfen sie in der EU nicht verkauft werden.\n- **GS** („Geprüfte Sicherheit“): Eine **unabhängige, zugelassene Stelle** hat geprüft, ob das Produkt sicher ist. Das ist **freiwillig**.\nCE ist also **kein Prüfsiegel**.\nBeispiel: Zwei Steckdosenleisten liegen im Regal, eine nur mit CE, die andere mit CE und GS. Verkaufen darf der Händler beide. Nur bei der zweiten hat sicher auch jemand Fremdes die Sicherheit geprüft.\nIn der AP1 waren die Zeichen noch nie dran, CE nennt der Katalog bei Wirtschafts- und Sozialkunde.\nTypischer Fehler: „CE heißt, dass ein Prüfer das Gerät getestet hat.“",
+            "karten": 1,
+            "neu": null
+          }
+        ],
+        "kuer": [],
+        "buch": []
+      },
+      "prioHinweis": "War noch nie dran, könnte aber kommen. Lern es erst, wenn die 59 Themen davor sitzen."
+    },
+    "AP1-20-1-3": {
+      "id": "AP1-20-1-3",
+      "raum": "AP1",
+      "ordner": "AP1-20",
+      "block": "AP1-20-1",
+      "pos": 3,
+      "titel": "Geräte und Daten schützen: Passkey, falscher Chef, MDM, sicher löschen",
+      "art": "Wissen",
+      "koennen": [
+        [
+          "AP1-20-1-3-K1",
+          "Du kannst erklären, wo die beiden Schlüssel eines Passkeys liegen, wie die Anmeldung abläuft und warum er vor Phishing schützt."
+        ],
+        [
+          "AP1-20-1-3-K2",
+          "Du kannst Betrugsversuche mit Zeitdruck erkennen und sagen, wie man richtig reagiert."
+        ],
+        [
+          "AP1-20-1-3-K3",
+          "Du kannst erklären, was ein Mobile Device Management (MDM) ist, drei Aufgaben nennen und sagen, wie es bei einem verlorenen Gerät hilft."
+        ],
+        [
+          "AP1-20-1-3-K4",
+          "Du kannst erklären, warum Löschen und Schnellformatieren nicht reichen, das passende sichere Verfahren wählen und Altgeräte richtig entsorgen."
+        ],
+        [
+          "AP1-20-1-3-K5",
+          "Du kannst begründen, warum ein großes Laufwerk mit GPT und nicht mit MBR eingerichtet wird."
+        ],
+        [
+          "AP1-20-1-3-K6",
+          "Du kannst erklären, was eine NPU ist und was die Ziffern der IP-Schutzart bedeuten, und Gründe nennen, warum ein USB-C-Monitor schwarz bleibt."
+        ]
+      ],
+      "gewicht": 1,
+      "klasse": "B",
+      "punkte": 0,
+      "punkteNeu": 0,
+      "rang": 62,
+      "pruef": [],
+      "ta": [],
+      "quer": null,
+      "gegen": [
+        "WISO-3-3-2"
+      ],
+      "aufgabenWdh": true,
+      "neu": {
+        "ziel": "Passkeys erklären, auf Betrugsversuche richtig reagieren, Aufgaben eines Mobile Device Managements nennen, Datenträger sicher löschen und Altgeräte entsorgen, GPT statt MBR begründen und drei neuere Angaben im Datenblatt deuten.",
+        "hinweis": "Zwei Faktoren bei der Anmeldung stehen bei „Anmeldung, Passwort und Rechte“, das Schlüsselpaar bei „Verschlüsselung, Hashwert, Signatur, Zertifikat“, Phishing-Mails bei „Schadsoftware und Phishing“. UEFI und Formatieren findest du bei „Betriebssystem einrichten: UEFI, Partition, Dateisystem, Rechte“, die Buchsen bei „Anschlüsse, Symbole und mehrere Monitore“.",
+        "kurz": "**Sechs kurze Fragen aus dem Alltag einer IT-Abteilung.** Gefragt war davon in elf Prüfungen noch nichts. Vieles kannst du dir mit gesundem Menschenverstand herleiten, hier lernst du die passenden Begriffe dazu.",
+        "bautAuf": [
+          "AP1-13-2-2",
+          "AP1-13-3-1",
+          "AP1-16-2-1"
+        ],
+        "koennen": [
+          {
+            "id": "AP1-20-1-3-K1",
+            "kurz": "Passkey: anmelden ohne Passwort",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.06.04",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Ein **Passkey** ersetzt das Passwort durch ein **Schlüsselpaar**:\n- Der **private Schlüssel** bleibt bei dir, auf dem Gerät oder im Passwort-Manager. Der Manager kann ihn verschlüsselt auf deine anderen Geräte bringen.\n- Der **öffentliche Schlüssel** liegt beim Dienst, z. B. beim Mailanbieter.\n**Anmelden:** Du gibst den privaten Schlüssel mit **Fingerabdruck, Gesicht oder PIN** frei. Das Gerät beweist dem Dienst damit, dass du ihn hast. Verschickt wird der private Schlüssel dabei nicht.\n**Schutz vor Phishing:**\n- Der Passkey passt nur zur **echten Adresse**. Auf einer gefälschten Seite funktioniert er nicht.\n- Es gibt **kein Passwort**, das du verraten könntest.\nDer Katalog nennt nur die Anmeldung allgemein, Passkeys waren noch nie gefragt.\nTypischer Fehler: glauben, der Fingerabdruck gehe an den Dienst. Er bleibt auf dem Gerät und gibt nur den Schlüssel frei.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-3-K2",
+            "kurz": "Falscher Chef, neue IBAN, „Anmeldung bestätigen?“",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.06.01",
+              "katalog:AP1.06.04",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Betrüger machen **Druck**, damit du nicht nachdenkst. Drei Muster:\n- **Falscher Chef:** Ein Anruf oder eine Mail verlangt eine eilige, geheime Überweisung. Auch die Stimme kann mit KI nachgemacht sein.\n- **Neue IBAN:** Ein „Lieferant“ nennt per Mail ein neues Konto.\n- **„Anmeldung bestätigen?“** auf dem Handy, obwohl du dich nicht anmeldest: Jemand kennt **wahrscheinlich dein Passwort** und hofft auf einen falschen Klick.\n**So reagierst du:**\n- nichts bestätigen, nichts überweisen\n- **zurückrufen**, unter der Nummer, die du **schon kennst**\n- **Vier-Augen-Prinzip:** Eine zweite Person gibt die Zahlung frei\n- den Vorfall **melden**, z. B. der IT\n- kam „Anmeldung bestätigen?“, zusätzlich das **Passwort ändern**\nPhishing-Mails waren schon dran, diese Tricks nicht.\nTypischer Fehler: auf die Mail antworten und fragen, ob sie echt ist. Dann antwortet der Betrüger.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-3-K3",
+            "kurz": "Mobile Device Management",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.03.02",
+              "katalog:AP1.06.04",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Mit **Mobile Device Management (MDM)** verwaltet die IT alle Firmenhandys und Tablets **zentral** mit einer Software. Niemand muss jedes Gerät einzeln einrichten.\nDas kann ein MDM:\n- **Apps und Updates** auf alle Geräte verteilen\n- **Sperrcode und Verschlüsselung** erzwingen\n- ein verlorenes Gerät **aus der Ferne sperren oder löschen**\nBeispiel: Eine Kurierfahrerin verliert ihr Diensthandy. Sie meldet es sofort, die IT schickt den Befehl zum Löschen. Er wirkt aber erst, wenn das Gerät **online** ist. Bis dahin schützen Sperrcode und Verschlüsselung die Daten. Deshalb erzwingt man beides von Anfang an.\nMobile Geräte nennt der Katalog, nach MDM hat noch keine Prüfung gefragt.\nBei PCs erledigen Gruppenrichtlinien etwas Ähnliches.\nTypischer Fehler: nur „verwaltet Handys“ schreiben. Sag, was die IT damit **tut**.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-3-K4",
+            "kurz": "Sicher löschen und Altgeräte entsorgen",
+            "stufe": 3,
+            "herkunft": [
+              "katalog:AP1.03.01",
+              "katalog:AP1.06.01",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "**Löschen** und **Schnellformatieren** entfernen nur die **Verweise** auf die Dateien. So, als würdest du in einem Buch nur das Inhaltsverzeichnis herausreißen. Spezialprogramme können die Daten oft noch lesen.\n**So löschst du sicher:**\n- **HDD:** vollständig **überschreiben**\n- **SSD:** Löschfunktion des Herstellers (**Secure Erase**)\n- **defekt oder sehr vertraulich:** zerstören, z. B. **schreddern**\n- **von Anfang an verschlüsselt:** Es reicht, den **Schlüssel sicher zu löschen**. Ohne ihn kann niemand die Daten lesen.\nBei personenbezogenen Daten ist das **Pflicht**, der Datenschutz verlangt es.\n**Altgeräte** gehören zur **Sammelstelle oder zum Händler**, nicht in den Restmüll. Sie enthalten **Schadstoffe** und wertvolle **Rohstoffe**.\nEine Aufgabe dazu gab es noch nicht.\nTypischer Fehler: eine SSD wie eine HDD überschreiben. Sie verteilt Daten selbst, dabei können Reste stehen bleiben.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-3-K5",
+            "kurz": "GPT statt MBR",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.04.01",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Auf jedem Laufwerk steht am Anfang eine **Partitionstabelle**. Sie sagt, wo welche Partition liegt. Beim Einrichten wählst du die Art:\n- **MBR** (alt): verwaltet nur Laufwerke bis etwa **2 TiB**. Der Rest bleibt ungenutzt.\n- **GPT** (neu): verwaltet **viel größere** Laufwerke und gehört zu **UEFI**.\nBeispiel: Ein PC mit UEFI bekommt eine Festplatte mit 8 TB. Mit MBR könntest du nur gut ein Viertel davon nutzen, also nimmst du **GPT**.\nMerk dir die Grenze: über 2 TiB immer GPT. Bei neuen PCs nimmst du es auch für kleinere Laufwerke.\nPartitionieren nennt der Katalog, MBR und GPT waren noch nie dran.\nTypischer Fehler: GPT für ein Dateisystem halten. Das Dateisystem, z. B. NTFS, kommt erst beim Formatieren in die Partition. Mit ChatGPT hat GPT hier auch nichts zu tun.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-20-1-3-K6",
+            "kurz": "NPU, IP-Schutzart, Bild über USB-C",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.03.01",
+              "katalog:AP1.03.03",
+              "vermutung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Drei Angaben, die du in neueren Datenblättern findest:\n- **NPU** (Neural Processing Unit): eine Recheneinheit **für KI**. Sie arbeitet **sparsam** und entlastet CPU und GPU (Grafikprozessor). So läuft KI direkt **auf dem Gerät**, z. B. Untertitel im Videogespräch.\n- **IP-Schutzart**, z. B. **IP68:** Die **erste Ziffer** steht für Schutz gegen **Staub und Fremdkörper**, die **zweite** für Schutz gegen **Wasser**. Bei der ersten gilt: höher ist besser. Beim Wasser heißt 5 oder 6 Strahlwasser, 7 oder 8 Untertauchen.\n- **USB-C und Monitor:** Bleibt der Bildschirm schwarz, gibt die **Buchse** vielleicht **kein Bild aus**. Sie braucht DisplayPort über USB-C („**DP Alt Mode**“) oder **Thunderbolt**. Oder es ist ein reines **Ladekabel**.\nDie Schutzarten stehen im Katalog bei Wirtschafts- und Sozialkunde. In der AP1 waren alle drei noch nie gefragt.\nTypischer Fehler: IP-Schutzart und IP-Adresse verwechseln. Mit dem Netzwerk hat die Schutzart nichts zu tun.",
+            "karten": 2,
+            "neu": null
+          }
+        ],
+        "kuer": [],
+        "buch": []
+      },
+      "prioHinweis": "War noch nie dran, könnte aber kommen. Lern es erst, wenn die 59 Themen davor sitzen."
     }
   },
   "karten": [
@@ -15085,6 +15458,167 @@
       "k": "AP1-19-1-3-K4",
       "v": "Handbuch. Was heißt: a) power output, b) power input, c) less than, d) greater than?",
       "h": "- a) abgegebene Leistung\n- b) aufgenommene Leistung\n- c) kleiner als\n- d) größer als"
+    },
+    {
+      "id": "AP1-20-1-1-K1-1",
+      "sp": "AP1-20-1-1",
+      "k": "AP1-20-1-1-K1",
+      "v": "Du suchst mit einer Schleife den größten Wert in einem Array. Welchen Startwert bekommt `max`, und warum nicht einfach 0?",
+      "h": "Den ersten Wert des Arrays. Mit 0 käme 0 heraus, wenn alle Werte negativ sind.\nAuch richtig: ein Startwert, der sicher kleiner ist als jeder Wert im Array."
+    },
+    {
+      "id": "AP1-20-1-1-K2-1",
+      "sp": "AP1-20-1-1",
+      "k": "AP1-20-1-1-K2",
+      "v": "Wie setzt du eine n:m-Beziehung in einer relationalen Datenbank um, und welche Schlüssel stehen wo?",
+      "h": "- Man legt eine Zwischentabelle an.\n- Sie enthält die Primärschlüssel beider Tabellen als Fremdschlüssel.\n- Beide zusammen sind ihr Primärschlüssel.\nAuch richtig: Die Zwischentabelle bekommt eine eigene Nummer als Primärschlüssel, die zwei Fremdschlüssel bleiben."
+    },
+    {
+      "id": "AP1-20-1-1-K3-1",
+      "sp": "AP1-20-1-1",
+      "k": "AP1-20-1-1-K3",
+      "v": "Wie kommst du vom Bezugspreis zum Barverkaufspreis? Nenne die zwei Zuschläge in der richtigen Reihenfolge und das Zwischenergebnis.",
+      "h": "- Bezugspreis plus Handlungskosten in % = Selbstkosten\n- Selbstkosten plus Gewinn in % = Barverkaufspreis\nAuch richtig: Gemeinkosten statt Handlungskosten."
+    },
+    {
+      "id": "AP1-20-1-1-K3-2",
+      "sp": "AP1-20-1-1",
+      "k": "AP1-20-1-1-K3",
+      "v": "Der Barverkaufspreis steht fest. Der Kunde darf später 3 % Skonto abziehen. Wie rechnest du weiter, und warum nicht × 1,03?",
+      "h": "Barverkaufspreis ÷ 0,97. Der Kunde zieht die 3 % vom höheren Preis ab. Der ist also 100 %, der Barverkaufspreis nur 97 %."
+    },
+    {
+      "id": "AP1-20-1-2-K1-1",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K1",
+      "v": "Wer kümmert sich um das Betriebssystem auf dem Server und wer um die Anwendung: a) bei IaaS, b) bei PaaS, c) bei SaaS?",
+      "h": "- a) IaaS: beides der Kunde\n- b) PaaS: Betriebssystem der Anbieter, Anwendung der Kunde\n- c) SaaS: beides der Anbieter"
+    },
+    {
+      "id": "AP1-20-1-2-K1-2",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K1",
+      "v": "Was mietet ein Kunde bei Infrastructure as a Service (IaaS), was bei Platform as a Service (PaaS)?",
+      "h": "- IaaS: virtuelle Server, Speicher und Netz\n- PaaS: eine fertige Umgebung, in der seine eigenen Programme laufen"
+    },
+    {
+      "id": "AP1-20-1-2-K2-1",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K2",
+      "v": "Was ist der Unterschied zwischen einer Named-User- und einer Concurrent-User-Lizenz?",
+      "h": "- Named User: gehört fest zu einer bestimmten Person\n- Concurrent User: Es zählt nur, wie viele gleichzeitig arbeiten, egal wer"
+    },
+    {
+      "id": "AP1-20-1-2-K2-2",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K2",
+      "v": "Was ist eine Volumenlizenz, und welchen Vorteil hat sie?",
+      "h": "Ein Lizenzvertrag für viele Arbeitsplätze. Er ist je Platz meist günstiger.\nAuch richtig: leichter zu verwalten als viele einzelne Lizenzen."
+    },
+    {
+      "id": "AP1-20-1-2-K3-1",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K3",
+      "v": "Kann ein Programmierer sein Urheberrecht an einem Programm verkaufen? Was kann er stattdessen verkaufen?",
+      "h": "Nein, das Urheberrecht bleibt bei ihm. Er kann anderen Nutzungsrechte einräumen."
+    },
+    {
+      "id": "AP1-20-1-2-K3-2",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K3",
+      "v": "Was ist der Unterschied zwischen einem einfachen und einem ausschließlichen Nutzungsrecht?",
+      "h": "- einfach: Der Kunde darf die Software nutzen, andere dürfen es auch.\n- ausschließlich: Nur dieser eine Kunde darf sie nutzen."
+    },
+    {
+      "id": "AP1-20-1-2-K4-1",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K4",
+      "v": "Was ist eine E-Rechnung, und warum zählt eine reine PDF nicht dazu?",
+      "h": "Ein strukturierter Datensatz, den Programme automatisch auslesen können. Eine reine PDF zeigt die Rechnung nur an, ihr fehlt dieser Datensatz."
+    },
+    {
+      "id": "AP1-20-1-2-K4-2",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K4",
+      "v": "Nenne ein Format für E-Rechnungen und einen Vorteil gegenüber einer Rechnung auf Papier.",
+      "h": "- Format: XRechnung (reine XML-Datei) oder ZUGFeRD (PDF mit eingebetteter XML-Datei)\n- Vorteil: Niemand muss die Daten abtippen.\nAuch richtig als Vorteil: weniger Fehler, schneller bearbeitet, kein Papier und Porto."
+    },
+    {
+      "id": "AP1-20-1-2-K5-1",
+      "sp": "AP1-20-1-2",
+      "k": "AP1-20-1-2-K5",
+      "v": "Worin unterscheiden sich CE-Zeichen und GS-Zeichen? Sag jeweils, wer dahintersteht und ob es Pflicht ist.",
+      "h": "- CE: Der Hersteller erklärt selbst, dass er die EU-Vorschriften einhält. Für bestimmte Produkte ist es Pflicht, z. B. Elektrogeräte.\n- GS: Eine unabhängige Stelle hat die Sicherheit geprüft. Es ist freiwillig."
+    },
+    {
+      "id": "AP1-20-1-3-K1-1",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K1",
+      "v": "Wo liegen bei einem Passkey der private und der öffentliche Schlüssel, und womit gibt man den privaten frei?",
+      "h": "- privater Schlüssel: beim Nutzer, auf dem Gerät oder im Passwort-Manager\n- öffentlicher Schlüssel: beim Dienst\n- Freigabe mit Fingerabdruck, Gesicht oder PIN"
+    },
+    {
+      "id": "AP1-20-1-3-K1-2",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K1",
+      "v": "Warum schützt ein Passkey besser vor Phishing als ein Passwort? Nenne einen Grund.",
+      "h": "Er funktioniert nur bei der echten Adresse, nicht auf einer gefälschten Seite.\nAuch richtig: Es gibt kein Passwort, das man auf der falschen Seite eintippen könnte."
+    },
+    {
+      "id": "AP1-20-1-3-K2-1",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K2",
+      "v": "Ein Anrufer klingt wie dein Chef und verlangt sofort eine geheime Überweisung. Nenne zwei Schritte, die vor Betrug schützen.",
+      "h": "- unter der schon bekannten Nummer zurückrufen\n- Vier-Augen-Prinzip: Eine zweite Person muss die Zahlung freigeben\nAuch richtig: nicht überweisen, den Vorfall melden."
+    },
+    {
+      "id": "AP1-20-1-3-K2-2",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K2",
+      "v": "Auf deinem Handy steht „Anmeldung bestätigen?“, du meldest dich aber nirgends an. Was ist vermutlich passiert, und was tust du?",
+      "h": "Jemand kennt dein Passwort und versucht, sich anzumelden.\n- nicht bestätigen\n- der IT melden\n- Passwort ändern"
+    },
+    {
+      "id": "AP1-20-1-3-K3-1",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K3",
+      "v": "Nenne drei Aufgaben, die ein Mobile Device Management (MDM) für Firmenhandys übernimmt.",
+      "h": "Drei davon:\n- Apps verteilen\n- Updates verteilen\n- Sperrcode oder Verschlüsselung erzwingen\n- verlorene Geräte aus der Ferne sperren oder löschen\nAuch richtig: Einstellungen verteilen, z. B. für WLAN und E-Mail, alle Geräte in einer Liste führen."
+    },
+    {
+      "id": "AP1-20-1-3-K4-1",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K4",
+      "v": "Warum reicht Schnellformatieren nicht, bevor man eine Festplatte weggibt?",
+      "h": "Es entfernt nur die Verweise auf die Dateien. Die Daten selbst sind noch da und lassen sich mit Spezialprogrammen oft wiederherstellen."
+    },
+    {
+      "id": "AP1-20-1-3-K4-2",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K4",
+      "v": "Wie löschst du sicher: a) eine HDD, b) eine SSD, c) einen defekten Datenträger? Keiner war verschlüsselt.",
+      "h": "- a) vollständig überschreiben\n- b) Löschfunktion des Herstellers (Secure Erase)\n- c) zerstören, z. B. schreddern\nAuch richtig: Zerstören geht bei allen dreien, dann kann sie aber niemand mehr nutzen."
+    },
+    {
+      "id": "AP1-20-1-3-K5-1",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K5",
+      "v": "Ein PC mit UEFI bekommt ein Laufwerk mit 4 TB. Nimmst du als Partitionstabelle MBR oder GPT, und warum?",
+      "h": "GPT. MBR verwaltet nur Laufwerke bis etwa 2 TiB, der Rest wäre nicht nutzbar.\nAuch richtig als zweiter Grund: GPT gehört zu UEFI."
+    },
+    {
+      "id": "AP1-20-1-3-K6-1",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K6",
+      "v": "Wofür steht bei der IP-Schutzart, z. B. IP68, die erste und wofür die zweite Ziffer?",
+      "h": "- erste Ziffer: Schutz gegen Staub und Fremdkörper\n- zweite Ziffer: Schutz gegen Wasser\nAuch richtig bei der ersten Ziffer: Schutz gegen Berührung."
+    },
+    {
+      "id": "AP1-20-1-3-K6-2",
+      "sp": "AP1-20-1-3",
+      "k": "AP1-20-1-3-K6",
+      "v": "Was ist eine NPU, und welchen Vorteil hat sie im Notebook?",
+      "h": "Eine Recheneinheit für KI. Sie arbeitet sparsam und entlastet CPU und GPU.\nAuch richtig als Vorteil: KI läuft auf dem Gerät, die Daten müssen nicht in die Cloud."
     }
   ],
   "umleitung": {
@@ -15249,7 +15783,7 @@
     "AP1-3-1-3-K8": "AP1-12-1-1",
     "AP1-3-1-3-K12": "AP1-12-1-1",
     "AP1-3-1-3-K13": "AP1-12-1-1",
-    "AP1-3-1-3-K14": "AP1-12-1-1",
+    "AP1-3-1-3-K14": "AP1-20-1-1-K3",
     "AP1-3-1-3-K15": "AP1-12-1-1-K8",
     "AP1-3-1-3-K16": "AP1-12-1-1-K8",
     "AP1-3-2-4": "AP1-12-1-1",
@@ -15394,7 +15928,7 @@
     "AP1-7-3-3-K5": "AP1-13-1-2-K5",
     "AP1-7-3-3-K6": "AP1-13-1-2-K3",
     "AP1-7-3-3-K7": "AP1-13-1-2-K4",
-    "AP1-7-3-3-K8": "AP1-13-1-2",
+    "AP1-7-3-3-K8": "AP1-20-1-3-K1",
     "AP1-7-1-2": "AP1-13-2-1",
     "AP1-7-1-2-K1": "AP1-13-2-1-K6",
     "AP1-7-1-2-K2": "AP1-13-2-1-K6",
@@ -15466,7 +16000,7 @@
     "AP1-7-4-3-K3": "AP1-13-3-2-K4",
     "AP1-7-4-3-K4": "AP1-13-3-2-K5",
     "AP1-7-4-3-K5": "AP1-13-3-2-K4",
-    "AP1-7-4-3-K6": "AP1-13-3-2",
+    "AP1-7-4-3-K6": "AP1-20-1-3",
     "AP1-6-3-3": "AP1-13-3-2",
     "AP1-6-3-3-K1": "AP1-13-3-2-K1",
     "AP1-6-3-3-K2": "AP1-13-3-2-K1",
@@ -15635,7 +16169,7 @@
     "AP1-5-1-4-K9": "AP1-16-1-1-K6",
     "AP1-3-1-6": "AP1-16-1-1",
     "AP1-3-1-6-K4": "AP1-16-1-1-K1",
-    "AP1-3-1-6-K5": "AP1-16-1-1",
+    "AP1-3-1-6-K5": "AP1-20-1-2-K4",
     "AP1-5-1-1": "AP1-16-1-2",
     "AP1-5-1-1-K1": "AP1-16-1-2-K1",
     "AP1-5-1-1-K2": "AP1-16-1-2-K1",
@@ -15654,7 +16188,7 @@
     "AP1-5-1-2-K4": "AP1-16-1-2-K3",
     "AP1-5-1-3": "AP1-16-1-2",
     "AP1-5-1-3-K1": "AP1-16-1-2-K7",
-    "AP1-5-1-3-K9": "AP1-16-1-2-K7",
+    "AP1-5-1-3-K9": "AP1-20-1-2-K1",
     "AP1-5-1-3-K2": "AP1-16-1-2-K7",
     "AP1-5-1-3-K3": "AP1-16-1-2-K5",
     "AP1-5-1-3-K4": "AP1-16-1-2-K5",
@@ -15691,7 +16225,7 @@
     "AP1-5-2-2-K5": "AP1-16-2-1-K4",
     "AP1-5-2-2-K6": "AP1-16-2-1-K5",
     "AP1-5-2-2-K7": "AP1-16-2-1-K4",
-    "AP1-5-2-2-K8": "AP1-16-2-1-K2",
+    "AP1-5-2-2-K8": "AP1-20-1-3",
     "AP1-5-2-2-K9": "AP1-16-2-1-K5",
     "AP1-5-2-2-K10": "AP1-16-2-1-K5",
     "AP1-5-2-2-K11": "AP1-16-2-1",
@@ -16056,7 +16590,7 @@
     "AP1-3-4-1-K1": "AP1-18-3-1-K1",
     "AP1-3-4-1-K2": "AP1-18-3-1-K2",
     "AP1-3-4-1-K4": "AP1-18-3-1-K3",
-    "AP1-3-4-1-K7": "AP1-18-3-1-K1",
+    "AP1-3-4-1-K7": "AP1-20-1-2-K3",
     "AP1-3-4-1-K8": "AP1-18-3-1-K3",
     "AP1-3-4-2": "AP1-18-3-1",
     "AP1-3-4-2-K1": "AP1-18-3-1-K4",
@@ -16069,7 +16603,7 @@
     "AP1-3-4-3-K1": "AP1-18-3-1-K1",
     "AP1-3-4-3-K2": "AP1-12-1-2-K6",
     "AP1-3-4-3-K3": "AP1-12-1-2-K6",
-    "AP1-3-4-3-K4": "AP1-18-3-1",
+    "AP1-3-4-3-K4": "AP1-20-1-2",
     "AP1-3-4-3-K5": "AP1-12-1-2-K6",
     "AP1-3-3-1": "AP1-18-3-2",
     "AP1-3-3-1-K4": "AP1-18-3-2-K1",
@@ -16111,6 +16645,10 @@
     "AP1-2-3-1-K3": "AP1-19-1-3-K4",
     "AP1-2-3-1-K4": "AP1-19-1-3-K2",
     "AP1-2-3-1-K5": "AP1-12-3-3-K4",
-    "AP1-2-3-1-K6": "AP1-19-1-3-K3"
+    "AP1-2-3-1-K6": "AP1-19-1-3-K3",
+    "AP1-3-1-6-Z1": "AP1-20-1-2-K4",
+    "AP1-7-4-2-Z1": "AP1-20-1-3-K2",
+    "AP1-7-4-2-Z2": "AP1-20-1-3-K2",
+    "AP1-4-1-2-Z2": "AP1-20-1-3"
   }
 }

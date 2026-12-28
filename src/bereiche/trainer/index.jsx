@@ -18,6 +18,7 @@ import { SPICKZETTEL as PROJEKT } from './projekt/spickzettel.js';
 import { SPICKZETTEL as HARDWARE } from './hardware/spickzettel.js';
 import { SPICKZETTEL as KUNDE } from './kunde/spickzettel.js';
 import { SPICKZETTEL as PRUEFUNGSTECHNIK } from './pruefungstechnik/spickzettel.js';
+import { SPICKZETTEL as ZUSATZ } from './zusatz/spickzettel.js';
 import { NetzplanTrainer } from './netzplan/Netzplan.jsx';
 import { CodeTrainer } from './code/CodeTrainer.jsx';
 import { SqlLabor } from './sql/SqlLabor.jsx';
@@ -33,6 +34,7 @@ const KOMPONENTEN = {
   hardware: wieInDerPruefung(HARDWARE),
   kunde: wieInDerPruefung(KUNDE),
   pruefungstechnik: wieInDerPruefung(PRUEFUNGSTECHNIK),
+  zusatz: wieInDerPruefung(ZUSATZ, { rechnen: true }),
   zahlen: ZahlenTrainer,
   subnetz: SubnetzTrainer,
   kaufmaennisch: KaufmaennischTrainer,

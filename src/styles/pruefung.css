@@ -277,6 +277,12 @@
   padding: 2px !important;
   min-width: 140px;
 }
+.pruefung-tabelle__feld--rechenweg {
+  min-width: min(520px, 48vw);
+}
+.pruefung-tabelle .pruefung-tabelle__feld--rechenweg textarea {
+  min-height: 56px;
+}
 .pruefung-tabelle__feld textarea {
   width: 100%;
   min-height: 34px;

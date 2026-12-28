@@ -13,6 +13,7 @@
 | Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` | fertig, geprüft (28.12.2026) |
 | Kunde, Betrieb und Verträge | K1 bis K8 | `AP1-18` | fertig, geprüft (28.12.2026) |
 | Prüfungstechnik und Englisch | T1 bis T3 | `AP1-19` | fertig, geprüft (28.12.2026) |
+| Könnte auch drankommen | Z1 bis Z3 | `AP1-20` | fertig, geprüft (28.12.2026), nicht aus alten Prüfungen |
 
 Die AP1 ist damit fertig umgebaut, auf dem Branch `ap1-neu`. `main` erst nach Sebastians Ja. Alles Weitere hier ist Protokoll und
 Vorlage für PB1, PB2 und WiSo.
@@ -26,7 +27,7 @@ Vorlage für PB1, PB2 und WiSo.
 2. **Bauen mit `bau_bereich.py`**, nicht mit `bau.py` (gesperrt, würde „Code und Daten“ überschreiben). In `BEREICHE` einen Eintrag nach dem
    Vorbild „Rechnen“ ergänzen: `basis` = letzter Commit vor dem Bau, Blöcke, alte Themen, `rang` (`'auto'` rechnet die Reihenfolge
    aus Punkten und Voraussetzungen), `merksatz`. An fertigen Themen ändert das Skript nur `rang`. Solange im Bereich nichts von Hand geändert wurde, darf es mehrmals laufen.
-   Für „Rechnen“, „Sicherheit“, „Netzwerk“, „Software“, „Projekt“, „Hardware“, „Kunde“ und „Prüfungstechnik“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
+   Für „Rechnen“, „Sicherheit“, „Netzwerk“, „Software“, „Projekt“, „Hardware“, „Kunde“, „Prüfungstechnik“ und „Zusatz“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
    Ordner bekommt einen neuen Namen), `bloeckeUm` (Verweis auf einen ganzen alten Block), `uebernommen` (früher Gestrichenes kommt zurück).
    Danach `python3 test_zahlen.py ALT NEU` für die Anzahlen in den Tests.
 3. **Reste alter Themen.** In der AP1 gibt es keine mehr. War ein altes Thema nur zum Teil verbraucht, stand es verkleinert weiter im

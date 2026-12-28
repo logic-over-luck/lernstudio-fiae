@@ -139,6 +139,20 @@ BEREICHE = {
         vorn=['T1'],  # hat keine eigenen Punkte, hilft aber in jeder Aufgabe
         prioHinweis={'T1': 'Eigene Aufgaben gibt es dazu nicht, du brauchst es aber in jeder Aufgabe.'},
     ),
+    'Zusatz': dict(
+        id='AP1-20', titel='Könnte auch drankommen', basis='6f5bd8be31c4ebf75fc705dc1a5b54ce5dc783fc', nach='AP1-19',
+        bloecke=[
+            ('AP1-20-1', 'Für neue Fragen', 'Noch nie gefragt, aber gut möglich. Lern das erst, wenn die 59 Themen davor sitzen.', ['Z1', 'Z2', 'Z3']),
+        ],
+        alt={'Z1': [], 'Z2': [], 'Z3': []},
+        rest={},
+        umbenannt={},
+        uebernommen={'AP1-3-1-3-K14': 'Z1-K3', 'AP1-3-1-6-K5': 'Z2-K4', 'AP1-3-1-6-Z1': 'Z2-K4', 'AP1-3-4-1-K7': 'Z2-K3', 'AP1-5-1-3-K9': 'Z2-K1',
+                     'AP1-7-3-3-K8': 'Z3-K1', 'AP1-7-4-2-Z1': 'Z3-K2', 'AP1-7-4-2-Z2': 'Z3-K2'},
+        rang='hinten',  # fertige Reihenfolge bleibt, die neuen Themen kommen ans Ende
+        merksatz='Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben. Ganz hinten steht, was noch nie dran war, aber kommen könnte.',
+        prioHinweis={c: 'War noch nie dran, könnte aber kommen. Lern es erst, wenn die 59 Themen davor sitzen.' for c in ('Z1', 'Z2', 'Z3')},
+    ),
 }
 STUFE = {1: 'Wiedergeben', 2: 'Verstehen', 3: 'Anwenden', 4: 'Beurteilen'}
 KLASSE = {'Rechnen': 'A', 'Zeichnen': 'A', 'Schreiben': 'A', 'Wissen': 'B'}
@@ -472,7 +486,7 @@ def bauen(name):
     d['karten'] = [k for k in alteKarten if k['sp'] in fertige] + karten + [k for k in alteKarten if k['sp'] not in fertige]
     d['umleitung'] = {k: um.get(z, z) for k, z in um.items()}
     # Reihenfolge
-    folge = [ID.get(x, x) for x in (auto_rang({*fertige, *neu}, B.get('vorn', ())) if B['rang'] == 'auto' else B['rang'])]
+    folge = sorted(fertige, key=lambda i: fertige[i]['rang']) + list(neu) if B['rang'] == 'hinten' else [ID.get(x, x) for x in (auto_rang({*fertige, *neu}, B.get('vorn', ())) if B['rang'] == 'auto' else B['rang'])]
     assert sorted(folge) == sorted([*fertige, *neu]), 'rang: jedes neu gebaute Thema genau einmal'
     for i, x in enumerate(folge):
         d['stichpunkte'][x]['rang'] = i + 1

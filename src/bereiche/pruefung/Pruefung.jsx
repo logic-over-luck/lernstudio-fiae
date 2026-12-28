@@ -419,7 +419,7 @@ function Antwortfeld({ teil, wert, setze, nurLesen = false }) {
                 <tr key={i}>
                   {zeile.map((zelle, j) =>
                     zelle === null ? (
-                      <td key={j} class="pruefung-tabelle__feld">
+                      <td key={j} class={`pruefung-tabelle__feld ${a.kopf[j]?.includes('Rechenweg') ? 'pruefung-tabelle__feld--rechenweg' : ''}`}>
                         <textarea
                           class="feld"
                           rows={1}

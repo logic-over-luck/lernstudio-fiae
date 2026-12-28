@@ -113,7 +113,7 @@ Typischer Fehler: Pförtner oder Besucherliste nennen. Das kontrolliert zwar den
 
 ## Lehrnotiz: Anmeldung, Passwort und Rechte
 
-**Hinweis aus dem Lernplan:** IHK-Lösungen zählen verschiedene Zeichenarten als Merkmal eines sicheren Passworts (2021H, 2023H). Neuere Empfehlungen setzen stärker auf die Länge. Nenn in der Prüfung beides und begründe es. Passkeys, die Anmeldung ohne Passwort, stehen im Nachschlagewerk.
+**Hinweis aus dem Lernplan:** IHK-Lösungen zählen verschiedene Zeichenarten als Merkmal eines sicheren Passworts (2021H, 2023H). Neuere Empfehlungen setzen stärker auf die Länge. Nenn in der Prüfung beides und begründe es. Passkeys, die Anmeldung ohne Passwort, stehen bei „Geräte und Daten schützen: Passkey, falscher Chef, MDM, sicher löschen“.
 
 **Aufteilung:**
 - Passwort: K1, K2 – das meistgefragte Stück, danach ist eine Pause möglich
