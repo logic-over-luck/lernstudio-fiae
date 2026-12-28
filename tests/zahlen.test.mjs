@@ -51,7 +51,7 @@ test('Themen: Kompetenzen der Stichpunkte sind abgedeckt', () => {
   const abgedeckt = new Set(THEMEN.flatMap((t) => t.koennen));
   // Reines Wissen bleibt dem Lernplan überlassen: Textdatei/Binärdatei, Befehlszeile außer chmod.
   // Video-Datenrate und PoE übt der Trainer „Rechnen wie in der Prüfung“ (feste/rechnen/).
-  const nichtImTrainer = new Set(['AP1-12-3-1-K6', 'AP1-12-3-2-K3', 'AP1-12-3-3-K6', 'AP1-5-2-3-K1', 'AP1-5-2-3-K2', 'AP1-5-2-3-K4', 'AP1-5-2-3-K6', 'AP1-5-2-3-K7', 'AP1-5-2-3-K8']);
+  const nichtImTrainer = new Set(['AP1-12-3-1-K6', 'AP1-12-3-2-K3', 'AP1-12-3-3-K6', 'AP1-16-2-3-K1', 'AP1-16-2-3-K2', 'AP1-16-2-3-K4']);
   for (const id of spIds) {
     for (const k of koennenVon(id)) {
       if (nichtImTrainer.has(k)) continue;
@@ -247,9 +247,9 @@ test('Aufgaben: Stichproben gegen Hand-Rechnung', () => {
     assert.equal(sk.felder[1].erwartet, sk.felder[0].erwartet * 1024 ** 3 <= karte * 1e9 ? 'ja' : 'nein');
   }
   // chmod: symbolische Schreibweise auch mit führendem Strich, Oktalzahl auch mit führender Null
-  const z = erzeugeAufgabe('rechte', zufall(7), { sp: 'AP1-5-2-3', arten: ['zuSym'] });
+  const z = erzeugeAufgabe('rechte', zufall(7), { sp: 'AP1-16-2-3', arten: ['zuSym'] });
   assert.ok(pruefeFeld(`-${z.felder[0].erwartet}`, z.felder[0]).ok);
-  const o = erzeugeAufgabe('rechte', zufall(7), { sp: 'AP1-5-2-3', arten: ['zuOktal'] });
+  const o = erzeugeAufgabe('rechte', zufall(7), { sp: 'AP1-16-2-3', arten: ['zuOktal'] });
   assert.ok(pruefeFeld(`0${o.felder[0].erwartet}`, o.felder[0]).ok);
   assert.ok(!pruefeFeld('777', { ...o.felder[0], erwartet: '640', erlaubt: ['640'] }).ok);
 });

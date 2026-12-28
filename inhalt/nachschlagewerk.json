@@ -2077,5 +2077,392 @@
     "thema": "AP1-14-3-1",
     "aus": "Was Testbefehle zeigen: ping, traceroute, Routingtabelle, nslookup",
     "grund": "Was oben und was unten in der Ausgabe steht, steht in K1. Einen anderen DNS-Server gezielt zu fragen, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-1-3-3-Z1",
+    "raum": "AP1",
+    "titel": "EU-KI-Verordnung und ihre Risikoklassen",
+    "text": "Die EU-KI-Verordnung (seit August 2024 in Kraft, Pflichten gelten gestaffelt) versteht unter einem KI-System eine Maschine, die aus Eingaben selbstständig Ergebnisse wie Texte, Prognosen, Empfehlungen oder Entscheidungen erzeugt, und ordnet Anwendungen nach Risiko ein: minimal (z. B. Spamfilter, keine besonderen Pflichten), Transparenzpflicht (z. B. Chatbot muss als KI erkennbar sein), hoch (z. B. Kreditwürdigkeitsprüfung, mit Risikomanagement und Konformitätsbewertung) und unannehmbar, also verboten (z. B. Social Scoring). Nach Art. 4 müssen Unternehmen, die KI einsetzen, die KI-Kompetenz ihrer Beschäftigten fördern (seit Februar 2025); nach Sekundärquellen hat der „Digital Omnibus“ 2026 diese Pflicht abgeschwächt, aber nicht abgeschafft, und die Fristen für Hochrisiko-KI verschoben (Stand 10/2026, unbestätigt).",
+    "thema": "AP1-16-1-1",
+    "aus": "KI-Unterstützung in Arbeitsabläufen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-4-K2",
+    "raum": "AP1",
+    "titel": "KI-Chatbot im Kundenkontakt: Vor- und Nachteil",
+    "text": "- **Vorteil:** rund um die Uhr erreichbar, beantwortet Standardfragen sofort, entlastet die Mitarbeiter.\n- **Nachteil:** gibt womöglich falsche oder erfundene Antworten (**Halluzinationen**), berät bei ungewöhnlichen Anliegen nur oberflächlich, wirkt unpersönlich. Fehler fallen auf das Unternehmen zurück – ein **Imagerisiko**.\nIn der Prüfung wurde auch getrennt nach **wirtschaftlichen** Aspekten (Kosten, Umsatz, Arbeitsaufwand) und **sozialen** Aspekten (Wirkung auf Menschen) gefragt. Wirtschaftlich z. B. geringere Betriebskosten gegen hohe Anschaffungskosten und aufwendige Einbindung; sozial z. B. keine Warteschleife gegen fehlendes Vertrauen und Verlust des persönlichen Kontakts.\nPflicht: Nach der **KI-Verordnung der EU** (Art. 50, gilt seit 2. August 2026) müssen Kunden erkennen können, dass sie mit einer KI sprechen – der Chatbot weist darauf hin.",
+    "thema": "AP1-16-1-1",
+    "aus": "KI-Software auswählen, einrichten und einsetzen",
+    "grund": "Vor- und Nachteile stehen in K5, die Hinweispflicht in K7. Artikel und Stichtag der KI-Verordnung waren nie gefragt und stehen nicht im Katalog."
+  },
+  {
+    "id": "AP1-5-1-4-K7",
+    "raum": "AP1",
+    "titel": "KI, maschinelles Lernen und Deep Learning",
+    "text": "Stell dir drei Kreise ineinander vor: **Künstliche Intelligenz** ist der Oberbegriff, **maschinelles Lernen** der Teil, der aus Beispieldaten lernt, und **Deep Learning** maschinelles Lernen mit vielschichtigen neuronalen Netzen.\nMerke: Jedes Deep Learning ist maschinelles Lernen, jedes maschinelle Lernen ist KI – aber nicht umgekehrt.",
+    "thema": "AP1-16-1-1",
+    "aus": "KI-Software auswählen, einrichten und einsetzen",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur KI-Unterstützung und KI-Software, nicht maschinelles Lernen oder Deep Learning."
+  },
+  {
+    "id": "AP1-5-1-4-K9",
+    "raum": "AP1",
+    "titel": "Risiken eines KI-Vorhabens und Gegenmaßnahmen",
+    "text": "Ein KI-Vorhaben ist schwerer zu planen als ein gewöhnliches Softwareprojekt: Es gibt wenig Erfahrungswerte, und oft zeigt sich erst beim Training, ob die vorhandenen Daten für ein brauchbares Ergebnis reichen. Vorab zu klären:\n- **Verantwortung:** Wer haftet für eine Fehlentscheidung? → Verantwortliche benennen, Ergebnisse von Menschen prüfen lassen.\n- **Entscheidungskriterien:** Übernimmt das System Vorurteile aus den Daten? → Kriterien schriftlich festlegen, Merkmale wie Geschlecht oder Herkunft ausschließen, Ergebnisse stichprobenweise prüfen.\n- **Datenschutz und Urheberrecht:** Dürfen die Trainingsdaten genutzt werden? → eigene oder anonymisierte Daten verwenden, Betroffene informieren, Rechte an fremden Daten klären.\n- **Missbrauch:** → Nutzung auf den vereinbarten Zweck beschränken, das System gegen Angriffe schützen, die Qualität im Betrieb laufend überwachen.\nBeispiel: Eine KI soll Bewerbungen vorsortieren. Lernt sie aus alten Einstellungen, übernimmt sie womöglich frühere Benachteiligungen – also Kriterien festlegen und jede Absage von einem Menschen prüfen lassen.",
+    "thema": "AP1-16-1-1",
+    "aus": "KI-Software auswählen, einrichten und einsetzen",
+    "grund": "Vorurteile aus den Daten und die Verantwortung stehen in K6. Eigene KI-Vorhaben, Urheberrecht an Trainingsdaten und Missbrauch waren nie gefragt."
+  },
+  {
+    "id": "AP1-5-1-4-Z1",
+    "raum": "AP1",
+    "titel": "KI-Grundbegriffe: Lernarten, generative KI, Deep Fake",
+    "text": "KI-Grundbegriffe: neuronales Netz, überwachtes und unüberwachtes Lernen, schwache und starke KI, generative KI, Deep Fake.",
+    "thema": "AP1-16-1-1",
+    "aus": "KI-Software auswählen, einrichten und einsetzen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-4-Z2",
+    "raum": "AP1",
+    "titel": "KI-Kompetenz nach Art. 4 KI-Verordnung",
+    "text": "KI-Kompetenz (Art. 4 KI-Verordnung): Wer KI-Systeme einsetzt, soll dafür sorgen, dass die Beschäftigten, die damit arbeiten, ausreichend geschult sind; die Pflicht gilt seit 2. Februar 2025. Stand 10/2026, unbestätigt: Ob und wie der „Digital Omnibus“ der EU diese Pflicht abgeschwächt hat, ist nicht am Originaltext geprüft.",
+    "thema": "AP1-16-1-1",
+    "aus": "KI-Software auswählen, einrichten und einsetzen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-1-6-K5",
+    "raum": "AP1",
+    "titel": "E-Rechnung: Format, Empfangs- und Ausstellungspflicht",
+    "text": "Entscheidend an einer **E-Rechnung** ist nicht, wie sie aussieht, sondern der **strukturierte Datensatz** darin (z. B. XRechnung als XML oder ZUGFeRD als PDF mit eingebettetem XML). Die Software des Empfängers liest ihn ohne Abtippen, prüft ihn automatisch und verbucht ihn.\nEine **reine PDF per E-Mail** (ohne eingebetteten Datensatz) ist nur ein Bild für Menschen – keine E-Rechnung.\nPflichten im Geschäft zwischen Unternehmen:\n- **Empfangen** können: seit 1.1.2025 alle.\n- **Ausstellen**: ab 1.1.2027, wenn der Vorjahresumsatz über 800.000 € lag; ab 1.1.2028 auch alle übrigen.\n- **Ausgenommen** vom Ausstellen sind z. B. Kleinunternehmer, Rechnungen bis 250 € und Fahrausweise. Empfangen können müssen es trotzdem alle.\nStand 12/2026 – vor der Prüfung kurz gegenprüfen.",
+    "thema": "AP1-16-1-1",
+    "aus": "Digitale Rechnung und E-Rechnung",
+    "grund": "In 2025H waren nur Vor- und Nachteile digitaler Rechnungen verlangt. Format und Fristen der E-Rechnung waren nie gefragt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-6-Z1",
+    "raum": "AP1",
+    "titel": "Ausnahmen von der E-Rechnungspflicht",
+    "text": "Ausnahmen von der E-Rechnungspflicht: Kleinbetragsrechnungen bis 250 € und Fahrausweise dürfen weiter auf Papier oder als PDF kommen; Rechnungen an Privatkunden sind nicht betroffen (Stand 10/2026).",
+    "thema": "AP1-16-1-1",
+    "aus": "Digitale Rechnung und E-Rechnung",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-1-K10",
+    "raum": "AP1",
+    "titel": "Firmware: fest im Gerät gespeichert",
+    "text": "Ein IT-System besteht aus **Hardware**, **Firmware** und **Software** (System-, Anwendungssoftware usw.).\n- Firmware liegt in einem Speicherbaustein des Geräts selbst und ist da, bevor irgendein Betriebssystem startet.\n- Sie steuert die Hardware direkt: Das UEFI prüft beim Einschalten die Komponenten und lädt das Betriebssystem; in Drucker, Router oder SSD steuert sie das ganze Gerät.\n- Geändert wird sie selten, nämlich per **Firmware-Update** – etwa um Sicherheitslücken zu schließen oder neue Hardware zu unterstützen.\nBeispiel: Ein neuer Prozessor läuft auf einem älteren Mainboard oft erst nach einem UEFI-Update.\nNicht verwechseln: Ein **Treiber** ist Systemsoftware auf dem Rechner und wird mit dem Betriebssystem geladen; die Firmware steckt im Gerät selbst und arbeitet auch ohne Betriebssystem.",
+    "thema": "AP1-16-1-2",
+    "aus": "Softwarearten: Anwendungs-, Standard-, Branchen- und Systemsoftware",
+    "grund": "Als eigene Frage in keiner der elf Prüfungen verlangt, und der AP1-Teil des Katalogs nennt das Wort Firmware nicht. BIOS und UEFI gehören zum Thema „Betriebssystem einrichten“."
+  },
+  {
+    "id": "AP1-5-1-1-K12",
+    "raum": "AP1",
+    "titel": "Bereiche eines ERP-Systems",
+    "text": "Ein ERP-System gliedert sich in Bereiche wie Personal (HRM), Kunden und Verkauf (CRM), Produktion (MRP/PPS, Produktionsplanung und -steuerung), Lieferkette vom Lieferanten bis zum Kunden einschließlich Lager (SCM) sowie Finanzen (FRM); ergänzend gibt es eigene Systeme für Lager und Transport (WMS), Lieferanten (SRM), Geschäftsprozesse (BPM) und Dokumente (DMS). Für eine Zuordnung: Lager als Teil der Lieferkette → SCM; ein eigenes System nur für die Lagerverwaltung → WMS.",
+    "thema": "AP1-16-1-2",
+    "aus": "Softwarearten: Anwendungs-, Standard-, Branchen- und Systemsoftware",
+    "grund": "ERP, CRM und SCM stehen in K2. Die übrigen Kürzel wie HRM, FRM, WMS oder DMS waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-1-1-K13",
+    "raum": "AP1",
+    "titel": "Unterstützungssoftware nach ISO/IEC 2382",
+    "text": "Die Norm teilt Software nach ihrer Aufgabe in drei Arten ein: Systemsoftware lässt andere Programme überhaupt laufen (z. B. Betriebssystem, Treiber), Anwendungssoftware erledigt die Fachaufgaben des Benutzers (z. B. Buchhaltungsprogramm). Die dritte Art ist die Unterstützungssoftware: Sie hilft beim Entwickeln von Software (z. B. Compiler, Editor, Debugger) oder erbringt Leistungen, die an keine bestimmte Anwendung gebunden sind.",
+    "thema": "AP1-16-1-2",
+    "aus": "Softwarearten: Anwendungs-, Standard-, Branchen- und Systemsoftware",
+    "grund": "Dass es Werkzeuge zum Entwickeln gibt, steht in K1. Compiler, IDE und Debugger erklärt das Thema zu den Programmiersprachen. Die Einteilung nach ISO/IEC 2382 war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-1-1-Z1",
+    "raum": "AP1",
+    "titel": "ITIL und Treiber im Detail",
+    "text": "ITIL als Rahmenwerk für IT-Service-Management; Treiber als Vermittler zwischen Betriebssystem und Hardware im Detail.",
+    "thema": "AP1-16-1-2",
+    "aus": "Softwarearten: Anwendungs-, Standard-, Branchen- und Systemsoftware",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-1-Z2",
+    "raum": "AP1",
+    "titel": "Business Intelligence, Data Warehouse, Data Mining",
+    "text": "Business Intelligence wertet Unternehmensdaten automatisch aus – gestützt auf ein Data Warehouse, das Daten aus vielen Systemen zusammenführt, und auf Data Mining, das darin Muster sucht.",
+    "thema": "AP1-16-1-2",
+    "aus": "Softwarearten: Anwendungs-, Standard-, Branchen- und Systemsoftware",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-1-Z3",
+    "raum": "AP1",
+    "titel": "E-Procurement: elektronisch beschaffen",
+    "text": "Beim E-Procurement wird elektronisch beschafft – über Shops der Lieferanten, eigene Beschaffungsplattformen oder Marktplätze –, und die Bestelldaten gelangen über Austauschformate wie EDI oder XML ohne Abtippen ins ERP-System.",
+    "thema": "AP1-16-1-2",
+    "aus": "Softwarearten: Anwendungs-, Standard-, Branchen- und Systemsoftware",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-2-Z1",
+    "raum": "AP1",
+    "titel": "Sicherheit im Lebensweg von Standardsoftware",
+    "text": "Sicherheit gehört in den ganzen Lebensweg von Standardsoftware: Sicherheitsanforderungen schon in den Anforderungskatalog aufnehmen, die Lieferung auf Vollständigkeit und Unversehrtheit prüfen, nur aus geprüfter Quelle installieren, Lizenzen verwalten und die Software am Ende vollständig entfernen.",
+    "thema": "AP1-16-1-2",
+    "aus": "Standard- oder Individualsoftware auswählen: Anpassbarkeit, Wartbarkeit, Schnittstellen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-3-K9",
+    "raum": "AP1",
+    "titel": "Servicemodelle IaaS, PaaS, SaaS und DaaS",
+    "text": "Die Servicemodelle unterscheiden sich darin, **wie viel der Anbieter betreibt**:\n- **IaaS** (Infrastructure as a Service): virtuelle Server, Speicher, Netz. Betriebssystem, Updates und Anwendungen betreut der Kunde selbst.\n- **PaaS** (Platform as a Service): zusätzlich Betriebssystem und Laufzeitumgebung – der Kunde bringt nur seine Anwendung und Daten.\n- **SaaS** (Software as a Service): die fertige Anwendung, z. B. Office im Browser.\n- **DaaS** (Desktop as a Service): ein kompletter Arbeitsplatz-Desktop.\nBeispiel: Ein gemieteter Cloud-Server mit vCPU, RAM und NVMe-SSD, auf dem man selbst installiert, ist IaaS.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloudlösungen, virtuelle Desktops und Kommunikationssysteme",
+    "grund": "SaaS und DaaS stehen in K7. IaaS und PaaS waren in keiner der elf Prüfungen verlangt, und der AP1-Teil des Katalogs nennt sie nicht."
+  },
+  {
+    "id": "AP1-5-1-3-K8",
+    "raum": "AP1",
+    "titel": "Vor- und Nachteile virtueller Desktops",
+    "text": "**Vorteile**\n- **zentrale Verwaltung:** Updates und Programme einmal im Rechenzentrum einspielen statt an jedem PC\n- **günstige Endgeräte** mit wenig Energiebedarf – ein Thin Client genügt (einfaches Endgerät, das nur das Bild anzeigt und Eingaben weitergibt)\n- **geräteunabhängig:** derselbe Desktop im Büro, im Homeoffice oder auf dem eigenen Gerät (BYOD, Bring Your Own Device: Mitarbeiter nutzen ihr privates Gerät)\n- **weniger Angriffsfläche:** Die Daten bleiben im Rechenzentrum, auf dem Endgerät liegt nichts\n**Nachteile**\n- ohne **stabile Verbindung** keine Arbeit; Bandbreite wird in **beide Richtungen** gebraucht – das Bild kommt zum Nutzer, Eingaben, Ton und Kamera gehen zum Server\n- Nutzer dürfen weniger selbst installieren oder einstellen\n- Lizenzfragen und **Bindung an den Anbieter** der VDI- oder DaaS-Lösung",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloudlösungen, virtuelle Desktops und Kommunikationssysteme",
+    "grund": "Die wichtigsten Vor- und Nachteile stehen in K7. Bandbreite beim Hochladen, private Geräte, Lizenzfragen und die Bindung an den Anbieter waren bei virtuellen Desktops in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-5-1-3-K11",
+    "raum": "AP1",
+    "titel": "Aufbau einer Virtual Desktop Infrastructure",
+    "text": "Aufbau einer Virtual Desktop Infrastructure: Jeder Desktop läuft als virtuelle Maschine auf einem Server, ein Connection Broker verbindet den Benutzer über Client-Software oder Browser mit seiner VM, und weil die Sitzung auf dem Server läuft, bleibt sie bei einem Abbruch der Verbindung erhalten.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloudlösungen, virtuelle Desktops und Kommunikationssysteme",
+    "grund": "Dass der Arbeitsplatz auf einem Server läuft, steht in K7. Der Connection Broker und der genaue Aufbau waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-1-3-Z1",
+    "raum": "AP1",
+    "titel": "Hypervisor-Typen und Container",
+    "text": "Virtualisierung: Hypervisor-Typen, virtuelle Maschine gegenüber Container.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloudlösungen, virtuelle Desktops und Kommunikationssysteme",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-1-5-K1",
+    "raum": "AP1",
+    "titel": "Merkmale von Cloud Computing",
+    "text": "„Cloud“ heißt nicht nur „irgendwo im Internet“. Typisch sind:\n- **über das Netz bereitgestellt**, meist virtualisiert im Rechenzentrum des Anbieters\n- **Selbstbedienung:** Der Kunde bucht und ändert Leistungen selbst im Portal, ohne Bestellung beim Vertrieb\n- **skalierbar:** mehr Speicher oder Nutzer in Minuten – und wieder weniger, wenn der Bedarf sinkt\n- **Abrechnung nach Verbrauch**, z. B. je Nutzer und Monat oder je Gigabyte\n- **mandantenfähig:** Viele Kunden teilen dieselbe Plattform, jeder sieht aber nur seine eigenen Daten\nBeispiel: Ein Onlineshop bucht für das Weihnachtsgeschäft zusätzliche Server und gibt sie im Januar wieder zurück.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloud Computing: Merkmale, Cloud-Speicher und Schutz der Daten",
+    "grund": "Dass man die Cloud über das Internet nutzt und leicht erweitert, steht in K5. Die übrigen Merkmale wie Self-Service und mandantenfähig waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-1-5-K4",
+    "raum": "AP1",
+    "titel": "Cloud-Arten: Public, Private, Hybrid",
+    "text": "- **Public Cloud:** Ein Anbieter stellt seine Plattform vielen Kunden über das Internet bereit.\n- **Private Cloud:** Die Cloud dient nur einer Organisation – im eigenen Haus oder bei einem Dienstleister.\n- **Hybrid Cloud:** Beides verbunden, z. B. sensible Daten in der Private Cloud, E-Mail und Office aus der Public Cloud.\nDie Merkmale „mandantenfähig“ und „Abrechnung nach Verbrauch“ gelten bei einer Private Cloud nur innerhalb der Organisation: Mandanten sind dann ihre Abteilungen oder Standorte, abgerechnet wird höchstens intern.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloud Computing: Merkmale, Cloud-Speicher und Schutz der Daten",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur Cloudlösungen, z. B. SaaS und DaaS, aber nicht Public, Private und Hybrid Cloud."
+  },
+  {
+    "id": "AP1-5-1-5-K2",
+    "raum": "AP1",
+    "titel": "Arbeitsweise eines synchronisierten Cloud-Speichers",
+    "text": "Zwei Wege, Dateien in die Cloud zu bringen:\n- **Übertragen** (z. B. per FTP oder Upload im Browser): Du lädst eine Datei bewusst hoch oder herunter; jede Kopie ist danach unabhängig.\n- **Einbinden mit Synchronisation:** Der Cloud-Speicher erscheint als Ordner. Ein Programm im Hintergrund gleicht jede Änderung mit der Cloud und allen verbundenen Geräten ab; dank lokaler Kopie geht das Arbeiten auch offline, abgeglichen wird beim nächsten Verbinden.\n- **Versionierung:** Ältere Stände und gelöschte Dateien lassen sich eine Zeit lang zurückholen.\nAchtung: Synchronisation ist **kein Backup**. Eine versehentlich gelöschte oder von Schadsoftware verschlüsselte Datei wird ebenfalls auf alle Geräte übertragen – dann helfen nur die Versionierung oder eine echte Sicherung.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloud Computing: Merkmale, Cloud-Speicher und Schutz der Daten",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-1-5-K3",
+    "raum": "AP1",
+    "titel": "Schutz der Daten im Cloud-Speicher",
+    "text": "- **Serverstandort und Recht:** Für personenbezogene Daten gilt die DSGVO, wenn der Verantwortliche in der EU sitzt oder ein Anbieter Personen in der EU Dienste anbietet – egal, wo der Server steht. Der Serverstandort entscheidet aber, ob Daten in ein Drittland übermittelt werden, also in einen Staat außerhalb von EU und EWR wie die USA (das ist nur erlaubt, wenn die EU dem Land ein angemessenes Schutzniveau bescheinigt hat – Angemessenheitsbeschluss nach Art. 45 DSGVO – oder wenn zusätzliche Garantien wie Standardvertragsklauseln vereinbart sind) und welche fremden Behörden auf sie zugreifen können. Bei Anbietern aus Drittländern gilt zusätzlich deren Heimatrecht: US-Anbieter können nach dem **CLOUD Act** auch zur Herausgabe von Daten verpflichtet werden, die in der EU liegen. Ein Rechenzentrum in der EU macht es deutlich einfacher.\n- **Verschlüsselte Übertragung** (HTTPS/TLS) ist Pflicht. Viele Anbieter verschlüsseln auch die gespeicherten Daten – den Schlüssel hat dann aber der Anbieter.\n- **Verschlüsselung vorab auf dem eigenen Gerät** (Ende-zu-Ende): Der Anbieter sieht nur unlesbare Daten. Nachteil: Wer mitarbeiten soll, braucht den Schlüssel; Vorschau, Suche und gemeinsames Bearbeiten im Browser funktionieren oft nicht.\nBeispiel: Personalakten → vorab verschlüsseln. Eine Präsentation, an der das Team gemeinsam arbeitet → Anbieter mit Rechenzentrum in der EU und verschlüsselter Übertragung.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloud Computing: Merkmale, Cloud-Speicher und Schutz der Daten",
+    "grund": "Dass Daten im Ausland liegen können, steht in K5. CLOUD Act, Drittländer und das Verschlüsseln vor dem Hochladen waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-1-5-K5",
+    "raum": "AP1",
+    "titel": "Eigene Private Cloud mit DynDNS",
+    "text": "Eine eigene (private) Cloud läuft auf einem Server im eigenen Netz oder auf einem gemieteten Server bei einem Hoster. Beim Hoster ist der Server meist schon unter einer festen öffentlichen Adresse erreichbar. Im eigenen Netz sieht man von außen nur den Router: Eine **Portfreigabe** (Portweiterleitung) am Router leitet Anfragen aus dem Internet an den Server weiter. Wechselt die öffentliche IP-Adresse des Anschlusses, sorgt ein **DynDNS-Dienst** dafür, dass ein fester Name immer auf die gerade gültige Adresse zeigt.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloud Computing: Merkmale, Cloud-Speicher und Schutz der Daten",
+    "grund": "War in keiner der elf Prüfungen verlangt. DynDNS und Portfreigabe stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-1-5-Z1",
+    "raum": "AP1",
+    "titel": "Edge- und Fog-Computing",
+    "text": "Edge- bzw. Fog-Computing verarbeitet große Datenmengen, etwa von Sensoren, schon nahe am Entstehungsort vor und schickt nur das Nötige in die Cloud – das spart Übertragung und Energie und verkürzt die Reaktionszeit.",
+    "thema": "AP1-16-1-2",
+    "aus": "Cloud Computing: Merkmale, Cloud-Speicher und Schutz der Daten",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-2-4-K7",
+    "raum": "AP1",
+    "titel": "Konfiguration gegen Parametrisierung",
+    "text": "Konfiguration gegen Parametrisierung: Bei der Konfiguration werden passende Module der Standardsoftware ausgewählt und eingerichtet, bei der Parametrisierung werden über Parameter vorhandene Funktionen ein- oder ausgeschaltet; in beiden Fällen bleibt der Quellcode unverändert.",
+    "thema": "AP1-16-1-2",
+    "aus": "Software anpassen",
+    "grund": "Module und Funktionen einschalten steht in K4. Die Trennung in Konfiguration und Parametrisierung war in keiner der elf Prüfungen verlangt, und der Katalog nennt nur „Anpassung von Software“."
+  },
+  {
+    "id": "AP1-5-2-4-Z1",
+    "raum": "AP1",
+    "titel": "Paketmanager wie winget oder apt",
+    "text": "Paketmanager für Installation und Updates, zum Beispiel winget oder apt.",
+    "thema": "AP1-16-1-2",
+    "aus": "Software anpassen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-2-1-K9",
+    "raum": "AP1",
+    "titel": "Windows-11-Tauglichkeit und Windows-10-Supportende",
+    "text": "**Windows 11** setzt voraus (Stand 10/2026, Microsoft Learn):\n- UEFI mit Secure Boot und **TPM 2.0** (Sicherheitschip auf dem Mainboard oder im Prozessor, der Schlüssel sicher speichert)\n- freigegebener 64-Bit-Prozessor (steht auf Microsofts Liste der unterstützten Prozessoren), mindestens 2 Kerne, 1 GHz\n- 4 GB RAM, 64 GB Speicher\n**Windows 10** hat seit dem **14.10.2025** keinen Support mehr. Sicherheitsupdates gibt es nur noch über das **ESU**-Programm (Firmen kostenpflichtig und jahresweise, höchstens drei Jahre; Privatkunden bis 12.10.2027, auch ohne Zusatzkosten).\nBeurteilen heißt: Ein System ohne Sicherheitsupdates ist ein Risiko – taugliche PCs umstellen, andere ersetzen oder übergangsweise ESU kaufen.",
+    "thema": "AP1-16-2-1",
+    "aus": "Betriebssysteme: Einsatzzweck, Dateiverwaltung, Freigaben und Gruppenrichtlinien",
+    "grund": "Support, Sicherheitsupdates und passende Hardware stehen in K8. Die einzelnen Anforderungen von Windows 11 und das ESU-Programm waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-2-1-Z1",
+    "raum": "AP1",
+    "titel": "Multitasking, Prozess, Thread und Linux-Verzeichnisse",
+    "text": "Multitasking, Prozess und Thread; Linux-Verzeichnisstruktur und Einhängen (mount) von Datenträgern.",
+    "thema": "AP1-16-2-1",
+    "aus": "Betriebssysteme: Einsatzzweck, Dateiverwaltung, Freigaben und Gruppenrichtlinien",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-2-2-K7",
+    "raum": "AP1",
+    "titel": "Passendes Dateisystem für einen Datenträger",
+    "text": "Frag: An welchen Geräten wird der Datenträger genutzt, wie groß sind die Dateien, braucht es Zugriffsrechte?\n- **NTFS:** Zugriffsrechte, Journaling (Änderungen werden protokolliert; nach einem Absturz ist das Dateisystem schnell wieder in Ordnung), Verschlüsselung; Windows-Systemlaufwerk. macOS kann NTFS ohne Zusatzsoftware nur lesen, nicht beschreiben.\n- **ext4:** Linux-Rechte, Journaling. Windows und macOS lesen es nicht von sich aus.\n- **APFS:** macOS, für SSDs, Snapshots (festgehaltene Stände, zu denen man zurückkehren kann), Verschlüsselung. Windows liest es nicht von sich aus.\n- **FAT32:** fast überall les- und schreibbar, Dateien nur bis 4 GiB, keine Rechte.\n- **exFAT:** bei aktuellen Windows-, macOS- und Linux-Versionen les- und schreibbar, keine 4-GiB-Grenze, keine Rechte.\nBeispiele: USB-Stick für Windows, macOS und Linux mit großen Dateien → **exFAT**. Windows-Systemlaufwerk → **NTFS**. Datenpartition eines Linux-Servers → **ext4**.\nBegründe mit der Eigenschaft, die den Ausschlag gibt.",
+    "thema": "AP1-16-2-1",
+    "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
+    "grund": "Einsatz und Rechte der vier Dateisysteme und exFAT für große Dateien stehen in K4. Journaling, Snapshots und wer welches fremde Dateisystem lesen kann, war in keiner der elf Prüfungen verlangt, der Katalog nennt nur die Namen der Dateisysteme."
+  },
+  {
+    "id": "AP1-5-2-2-K8",
+    "raum": "AP1",
+    "titel": "Partitionstabellen MBR gegen GPT",
+    "text": "- **MBR** (Master Boot Record): höchstens **vier primäre Partitionen** – oder drei primäre und eine **erweiterte** Partition, die mehrere **logische Laufwerke** enthält –, Datenträger bis **2 TiB**. Älter, mit BIOS.\n- **GPT** (GUID Partition Table): sehr große Datenträger und viele Partitionen (**unter Windows bis zu 128**). Wird mit **UEFI** genutzt.\nBeispiel: Eine 4-TB-Festplatte muss mit GPT eingerichtet werden, sonst sind nur 2 TiB nutzbar.",
+    "thema": "AP1-16-2-1",
+    "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
+    "grund": "Dass bei UEFI das Startlaufwerk größer als 2 TiB sein darf, steht in K2. Die Partitionstabellen MBR und GPT dahinter waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-2-2-K9",
+    "raum": "AP1",
+    "titel": "Softwareinstallation beim Kunden mit Testprotokoll",
+    "text": "Die Reihenfolge verhindert, dass man später von vorn anfangen muss:\n- **Systemvoraussetzungen prüfen** – Betriebssystemversion, Arbeitsspeicher, freier Speicherplatz, benötigte Laufzeitumgebungen, Rechte. Sonst bricht die Installation ab oder das Programm läuft instabil.\n- **Installieren** – aus vertrauenswürdiger Quelle, mit den nötigen Rechten.\n- **Grundeinstellungen** – Sprache, Speicherorte, Benutzer, Lizenz.\n- **Daten übernehmen** (migrieren) – Bestände aus dem Altsystem einspielen, vorher sichern.\n- **Testen** – startet das Programm, laufen die wichtigsten Abläufe, sind die Daten vollständig?\n- **Testprotokoll** – was wie geprüft wurde und mit welchem Ergebnis; Grundlage für die Abnahme.\nBeispiel: Neue Warenwirtschaft → Artikelstamm aus der alten Software übernehmen und eine Testbestellung durchspielen.",
+    "thema": "AP1-16-2-1",
+    "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
+    "grund": "Voraussetzungen prüfen, Daten sichern, installieren, einrichten und testen steht für das Betriebssystem in K5. Den Ablauf einer Programminstallation beim Kunden musste man in keiner der elf Prüfungen beschreiben."
+  },
+  {
+    "id": "AP1-5-2-2-K10",
+    "raum": "AP1",
+    "titel": "Arbeitsplatz nach der Installation konfigurieren",
+    "text": "Nach der Installation wird der Rechner für die Arbeit eingerichtet:\n- **Benutzerkonten:** Standardbenutzer für die tägliche Arbeit, Administratorrechte nur für die Verwaltung. Kontoart: lokal (nur dieser PC), Microsoft-Konto (privat/Cloud) oder Domänenkonto (zentral im Betrieb).\n- **Updates:** automatisch, mit festem Zeitfenster.\n- **Datenschutz und Telemetrie:** Diagnosedaten so weit wie möglich einschränken.\n- **Energieoptionen:** Bildschirmsperre, Ruhezustand.",
+    "thema": "AP1-16-2-1",
+    "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
+    "grund": "Konten ohne Adminrechte für die tägliche Arbeit stehen in K5 und D2-K4. Kontoarten, Telemetrie und Energieoptionen waren in keiner der elf Prüfungen verlangt, der Katalog nennt nur allgemein die Konfiguration des Betriebssystems."
+  },
+  {
+    "id": "AP1-5-2-2-K11",
+    "raum": "AP1",
+    "titel": "Installationsarten, Softwareverteilung, Patchmanagement",
+    "text": "**Installationsarten:** Neuinstallation (frisch auf leerem oder neu formatiertem Datenträger), Upgrade (neue Version über die alte; Daten und Programme bleiben erhalten), Image/Klonen (ein fertiges Abbild auf viele gleiche Rechner), unbeaufsichtigte Installation mit Antwortdatei (darin stehen vorab alle Eingaben, sodass die Installation ohne Rückfragen durchläuft).\nBei vielen Arbeitsplätzen übernimmt das eine **Softwareverteilung**: Programme und Updates werden zentral und automatisch verteilt.\n- **Patchmanagement:** nötige Sicherheitsupdates erkennen, testen, zeitnah einspielen, dokumentieren.\n- **Lizenzmanagement:** wissen, welche Lizenzen wo genutzt werden.",
+    "thema": "AP1-16-2-1",
+    "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
+    "grund": "Installationsarten waren in keiner der elf Prüfungen verlangt. Softwareverteilung, Patch- und Lizenzmanagement standen in 2022F in einem englischen Text und waren dort nur herauszusuchen. Der AP1-Teil des Katalogs nennt nichts davon."
+  },
+  {
+    "id": "AP1-5-2-2-Z1",
+    "raum": "AP1",
+    "titel": "Ablauf der Secure-Boot-Zertifikate 2026",
+    "text": "Die Secure-Boot-Zertifikate von Microsoft aus dem Jahr 2011 laufen 2026 ab (KEK und UEFI-CA im Juni, Windows Production PCA am 19. Oktober 2026) und werden durch Zertifikate von 2023 ersetzt; Geräte ohne die neuen Zertifikate starten weiter, erhalten aber keine neuen Schutzmaßnahmen für den Startvorgang mehr. Die Aktualisierung kommt meist über Windows-Update, teils über ein Firmware-Update des Herstellers. Stand 10/2026.",
+    "thema": "AP1-16-2-1",
+    "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-2-5-K7",
+    "raum": "AP1",
+    "titel": "Passendes IT-System für einen Einsatzbereich",
+    "text": "Nenne das System und den Nutzen für genau diesen Bereich:\n- **Videoerfassung für An- und Ablieferungen:** belegt, wann was in welchem Zustand geliefert wurde – hilft bei Streit über Schäden oder fehlende Mengen.\n- **Zeiterfassungsterminal:** Arbeitszeiten werden automatisch erfasst, keine Stundenzettel mehr.\n- **Scanner mit Texterkennung in der Buchhaltung:** Rechnungen werden digital erfasst und sind durchsuchbar.",
+    "thema": "AP1-16-2-2",
+    "aus": "Client-Server-Systeme, Domäne und Remote-Desktop",
+    "grund": "Wie eine Kamera Lieferungen unterstützt (2026F), steht im Thema zu KI und digitalen Abläufen. Zeiterfassung und Scanner mit Texterkennung waren nie als eigene Zuordnung gefragt."
+  },
+  {
+    "id": "AP1-5-2-5-K10",
+    "raum": "AP1",
+    "titel": "Typische Server und ihr Dienst",
+    "text": "Benannt wird ein Server nach dem Dienst, den er anbietet:\n- **Fileserver:** zentrale Dateiablage mit Freigaben und Rechten\n- **Printserver:** verwaltet Drucker und Druckaufträge\n- **Mailserver:** nimmt E-Mails an, verteilt sie und hält die Postfächer\n- **DNS-Server:** übersetzt Namen wie `intranet.firma.de` in IP-Adressen\n- **Webserver:** liefert Webseiten aus, z. B. Intranet oder Shop\n- **Anwendungsserver:** führt eine zentrale Anwendung aus, z. B. Warenwirtschaft\n- **NAS:** eigenständiges Speichergerät, das Speicherplatz als Freigabe im Netz bereitstellt\n- **Terminalserver:** Programme laufen auf dem Server, Thin Clients (einfache Endgeräte ohne eigene Programme) zeigen nur die Sitzung an; viele Benutzer teilen sich dabei ein Server-Betriebssystem, während beim virtuellen Desktop (VDI) jeder Benutzer eine eigene virtuelle Maschine bekommt\nEin physischer Rechner kann mehrere dieser Dienste gleichzeitig anbieten.",
+    "thema": "AP1-16-2-2",
+    "aus": "Client-Server-Systeme, Domäne und Remote-Desktop",
+    "grund": "Das NAS steht im Thema zur Datensicherung. Der Terminalserver war nie gefragt, der Katalog nennt nur Thin Clients und Terminals als Geräte."
+  },
+  {
+    "id": "AP1-5-2-5-K12",
+    "raum": "AP1",
+    "titel": "Content-Management-System und responsives Design",
+    "text": "Mit einem Content-Management-System pflegen Redakteure die Inhalte einer Website ohne Programmierkenntnisse; Vorlagen (Templates) sorgen für ein einheitliches Aussehen, das sich an das Endgerät anpasst (responsives Design).",
+    "thema": "AP1-16-2-2",
+    "aus": "Client-Server-Systeme, Domäne und Remote-Desktop",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-2-5-K13",
+    "raum": "AP1",
+    "titel": "Eigenschaften von Serverhardware",
+    "text": "Serverhardware gegen Arbeitsplatzrechner: Serverhardware ist darauf ausgelegt, viele gleichzeitige Zugriffe schnell zu bedienen und rund um die Uhr zuverlässig zu laufen, und steckt meist in einem 19-Zoll-Gehäuse im Serverschrank. Typisch sind zwei Netzteile (fällt eins aus, läuft der Server weiter) und mehrere leistungsstarke Lüfter.",
+    "thema": "AP1-16-2-2",
+    "aus": "Client-Server-Systeme, Domäne und Remote-Desktop",
+    "grund": "Dass Server rund um die Uhr laufen, steht in K1, das zweite Netzteil bei der Redundanz. Gehäuse und Lüfter waren nie gefragt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-5-2-5-Z1",
+    "raum": "AP1",
+    "titel": "Webgrundlagen im Überblick und Fernwartung mit VNC",
+    "text": "Webgrundlagen: Aufbau einer URL, HTML, CSS, JavaScript, PHP, Content-Management-System; Fernwartung mit VNC.",
+    "thema": "AP1-16-2-2",
+    "aus": "Client-Server-Systeme, Domäne und Remote-Desktop",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-5-2-3-K6",
+    "raum": "AP1",
+    "titel": "Eignung eines Befehls samt Parametern",
+    "text": "Prüfe zwei Dinge:\n- **Kennt die verwendete Shell den Befehl?** Am Prompt erkennst du sie: `C:\\>` = cmd, `PS C:\\>` = PowerShell, `$` = Bash (als Administrator „root“ meist `#`). `copy` in der Bash funktioniert nicht → `cp`. `rm` in cmd funktioniert nicht → `del`; in der PowerShell dagegen schon (Alias).\n- **Tun die Parameter, was gewünscht ist?** Stimmen Quelle und Ziel, ist die Option richtig – und in der richtigen Form? Für Unterordner z. B. cmd `dir /s`, PowerShell `Get-ChildItem -Recurse`, Bash `cp -r` bzw. `rm -r` – aber `ls -R` mit großem R; `ls -r` sortiert nur umgekehrt.\nBeispiel: In der Bash soll `bericht.txt` nach `/backup` kopiert werden. `copy bericht.txt /backup` ist falsch, richtig ist `cp bericht.txt /backup`.",
+    "thema": "AP1-16-2-3",
+    "aus": "Kommandozeile: Befehle für Dateioperationen",
+    "grund": "Welcher Befehl zu Windows und welcher zu Linux gehört, steht in K2, die Schreibweise der Optionen in K1. Woran man die Shell am Prompt erkennt und welche Optionen die PowerShell versteht, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-5-2-3-K7",
+    "raum": "AP1",
+    "titel": "Weitere Dateibefehle: cd, pwd, rm, mv, cat",
+    "text": "- `cd` – Verzeichnis wechseln (cmd und Bash)\n- `pwd` – aktuelles Verzeichnis anzeigen (Bash)\n- `rm` – löschen (Bash)\n- `mv` (Bash) bzw. `move` (cmd) – verschieben oder umbenennen\n- `cat` (Bash) bzw. `type` (cmd) – Inhalt einer Datei anzeigen\nDie PowerShell kennt alle diese Namen als Alias.",
+    "thema": "AP1-16-2-3",
+    "aus": "Kommandozeile: Befehle für Dateioperationen",
+    "grund": "cd, mv, move und rm stehen in K2. pwd, cat und type waren in keiner der elf Prüfungen verlangt, und die Beispielliste im AP1-Teil des Katalogs nennt sie nicht."
+  },
+  {
+    "id": "AP1-5-2-3-K8",
+    "raum": "AP1",
+    "titel": "Dateibefehl mit Pfad und Optionen schreiben",
+    "text": "Einen Befehl schreibst du aus Befehlsname, Optionen und Argumenten:\n- **Pfade:** absolut ab `/` (Linux) bzw. `C:\\` (Windows), relativ vom aktuellen Verzeichnis; `..` = übergeordnetes, `~` = Home-Verzeichnis.\n- **Platzhalter:** `*` für beliebig viele Zeichen, z. B. `rm *.tmp`.\n- **Typische Optionen:** `ls -l` (ausführlich), `ls -a` (versteckte Dateien), `cp -r` / `rm -r` (rekursiv), `mkdir -p` (fehlende Ordner mit anlegen), `dir /s` (cmd, mit Unterordnern).\n- **Hilfe:** `man cp`, `cp --help`, `copy /?`, `Get-Help Copy-Item`.",
+    "thema": "AP1-16-2-3",
+    "aus": "Kommandozeile: Befehle für Dateioperationen",
+    "grund": "Pfade und Platzhalter stehen in K1, die Option -r in K2. Weitere Optionen und der Aufruf der Hilfe mit man oder /? waren in keiner der elf Prüfungen verlangt, der Katalog nennt nur allgemein Befehlssyntax und Parameter."
   }
 ]

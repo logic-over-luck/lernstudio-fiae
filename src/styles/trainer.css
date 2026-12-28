@@ -526,6 +526,53 @@
   font-size: var(--t-s);
 }
 
+/* ---------- Buchsen von vorn (feste Aufgaben zu Anschlüssen) ---------- */
+.buchsen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--s-4) var(--s-5);
+  margin: 0;
+  padding: var(--s-3) 0;
+  list-style: none;
+}
+.buchse {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-2);
+  max-width: 100%;
+}
+.buchse svg {
+  max-width: 100%;
+  height: auto;
+}
+.buchse__nr {
+  font-weight: 600;
+}
+.buchse__name {
+  color: var(--text-2);
+  font-size: var(--t-s);
+}
+.buchse__rand {
+  fill: var(--flaeche-3);
+  stroke: var(--text-2);
+  stroke-width: 1.5;
+}
+.buchse__zunge,
+.buchse__schraube {
+  fill: var(--flaeche-1);
+  stroke: var(--text-3);
+  stroke-width: 1;
+}
+.buchse__stift {
+  fill: var(--text-2);
+}
+.buchse__loch {
+  fill: var(--flaeche-1);
+  stroke: var(--text-3);
+}
+
 /* ---------- Gantt ---------- */
 .gantt {
   display: flex;

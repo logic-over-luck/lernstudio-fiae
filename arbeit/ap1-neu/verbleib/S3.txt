@@ -1,0 +1,34 @@
+AP1-5-1-1-K1 -> K1
+AP1-5-1-1-K2 -> K1
+AP1-5-1-1-K4 -> K1 + K2
+AP1-5-1-1-K5 -> K1 + K2
+AP1-5-1-1-K6 -> S1-K1
+AP1-5-1-1-K7 -> K1 + K2 + K4
+AP1-5-1-1-K10 -> S1-K2 + nachschlagen | Als eigene Frage in keiner der elf Prüfungen verlangt, und der AP1-Teil des Katalogs nennt das Wort Firmware nicht. BIOS und UEFI gehören zum Thema „Betriebssystem einrichten“.
+AP1-5-1-1-K11 -> K2
+AP1-5-1-1-K12 -> K2 + nachschlagen | ERP, CRM und SCM stehen in K2. Die übrigen Kürzel wie HRM, FRM, WMS oder DMS waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-5-1-1-K13 -> K1 + C3-K2 + nachschlagen | Dass es Werkzeuge zum Entwickeln gibt, steht in K1. Compiler, IDE und Debugger erklärt das Thema zu den Programmiersprachen. Die Einteilung nach ISO/IEC 2382 war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-5-1-2-K1 -> K3
+AP1-5-1-2-K2 -> K3
+AP1-5-1-2-K3 -> K3
+AP1-5-1-2-K4 -> K3
+AP1-5-1-3-K1 -> K7
+AP1-5-1-3-K9 -> K7 + nachschlagen | SaaS und DaaS stehen in K7. IaaS und PaaS waren in keiner der elf Prüfungen verlangt, und der AP1-Teil des Katalogs nennt sie nicht.
+AP1-5-1-3-K2 -> K7
+AP1-5-1-3-K3 -> K5 + R4-K4
+AP1-5-1-3-K4 -> K5
+AP1-5-1-3-K5 -> K8
+AP1-5-1-3-K6 -> K7
+AP1-5-1-3-K8 -> K7 + nachschlagen | Die wichtigsten Vor- und Nachteile stehen in K7. Bandbreite beim Hochladen, private Geräte, Lizenzfragen und die Bindung an den Anbieter waren bei virtuellen Desktops in keiner der elf Prüfungen verlangt.
+AP1-5-1-3-K10 -> K6
+AP1-5-1-3-K11 -> K7 + nachschlagen | Dass der Arbeitsplatz auf einem Server läuft, steht in K7. Der Connection Broker und der genaue Aufbau waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-5-1-5-K1 -> K5 + nachschlagen | Dass man die Cloud über das Internet nutzt und leicht erweitert, steht in K5. Die übrigen Merkmale wie Self-Service und mandantenfähig waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-5-1-5-K4 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur Cloudlösungen, z. B. SaaS und DaaS, aber nicht Public, Private und Hybrid Cloud.
+AP1-5-1-5-K2 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-5-1-5-K3 -> K5 + nachschlagen | Dass Daten im Ausland liegen können, steht in K5. CLOUD Act, Drittländer und das Verschlüsseln vor dem Hochladen waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-5-1-5-K5 -> nachschlagen | War in keiner der elf Prüfungen verlangt. DynDNS und Portfreigabe stehen nicht im AP1-Teil des Katalogs.
+AP1-5-2-4-K2 -> K4
+AP1-5-2-4-K3 -> K4
+AP1-5-2-4-K4 -> K4
+AP1-5-2-4-K6 -> K4 + K3
+AP1-5-2-4-K7 -> K4 + nachschlagen | Module und Funktionen einschalten steht in K4. Die Trennung in Konfiguration und Parametrisierung war in keiner der elf Prüfungen verlangt, und der Katalog nennt nur „Anpassung von Software“.

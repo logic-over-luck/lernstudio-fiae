@@ -1,0 +1,7 @@
+AP1-5-2-3-K1 -> K1
+AP1-5-2-3-K2 -> K2
+AP1-5-2-3-K4 -> K4
+AP1-5-2-3-K5 -> K3
+AP1-5-2-3-K6 -> K2 + K1 + nachschlagen | Welcher Befehl zu Windows und welcher zu Linux gehört, steht in K2, die Schreibweise der Optionen in K1. Woran man die Shell am Prompt erkennt und welche Optionen die PowerShell versteht, war in keiner der elf Prüfungen verlangt.
+AP1-5-2-3-K7 -> K2 + nachschlagen | cd, mv, move und rm stehen in K2. pwd, cat und type waren in keiner der elf Prüfungen verlangt, und die Beispielliste im AP1-Teil des Katalogs nennt sie nicht.
+AP1-5-2-3-K8 -> K1 + K2 + nachschlagen | Pfade und Platzhalter stehen in K1, die Option -r in K2. Weitere Optionen und der Aufruf der Hilfe mit man oder /? waren in keiner der elf Prüfungen verlangt, der Katalog nennt nur allgemein Befehlssyntax und Parameter.

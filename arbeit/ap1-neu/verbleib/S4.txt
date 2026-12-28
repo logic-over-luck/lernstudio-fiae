@@ -1,0 +1,14 @@
+AP1-1-3-3-K1 -> K2
+AP1-1-3-3-K3 -> K6
+AP1-1-3-3-K4 -> K6
+AP1-1-3-3-K5 -> K4
+AP1-5-1-4-K1 -> K2
+AP1-5-1-4-K2 -> K5 + K7 + nachschlagen | Vor- und Nachteile stehen in K5, die Hinweispflicht in K7. Artikel und Stichtag der KI-Verordnung waren nie gefragt und stehen nicht im Katalog.
+AP1-5-1-4-K3 -> K7 + R1-K3 + R1-K4
+AP1-5-1-4-K4 -> K7 + K6
+AP1-5-1-4-K5 -> K7
+AP1-5-1-4-K6 -> K7
+AP1-5-1-4-K7 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur KI-Unterstützung und KI-Software, nicht maschinelles Lernen oder Deep Learning.
+AP1-5-1-4-K9 -> K6 + nachschlagen | Vorurteile aus den Daten und die Verantwortung stehen in K6. Eigene KI-Vorhaben, Urheberrecht an Trainingsdaten und Missbrauch waren nie gefragt.
+AP1-3-1-6-K4 -> K1
+AP1-3-1-6-K5 -> nachschlagen | In 2025H waren nur Vor- und Nachteile digitaler Rechnungen verlangt. Format und Fristen der E-Rechnung waren nie gefragt und stehen nicht im AP1-Teil des Katalogs.

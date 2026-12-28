@@ -61,6 +61,21 @@ export const TRAINER = [
     ],
   },
   {
+    id: 'software',
+    name: 'Software wie in der Prüfung',
+    kurz: 'Software',
+    icon: 'monitor',
+    text: 'KI, Software und Cloud, Betriebssystem, Server und Domäne, Kommandozeile',
+    modi: [
+      // Feste Aufgaben zum Bereich „Software und Betriebssystem“ (trainer/feste/software/); auch die Wiederholung über Aufgaben zieht daraus.
+      { id: 'ki', name: 'KI & digitale Abläufe', sp: ['AP1-16-1-1'] },
+      { id: 'softwarewahl', name: 'Software & Cloud', sp: ['AP1-16-1-2'] },
+      { id: 'betriebssystem', name: 'Betriebssystem einrichten', sp: ['AP1-16-2-1'] },
+      { id: 'serverdienste', name: 'Server, Domäne, Remote-Desktop', sp: ['AP1-16-2-2'] },
+      { id: 'konsole', name: 'Kommandozeile', sp: ['AP1-16-2-3'] },
+    ],
+  },
+  {
     id: 'zahlen',
     name: 'Zahlen & IT-Rechnen',
     kurz: 'Zahlen',
@@ -73,7 +88,7 @@ export const TRAINER = [
       { id: 'speicher', name: 'Speicherbedarf', sp: ['AP1-12-3-2'] },
       { id: 'uebertragung', name: 'Übertragungsdauer', sp: ['AP1-12-3-2'] },
       { id: 'strom', name: 'Leistung und Stromkosten', sp: ['AP1-12-3-3'] },
-      { id: 'rechte', name: 'Dateirechte (chmod)', sp: ['AP1-5-2-3'] },
+      { id: 'rechte', name: 'Dateirechte (chmod)', sp: ['AP1-16-2-3'] },
       { id: 'paritaet', name: 'Paritätsbit', sp: ['PB1-9-1-2'] },
     ],
   },

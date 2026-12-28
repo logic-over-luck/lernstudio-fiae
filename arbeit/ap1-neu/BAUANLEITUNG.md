@@ -102,8 +102,8 @@ Sie sind das Wichtigste: Der Lernende wiederholt jedes Thema über Monate mit Au
 ## Was die Prüfer bisher am häufigsten gefunden haben
 
 - **Prüfliste gegen Frage:** Die Prüfliste verlangt nur, wonach die Aufgabe ausdrücklich fragt. Soll etwas dazu (Folge, Grund, zweiter Vorteil),
-  muss es in der Aufgabe stehen. Darf der Lernende frei wählen („Nennen Sie drei …“), hakt die Prüfliste „erste / zweite, andere / dritte, andere
-  Antwort aus dieser Liste“ ab und nicht drei bestimmte. Je Punkt nur ein Merkmal.
+  muss es in der Aufgabe stehen. Darf der Lernende frei wählen („Nennen Sie drei …“), hakt die Prüfliste „Erster Punkt, z. B. **…**, **…**“ und
+  „Zweiter, **anderer** passender Punkt“ ab, nicht drei bestimmte und nie „aus dieser Liste“ (dann fehlt immer eine richtige Antwort). Alles, was Karte und Stoff gelten lassen, muss abhakbar sein. Je Punkt nur ein Merkmal.
 - **Karten:** Naheliegende weitere richtige Antworten als letzte Zeile „Auch richtig: …“ dazuschreiben.
 - **Fehlende Annahme im Fall:** Zeitpunkt, Zustand (gesperrt oder nicht, wird überschrieben oder nicht, was wird mitgestohlen) so nennen, dass genau
   eine Lösung stimmt.
@@ -122,3 +122,9 @@ Sie sind das Wichtigste: Der Lernende wiederholt jedes Thema über Monate mit Au
 
 Antworte am Ende kurz: je Thema Zahl der Aussagen, Karten, Übungen mit `k`; Abweichungen von `soll.txt` mit Fundstelle;
 wo du unsicher bist. Keine Zusammenfassung des Stoffs.
+
+## Bilder von Buchsen (nur H4)
+
+Feld `buchsen: ['usb-c', 'hdmi', …]` in einer Übung (Art `fragen` oder `schreiben`, statt `code` oder `diagramm`) zeigt die Buchsen von vorn mit den Nummern 1, 2, 3 …;
+nach dem Prüfen stehen die Namen dabei. Vorhanden: usb-a, usb-b, usb-c, rj45, hdmi, displayport, dvi, vga, kaltgeraet, klinke
+(`src/bereiche/trainer/hardware/Buchsen.jsx`, nicht ändern). Symbole (WLAN, Bluetooth, USB, Thunderbolt) werden in Worten beschrieben, nicht gezeichnet.

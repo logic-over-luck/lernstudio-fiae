@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: Wirtschaftlichkeit und Verträge › Wertschöpfung und digitale Rechnung › Wertschöpfung
+Thema: Wirtschaftlichkeit und Verträge › Wertschöpfung › Wertschöpfung
 
 ## So läuft unsere Sitzung
 

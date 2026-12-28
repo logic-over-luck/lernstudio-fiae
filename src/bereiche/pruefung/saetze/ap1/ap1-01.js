@@ -689,7 +689,7 @@ export default {
         {
           nr: 'e',
           punkte: 2,
-          sp: ['AP1-1-3-3', 'AP1-5-1-4'],
+          sp: ['AP1-16-1-1'],
           text: 'Ihr Ausbilder schlägt vor, bei der Programmierung der Raumbuchung einen KI-Codeassistenten einzusetzen. Nennen Sie einen Vorteil und ein Risiko.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [

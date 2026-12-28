@@ -69,7 +69,7 @@ BEREICHE = {
         merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“ und „Netzwerk“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
     ),
     'Software': dict(
-        id='AP1-16', titel='Software und Betriebssystem', basis='5635e45702d601610b70eef856fce1267902b837', nach='AP1-14',
+        id='AP1-16', titel='Software und Betriebssystem', basis='9b8791dc0fb3700942bf2da501d6ea6b8f4b8a67', nach='AP1-14',
         bloecke=[
             ('AP1-16-1', 'Software auswählen und einsetzen', 'KI und digitale Abläufe beurteilen, Software und Cloud-Angebote auswählen.', ['S4', 'S3']),
             ('AP1-16-2', 'Betriebssystem und Server', 'Einen PC einrichten, Server und Domäne einordnen, Befehle in der Kommandozeile lesen.', ['S1', 'S5', 'S2']),
@@ -77,9 +77,7 @@ BEREICHE = {
         alt={'S1': ['5-2-1', '5-2-2'], 'S2': ['5-2-3'], 'S3': ['5-1-1', '5-1-2', '5-1-3', '5-1-5', '5-2-4'], 'S4': ['1-3-3', '5-1-4', '3-1-6'], 'S5': ['5-2-5']},
         rest={},
         umbenannt={'AP1-3-1': ('Wertschöpfung', 'Was Wertschöpfung ist und wie sie entsteht.')},
-        rang=['AP1-11-1-1', 'AP1-11-3-1', 'S4', 'AP1-12-2-1', 'AP1-12-3-1', 'AP1-14-1-1', 'AP1-14-2-1', 'AP1-14-3-1', 'AP1-12-1-1', 'AP1-12-3-2', 'AP1-13-1-1',
-              'AP1-13-3-3', 'AP1-13-2-2', 'AP1-11-3-2', 'AP1-13-1-2', 'AP1-11-1-2', 'AP1-12-3-3', 'AP1-11-2-3', 'AP1-13-3-2', 'AP1-11-1-3', 'AP1-13-2-1', 'AP1-14-2-2',
-              'AP1-14-1-3', 'AP1-12-2-2', 'AP1-11-2-1', 'AP1-11-2-2', 'S1', 'AP1-13-3-1', 'AP1-14-2-3', 'S3', 'AP1-14-1-2', 'AP1-13-2-3', 'AP1-12-1-2', 'S5', 'S2', 'AP1-11-3-3'],
+        rang='auto',
         merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“, „Netzwerk“ und „Software und Betriebssystem“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
     ),
     'Projekt': dict(
@@ -92,11 +90,49 @@ BEREICHE = {
         alt={'P1': ['1-1-1', '1-1-3', '7-2-3'], 'P2': ['1-1-2'], 'P3': ['1-2-2'], 'P4': ['1-2-1', '1-2-3'], 'P5': ['1-1-4', '1-4-3'], 'P6': ['1-5-1', '1-5-2', '1-5-3']},
         rest={},
         umbenannt={},
-        rang=['AP1-11-1-1', 'AP1-11-3-1', 'AP1-16-1-1', 'AP1-12-2-1', 'AP1-12-3-1', 'AP1-14-1-1', 'AP1-14-2-1', 'AP1-14-3-1', 'P3', 'AP1-12-1-1', 'AP1-12-3-2', 'AP1-13-1-1',
-              'AP1-13-3-3', 'AP1-13-2-2', 'AP1-11-3-2', 'AP1-13-1-2', 'AP1-11-1-2', 'AP1-12-3-3', 'AP1-11-2-3', 'AP1-13-3-2', 'AP1-11-1-3', 'AP1-13-2-1', 'AP1-14-2-2',
-              'AP1-14-1-3', 'AP1-12-2-2', 'AP1-11-2-1', 'AP1-11-2-2', 'P4', 'P1', 'P2', 'AP1-16-2-1', 'AP1-13-3-1', 'AP1-14-2-3', 'P6', 'AP1-16-1-2', 'AP1-14-1-2', 'AP1-13-2-3',
-              'AP1-12-1-2', 'P5', 'AP1-16-2-2', 'AP1-16-2-3', 'AP1-11-3-3'],
+        ordnerNeu={'AP1-1': 'Service und Übergabe'},
+        rang='auto',
         merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“, „Netzwerk“, „Projekt und Qualität“ und „Software und Betriebssystem“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
+    ),
+    'Hardware': dict(
+        id='AP1-17', titel='Hardware und Arbeitsplatz', basis='', nach='AP1-16',
+        bloecke=[
+            ('AP1-17-1', 'PC und Speicher', 'Bauteile auswählen, einbauen und prüfen, Datenträger vergleichen.', ['H1', 'H2']),
+            ('AP1-17-2', 'Geräte und Anschlüsse', 'Anschlüsse und Symbole erkennen, Geräte für einen Arbeitsplatz auswählen.', ['H4', 'H3']),
+            ('AP1-17-3', 'Mensch und Umwelt', 'Arbeitsplätze ergonomisch und barrierefrei einrichten, Strom und Material sparen.', ['H5', 'H6']),
+        ],
+        alt={'H1': ['4-1-2', '4-1-5', '4-1-7', '4-1-8'], 'H2': ['4-1-3'], 'H3': ['4-1-1', '4-1-6'], 'H4': ['4-1-4'], 'H5': ['4-3-1', '4-3-2'], 'H6': ['4-3-3']},
+        rest={},
+        umbenannt={},
+        rang='auto',
+        merksatz='„Kunde und Betrieb“ und „Englisch“ haben noch den alten Stand und kommen später dran. Alle anderen Bereiche sind neu gebaut und stehen deshalb vorn.',
+    ),
+    'Kunde': dict(
+        id='AP1-18', titel='Kunde und Betrieb', basis='', nach='AP1-17',
+        bloecke=[
+            ('AP1-18-1', 'Kunden beraten und betreuen', 'Bedarf ermitteln, Angebote und Gespräche vorbereiten, Störungen bearbeiten, Arbeit übergeben.', ['K1', 'K2', 'K3']),
+            ('AP1-18-2', 'Betrieb und Veränderung', 'Mitarbeiter bei einer Umstellung mitnehmen, Markt, Ziele und Aufbau eines Betriebs einordnen.', ['K5', 'K4']),
+            ('AP1-18-3', 'Verträge und Lizenzen', 'Lizenzen unterscheiden, Verträge schließen und wissen, was bei Mängeln und Verzug gilt.', ['K8', 'K6', 'K7']),
+        ],
+        alt={'K1': ['2-2-1', '2-2-2', '2-1-2'], 'K2': ['2-2-3', '2-2-4', '2-3-2', '2-3-3'], 'K3': ['1-3-1', '1-3-2', '1-4-1', '1-4-2'],
+             'K4': ['2-1-1', '2-1-3', '2-4-1', '2-4-2', '2-4-3', '3-1-5'], 'K5': ['2-5-1', '2-5-2', '2-5-3'], 'K6': ['3-3-1', '3-3-2'], 'K7': ['3-3-3'],
+             'K8': ['3-4-1', '3-4-2', '3-4-3']},
+        rest={},
+        umbenannt={'AP1-2-3': ('Englische Texte', 'Englische Fachtexte lesen und auswerten.')},
+        ordnerNeu={'AP1-2': 'Englisch'},
+        rang='auto',
+        merksatz='Fast die ganze AP1 ist neu gebaut. Nur „Englisch“ hat noch den alten Stand.',
+    ),
+    'Prüfungstechnik': dict(
+        id='AP1-19', titel='Prüfungstechnik und Englisch', basis='', nach='AP1-18',
+        bloecke=[
+            ('AP1-19-1', 'Aufgaben richtig lösen', 'Aufgaben genau lesen, Vor- und Nachteile zum Fall finden, englische Texte auswerten.', ['T1', 'T2', 'T3']),
+        ],
+        alt={'T1': [], 'T2': [], 'T3': ['2-3-1']},
+        rest={},
+        umbenannt={},
+        rang='auto',
+        merksatz='Themen, die seit 2025 viele Punkte gebracht haben, stehen vorn. Was du dafür brauchst, kommt direkt davor.',
     ),
 }
 STUFE = {1: 'Wiedergeben', 2: 'Verstehen', 3: 'Anwenden', 4: 'Beurteilen'}
@@ -106,6 +142,22 @@ aus = {a['id']: a for a in json.load(open(f'{A}/auswertung.json'))}
 TA = {t['id']: t for t in json.load(open(f'{A}/teilaufgaben.json'))}
 ID = {c: f'{b[0]}-{i + 1}' for B in BEREICHE.values() for b in B['bloecke'] for i, c in enumerate(b[3])}
 ID.update(C1='AP1-11-1-1', C2='AP1-11-1-2', C3='AP1-11-1-3', C4='AP1-11-2-1', C5='AP1-11-2-2', C6='AP1-11-2-3', C7='AP1-11-3-1', C8='AP1-11-3-2', C9='AP1-11-3-3')  # gebaut mit bau.py
+def auto_rang(gebaut):
+    """Reihenfolge der neu gebauten Themen: Punkte seit 2025, dann Punkte davor; was ein Thema voraussetzt (BautAuf), kommt direkt davor"""
+    th = {}; exec(open(f'{A}/themen.py', encoding='utf-8').read(), th)
+    P = {t[0]: [0, 0] for t in th['TH']}
+    for a in aus.values():
+        if a['heute'] != 'teil2' and a['thema'] in P:
+            P[a['thema']][0 if a['id'][:4] >= '2025' else 1] += TA[a['id']]['punkte']
+    folge = []
+    def rein(c, davor=()):
+        if c in folge or c in davor or ID[c] not in gebaut: return
+        m = re.search(r'^BautAuf: (.*)$', open(f'{A}/themen/{c}.md', encoding='utf-8').read(), re.M)
+        for v in re.findall(r'\b[A-Z]\d\b', m[1] if m else ''): rein(v, davor + (c,))
+        folge.append(c)
+    for c in sorted(P, key=lambda c: (-P[c][0], -P[c][1])):
+        if c in ID: rein(c)
+    return folge
 bereich_von = {c: B for B in BEREICHE.values() for b in B['bloecke'] for c in b[3]}
 ganz = lambda x: int(x) if x == int(x) else x
 _basis = {}
@@ -413,7 +465,7 @@ def bauen(name):
     d['karten'] = [k for k in alteKarten if k['sp'] in fertige] + karten + [k for k in alteKarten if k['sp'] not in fertige]
     d['umleitung'] = {k: um.get(z, z) for k, z in um.items()}
     # Reihenfolge
-    folge = [ID.get(x, x) for x in B['rang']]
+    folge = [ID.get(x, x) for x in (auto_rang({*fertige, *neu}) if B['rang'] == 'auto' else B['rang'])]
     assert sorted(folge) == sorted([*fertige, *neu]), 'rang: jedes neu gebaute Thema genau einmal'
     for i, x in enumerate(folge):
         d['stichpunkte'][x]['rang'] = i + 1

@@ -1,0 +1,18 @@
+AP1-5-2-1-K1 -> K8
+AP1-5-2-1-K2 -> K1
+AP1-5-2-1-K3 -> S2-K1
+AP1-5-2-1-K4 -> K6
+AP1-5-2-1-K8 -> K6
+AP1-5-2-1-K5 -> K8
+AP1-5-2-1-K6 -> K7
+AP1-5-2-1-K9 -> K8 + nachschlagen | Support, Sicherheitsupdates und passende Hardware stehen in K8. Die einzelnen Anforderungen von Windows 11 und das ESU-Programm waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-5-2-2-K1 -> K2
+AP1-5-2-2-K2 -> K3
+AP1-5-2-2-K3 -> K4
+AP1-5-2-2-K5 -> K4
+AP1-5-2-2-K6 -> K5
+AP1-5-2-2-K7 -> K4 + nachschlagen | Einsatz und Rechte der vier Dateisysteme und exFAT für große Dateien stehen in K4. Journaling, Snapshots und wer welches fremde Dateisystem lesen kann, war in keiner der elf Prüfungen verlangt, der Katalog nennt nur die Namen der Dateisysteme.
+AP1-5-2-2-K8 -> K2 + nachschlagen | Dass bei UEFI das Startlaufwerk größer als 2 TiB sein darf, steht in K2. Die Partitionstabellen MBR und GPT dahinter waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-5-2-2-K9 -> K5 + nachschlagen | Voraussetzungen prüfen, Daten sichern, installieren, einrichten und testen steht für das Betriebssystem in K5. Den Ablauf einer Programminstallation beim Kunden musste man in keiner der elf Prüfungen beschreiben.
+AP1-5-2-2-K10 -> K5 + D2-K4 + nachschlagen | Konten ohne Adminrechte für die tägliche Arbeit stehen in K5 und D2-K4. Kontoarten, Telemetrie und Energieoptionen waren in keiner der elf Prüfungen verlangt, der Katalog nennt nur allgemein die Konfiguration des Betriebssystems.
+AP1-5-2-2-K11 -> nachschlagen | Installationsarten waren in keiner der elf Prüfungen verlangt. Softwareverteilung, Patch- und Lizenzmanagement standen in 2022F in einem englischen Text und waren dort nur herauszusuchen. Der AP1-Teil des Katalogs nennt nichts davon.

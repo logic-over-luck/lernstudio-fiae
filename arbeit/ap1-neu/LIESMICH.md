@@ -9,7 +9,7 @@
 | Sicherheit und Datenschutz | D1 bis D8 | `AP1-13` | fertig, geprüft (28.12.2026) |
 | Netzwerk | N1 bis N7 | `AP1-14` | fertig, geprüft (28.12.2026) |
 | Projekt und Qualität | P1 bis P6 | `AP1-15` geplant | offen |
-| Software und Betriebssystem | S1 bis S5 | `AP1-16` geplant | offen |
+| Software und Betriebssystem | S1 bis S5 | `AP1-16` | fertig, geprüft (28.12.2026) |
 | Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` geplant | offen |
 | Kunde, Betrieb und Verträge | K1 bis K8 | `AP1-18` geplant | offen |
 | Prüfungstechnik | T1 bis T3 | `AP1-19` geplant | offen |
@@ -23,16 +23,15 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
    `python3 quellen.py D1 D2 …` laufen lassen. Es legt `pruefung/` (Wortlaut der echten Aufgaben) und `alt/` (bisheriger Stoff) an.
    **`pruefung/`, `alt/` und `uebungen/` kommen nie ins Repo**, es ist öffentlich.
 2. **Bauen mit `bau_bereich.py`**, nicht mit `bau.py` (gesperrt, würde „Code und Daten“ überschreiben). In `BEREICHE` einen Eintrag nach dem
-   Vorbild „Rechnen“ ergänzen: `basis` = letzter Commit vor dem Bau, Blöcke, alte Themen, `rang` mit **allen** neu gebauten Themen,
-   `merksatz`. An fertigen Themen ändert das Skript nur `rang`. Solange im Bereich nichts von Hand geändert wurde, darf es mehrmals laufen.
-   Für „Rechnen“, „Sicherheit“ und „Netzwerk“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
+   Vorbild „Rechnen“ ergänzen: `basis` = letzter Commit vor dem Bau, Blöcke, alte Themen, `rang` (`'auto'` rechnet die Reihenfolge
+   aus Punkten und Voraussetzungen), `merksatz`. An fertigen Themen ändert das Skript nur `rang`. Solange im Bereich nichts von Hand geändert wurde, darf es mehrmals laufen.
+   Für „Rechnen“, „Sicherheit“, „Netzwerk“ und „Software“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
    Ordner bekommt einen neuen Namen), `bloeckeUm` (Verweis auf einen ganzen alten Block), `uebernommen` (früher Gestrichenes kommt zurück).
    Danach `python3 test_zahlen.py ALT NEU` für die Anzahlen in den Tests.
-3. **Reste alter Themen.** Zwei alte Themen sind nur zum Teil verbraucht und stehen verkleinert weiter im Lernplan:
-   - `AP1-3-1-6` „Digitale Rechnung und E-Rechnung“ → gehört zu **S4**
+3. **Reste alter Themen.** Diese alten Themen sind nur zum Teil verbraucht und stehen verkleinert weiter im Lernplan:
    - `AP1-3-3-1` „Kaufvertrag und Vertragsbestandteile“ → gehört zu **K6**
    - `AP1-7-2-3` „Risikomatrix“ steht unverändert allein im alten Ordner `AP1-7` (heißt jetzt „Risiken“) → gehört zu **P1**
-   Wer S4 oder K6 baut, nimmt sie dort auf und leitet sie um. So geht es auch mit neuen Fällen dieser Art: `rest` in `BEREICHE`, Text in
+   Wer P1 oder K6 baut, nimmt sie dort auf und leitet sie um. So geht es auch mit neuen Fällen dieser Art: `rest` in `BEREICHE`, Text in
    `reste_<Bereich>.json`.
 4. **Gestrichenes, das ein späteres Thema braucht** (steht im Nachschlagewerk): Zahlungsverzug (`AP1-3-1-4-K10`) → K7,
    Lieferfähigkeit (`AP1-3-1-3-K13`) → K2, englischer Angebotstext (`AP1-3-2-2-K6`, `-K7`) → T3.
@@ -98,5 +97,12 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 - SSH statt Telnet (`AP1-7-3-1-K8`) ist aus dem Nachschlagewerk zurück (N1-K6). Hexadezimalziffern stehen in N4-K1, das Umrechnen bleibt im Nachschlagewerk
 - 2026H hat keine amtliche Lösung, das betrifft fast alle Prüfungspunkte von N7
 - Der Lernweg im Trainer „Subnetze“ zeigt auf die neuen Aussagen; N4-K4, -K5, -K8 und N5-K6 haben dort keine Lektion
+
+**„Software“: Abweichungen von der Soll-Liste**
+
+- Zusammen 31 Aussagen, 58 Karten, 51 Übungen mit `k`. S2 und S5 hatten in den elf Prüfungen keine eigene Aufgabe, nur der Katalog nennt sie
+- exFAT (S1-K4) steht als Ausweg bei großen Dateien im Stoff, hat aber keine Fundstelle in Prüfung oder Katalog
+- Den Trainer „Zahlen“ nutzt S2 weiter für beliebig viele Aufgaben zu chmod (S2-K3)
+- Softwareverteilung als englischer Begriff (2022F-A4-a, alt `AP1-5-2-2-K11`) → T3, Testprotokoll (`AP1-5-2-2-K9`) → P6
 
 Die Aufträge und Skripte nennen Pfade der Arbeitsumgebung (`/home/claude/arbeit`).

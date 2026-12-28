@@ -22,6 +22,7 @@ export function leiteUm(daten) {
     // Zwei alte Voraussetzungen können zum selben neuen Thema führen; ein Thema baut nie auf sich selbst auf
     if (n.bautAuf) n.bautAuf = liste(n.bautAuf).filter((id) => id !== s.id);
     for (const f of ['ziel', 'kurz', 'hinweis']) n[f] = text(n[f]);
+    for (const k of n.kuer ?? []) k.text = text(k.text);
     for (const k of n.koennen ?? []) {
       k.erklaerung = text(k.erklaerung);
       if (k.neu?.gegenueber) k.neu.gegenueber = liste(k.neu.gegenueber);

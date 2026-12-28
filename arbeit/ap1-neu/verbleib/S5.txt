@@ -1,0 +1,11 @@
+AP1-5-2-5-K1 -> K1
+AP1-5-2-5-K2 -> K3
+AP1-5-2-5-K3 -> K3
+AP1-5-2-5-K4 -> K4
+AP1-5-2-5-K5 -> K4 + S3-K7
+AP1-5-2-5-K11 -> K4
+AP1-5-2-5-K7 -> S4-K3 + nachschlagen | Wie eine Kamera Lieferungen unterstützt (2026F), steht im Thema zu KI und digitalen Abläufen. Zeiterfassung und Scanner mit Texterkennung waren nie als eigene Zuordnung gefragt.
+AP1-5-2-5-K8 -> K1
+AP1-5-2-5-K10 -> K2 + D6-K6 + nachschlagen | Das NAS steht im Thema zur Datensicherung. Der Terminalserver war nie gefragt, der Katalog nennt nur Thin Clients und Terminals als Geräte.
+AP1-5-2-5-K12 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-5-2-5-K13 -> K1 + D6-K5 + nachschlagen | Dass Server rund um die Uhr laufen, steht in K1, das zweite Netzteil bei der Redundanz. Gehäuse und Lüfter waren nie gefragt und stehen nicht im AP1-Teil des Katalogs.

@@ -321,7 +321,7 @@ export const THEMEN = [
     name: 'Dateirechte (chmod)',
     icon: 'key-round',
     kurz: 'Lesen, Schreiben, Ausführen für Besitzer, Gruppe und andere – als Oktalzahl und in der Schreibweise rwxr-xr--.',
-    koennen: ['AP1-5-2-3-K5'],
+    koennen: ['AP1-16-2-3-K3'],
     spickzettel:
       '- r = 4 (lesen), w = 2 (schreiben), x = 1 (ausführen) – je Klasse addieren\n' +
       '- Drei Klassen in dieser Reihenfolge: **Besitzer**, **Gruppe**, **andere**\n' +

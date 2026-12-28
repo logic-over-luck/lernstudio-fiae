@@ -8,5 +8,6 @@ import datenbank from './datenbank.js';
 import { RECHNEN } from './rechnen/index.js';
 import { SICHERHEIT } from './sicherheit/index.js';
 import { NETZWERK } from './netzwerk/index.js';
+import { SOFTWARE } from './software/index.js';
 
-export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK };
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK, ...SOFTWARE };
