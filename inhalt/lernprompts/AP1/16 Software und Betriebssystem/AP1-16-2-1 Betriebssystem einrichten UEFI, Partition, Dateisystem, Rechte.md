@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Betriebssystem einrichten: UEFI, Partition, Dateisystem, Rechte
 
-Ziel: Die Schichten eines PCs mit ihrer Funktion nennen, UEFI, Partition und Dateisystem erklären, eine Installation in die richtige Reihenfolge bringen, Rechte auf Freigaben vergeben, Gruppenrichtlinien beschreiben und ein Betriebssystem begründet auswählen.
+Ziel: Die Schichten eines PCs mit ihrer Funktion nennen, UEFI, Partition, Partitionstabelle und Dateisystem erklären, eine Installation in die richtige Reihenfolge bringen, Rechte auf Freigaben vergeben, Gruppenrichtlinien beschreiben und ein Betriebssystem begründet auswählen.
 
 Das muss ich können:
 
@@ -150,6 +150,17 @@ Geh vom Fall aus und stell diese Fragen:
 5. **Hardware:** Erfüllt der PC die Anforderungen? Windows 11 verlangt z. B. UEFI mit Secure Boot.
 Deine Antwort besteht aus Wahl **und** Grund aus dem Fall: „Linux, weil alle Programme im Browser laufen und so keine Lizenzkosten entstehen.“
 Typischer Fehler: „ist am besten“ oder „kennt jeder“. Das ist kein Grund aus dem Fall.
+### K9 – GPT statt MBR (Stufe 2 Verstehen)
+Du kannst begründen, warum ein großes Laufwerk mit GPT und nicht mit MBR eingerichtet wird.
+
+Erklärung:
+Auf jedem Laufwerk steht am Anfang eine **Partitionstabelle**. Sie sagt, wo welche Partition liegt. Beim Einrichten wählst du die Art:
+- **MBR** (alt): verwaltet nur Laufwerke bis etwa **2 TiB**. Der Rest bleibt ungenutzt.
+- **GPT** (neu): verwaltet **viel größere** Laufwerke und gehört zu **UEFI**.
+Beispiel: Ein PC mit UEFI bekommt eine Festplatte mit 8 TB. Mit MBR könntest du nur gut ein Viertel davon nutzen, also nimmst du **GPT**.
+Merk dir die Grenze: über 2 TiB immer GPT. Bei neuen PCs nimmst du es auch für kleinere Laufwerke.
+Partitionieren nennt der Katalog, MBR und GPT waren noch nie dran.
+Typischer Fehler: GPT für ein Dateisystem halten. Das Dateisystem, z. B. NTFS, kommt erst beim Formatieren in die Partition. Mit ChatGPT hat GPT hier auch nichts zu tun.
 
 ## Lehrnotiz: Betriebssystem einrichten: UEFI, Partition, Dateisystem, Rechte
 
@@ -157,19 +168,19 @@ Typischer Fehler: „ist am besten“ oder „kennt jeder“. Das ist kein Grund
 
 **Aufteilung:**
 - Was über und unter dem Betriebssystem liegt: K1, K2 – das Schalenmodell zeichnen lassen, erst dann die Funktionen
-- Datenträger: K3, K4 – Partition, Dateisystem, dann FAT32 mit Vorteil und Nachteil frei formulieren lassen
+- Datenträger: K3, K9, K4 – Partition, Partitionstabelle, Dateisystem, dann FAT32 mit Vorteil und Nachteil frei formulieren lassen
 - Installation: K5 – die Schritte durcheinander nennen und ordnen lassen, zu zwei Schritten nach dem Warum fragen. Danach ist eine Pause möglich.
 - Verwalten: K6, K7 – erst Rechte an einem Ordner, dann Vorgaben für ganze Rechner, zum Schluss den Unterschied
 - Auswählen: K8 – an zwei kurzen Fällen
 
-**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 10 Punkte: 2023F (K1 mit K2 mit 4 Punkten, K7 mit 4 Punkten), 2026H (K4 mit 2 Punkten). K3, K5, K6 und K8 nennt der Katalog, sie kamen noch nicht dran. In 2026H zählte außerdem der Blick ins UEFI als Weg, die Größe des Arbeitsspeichers zu prüfen. Diese Aufgabe gehört zur Hardware.
+**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 10 Punkte: 2023F (K1 mit K2 mit 4 Punkten, K7 mit 4 Punkten), 2026H (K4 mit 2 Punkten). K3, K5, K6 und K8 nennt der Katalog, sie kamen noch nicht dran. K9 gehört dort zur Partitionierung, genannt ist es nicht. In 2026H zählte außerdem der Blick ins UEFI als Weg, die Größe des Arbeitsspeichers zu prüfen. Diese Aufgabe gehört zur Hardware.
 
 **Kerngedanken:**
 - „Unter dem Betriebssystem“ lässt zwei Antworten zu, UEFI/BIOS und Hardware. Beide zählen, solange die Funktion zur genannten Schicht passt.
 - Die Musterlösung beschreibt die Aufgabe des UEFI als einheitliche Schnittstelle. „Prüft die Hardware und startet das Betriebssystem“ ist fachlich genauso richtig. Bring beides bei.
 - Drei Dinge, die gern vermischt werden: Der Datenträger ist das Gerät, die Partition ein Bereich darauf, das Dateisystem die Ordnung in diesem Bereich.
 - 4 GiB sind etwa 4,29 GB. In der Prüfung zählt „4 GB“ ebenso. Bei Dateien knapp darüber oder darunter nicht spitzfindig werden.
-- Grund für die 2 TiB beim alten BIOS ist die alte Partitionstabelle MBR. UEFI nutzt GPT. Beides steht im freiwilligen Thema „Extra: Pseudocode, Tabellen, Preis, Lizenzen“.
+- Grund für die 2 TiB beim alten BIOS ist die alte Partitionstabelle MBR. UEFI nutzt GPT, siehe K9. 2 TiB sind rund 2,2 TB, ein Laufwerk mit 2 TB passt also noch unter die Grenze.
 - Nach dem Löschen einer Partition oder einer Schnellformatierung liegen die Daten oft noch auf dem Datenträger, nur nicht mehr erreichbar. Deshalb heißt es „verliert den Zugriff“. Für den Betrieb ist das trotzdem Datenverlust, für den Datenschutz ist es kein sicheres Löschen.
 - Ist jemand in mehreren Gruppen, addieren sich die erlaubten Rechte aus den Gruppen. Erst danach vergleicht man Freigabe und NTFS. Nur ansprechen, wenn der Lernende fragt.
 - Gruppenrichtlinien brauchen keine Domäne: Auf einem einzelnen Windows-PC gibt es lokale Richtlinien. „Zentral für viele Rechner“ geht mit einer Domäne.
@@ -185,6 +196,7 @@ Typischer Fehler: „ist am besten“ oder „kennt jeder“. Das ist kein Grund
 - Nur die Schichten benennen und die Funktion weglassen. Dafür gibt es eigene Punkte.
 - UEFI und BIOS so vergleichen, als starte nur UEFI das Betriebssystem.
 - Partitionieren und Formatieren mit denselben Worten erklären.
+- GPT für ein Dateisystem halten oder nur mit „ist neuer“ begründen.
 - FAT32 „veraltet“ oder „unsicher“ nennen, ohne eine Eigenschaft zu nennen. Oder die 4 GiB auf den ganzen Stick beziehen.
 - Bei der Installation die Datensicherung hinter das Partitionieren setzen oder das Formatieren vor das Partitionieren.
 - Freigabe- und NTFS-Berechtigung addieren. Oder übersehen, dass direkt am Rechner nur NTFS zählt.

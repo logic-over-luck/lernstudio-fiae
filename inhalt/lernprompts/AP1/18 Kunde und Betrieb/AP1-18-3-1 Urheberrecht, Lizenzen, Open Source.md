@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Urheberrecht, Lizenzen, Open Source
 
-Ziel: Erklären, was das Urheberrecht für Software bedeutet, EULA, OEM-Lizenz und GNU GPL unterscheiden, zwei Grundgedanken der GPL beschreiben und Vorteile von Open-Source- und proprietärer Software nennen.
+Ziel: Erklären, was das Urheberrecht für Software bedeutet, EULA, OEM-Lizenz und GNU GPL sowie Named User und Concurrent User unterscheiden, Nutzungsrechte erklären, zwei Grundgedanken der GPL beschreiben und Vorteile von Open-Source- und proprietärer Software nennen.
 
 Das muss ich können:
 
@@ -86,21 +86,47 @@ Für Open Source spricht auch: anpassbar, nicht von einem Hersteller abhängig. 
 **Open Source heißt nicht kostenlos.** „Open“ meint den Quellcode, nicht den Preis. Geld kosten können die Software, Einrichtung, Schulung und Support. Umgekehrt ist ein Gratisprogramm ohne offenen Quellcode kein Open Source.
 Sollst du wählen, nimm den Vorteil, der zum Fall passt.
 Typischer Fehler: „sicherer“ ohne Grund. Schreib: Alle können den Quellcode auf Fehler prüfen.
+### K5 – Named User oder Concurrent User (Stufe 3 Anwenden)
+Du kannst Named User und Concurrent User unterscheiden, für einen Fall das passende Modell wählen und die Zahl der Lizenzen angeben.
+
+Erklärung:
+- **Named User:** Jede Lizenz gehört fest zu **einer bestimmten Person**. Du zählst **alle**, die das Programm nutzen.
+- **Concurrent User:** Es zählt nur, wie viele **gleichzeitig** arbeiten, egal wer. Ist die Zahl erreicht, muss der Nächste warten.
+Beispiel Museum: 30 Leute nutzen das Kassenprogramm, nie mehr als 8 zur selben Zeit. Du brauchst 30 Named-User- **oder** 8 Concurrent-User-Lizenzen.
+**So wählst du:** Arbeiten viele nur ab und zu oder in Schichten, passt Concurrent User. Nutzen es fast alle den ganzen Tag, passt meist Named User, denn eine Concurrent-Lizenz kostet oft mehr. Stehen Preise da, rechne:
+- 30 × 50 € = 1.500 €
+- 8 × 150 € = 1.200 € → Concurrent User
+Eine **Volumenlizenz** ist **ein** Vertrag für viele Arbeitsplätze, je Platz meist günstiger und leichter zu verwalten.
+Lizenzarten nennt der Katalog, gefragt war dieser Unterschied noch nie.
+Typischer Fehler: bei Concurrent User alle Beschäftigten zählen.
+### K6 – Urheberrecht bleibt, Nutzungsrecht wird vergeben (Stufe 2 Verstehen)
+Du kannst erklären, warum niemand das Urheberrecht an einer Software kaufen kann, und einfaches und ausschließliches Nutzungsrecht unterscheiden.
+
+Erklärung:
+**Das Urheberrecht bleibt immer beim Urheber**, also bei dem Menschen, der das Programm geschrieben hat. Er kann es nicht verkaufen, nur vererben. Verkaufen kann er **Nutzungsrechte**:
+- **Einfaches Nutzungsrecht:** Du darfst die Software nutzen, **andere auch**. So ist es bei Standardsoftware.
+- **Ausschließliches Nutzungsrecht:** **Nur du** darfst sie nutzen. Auch der Urheber selbst darf es dann nicht mehr, außer ihr vereinbart etwas anderes.
+Beispiel: Eine Reederei lässt sich ein Programm für ihre Routen schreiben. Die Konkurrenz soll es nicht bekommen. Dann muss im Vertrag ein **ausschließliches** Nutzungsrecht stehen. Der Entwickler bleibt trotzdem der Urheber.
+Den Schutz der Urheber nennt der Katalog, eine Aufgabe dazu gab es noch nicht.
+Typischer Fehler: „Mit der Rechnung kaufen wir das Urheberrecht.“ Gekauft wird nur ein Recht zur Nutzung.
 
 ## Lehrnotiz: Urheberrecht, Lizenzen, Open Source
 
-**Hinweis aus dem Lernplan:** Kauf, Abo und Pay-per-Use vergleichst du bei „Kauf, Miete, Leasing und Kredit“. Named User, Concurrent User und die zwei Arten von Nutzungsrecht stehen im freiwilligen Thema „Extra: Pseudocode, Tabellen, Preis, Lizenzen“. Freeware, Shareware und weitere offene Lizenzen (LGPL, MIT, Apache) stehen im Nachschlagewerk, gefragt waren sie nie.
+**Hinweis aus dem Lernplan:** Kauf, Abo und Pay-per-Use vergleichst du bei „Kauf, Miete, Leasing und Kredit“. Freeware, Shareware und weitere offene Lizenzen (LGPL, MIT, Apache) stehen im Nachschlagewerk, gefragt waren sie nie.
 
 **Aufteilung:**
-- Gekauft heißt nur: nutzen dürfen. K1
+- Gekauft heißt nur: nutzen dürfen. K1, K6
 - Drei Lizenzarten erkennen: K2
+- Wie viele Lizenzen braucht der Betrieb? K5, mit einem kleinen Rechenbeispiel
 - Die GPL genauer: K3 – danach ist eine Pause möglich
 - Vorteile beider Seiten: K4
 
-**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 8 Punkte: 2025F (K4, 4 Punkte), 2026H (K3, 4 Punkte, keine amtliche Lösung). K1 und von K2 die Begriffe EULA und OEM nennt nur der Katalog.
+**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 8 Punkte: 2025F (K4, 4 Punkte), 2026H (K3, 4 Punkte, keine amtliche Lösung). K1 und von K2 die Begriffe EULA und OEM nennt nur der Katalog. K5 und K6 gehören dort zu den Lizenzarten und zum Schutz der Urheber, genannt sind sie nicht und gefragt waren sie nie.
 
 **Kerngedanken:**
 - Alles folgt aus einem Satz: Der Urheber entscheidet, die Lizenz ist seine Erlaubnis. Auch bei Open Source gibt niemand sein Urheberrecht auf. Er erlaubt nur viel mehr.
+- K5: Named User zählt Köpfe, Concurrent User zählt Plätze. Entscheidend ist die höchste Zahl, die gleichzeitig vorkommt, nicht der Durchschnitt.
+- K6: K1 sagt, dass der Schutz von selbst entsteht. Hier geht es darum, dass er nicht verkäuflich ist. Schreibt ein Angestellter das Programm bei der Arbeit, bleibt er Urheber, die Rechte zur Nutzung hat in der Regel der Arbeitgeber.
 - Preis und Rechte sind zwei Fragen. Was kostet das Programm? Und was darf ich mit dem Quellcode tun? Darum gibt es kostenlose Programme ohne offenen Quellcode und Open Source, für die man zahlt.
 - Das Copyleft greift erst bei der Weitergabe. Wer nur für sich umbaut, muss nichts veröffentlichen.
 - Die Vorteile in K4 kommen aus dem Unterschied beim Quellcode: Ist er offen, können viele prüfen und anpassen. Behält ihn der Hersteller, kümmert sich dieser um Service und Weiterentwicklung.
@@ -114,6 +140,8 @@ Typischer Fehler: „sicherer“ ohne Grund. Schreib: Alle können den Quellcode
 **Fallen:**
 - Den Schutz an eine Anmeldung, ein Register oder das ©-Zeichen knüpfen.
 - „Gekauft“ mit „gehört uns“ gleichsetzen.
+- „Ausschließliches Nutzungsrecht“ so verstehen, dass der Kunde Urheber wird.
+- Bei Concurrent User die Zahl der Beschäftigten statt der gleichzeitigen Nutzer nehmen.
 - Beim Copyleft nur „muss offen sein“ schreiben. Es fehlen dann „bei Weitergabe“ und „wieder unter der GPL“.
 - Glauben, GPL-Software dürfe man nicht verkaufen. Man darf, aber wieder unter der GPL und mit Zugang zum Quellcode.
 - „Open Source ist kostenlos“ ohne „oft“ schreiben.
@@ -124,4 +152,5 @@ Typischer Fehler: „sicherer“ ohne Grund. Schreib: Alle können den Quellcode
 - Bei „nennen“ genügt je Vorteil ein klares Stichwort. Bei „beschreiben“ verlange zu jedem Grundgedanken einen ganzen Satz.
 - Copyleft ist vollständig, wenn drei Dinge dastehen: verändert, weitergegeben, wieder unter der GPL. Zum zweiten Grundgedanken gehören der offene Quellcode und was man damit darf.
 - In 2026H zählen vermutlich auch andere Einteilungen, z. B. Quellcode und Freiheiten als zwei Grundgedanken. Sicherer ist es, das Copyleft immer zu nennen.
+- Bei Named User und Concurrent User gehören Modell **und** Anzahl in die Antwort, bei Preisen auch der Rechenweg.
 - Bei Fällen zur Lizenz achte auf die Begründung: Was erlaubt die Lizenz, und passt das Vorhaben dazu?

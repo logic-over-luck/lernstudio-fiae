@@ -28,10 +28,10 @@ test('Datumsrechnung auf Tagesebene, auch über die Zeitumstellung', () => {
   assert.equal(tagVon(datumAusTag('2026-02-28')), '2026-02-28');
 });
 
-test('Inhalt: 4 Räume, 68 Blöcke, 229 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
+test('Inhalt: 4 Räume, 67 Blöcke, 228 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
   assert.equal(index.raeume.size, 4);
-  assert.equal(index.bloecke.size, 68);
-  assert.equal(index.sp.size, 229);
+  assert.equal(index.bloecke.size, 67);
+  assert.equal(index.sp.size, 228);
   for (const k of index.karten.values()) assert.ok(index.sp.has(k.sp), k.id);
 });
 
@@ -254,7 +254,7 @@ test('Heute im Fokus: AP1 folgt genau der Lernreihenfolge, auch wenn Blöcke ang
 test('Tempo bis zur Prüfung', () => {
   const s = ableiten([{ t: T0, e: 'termin', r: 'AP1', d: tagPlus(heute, 70) }], index, heute);
   const t = tempo(s, index, 'AP1');
-  assert.equal(t.offen, 60);
+  assert.equal(t.offen, 59);
   assert.equal(t.jeWoche, 6);
 });
 

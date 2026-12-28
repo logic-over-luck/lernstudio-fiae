@@ -139,19 +139,6 @@ BEREICHE = {
         vorn=['T1'],  # hat keine eigenen Punkte, hilft aber in jeder Aufgabe
         prioHinweis={'T1': 'Eigene Aufgaben gibt es dazu nicht, du brauchst es aber in jeder Aufgabe.'},
     ),
-    'Zusatz': dict(
-        id='AP1-20', titel='Extra', basis='6f5bd8be31c4ebf75fc705dc1a5b54ce5dc783fc', nach='AP1-19',
-        bloecke=[
-            ('AP1-20-1', 'Freiwillig', 'Noch nie gefragt, das Oberthema steht aber im Prüfungskatalog. Lern es nur, wenn die 59 Themen davor sitzen.', ['Z1']),
-        ],
-        alt={'Z1': []},
-        rest={},
-        umbenannt={},
-        uebernommen={'AP1-3-1-3-K14': 'Z1-K3', 'AP1-3-4-1-K7': 'Z1-K5'},
-        rang='hinten',  # fertige Reihenfolge bleibt, das Extra kommt ans Ende
-        merksatz='Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben. Ganz hinten steht ein freiwilliges Extra.',
-        prioHinweis={'Z1': 'Freiwillig: War noch nie dran, könnte aber kommen. Lern es nur, wenn die 59 Themen davor sitzen.'},
-    ),
 }
 STUFE = {1: 'Wiedergeben', 2: 'Verstehen', 3: 'Anwenden', 4: 'Beurteilen'}
 KLASSE = {'Rechnen': 'A', 'Zeichnen': 'A', 'Schreiben': 'A', 'Wissen': 'B'}
@@ -485,7 +472,7 @@ def bauen(name):
     d['karten'] = [k for k in alteKarten if k['sp'] in fertige] + karten + [k for k in alteKarten if k['sp'] not in fertige]
     d['umleitung'] = {k: um.get(z, z) for k, z in um.items()}
     # Reihenfolge
-    folge = sorted(fertige, key=lambda i: fertige[i]['rang']) + list(neu) if B['rang'] == 'hinten' else [ID.get(x, x) for x in (auto_rang({*fertige, *neu}, B.get('vorn', ())) if B['rang'] == 'auto' else B['rang'])]
+    folge = [ID.get(x, x) for x in (auto_rang({*fertige, *neu}, B.get('vorn', ())) if B['rang'] == 'auto' else B['rang'])]
     assert sorted(folge) == sorted([*fertige, *neu]), 'rang: jedes neu gebaute Thema genau einmal'
     for i, x in enumerate(folge):
         d['stichpunkte'][x]['rang'] = i + 1

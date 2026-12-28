@@ -1,10 +1,10 @@
 # Lernprompts AP1
 
-60 Lernprompts, einer je Stichpunkt. Der Knopf „Lernprompt“ in der App kopiert für einen offenen Stichpunkt genau
+59 Lernprompts, einer je Stichpunkt. Der Knopf „Lernprompt“ in der App kopiert für einen offenen Stichpunkt genau
 diese Datei. Jede Datei besteht aus vier Teilen:
 
 1. **Kopf** – Stichpunkt, Ziel, was vorausgesetzt wird
-2. **Regelblock** – wie die Sitzung abläuft (in allen 60 Dateien gleich)
+2. **Regelblock** – wie die Sitzung abläuft (in allen 59 Dateien gleich)
 3. **Stoff** – die Können-Aussagen mit Stufe und Erklärung, wortgleich mit `inhalt/AP1.json`
 4. **Lehrnotiz** – Kerngedanken, typische Fehler, wie die IHK fragt, was schon geprüft wurde
 

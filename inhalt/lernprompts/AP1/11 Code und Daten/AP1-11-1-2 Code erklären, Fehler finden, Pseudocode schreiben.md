@@ -137,6 +137,24 @@ Daran siehst du die Regeln:
 - Der Startwert steht vor der Schleife, die ihn braucht. `s = 0` steht deshalb **in** der äußeren Schleife. Sonst fängt s bei der zweiten Klasse nicht wieder vorn an.
 - Erhöht wird ganz am Ende der eigenen Schleife, `k` also erst nach der inneren.
 Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
+### K8 – Größten Wert im Array suchen (Stufe 3 Anwenden)
+Du kannst in Pseudocode den größten oder kleinsten Wert eines Arrays und seine Position suchen.
+
+Erklärung:
+Denk an einen Stapel Zettel mit Zahlen. Du merkst dir die erste. Kommt eine größere, merkst du dir ab jetzt diese. Genauso geht der Pseudocode, `n` ist die Zahl der Werte:
+`max = werte[0]`
+`pos = 0`
+`Für i von 1 bis n - 1`
+`    Wenn werte[i] > max dann`
+`        max = werte[i]`
+`        pos = i`
+`    Ende Wenn`
+`Ende Für`
+`Ausgabe max, pos`
+Die Schleife beginnt bei 1, denn der Wert mit Index 0 ist schon gemerkt. Suchst du den **kleinsten** Wert, wird aus `>` ein `<`.
+Beispiel `[12, 31, 9]`: Gemerkt ist 12, bei Index 1 wird daraus 31, die 9 ändert nichts. Ausgabe: 31 und 1.
+Pseudocode nennt der Katalog, diese Suche kam noch nie dran.
+Typische Fehler: mit `max = 0` beginnen. Sind alle Werte negativ, kommt 0 heraus, obwohl sie gar nicht vorkommt. Oder `pos = i` vergessen, dann stimmt die Position nicht.
 
 ## Lehrnotiz: Code erklären, Fehler finden, Pseudocode schreiben
 
@@ -145,10 +163,10 @@ Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 **Aufteilung:**
 - Code erklären: K1
 - Fehler: K2, K3, K4 – danach ist eine Pause möglich
-- Selbst schreiben: K5, K6, K7
+- Selbst schreiben: K5, K6, K7, K8. K8 zuerst mit fünf Zahlen auf Zetteln durchspielen, dann schreiben.
 - Zum Schluss ein kurzer Pseudocode zu einem neuen Fall, frei geschrieben
 
-**Schon geprüft:** In 3 von 11 Prüfungen in heutiger Form: 2021H 8 Punkte (K3), 2025H 8 Punkte (K1, K3), 2026H 3 Punkte (K4). Dazu zwei Aufgaben als Struktogramm: 2022F 9 Punkte (K7), 2022H 7 Punkte (K6). Noch nie direkt gefragt: die Fehlerarten (K2) und die Schleifenarten (K5). Beide stehen im Katalog nur als Stichwort.
+**Schon geprüft:** In 3 von 11 Prüfungen in heutiger Form: 2021H 8 Punkte (K3), 2025H 8 Punkte (K1, K3), 2026H 3 Punkte (K4). Dazu zwei Aufgaben als Struktogramm: 2022F 9 Punkte (K7), 2022H 7 Punkte (K6). Noch nie direkt gefragt: die Fehlerarten (K2), die Schleifenarten (K5) und die Suche nach dem größten Wert (K8). Zu K2 und K5 nennt der Katalog nur das Stichwort, zu K8 nur Pseudocode allgemein.
 
 **Kerngedanken:**
 - Erläutern heißt hier: die Wirkung der Zeile im Fall beschreiben. Die Schreibweise zu beschreiben bringt nichts.
@@ -157,6 +175,7 @@ Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 - Die Bedingung einer Solange-Schleife sagt, wann es weitergeht. „Bis fertig oder Stopp“ wird darum zu „solange nicht fertig UND kein Stopp“.
 - `Wiederhole … bis …` gibt es auch. Dahinter steht dann, wann Schluss ist, also genau umgekehrt wie bei `solange`.
 - Startwert setzen und Liste holen darf man direkt hintereinander vertauschen, solange beides vor der Schleife steht.
+- K8: Merken, vergleichen, ersetzen. Wert und Position werden immer gemeinsam ersetzt. Beginnt die Schleife bei 0, ist das nicht falsch, der erste Wert wird dann nur mit sich selbst verglichen. Kommt der größte Wert mehrmals vor, liefert `>` die erste Position und `>=` die letzte.
 - Wie man Code durchspielt, gehört zum Thema „Code lesen: Schreibtischtest“.
 
 **So fragt die IHK:**
@@ -176,6 +195,7 @@ Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 - ODER statt UND in der Schleifenbedingung.
 - Zähler nicht erhöht oder Status nicht neu abgefragt.
 - Den Startwert der inneren Schleife vor beide Schleifen gesetzt.
+- Bei K8 mit 0 begonnen, die Position nicht mit ersetzt, die Schleife bis n statt n − 1 laufen lassen oder die Ausgabe in die Schleife geschrieben.
 
 **Antwort bewerten:**
 - Bei Erläuterungen zählt der Sinn. Die Lösungen zu 2025H sagen ausdrücklich: „Andere Formulierungen sind möglich.“

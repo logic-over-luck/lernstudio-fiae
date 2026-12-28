@@ -1,5 +1,6 @@
 // Feste Aufgaben zu K8 (AP1-18-3-1). Format: ../../modellieren/README.md, dazu freie Felder (`typ`) und `art: 'schreiben'`;
 // nur Aufgaben mit `k` kommen in die Wiederholung (../../wiederholung.js).
+import { euro, wahl, zahl } from '../rechnen/hilfen.js';
 
 const SP = 'AP1-18-3-1';
 const RAUM = ['AP1'];
@@ -7,6 +8,7 @@ const RAUM = ['AP1'];
 const OPT_ART = ['EULA', 'OEM-Lizenz', 'GNU GPL'];
 const OPT_ERLAUBT = ['nach der GPL erlaubt', 'nach der GPL nicht erlaubt'];
 const OPT_SEITE = ['Vorteil von Programm A (Open Source)', 'Vorteil von Programm B (proprietär)'];
+const OPT_RECHT = ['einfaches Nutzungsrecht', 'ausschließliches Nutzungsrecht', 'Named-User-Lizenz', 'Concurrent-User-Lizenz', 'Volumenlizenz'];
 
 export default [
   {
@@ -301,5 +303,99 @@ export default [
       'd) Er selbst als **Urheber**',
     ],
     hinweise: '„GPL-Software darf man nicht verkaufen“ ist falsch. Verkaufen ist erlaubt, geheim halten nicht. Ein eigenes Spiel ohne fremden Code ist frei von der GPL, dort wählt er die Lizenz selbst.',
+  },
+  {
+    id: 'k8-9',
+    art: 'rechnen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K5'],
+    titel: 'Lizenzen für den Flugplatz',
+    text: 'Auf einem Flugplatz nutzen 75 Beschäftigte ein Programm für Wartungspläne. Sie arbeiten in Schichten, höchstens 28 sind gleichzeitig angemeldet. Der Hersteller bietet zwei Modelle an:\n- Named User: 96 € je Lizenz und Jahr\n- Concurrent User: 240 € je Lizenz und Jahr\nJeder Beschäftigte soll das Programm nutzen können, ohne warten zu müssen.',
+    felder: [
+      zahl('a', 'Nötige Named-User-Lizenzen', 75),
+      zahl('b', 'Nötige Concurrent-User-Lizenzen', 28),
+      euro('c', 'Kosten im Jahr mit Named User', 7200),
+      euro('d', 'Kosten im Jahr mit Concurrent User', 6720),
+      wahl('e', 'Welches Modell ist günstiger?', ['Named User', 'Concurrent User', 'beide kosten gleich viel'], 'Concurrent User'),
+      euro('g', 'Ersparnis im Jahr mit dem günstigeren Modell', 480),
+      wahl(
+        'h',
+        'Die Schichten überschneiden sich künftig, dann sind bis zu 32 gleichzeitig angemeldet. Welches Modell ist jetzt günstiger?',
+        ['Named User', 'Concurrent User', 'beide kosten gleich viel'],
+        'Named User',
+      ),
+    ],
+    loesung: [
+      'Named User gehört fest zu einer Person. Gezählt werden **alle**, also **75**.',
+      'Bei Concurrent User zählt nur die Höchstzahl gleichzeitig, also **28**.',
+      'Named User: 75 × 96 € = **7.200 €**. Concurrent User: 28 × 240 € = **6.720 €**.',
+      'Concurrent User spart 7.200 € − 6.720 € = **480 €** im Jahr.',
+      'Bei 32 gleichzeitig: 32 × 240 € = 7.680 €. Named User kostet weiter 7.200 € und ist dann **günstiger**.',
+    ],
+    probe: () => {
+      const c = 75 * 96;
+      const d = 28 * 240;
+      const guenstig = (n, k) => (n < k ? 'Named User' : n > k ? 'Concurrent User' : 'beide kosten gleich viel');
+      return {
+        a: 75,
+        b: 28,
+        c,
+        d,
+        e: guenstig(c, d),
+        g: Math.abs(c - d),
+        h: guenstig(c, 32 * 240),
+      };
+    },
+  },
+  {
+    id: 'k8-10',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K6'],
+    titel: 'Die Käserei will das Programm ganz für sich',
+    text: 'Eine Käserei lässt sich von einem selbstständigen Entwickler ein Programm schreiben. Es berechnet, wann ein Käse reif ist. Im Entwurf des Vertrags steht: „Der Entwickler überträgt der Käserei sein Urheberrecht.“ Die Käserei will vor allem, dass keine andere Käserei das Programm bekommt.\na) Beurteilen Sie den Satz aus dem Vertrag und begründen Sie Ihr Urteil.\nb) Erklären Sie den Unterschied zwischen einem einfachen und einem ausschließlichen Nutzungsrecht.\nc) Wählen Sie das Recht, das zum Wunsch der Käserei passt, und begründen Sie die Wahl.',
+    musterText:
+      'a) Der Satz geht so nicht. Das Urheberrecht bleibt immer beim Entwickler, er kann es nicht übertragen. Er kann der Käserei nur Nutzungsrechte geben.\nb) Bei einem einfachen Nutzungsrecht darf der Kunde das Programm nutzen, andere dürfen es auch. Bei einem ausschließlichen darf es nur dieser eine Kunde nutzen.\nc) Das ausschließliche Nutzungsrecht. Damit darf der Entwickler das Programm keiner anderen Käserei geben.',
+    pruefliste: [
+      'a) Klares Urteil: So geht es **nicht**',
+      'a) Begründet: Das Urheberrecht **bleibt beim Entwickler** oder ist nicht übertragbar',
+      'b) **Einfach**: Der Kunde darf nutzen, **andere auch**',
+      'b) **Ausschließlich**: **Nur** dieser eine Kunde darf nutzen',
+      'c) Gewählt ist das **ausschließliche** Nutzungsrecht',
+      'c) Begründet mit dem Fall: Keine **andere Käserei** bekommt das Programm',
+    ],
+    hinweise: 'Dass das Urheberrecht vererbt werden kann, ist richtig, aber hier nicht gefragt. „Die Käserei hat bezahlt“ ändert nichts an a).',
+  },
+  {
+    id: 'k8-11',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K5', 'K6'],
+    titel: 'Fünf Sätze aus fünf Verträgen',
+    text: 'Eine Beraterin für Softwareverträge hat fünf Sätze markiert. Welcher Begriff passt? Jeder kommt genau einmal vor.',
+    felder: [
+      wahl('a', '„Die Lizenz ist auf Frau Celik ausgestellt. Kollegen dürfen sie nicht mitbenutzen.“', OPT_RECHT, 'Named-User-Lizenz'),
+      wahl('b', '„Mit diesem einen Vertrag darf die Universität das Programm auf 900 Rechnern installieren, zu einem niedrigeren Preis je Rechner.“', OPT_RECHT, 'Volumenlizenz'),
+      wahl('c', '„Sie dürfen das Spiel nutzen. Der Hersteller verkauft es auch an andere Kunden.“', OPT_RECHT, 'einfaches Nutzungsrecht'),
+      wahl('d', '„Es können bis zu 12 beliebige Beschäftigte zur selben Zeit angemeldet sein.“', OPT_RECHT, 'Concurrent-User-Lizenz'),
+      wahl('e', '„Nur der Auftraggeber darf das Programm nutzen, auch der Entwickler selbst nicht mehr.“', OPT_RECHT, 'ausschließliches Nutzungsrecht'),
+      wahl(
+        'f',
+        'Wer ist im letzten Vertrag der **Urheber** des Programms?',
+        ['der Auftraggeber, weil er allein es nutzen darf', 'weiterhin der Entwickler, der es geschrieben hat', 'niemand mehr, das Recht ist mit dem Verkauf erloschen'],
+        'weiterhin der Entwickler, der es geschrieben hat',
+      ),
+    ],
+    loesung: [
+      'Eine Person mit Namen: **Named-User-Lizenz**.',
+      'Ein Vertrag für sehr viele Rechner mit günstigerem Preis: **Volumenlizenz**.',
+      'Andere dürfen es auch nutzen: **einfaches Nutzungsrecht**.',
+      'Es zählt nur, wie viele zur selben Zeit angemeldet sind: **Concurrent-User-Lizenz**.',
+      'Nur einer darf: **ausschließliches Nutzungsrecht**.',
+      'Auch mit dem ausschließlichen Nutzungsrecht bleibt der Entwickler **Urheber**. Verkauft hat er nur das Recht zur Nutzung.',
+    ],
   },
 ];

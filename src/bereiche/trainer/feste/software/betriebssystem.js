@@ -1,5 +1,6 @@
 // Feste Aufgaben zu S1 Betriebssystem (AP1-16-2-1). Format: ../../modellieren/README.md, dazu freie Felder (`typ`) und `art: 'schreiben'`;
 // nur Aufgaben mit `k` kommen in die Wiederholung (../../wiederholung.js).
+import { wahl } from '../rechnen/hilfen.js';
 
 const SP = 'AP1-16-2-1';
 const RAUM = ['AP1'];
@@ -463,5 +464,59 @@ export default [
       'Mit einem **Setup-Passwort** kommt nur noch in das Menü, wer es kennt.',
       'UEFI ist Firmware auf dem **Mainboard**. Im Schichtenmodell liegt es zwischen der Hardware und dem **Betriebssystem**.',
     ],
+  },
+  {
+    id: 's1-12',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K9'],
+    titel: 'Zwei Laufwerke für die Höhlenforscher',
+    text: 'Ein Institut für Höhlenforschung richtet an einem Notebook mit UEFI zwei neue, leere Laufwerke ein: Laufwerk A mit 6 TB für Messdaten und Laufwerk B mit 1 TB für Fotos.',
+    felder: [
+      wahl('a', 'Welche Partitionstabelle passt für Laufwerk A?', ['MBR', 'NTFS', 'GPT', 'UEFI'], 'GPT'),
+      wahl(
+        'b',
+        'Was wäre mit der älteren Partitionstabelle bei Laufwerk A passiert?',
+        ['Das Laufwerk wäre schneller, aber lauter.', 'Nur etwa 2 TiB wären nutzbar.', 'Alle Dateien wären automatisch verschlüsselt.', 'Nur Dateien bis 4 GB wären möglich.'],
+        'Nur etwa 2 TiB wären nutzbar.',
+      ),
+      wahl('c', 'Könnte man Laufwerk B auch mit der älteren Tabelle ganz nutzen?', ['ja', 'nein'], 'ja'),
+      wahl(
+        'd',
+        'Eine Forscherin sagt: „Dann nehmen wir NTFS statt GPT.“ Was stimmt?',
+        [
+          'NTFS und GPT sind zwei Namen für dasselbe.',
+          'NTFS ist die neuere Partitionstabelle.',
+          'NTFS ist ein Dateisystem und kommt erst beim Formatieren in die Partition.',
+          'NTFS ist die Firmware und startet das Notebook.',
+        ],
+        'NTFS ist ein Dateisystem und kommt erst beim Formatieren in die Partition.',
+      ),
+    ],
+    loesung: [
+      '6 TB sind mehr als 2 TiB, also **GPT**. NTFS ist ein Dateisystem, UEFI die Firmware des Notebooks.',
+      'Die ältere Partitionstabelle heißt MBR. Sie verwaltet nur etwa **2 TiB**, der Rest bliebe ungenutzt.',
+      '1 TB liegt unter der Grenze, das ginge auch mit **MBR**. Bei einem neuen Notebook nimmt man trotzdem GPT.',
+      'Erst kommt die Partitionstabelle, dann die Partition, dann das **Dateisystem**. Man braucht also GPT **und** z. B. NTFS.',
+    ],
+  },
+  {
+    id: 's1-13',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K9'],
+    titel: 'Platz für Luftbilder',
+    text: 'Ein Betrieb für Luftbilder baut in einen PC mit UEFI eine neue Festplatte mit 12 TB ein. Beim Einrichten fragt das Betriebssystem: „MBR oder GPT?“\na) Entscheiden Sie sich und begründen Sie Ihre Wahl.\nb) Der Chef meint: „Dann ist die Platte ja schon mit einem Dateisystem fertig.“ Erklären Sie ihm, warum das nicht stimmt.',
+    musterText:
+      'a) GPT. MBR verwaltet nur Laufwerke bis etwa 2 TiB, der größte Teil der 12 TB wäre nicht nutzbar.\nb) GPT ist nur die Partitionstabelle. Sie sagt, wo welche Partition liegt. Das Dateisystem, z. B. NTFS, kommt erst beim Formatieren in die Partition.',
+    pruefliste: [
+      'a) Gewählt ist **GPT**',
+      'a) Begründet mit der Grenze von MBR: nur etwa **2 TiB** nutzbar',
+      'b) GPT ist eine **Partitionstabelle** oder legt fest, wo die Partitionen liegen',
+      'b) Das **Dateisystem** kommt erst mit dem **Formatieren** dazu',
+    ],
+    hinweise: '„GPT ist neuer“ reicht bei a) als Begründung nicht. „GPT gehört zu UEFI“ ist ein guter zweiter Grund, die Grenze sollte trotzdem dastehen.',
   },
 ];

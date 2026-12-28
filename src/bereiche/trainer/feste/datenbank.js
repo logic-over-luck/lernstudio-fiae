@@ -1,5 +1,6 @@
 // Feste Aufgaben zu C8 Datenbank-Grundlagen (AP1-11-3-2). Format: ../modellieren/README.md, dazu `code`, freie Felder (`typ`),
 // `art: 'schreiben'` und `probe`; nur Aufgaben mit `k` kommen in die Wiederholung (../wiederholung.js).
+import { wahl } from './rechnen/hilfen.js';
 
 const SP = 'AP1-11-3-2';
 const RAUM = ['AP1'];
@@ -352,5 +353,79 @@ export default [
       'Erst jetzt wird die Datenbank wirklich angelegt (**physischer Entwurf, Implementierung**).',
       'Zum Schluss kommen **Test und Validation**, dann **Anwendung und Wartung**.',
     ],
+  },
+  {
+    id: 'c8-10',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K6'],
+    titel: 'Wer spielt welche Rolle?',
+    text: 'Ein Tourneetheater speichert seine Schauspieler (`SchauspielerNr`, Name) und seine Stücke (`StueckNr`, Titel) in einer relationalen Datenbank. Ein Schauspieler spielt in mehreren Stücken, und in jedem Stück spielen mehrere Schauspieler. Pro Stück hat ein Schauspieler genau **eine** Rolle, z. B. „Köchin“. Auch die Rolle soll gespeichert werden.',
+    felder: [
+      wahl('a', 'Kardinalität zwischen Schauspieler und Stück', ['1:1', '1:n', 'n:m'], 'n:m'),
+      wahl('b', 'Wie viele Fremdschlüssel gibt es in diesen Tabellen insgesamt?', ['keinen', 'einen', 'zwei', 'drei'], 'zwei'),
+      wahl('c', 'Wohin gehört das Attribut Rolle?', ['in die Tabelle Schauspieler', 'in die Zwischentabelle', 'in die Tabelle Stück', 'in alle Tabellen'], 'in die Zwischentabelle'),
+      wahl(
+        'd',
+        'Welche Aufgabe hat `StueckNr` in der Zwischentabelle?',
+        [
+          'Sie zählt, wie viele Rollen es gibt.',
+          'Sie ist dort allein der Primärschlüssel.',
+          'Sie wiederholt den Titel, damit man ihn schneller findet.',
+          'Sie verweist als Fremdschlüssel auf die Tabelle Stück.',
+        ],
+        'Sie verweist als Fremdschlüssel auf die Tabelle Stück.',
+      ),
+      wahl(
+        'e',
+        'Welcher Primärschlüssel passt für die Zwischentabelle?',
+        ['`SchauspielerNr` und `StueckNr` zusammen', 'nur `SchauspielerNr`', 'nur `StueckNr`', 'nur die Rolle'],
+        '`SchauspielerNr` und `StueckNr` zusammen',
+      ),
+      wahl('g', 'Kardinalität zwischen Schauspieler und Zwischentabelle', ['1:1', '1:n', 'n:m'], '1:n'),
+      wahl(
+        'h',
+        'Ein Schauspieler, der schon gespeichert ist, spielt zusätzlich in einem schon gespeicherten Stück mit. Wo kommt eine neue Zeile hinzu?',
+        ['nur in der Tabelle Schauspieler', 'in der Tabelle Schauspieler und in der Zwischentabelle', 'nur in der Zwischentabelle', 'in allen Tabellen'],
+        'nur in der Zwischentabelle',
+      ),
+    ],
+    loesung: [
+      'Zweimal „mehrere“ heißt **n:m**. Dafür braucht man außer Schauspieler und Stück eine **dritte** Tabelle, z. B. Besetzung.',
+      'Die Rolle hängt vom Schauspieler **und** vom Stück ab. Deshalb steht sie in der Zwischentabelle.',
+      '`SchauspielerNr` und `StueckNr` sind dort **Fremdschlüssel**, das sind die einzigen zwei. Einzeln kommen sie oft vor, zusammen nur einmal. Deshalb sind beide **zusammen** der Primärschlüssel.',
+      'Zu einem Schauspieler gehören viele Zeilen der Zwischentabelle, zu jeder Zeile genau ein Schauspieler: **1:n**. Aus einer n:m-Beziehung sind so zwei 1:n-Beziehungen geworden.',
+      'Schauspieler und Stück sind schon da. Neu ist nur das **Paar**, also eine Zeile in der Zwischentabelle.',
+    ],
+  },
+  {
+    id: 'c8-11',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K6'],
+    titel: 'Führerscheine beim Entsorger',
+    text: 'Ein Entsorgungsbetrieb speichert seine Fahrer (`FahrerNr`, Name) und die Führerscheinklassen (`Kuerzel`, z. B. C1E, dazu eine Beschreibung). Ein Fahrer besitzt mehrere Klassen, und jede Klasse haben viele Fahrer. Gespeichert werden soll auch, **an welchem Datum** ein Fahrer eine Klasse erworben hat.\na) Geben Sie alle Tabellen mit ihren Attributen an, mit denen Sie diese Daten in einer relationalen Datenbank speichern. Kennzeichnen Sie Primärschlüssel (PK) und Fremdschlüssel (FK).\nb) Begründen Sie, warum das Datum nicht in die Tabelle der Fahrer gehört.',
+    musterTabelle: {
+      kopf: ['Tabelle', 'Attribute'],
+      zeilen: [
+        ['Fahrer', 'FahrerNr (PK), Name'],
+        ['Klasse', 'Kuerzel (PK), Beschreibung'],
+        ['Fahrerlaubnis', 'FahrerNr (PK, FK), Kuerzel (PK, FK), Erwerbsdatum'],
+      ],
+    },
+    musterText: 'b) Ein Fahrer hat mehrere Klassen, jede mit einem eigenen Datum. In seiner Zeile ist aber nur Platz für eins. Das Datum hängt vom Fahrer und von der Klasse ab.',
+    pruefliste: [
+      'a) Eine Tabelle für die **Fahrer** mit `FahrerNr` als Primärschlüssel und dem Namen',
+      'a) Eine Tabelle für die **Klassen** mit `Kuerzel` als Primärschlüssel und der Beschreibung',
+      'a) Eine dritte Tabelle, die **Zwischentabelle**',
+      'a) Die Zwischentabelle enthält `FahrerNr` **und** `Kuerzel`, beide als **Fremdschlüssel** gekennzeichnet',
+      'a) Für die Zwischentabelle ist ein **Primärschlüssel** gekennzeichnet: beide zusammen oder eine eigene Nummer',
+      'a) Das **Datum** steht in der Zwischentabelle',
+      'b) Begründet: Das Datum hängt von Fahrer **und** Klasse ab, oder zu einem Fahrer gehören **mehrere** Erwerbsdaten',
+    ],
+    hinweise:
+      'Der Name der Zwischentabelle ist frei. Steht `Kuerzel` in der Tabelle Fahrer, könnte dort jeder Fahrer nur eine Klasse haben. Name oder Beschreibung gehören nicht in die Zwischentabelle, sonst sind sie doppelt gespeichert.',
   },
 ];

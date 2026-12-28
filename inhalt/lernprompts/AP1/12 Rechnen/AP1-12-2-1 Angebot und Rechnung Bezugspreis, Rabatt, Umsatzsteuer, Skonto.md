@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto
 
-Ziel: Den Bezugspreis eines Angebots berechnen, eine Rechnung lesen, prüfen und nachrechnen und den Skontobetrag bestimmen.
+Ziel: Den Bezugspreis eines Angebots und einen Verkaufspreis berechnen, eine Rechnung lesen, prüfen und nachrechnen und den Skontobetrag bestimmen.
 
 Das muss ich können:
 
@@ -185,21 +185,39 @@ Eine Rechnung von Betrieb zu Betrieb muss bestimmte Angaben enthalten. Fehlt ein
 **Keine** Pflicht sind z. B. IBAN, GiroCode, Telefonnummer und Unterschrift. Auf Rechnungen bis 250 € brutto genügen weniger Angaben.
 Gefragt war das in den elf Prüfungen noch nicht. Im Anhang des Katalogs steht aber eine Musterrechnung, und in 2025H ging es fast eine ganze Aufgabe lang um eine Rechnung.
 Typischer Fehler: die Bankverbindung als Pflichtangabe nennen.
+### K10 – Verkaufspreis mit Zuschlägen berechnen (Stufe 3 Anwenden)
+Du kannst aus dem Bezugspreis oder den Einzelkosten die Selbstkosten, den Nettoverkaufspreis und den Bruttoverkaufspreis berechnen.
+
+Erklärung:
+Du rechnest von oben nach unten. Die Prozentsätze stehen in der Aufgabe.
+- Bezugspreis: 400 €
+- + 40 % Handlungskosten (Miete, Löhne): 400 € × 1,40 = 560 € **Selbstkosten**
+- + 5 % Gewinn: 560 € × 1,05 = 588 € **Barverkaufspreis**
+- + 2 % Kundenskonto: 588 € ÷ 0,98 = 600 € **Nettoverkaufspreis**
+- + 19 % Umsatzsteuer: 600 € × 1,19 = 714 € **Bruttoverkaufspreis**
+**Warum teilen?** Der Kunde zieht seine 2 % von den 600 € ab. Also sind 600 € die 100 %, und 588 € sind nur 98 % davon. Mit 588 € × 1,02 = 599,76 € bliebe nach dem Abzug zu wenig übrig.
+Ohne Skonto lässt du die Zeile weg. Bei einer eigenen Leistung beginnst du mit den **Einzelkosten**, z. B. Material und Arbeitszeit. Der erste Zuschlag heißt dann oft Gemeinkosten.
+Der Katalog nennt nur die Vorkalkulation, gefragt war dieses Schema noch nie.
+Typischer Fehler: den Gewinn vom Bezugspreis rechnen. Er kommt auf die Selbstkosten.
 
 ## Lehrnotiz: Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto
 
 **Aufteilung:**
 - Angebot: K1, K2 – danach ist eine Pause möglich
+- Verkaufspreis: K10, einmal vormachen, einmal mit neuen Zahlen selbst rechnen lassen. Er baut auf dem Bezugspreis auf.
 - Rechnung rechnen: K3, K4
 - Rechnung lesen und prüfen: K5, K6
 - Kurzes Wissen: K7, K8, K9
 - Zum Schluss eine selbst gestellte Rechnung mit drei Positionen und zwei Steuersätzen, an der ich alles übe
 
-**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 10 Punkte für den Bezugspreis, 2025H 19 Punkte für sechs Teilaufgaben zu einer Rechnung. Den Bezugspreis braucht man auch in 2022H beim Angebotsvergleich mit Punkten, brutto mit 19 % in 2024H bei einer Kostenrechnung. Alle Aussagen außer K9 kamen vor.
+**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 10 Punkte für den Bezugspreis, 2025H 19 Punkte für sechs Teilaufgaben zu einer Rechnung. Den Bezugspreis braucht man auch in 2022H beim Angebotsvergleich mit Punkten, brutto mit 19 % in 2024H bei einer Kostenrechnung. Alle Aussagen außer K9 und K10 kamen vor. Zu K10 nennt der Katalog die Vorkalkulation.
 
 **Kerngedanken:**
 - Es gibt zwei verschiedene Rechenwege, die leicht verwechselt werden: Im Angebotsvergleich zieht man Skonto vom Zieleinkaufspreis ab und zählt den Transport dazu. Auf der Rechnung kommt erst die Steuer dazu, dann wird Skonto vom Bruttobetrag abgezogen.
 - Ob es einen Rabatt gibt, steht schon beim Kauf fest, egal wann man zahlt. Skonto gibt es nur, wenn man schnell zahlt. Daraus folgt die Reihenfolge Rabatt, dann Skonto.
+- K10: Jeder Zuschlag bezieht sich auf die Zeile direkt darüber. Nur beim Skonto ist es umgekehrt, der Prozentsatz gehört zum neuen, höheren Preis. Probe: Zieh das Skonto vom Nettoverkaufspreis wieder ab, es muss der Barverkaufspreis herauskommen, hier 600 € − 12 € = 588 €. In Wirklichkeit zieht der Kunde das Skonto vom Bruttobetrag ab, das ergibt dasselbe Verhältnis.
+- Im Einkauf wird Skonto malgenommen (× 0,02), im Verkauf wird geteilt (÷ 0,98). Stell beides einmal nebeneinander.
+- Der Nettoverkaufspreis heißt mit Skonto auch Zielverkaufspreis. Das muss der Lernende nicht wissen.
 - Bei den Lieferbedingungen hilft ein Strich mit vier Punkten: Verkäufer, Verladestation, Entladestation, Käufer. Dann markieren, bis wohin der Verkäufer zahlt.
 - Zahlungsverzug, Mahnung und Mängel gehören nicht hierher, sondern zu den Vertragsstörungen. Digitale Rechnungen und ihre Vor- und Nachteile sind ein eigenes Thema.
 
@@ -211,6 +229,7 @@ Typischer Fehler: die Bankverbindung als Pflichtangabe nennen.
 **Fallen:**
 - Skonto vom Listenpreis statt vom Zieleinkaufspreis gerechnet.
 - Bezugskosten abgezogen statt dazugezählt.
+- Beim Verkaufspreis alle Prozentsätze addiert und auf einmal aufgeschlagen, den Gewinn vom Bezugspreis gerechnet oder beim Kundenskonto × 1,02 gerechnet.
 - Kosten je 100 Stück als Kosten je Stück eingesetzt.
 - „Frachtfrei“ mit „frei Haus“ verwechselt.
 - Bei der Rechnungsprüfung den Rechnungskopf geprüft, obwohl nach den Positionen gefragt ist.
@@ -219,5 +238,6 @@ Typischer Fehler: die Bankverbindung als Pflichtangabe nennen.
 
 **Antwort bewerten:**
 - Beim Bezugspreis jedes Feld einzeln werten. Eine Abweichung um einen Cent kommt vom Runden; verlange dann, dass jede Zeile auf Cent gerundet wird.
+- Beim Verkaufspreis gibt ein Folgefehler nur einmal Abzug. Prüf jede Zeile mit dem Ergebnis, das der Lernende davor hatte.
 - Bei „beschreiben“ muss bei jeder Kontrolle stehen, womit verglichen oder woran geprüft wird.
 - Bei Rabatten zählt jeder nachvollziehbare Grund, nur schnelles Zahlen nicht.

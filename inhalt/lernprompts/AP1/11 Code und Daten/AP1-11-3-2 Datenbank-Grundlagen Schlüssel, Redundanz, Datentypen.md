@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Datenbank-Grundlagen: Schlüssel, Redundanz, Datentypen
 
-Ziel: Primär- und Fremdschlüssel, Redundanz und den Vorteil verknüpfter Tabellen beschreiben, für Attribute den passenden Datentyp mit Begründung wählen und die Schritte des Datenbankentwurfs ordnen.
+Ziel: Primär- und Fremdschlüssel, Redundanz und den Vorteil verknüpfter Tabellen beschreiben, eine n:m-Beziehung in Tabellen umsetzen, für Attribute den passenden Datentyp mit Begründung wählen und die Schritte des Datenbankentwurfs ordnen.
 
 Das muss ich können:
 
@@ -102,20 +102,37 @@ Es geht vom Groben zum Genauen, wie beim Hausbau: erst Wünsche, dann Skizze, da
 Merkhilfe für die Mitte: **K-L-V-P**, also Konzept, Logik, Verteilung, Physik.
 Das kam einmal dran (2023H, 3 Punkte, je Feld ein halber), noch nach dem alten Katalog. Ob es wiederkommt, ist unsicher.
 Typischer Fehler: logisch vor konzeptionell setzen. Erst das Bild, dann die Tabellen.
+### K6 – n:m mit einer Zwischentabelle auflösen (Stufe 3 Anwenden)
+Du kannst eine n:m-Beziehung mit einer Zwischentabelle in Tabellen umsetzen und die Schlüssel dazu angeben.
+
+Erklärung:
+Eine Band spielt auf vielen Festivals, auf jedem Festival spielen viele Bands. Das ist **n:m**. In ein Feld gehört nur ein Wert. Eine Liste aller Festivals passt also nicht in die Tabelle Band. Deshalb legst du eine dritte Tabelle an, die **Zwischentabelle**:
+- Band: `BandNr`, Name
+- Festival: `FestivalNr`, Ort
+- Auftritt: `BandNr`, `FestivalNr`, Gage
+Für die Zwischentabelle gilt:
+- Die Primärschlüssel beider Tabellen stehen dort als **Fremdschlüssel**.
+- **Zusammen** sind sie der Primärschlüssel. Jedes Paar kommt also nur einmal vor.
+- Angaben zur Beziehung stehen auch dort. Die Gage hängt von Band **und** Festival ab.
+Aus n:m werden so zwei 1:n-Beziehungen.
+n:m im ER-Modell kam 2025H und 2026F dran, direkt nach den Tabellen dazu hat noch keine Prüfung gefragt.
+Typischer Fehler: `FestivalNr` in die Tabelle Band schreiben. Dann hätte jede Band nur ein Festival.
 
 ## Lehrnotiz: Datenbank-Grundlagen: Schlüssel, Redundanz, Datentypen
 
 **Aufteilung:**
 - Schlüssel, Redundanz und warum man Tabellen verknüpft: K1, K2, K3 – die drei hängen zusammen, danach ist eine Pause möglich
+- Zwischentabelle: K6, gleich nach den Schlüsseln. Vom ER-Modell ausgehen, das der Lernende schon kennt.
 - Datentypen: K4
 - Schritte des Datenbankentwurfs: K5, kurz zum Schluss
 
-**Schon geprüft:** In 4 von 11 Prüfungen: 2023H (K5, 3 Punkte), 2025F (K2, 4 Punkte), 2025H (K1 mit 4 und K3 mit 2 Punkten), 2026H (K4, 3 Punkte). K5 stammt aus der Zeit vor dem neuen Katalog; ob es wiederkommt, ist unsicher.
+**Schon geprüft:** In 4 von 11 Prüfungen: 2023H (K5, 3 Punkte), 2025F (K2, 4 Punkte), 2025H (K1 mit 4 und K3 mit 2 Punkten), 2026H (K4, 3 Punkte). K5 stammt aus der Zeit vor dem neuen Katalog; ob es wiederkommt, ist unsicher. K6 kam noch nie dran. Der Katalog nennt nur Grundlagen relationaler Datenbanken, die Lösung zu 2025H lässt im ER-Modell statt der Raute auch die Zwischentabelle gelten.
 
 **Kerngedanken:**
 - Redundanz ist das Problem, verknüpfte Tabellen sind die Lösung, der Fremdschlüssel ist das Werkzeug dafür.
 - Eindeutig muss der Wert nur dort sein, wo er Primärschlüssel ist. Als Fremdschlüssel darf er beliebig oft vorkommen.
 - Der Fremdschlüssel steht in der Tabelle, von der es viele zu einem Partner gibt: viele Ausleihen zu einem Buch, also steht die Buchnummer bei der Ausleihe.
+- K6: Der Name der Zwischentabelle ist frei. Gut ist ein Wort für das, was zwischen beiden passiert, z. B. Auftritt. Kann dasselbe Paar mehrmals vorkommen, z. B. dieselbe Band in zwei Jahren, gehört ein Datum zum Schlüssel, oder die Tabelle bekommt eine eigene Nummer.
 - Beim Datentyp zählt der Zweck: Wird gerechnet, sortiert oder nur angezeigt?
 - Primärschlüssel festlegen und im ER-Modell unterstreichen gehört zum Thema ER-Modell. SQL gehört nicht mehr in die AP1, auch wenn ältere Prüfungen es noch enthalten.
 
@@ -128,6 +145,7 @@ Typischer Fehler: logisch vor konzeptionell setzen. Erst das Bild, dann die Tabe
 **Fallen:**
 - Primärschlüssel mit „der wichtigste Wert“ erklären, ohne das Wort eindeutig.
 - Den Fremdschlüssel in die falsche Tabelle setzen oder einen mehrfach vorkommenden Fremdschlüsselwert für einen Fehler halten.
+- Bei n:m einen Fremdschlüssel in eine der beiden Tabellen setzen, wie bei 1:n, oder nur „Zwischentabelle“ schreiben, ohne die Schlüssel zu nennen.
 - Redundanz mit falschen Daten gleichsetzen oder nur „braucht mehr Speicher“ schreiben. Das stimmt zwar, der Widerspruch ist aber das größere Problem.
 - Beim Problem nur ein Stichwort hinschreiben, obwohl „beschreiben“ verlangt ist.
 - Einen Wert für eine Zahl halten, weil er nur aus Ziffern besteht (Postleitzahl, Telefonnummer, Kundennummer mit führenden Nullen).
@@ -135,5 +153,6 @@ Typischer Fehler: logisch vor konzeptionell setzen. Erst das Bild, dann die Tabe
 
 **Antwort bewerten:**
 - Bei Fragen zu 2 Punkten verlange einen ganzen Satz mit dem Kern: „eindeutig“ beim Primärschlüssel, „verweist auf den Primärschlüssel einer anderen Tabelle“ beim Fremdschlüssel, „mehrfach“ bei der Redundanz.
+- Bei der Zwischentabelle verlange drei Dinge: eigene Tabelle, beide Schlüssel als Fremdschlüssel, Primärschlüssel genannt.
 - Beim Datentyp zählt eine andere Wahl auch, wenn die Begründung sie trägt, z. B. CHAR statt VARCHAR oder DATETIME statt DATE. Eine Postleitzahl als INTEGER ist falsch.
 - Die Schreibweise der Typen ist je nach Datenbank verschieden: INT und INTEGER, TEXT und VARCHAR, NUMERIC und DECIMAL.

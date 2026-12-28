@@ -165,7 +165,7 @@ export default {
         {
           nr: 'c',
           punkte: 5,
-          sp: ['AP1-20-1-1'],
+          sp: ['AP1-12-2-1'],
           text: 'Blinkwerk verkauft der Freilichtbühne auch die Kassen-PCs. Der Bezugspreis für einen PC beträgt 640,00 €. Darauf rechnet Blinkwerk 25 % Handlungskosten. Auf die Selbstkosten kommen 12 % Gewinn. Der Umsatzsteuersatz beträgt 19 %.\n\nBerechnen Sie den Verkaufspreis für einen PC mit allen Zwischenergebnissen.',
           antwort: {
             art: 'tabelle',
@@ -187,7 +187,7 @@ export default {
         {
           nr: 'da',
           punkte: 2,
-          sp: ['AP1-20-1-1'],
+          sp: ['AP1-18-3-1'],
           text: 'Die Kassensoftware wird als Named-User-Lizenz oder als Concurrent-User-Lizenz angeboten.\n\nErläutern Sie den Unterschied zwischen den beiden Lizenzmodellen.',
           antwort: { art: 'text', zeilen: 4 },
           loesung: [
@@ -198,7 +198,7 @@ export default {
         {
           nr: 'db',
           punkte: 2,
-          sp: ['AP1-20-1-1'],
+          sp: ['AP1-18-3-1'],
           text: '24 Aushilfen wechseln sich an den fünf Kassenplätzen ab. Eine Named-User-Lizenz kostet 45,00 € je Saison, eine Concurrent-User-Lizenz 190,00 € je Saison.\n\nErmitteln Sie rechnerisch, welches Lizenzmodell für die Kasse günstiger ist.',
           antwort: { art: 'text', zeilen: 4 },
           loesung: [
@@ -591,7 +591,7 @@ export default {
         {
           nr: 'b',
           punkte: 3,
-          sp: ['AP1-20-1-1'],
+          sp: ['AP1-11-3-2'],
           text: 'Die Aushilfen werden für ihre Aufgaben geschult. In der relationalen Datenbank gibt es dafür die Tabellen Aushilfe (Primärschlüssel AushilfeNr) und Schulung (Primärschlüssel SchulungsNr). Eine Aushilfe besucht mehrere Schulungen, jede höchstens einmal. An einer Schulung nehmen mehrere Aushilfen teil. Zu jeder Teilnahme wird das Testergebnis gespeichert. Um beide Tabellen zu verknüpfen, wird eine weitere Tabelle gebraucht.\n\nGeben Sie für diese Tabelle einen passenden Namen und alle Spalten an. Kennzeichnen Sie Primärschlüssel mit PK und Fremdschlüssel mit FK.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [
@@ -675,7 +675,7 @@ export default {
         {
           nr: 'd',
           punkte: 6,
-          sp: ['AP1-20-1-1', 'AP1-11-1-2'],
+          sp: ['AP1-11-1-2'],
           text: 'Nach der Saison soll das Programm das Stück nennen, für das am meisten Karten verkauft wurden.\n\nSchreiben Sie dafür die Funktion `beliebtestesStueck` in Pseudocode. Sie bekommt zwei gleich lange Arrays. In `titel` stehen die Titel der Stücke, in `verkauft` die Zahl der verkauften Karten. Werte mit demselben Index gehören zusammen. Jedes Array hat mindestens ein Element, `länge(verkauft)` liefert die Anzahl. Die Funktion gibt den Titel des Stücks mit den meisten verkauften Karten zurück. Haben mehrere Stücke gleich viele, genügt eines davon.',
           vorgaben: [
             {

@@ -84,7 +84,6 @@ function WichtigkeitKlassen({ raum }) {
           <p class="gedaempft">
             {alte.length ? 'Geordnet' : 'Nummer 1 hilft dir in jeder Aufgabe. Die anderen sind geordnet'} nach den Punkten in den Prüfungen seit Frühjahr 2025. Was ein
             Thema voraussetzt, steht davor.
-            {!alte.length && neue.some((x) => !x.wichtig.x && x.wichtig.rang > 1) && ' Ganz hinten stehen Themen, die noch nie dran waren, aber kommen könnten.'}
           </p>
           <ol class="wichtigkeit__liste wichtigkeit__liste--nummern">
             {neue.map((x) => (
@@ -94,7 +93,7 @@ function WichtigkeitKlassen({ raum }) {
                     <span class="gedaempft tabellenziffern">{x.wichtig.rang}.</span> {x.titel}
                   </span>
                   <ZustandMarke stand={stand} id={x.id} />
-                  <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${zahl(x.punkteNeu)} P. seit 2025 · ${zahl(x.wichtig.punkte)} insgesamt` : x.wichtig.rang === 1 ? 'hilft in jeder Aufgabe' : 'noch nie dran'}</span>
+                  <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${zahl(x.punkteNeu)} P. seit 2025 · ${zahl(x.wichtig.punkte)} insgesamt` : x.wichtig.hinweis ? 'hilft in jeder Aufgabe' : 'noch nie dran'}</span>
                   <Icon name="arrow-right" groesse={13} />
                 </a>
               </li>

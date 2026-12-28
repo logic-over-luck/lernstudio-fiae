@@ -26,7 +26,7 @@ const mitFest = ['AP1', 'PB1', 'PB2', 'WISO'].filter((r) => alle.some((s) => s.r
 const ohneFest = ['PB1', 'PB2', 'WISO'].filter((r) => !mitFest.includes(r));
 
 test('Jeder Stichpunkt eines Raums mit festen Prompts hat genau seinen Prompt, Wort für Wort wie die Datei', () => {
-  assert.equal(ap1.length, 60);
+  assert.equal(ap1.length, 59);
   assert.ok(mitFest.includes('AP1'));
   for (const r of mitFest) {
     for (const sp of alle.filter((s) => s.raum === r)) {

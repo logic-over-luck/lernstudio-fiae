@@ -140,17 +140,6 @@ export const TRAINER = [
     ],
   },
   {
-    id: 'zusatz',
-    name: 'Extra (freiwillig)',
-    kurz: 'Extra',
-    icon: 'lightbulb',
-    text: 'Noch nie gefragt, aber möglich: nur, wenn alles andere sitzt',
-    modi: [
-      // Feste Aufgaben zum Bereich „Extra“ (trainer/feste/zusatz/); auch die Wiederholung über Aufgaben zieht daraus.
-      { id: 'extra', name: 'Extra', sp: ['AP1-20-1-1'] },
-    ],
-  },
-  {
     id: 'zahlen',
     name: 'Zahlen & IT-Rechnen',
     kurz: 'Zahlen',

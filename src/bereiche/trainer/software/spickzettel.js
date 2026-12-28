@@ -5,7 +5,7 @@ export const SPICKZETTEL = {
   softwarewahl:
     '- **Systemsoftware** lässt den Rechner laufen, **Anwendungssoftware** erledigt eine Aufgabe des Benutzers\n- **ERP** ganzer Betrieb, **CRM** Kunden, **SCM** Lieferkette\n- **Kriterien:** Anpassbarkeit, Wartbarkeit, Schnittstellen\n- **On-premises** = eigene Server im Betrieb. **SaaS** = Anwendung aus der Cloud, **DaaS** = ganzer Arbeitsplatz aus der Cloud\n- Bei einer Auswahl immer den Grund **aus dem Fall** dazuschreiben',
   betriebssystem:
-    '- **Schichten** von oben: Anwendung, Betriebssystem, UEFI/BIOS, Hardware\n- **Erst partitionieren** (Bereiche), **dann formatieren** (Dateisystem). Daten vorher sichern\n- **FAT32:** läuft fast überall, aber höchstens 4 GiB je Datei und keine Rechte\n- **Freigabe und NTFS:** Über das Netz zählt die strengere Berechtigung\n- **Gruppenrichtlinien:** zentral vorgegebene Einstellungen, Anwender können sie nicht ändern',
+    '- **Schichten** von oben: Anwendung, Betriebssystem, UEFI/BIOS, Hardware\n- **Erst partitionieren** (Bereiche), **dann formatieren** (Dateisystem). Daten vorher sichern\n- **Laufwerk größer als 2 TiB:** GPT statt MBR\n- **FAT32:** läuft fast überall, aber höchstens 4 GiB je Datei und keine Rechte\n- **Freigabe und NTFS:** Über das Netz zählt die strengere Berechtigung\n- **Gruppenrichtlinien:** zentral vorgegebene Einstellungen, Anwender können sie nicht ändern',
   serverdienste:
     '- Der **Client** fragt an, der **Server** antwortet. Das sind Rollen, keine Gerätearten\n- **DHCP** vergibt Adressen, **DNS** findet zu einem Namen die Adresse\n- **Domäne:** Konten, Rechte und Regeln an einer Stelle, geprüft vom **Domänencontroller**\n- **Remote-Desktop:** nie direkt aus dem Internet erreichbar machen, zuerst **VPN**',
   konsole:

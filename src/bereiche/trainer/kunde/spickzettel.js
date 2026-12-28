@@ -12,7 +12,7 @@ export const SPICKZETTEL = {
   betrieb:
     '- **Monopol** ein Anbieter, **Oligopol** wenige, **Polypol** viele\n- **Direkter Vertrieb:** ohne Händler dazwischen\n- **Ziele:** ökonomisch (Geld), ökologisch (Umwelt), sozial (Menschen)\n- **Einlinie** ein Vorgesetzter, **Mehrlinie** mehrere, **Matrix** Abteilung und Projekt zugleich\n- **Gewinn** = Umsatz − Kosten, **Wertschöpfung** = Leistung − Vorleistungen',
   lizenzen:
-    '- **Urheberrecht** entsteht von selbst, eine **Lizenz** erlaubt die Nutzung\n- **EULA:** Vertrag mit dem Endnutzer. **OEM:** zusammen mit einem Gerät verkauft\n- **GPL:** Copyleft (Verändertes wieder unter der GPL) und offener Quellcode mit vier Freiheiten\n- **Open Source** heißt nicht kostenlos',
+    '- **Urheberrecht** entsteht von selbst, eine **Lizenz** erlaubt die Nutzung\n- **EULA:** Vertrag mit dem Endnutzer. **OEM:** zusammen mit einem Gerät verkauft\n- **Named User:** alle Personen zählen. **Concurrent User:** nur, wer gleichzeitig arbeitet\n- **Nutzungsrecht:** einfach (andere auch) oder ausschließlich (nur du). Das Urheberrecht bleibt beim Urheber\n- **GPL:** Copyleft (Verändertes wieder unter der GPL) und offener Quellcode mit vier Freiheiten\n- **Open Source** heißt nicht kostenlos',
   vertraege:
     '- **Kaufvertrag:** Antrag und Annahme, auch durch Lieferung\n- **Werkvertrag:** ein Ergebnis ist geschuldet. **Dienstvertrag:** die Arbeit\n- **SLA:** Reaktionszeit, Verfügbarkeit, Servicezeit, mit Zahlen\n- **Im Vertragstext suchen:** Leistung, Termin, Entgelt, Sanktion',
   verzug:

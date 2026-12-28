@@ -2272,9 +2272,9 @@
     "raum": "AP1",
     "titel": "Partitionstabellen MBR gegen GPT",
     "text": "- **MBR** (Master Boot Record): höchstens **vier primäre Partitionen** – oder drei primäre und eine **erweiterte** Partition, die mehrere **logische Laufwerke** enthält –, Datenträger bis **2 TiB**. Älter, mit BIOS.\n- **GPT** (GUID Partition Table): sehr große Datenträger und viele Partitionen (**unter Windows bis zu 128**). Wird mit **UEFI** genutzt.\nBeispiel: Eine 4-TB-Festplatte muss mit GPT eingerichtet werden, sonst sind nur 2 TiB nutzbar.",
-    "thema": "AP1-20-1-1",
+    "thema": "AP1-16-2-1",
     "aus": "Installation und Einrichtung: BIOS/UEFI, Partitionieren, Formatieren, Dateisysteme FAT32, NTFS, APFS, ext4",
-    "grund": "Warum GPT statt MBR, steht in K6. Die Zahl der Partitionen war nie gefragt und steht nicht im AP1-Teil des Katalogs."
+    "grund": "Warum GPT statt MBR, steht in K9. Die Zahl der Partitionen war nie gefragt und steht nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-5-2-2-K9",
@@ -3739,9 +3739,9 @@
     "raum": "AP1",
     "titel": "Lizenzmodelle nach der Bindung",
     "text": "- **Node-locked:** an ein Gerät gebunden, oft über eine Hardware-Kennung. Passt für Spezialsoftware an einem festen Messplatz.\n- **Named User:** an eine Person gebunden; sie darf die Software auf Notebook, PC und Tablet nutzen. Passt, wenn feste Personen viel damit arbeiten.\n- **Floating / Concurrent:** Ein **Lizenzserver** gibt z. B. 10 Lizenzen an beliebige Nutzer aus – der elfte muss warten, bis jemand das Programm schließt. Passt, wenn viele ein Programm nur gelegentlich brauchen.\nBeispiel: 40 Konstrukteure nutzen ein CAD-Programm, aber nie mehr als 12 gleichzeitig → 12 Floating-Lizenzen statt 40 Named-User-Lizenzen.",
-    "thema": "AP1-20-1-1",
+    "thema": "AP1-18-3-1",
     "aus": "Lizenzvertrag und Abrechnungsmodelle: Kauf, Abonnement, Pay-per-Use",
-    "grund": "Named User und Concurrent User lernst du in K4. Die Bindung an ein Gerät (Node-locked) war nie gefragt und steht nicht im AP1-Teil des Katalogs."
+    "grund": "Named User und Concurrent User lernst du in K5. Die Bindung an ein Gerät (Node-locked) war nie gefragt und steht nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-3-4-3-K5",
