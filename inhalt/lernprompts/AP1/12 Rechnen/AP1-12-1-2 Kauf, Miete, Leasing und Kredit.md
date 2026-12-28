@@ -45,7 +45,7 @@ Erklärung:
 Merkhilfe: **Be**sitzer **be**nutzt.
 So ist es bei den drei Verträgen:
 - **Kauf:** Nach der Übergabe bist du beides. Ausnahme: Im Vertrag steht, dass die Ware dem Verkäufer gehört, bis alles bezahlt ist (Eigentumsvorbehalt).
-- **Miete:** Der Vermieter bleibt Eigentümer, der Mieter ist Besitzer.
+- **Miete (Mietvertrag):** Der Vermieter überlässt die Sache auf Zeit gegen Geld. Er bleibt Eigentümer, der Mieter ist Besitzer.
 - **Leasing:** Der **Leasinggeber** bleibt Eigentümer, der **Leasingnehmer** ist Besitzer.
 **Grundprinzip von Leasing:** Du darfst eine Sache für eine **vereinbarte Zeit** nutzen und zahlst dafür regelmäßig eine **Rate**. Beides steht in einem **Vertrag**.
 In 2023F gab es dafür 4 Punkte: 2 für die Nutzung auf Zeit per Vertrag, je 1 für Eigentümer und Besitzer. „Leasing ist wie Mieten“ reicht also nicht.
