@@ -81,7 +81,10 @@ function WichtigkeitKlassen({ raum }) {
       {neue.length > 0 && (
         <section class="flaeche flaeche--gross wichtigkeit__neu" aria-label="Neu gebaute Themen">
           <h2 class="hilfe-abschnitt__titel">{alte.length ? 'Zuerst: die neu gebauten Themen' : 'Alle Themen der Reihe nach'}</h2>
-          <p class="gedaempft">Geordnet nach den Punkten in den Prüfungen seit Frühjahr 2025. Was ein Thema voraussetzt, steht davor.</p>
+          <p class="gedaempft">
+            {alte.length ? 'Geordnet' : 'Nummer 1 hilft dir in jeder Aufgabe. Die anderen sind geordnet'} nach den Punkten in den Prüfungen seit Frühjahr 2025. Was ein
+            Thema voraussetzt, steht davor.
+          </p>
           <ol class="wichtigkeit__liste wichtigkeit__liste--nummern">
             {neue.map((x) => (
               <li key={x.id}>
@@ -90,7 +93,7 @@ function WichtigkeitKlassen({ raum }) {
                     <span class="gedaempft tabellenziffern">{x.wichtig.rang}.</span> {x.titel}
                   </span>
                   <ZustandMarke stand={stand} id={x.id} />
-                  <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${zahl(x.punkteNeu)} P. seit 2025 · ${zahl(x.wichtig.punkte)} insgesamt` : 'noch nie dran'}</span>
+                  <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${zahl(x.punkteNeu)} P. seit 2025 · ${zahl(x.wichtig.punkte)} insgesamt` : x.wichtig.hinweis ? 'hilft in jeder Aufgabe' : 'noch nie dran'}</span>
                   <Icon name="arrow-right" groesse={13} />
                 </a>
               </li>
@@ -140,7 +143,7 @@ function WichtigkeitKlassen({ raum }) {
         {alte.length === 0 && (
           <Abschnitt icon="layers" titel="Warum diese Reihenfolge">
             <p>
-              Vorn steht, was seit Frühjahr 2025 die meisten Punkte gebracht hat, denn seitdem gilt der neue Prüfungskatalog. Bei Gleichstand zählen die Punkte
+              Nach dem kurzen Einstieg steht vorn, was seit Frühjahr 2025 die meisten Punkte gebracht hat, denn seitdem gilt der neue Prüfungskatalog. Bei Gleichstand zählen die Punkte
               davor. Was du früh lernst, wiederholst du bis zur Prüfung am öftesten.
             </p>
             <p>
@@ -240,8 +243,8 @@ function WichtigkeitKlassen({ raum }) {
         <Abschnitt icon="info" titel="Woher die Zahlen kommen">
           <p>
             Grundlage sind die Teilaufgaben aus {w.n} ausgewerteten Prüfungen ({w.termine.length ? `${terminName(w.termine[0])} bis ${terminName(w.termine.at(-1))}` : '–'}) mit ihren
-            Punkten. Aufgaben, die laut aktuellem Katalog nicht mehr zu {r.name} gehören (z. B. SQL, RAID, Struktogramme), zählen nicht. Betrifft eine Aufgabe
-            mehrere Themen, werden ihre Punkte geteilt.
+            Punkten. Aufgaben, die laut aktuellem Katalog nicht mehr zu {r.name} gehören (z. B. SQL, RAID, Struktogramme), zählen nicht.{' '}
+            {alte.length ? 'Betrifft eine Aufgabe mehrere Themen, werden ihre Punkte geteilt.' : 'Jede Teilaufgabe zählt bei genau einem Thema.'}
           </p>
           <p>Kommt eine neue Prüfung dazu, wird alles neu gerechnet.</p>
         </Abschnitt>

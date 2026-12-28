@@ -193,6 +193,7 @@ export function stufenVerteilung(spListe, system = spListe[0]?.wichtig?.system ?
 // Wie oft geprüft, als Satz: „In 4 von 11 Prüfungen dran, zuletzt Frühjahr 2026“
 export function pruefungenText(w) {
   if (w.x) return `In ${w.x} von ${w.n} Prüfungen dran${w.nurStichwort ? ` (${w.nurStichwort} davon nur laut Themenliste)` : ''}, zuletzt ${terminName(w.zuletzt)}`;
+  if (w.hinweis) return w.hinweis.replace(/\.$/, '');
   return w.n ? `In keiner der ${w.n} ausgewerteten Prüfungen dran – kann trotzdem kommen` : 'Keine ausgewerteten Prüfungen';
 }
 

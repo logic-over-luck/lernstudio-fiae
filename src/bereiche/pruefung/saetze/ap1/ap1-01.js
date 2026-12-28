@@ -494,7 +494,7 @@ export default {
         {
           nr: 'f',
           punkte: 4,
-          sp: ['AP1-2-3-1', 'AP1-13-2-1'],
+          sp: ['AP1-19-1-3', 'AP1-13-2-1'],
           text: 'Der Hersteller des neuen NAS hat folgenden Sicherheitshinweis veröffentlicht. Nennen Sie vier empfohlene Maßnahmen auf Deutsch.',
           vorgaben: [
             {

@@ -62,9 +62,9 @@ Protokoll lässt sich nichts vergleichen. Modell und Stufe gleich lassen (Opus 5
   anderen Stichpunkts sind. Wird daraus in einer Sitzung eine Aufgabe (wie die Bauform bei AP1-4-1-2-K3 oder der
   „echte Takt“ bei K2), den Halbsatz in dieser einen Datei mit einem Verweis versehen, nicht den Regelblock ändern.
 
-## 6. Umbau der AP1: Die fertigen Bereiche werden erprobt (Branch `ap1-neu`)
+## 6. Umbau der AP1: gebaut, noch nicht erprobt (Branch `ap1-neu`)
 
-Der letzte Bereich („Prüfungstechnik und Englisch“, 3 Themen, `arbeit/ap1-neu/soll.txt`) fehlt noch. Ablauf und
+Alle neun Bereiche sind gebaut und geprüft (59 Themen). PB1, PB2 und WiSo sind noch im alten Zuschnitt. Ablauf und
 Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Lernen beobachten:
 
 - **Umfang:** Fehlt in einer Übung oder KI-Sitzung etwas, das der Stoff nicht erklärt? Dann Thema und Aussage notieren.
@@ -74,5 +74,7 @@ Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Le
   nach Thema zwei Wochen bis viereinhalb Monate („Kosten rechnen“, neun Aussagen). Deshalb liegen höchstens 21 Tage zwischen zwei Aufgaben,
   solange Nachweise fehlen (`STUFE_BIS_NACHWEIS` in `regeln.js`). Wer schneller will, startet in der Übersicht „Aufgaben“ selbst eine.
 - **KI-Zeilen:** Gibt die KI am Ende wirklich je Aussage eine Zeile aus, und wie streng ist sie bei „wackelt“?
-- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 56 neuen Lernprompts.
-- **Buchstellen** der 56 Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.
+- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 59 neuen Lernprompts.
+- **Buchstellen** der 59 Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.
+- **Herbst 2026** hat keine amtliche Lösung. Was darauf beruht, nach Erscheinen der Lösung vergleichen (vor allem Netzwerk AP1-14-3-1).
+- **Ohne Fundstelle** im Stoff: exFAT (AP1-16-2-1-K4). Kann sich ändern: EU-Energielabel für PCs (AP1-17-3-2-K3, Stand Ende 2026).

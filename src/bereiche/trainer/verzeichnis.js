@@ -127,6 +127,19 @@ export const TRAINER = [
     ],
   },
   {
+    id: 'pruefungstechnik',
+    name: 'Prüfungstechnik und Englisch',
+    kurz: 'Prüfungstechnik',
+    icon: 'graduation-cap',
+    text: 'Aufgaben genau lesen, Argumente zum Fall finden, englische Texte auswerten',
+    modi: [
+      // Feste Aufgaben zum Bereich „Prüfungstechnik und Englisch“ (trainer/feste/pruefungstechnik/); auch die Wiederholung über Aufgaben zieht daraus.
+      { id: 'operatoren', name: 'Aufgabe lesen', sp: ['AP1-19-1-1'] },
+      { id: 'argumente', name: 'Argumente finden', sp: ['AP1-19-1-2'] },
+      { id: 'englisch', name: 'Englische Texte', sp: ['AP1-19-1-3'] },
+    ],
+  },
+  {
     id: 'zahlen',
     name: 'Zahlen & IT-Rechnen',
     kurz: 'Zahlen',

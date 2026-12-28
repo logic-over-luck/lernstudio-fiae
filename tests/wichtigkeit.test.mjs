@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { ladeDaten } from '../tools/inhalt.mjs';
 import { baueIndex } from '../src/daten/index.js';
 import {
+  pruefungenText,
   STUFEN,
   stufeFuer,
   grenzenFuer,
@@ -183,29 +184,21 @@ test('Lernreihenfolge: Hand-Beispiel', () => {
   assert.deepEqual([...ws].sort((a, b) => b - a), ws);
 });
 
-test('Lernreihenfolge AP1: neu gebaute Themen vorn, dahinter A, B, C wie bisher, Rang lückenlos', () => {
+test('Lernreihenfolge AP1: alle Themen neu gebaut, Voraussetzungen davor, Rang lückenlos', () => {
   const alleSps = spIn('AP1');
   const neue = alleSps.filter((s) => s.aufgabenWdh);
-  const sps = alleSps.filter((s) => !s.aufgabenWdh);
-  assert.equal(neue.length, 56);
+  assert.equal(neue.length, 59);
   assert.ok(neue.every((s) => s.rang <= neue.length));
   // in den neuen Themen jede Voraussetzung vor ihrem Thema, und nach Punkten: das stärkste Thema zuerst
   for (const s of neue) for (const v of s.neu.bautAuf) if (index.sp.get(v).raum === 'AP1') assert.ok(index.sp.get(v).rang < s.rang, `${v} vor ${s.id}`);
-  for (const s of sps) {
-    if (['Rechnen', 'Zeichnen'].includes(s.art)) assert.equal(s.klasse, 'A', s.id);
-    if (s.klasse === 'B') assert.ok(s.punkte > 0, s.id);
-    if (s.klasse === 'C') assert.equal(s.punkte, 0, s.id);
-  }
+  assert.equal(neue.length, alleSps.length);
+  for (const s of neue) assert.equal(s.klasse, s.art === 'Wissen' ? 'B' : 'A', s.id);
   assert.deepEqual(alleSps.map((s) => s.rang).sort((a, b) => a - b), alleSps.map((_, i) => i + 1));
-  // A vor B vor C, und in A jede Voraussetzung vor ihrem Thema
-  const max = (k) => Math.max(...sps.filter((s) => s.klasse === k).map((s) => s.rang));
-  const min = (k) => Math.min(...sps.filter((s) => s.klasse === k).map((s) => s.rang));
-  assert.ok(max('A') < min('B') && max('B') < min('C'));
-  // Englisch als Fertigkeit in A, mit Hinweis
-  const engl = sps.find((s) => s.titel.startsWith('Englische Fachtexte'));
-  assert.equal(engl.klasse, 'A');
-  assert.equal(engl.wichtig.name, 'A · Grundlage');
-  assert.ok(engl.wichtig.hinweis);
+  // Vorn steht das Thema, das in jeder Aufgabe hilft, mit Hinweis statt „in keiner Prüfung dran“; danach das mit den meisten Punkten seit 2025
+  const [lesen, zweites] = [1, 2].map((n) => alleSps.find((s) => s.rang === n));
+  assert.ok(lesen.titel.startsWith('Aufgabe lesen'));
+  assert.equal(pruefungenText(lesen.wichtig), lesen.wichtig.hinweis.replace(/\.$/, ''));
+  assert.equal(zweites.punkteNeu, Math.max(...neue.map((s) => s.punkteNeu)));
   // „Heute im Fokus“ und Blöcke folgen dem Rang
   const bloecke = index.raeume.get('AP1').bloeckeListe;
   const erster = [...bloecke].sort((a, b) => blockWert(b, index).bester - blockWert(a, index).bester)[0];

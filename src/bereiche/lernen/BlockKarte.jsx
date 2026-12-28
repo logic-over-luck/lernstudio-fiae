@@ -300,7 +300,7 @@ function Wichtigkeit({ sp, raum }) {
         {pruefungenText(w)}
         {w.system === 'klassen' && w.punkte ? ` · ${punkteText(w)}` : ''}
       </span>
-      {w.hinweis && <span class="sp-wichtig__text sp-wichtig__hinweis">{w.hinweis}</span>}
+      {w.hinweis && w.x > 0 && <span class="sp-wichtig__text sp-wichtig__hinweis">{w.hinweis}</span>}
       {(w.quer ?? []).map((q) => (
         <Marke key={q.raum} ton="neutral" icon="arrow-left-right" tip={`Der Stoff kam auch in Prüfungen von ${q.name} vor: ${q.termine.map(terminName).join(', ')}. Das zählt nicht zur Stufe hier.`}>
           auch in {q.x} von {q.n} {q.name}

@@ -747,24 +747,6 @@
     "grund": "Der rechnerische Vergleich steht im Thema „Nutzwertanalyse“ in einem Satz. Als eigene Aufgabe kam er in keiner der elf Prüfungen vor."
   },
   {
-    "id": "AP1-3-2-2-K6",
-    "raum": "AP1",
-    "titel": "Gefahren zu hoher und zu niedriger Preise",
-    "text": "- **Preis zu hoch:** Die Kunden wandern zur Konkurrenz ab.\n- **Preis zu niedrig:** Die Kosten werden nicht gedeckt – das Unternehmen macht Verlust.",
-    "thema": "AP1-12-2-1",
-    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
-    "grund": "In 2023H stand die Antwort in einem englischen Text. Das übst du beim Thema „Englische Fachtexte verstehen“."
-  },
-  {
-    "id": "AP1-3-2-2-K7",
-    "raum": "AP1",
-    "titel": "Aspekte der Preisbestimmung aus einem Text",
-    "text": "Typische Aspekte, die in solchen Texten stehen:\n- **Kosten kalkulieren:** Der Preis muss die eigenen Kosten decken.\n- **Kunden kennen:** Was sind sie bereit zu zahlen?\n- **Markt beobachten:** Was verlangt die Konkurrenz?\n- **Preismodell wählen:** z. B. Festpreis, Preis je Nutzer, Abo.\nSuch im Text nach Sätzen, die zu diesen vier Punkten passen. In der Prüfung war der Text englisch, die Antworten waren auf Deutsch verlangt.",
-    "thema": "AP1-12-2-1",
-    "aus": "Quantitativer Angebotsvergleich und Preis-Leistungs-Verhältnis",
-    "grund": "In 2023H stand die Antwort in einem englischen Text. Das übst du beim Thema „Englische Fachtexte verstehen“."
-  },
-  {
     "id": "AP1-3-2-2-K8",
     "raum": "AP1",
     "titel": "Angebotsvergleich mit Nettopreisen wegen Vorsteuer",
@@ -3645,24 +3627,6 @@
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
   },
   {
-    "id": "AP1-2-4-1-K6",
-    "raum": "AP1",
-    "titel": "Vor- und Nachteile einer Maßnahme in Tabelle",
-    "text": "Lege eine Tabelle an: Zeilen wirtschaftlich und sozial, Spalten Vorteile und Nachteile.\nBeispiel **Homeoffice**:\n- wirtschaftlich +: weniger Bürofläche nötig\n- wirtschaftlich −: Kosten für Geräte und sichere Verbindung\n- sozial +: keine Fahrzeit, Familie und Beruf besser vereinbar\n- sozial −: weniger Kontakt zu Kollegen, Arbeit und Freizeit vermischen sich\nBeispiel **KI-Chatbot**: wirtschaftlich + Anfragen rund um die Uhr ohne Personal, − Einführung und Pflege kosten; sozial + Entlastung von Routinefragen, − Arbeitsplätze fallen weg, kein persönlicher Ansprechpartner.\nManche Argumente wirken doppelt, z. B. die Entlastung der Servicemitarbeiter (weniger Personalkosten und weniger Routine). Sie zählen in beiden Zeilen, wenn du die Zuordnung begründest.\nFragt die Aufgabe auch nach ökologischen Folgen, kommt eine dritte Zeile dazu, z. B. Stromverbrauch, Material und Entsorgung alter Geräte oder weniger Fahrten zur Arbeit.",
-    "thema": "AP1-18-2-2",
-    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
-    "grund": "Die Tabelle für einen Chatbot (2023F, 4 Punkte) steht bei S4-K5. Vor- und Nachteile von Homeoffice (2023H, 4 Punkte) gehören zur Prüfungstechnik, wo du Argumente zu einem Fall suchst."
-  },
-  {
-    "id": "AP1-2-4-1-K7",
-    "raum": "AP1",
-    "titel": "Wirtschaftliche Folgen einer Maßnahme",
-    "text": "Wirtschaftliche Folgen sind Auswirkungen auf **Kosten, Umsatz und Gewinn**:\n- Bessere Abläufe → weniger Arbeitszeit → **Kostensenkung**.\n- Imageschaden, z. B. nach einem Datenschutzvorfall → Kunden wandern ab → **Umsatzverlust**, dazu Kosten für die Aufarbeitung und mögliche Bußgelder.\nBeschreibe immer die Kette: Maßnahme → was passiert → Folge für Geld.",
-    "thema": "AP1-18-2-2",
-    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
-    "grund": "In 2026F waren zwei wirtschaftliche Vorteile und die Folge eines Imageverlusts gefragt (zusammen 4 Punkte). Das gehört zur Prüfungstechnik, wo du Argumente zu einem Fall suchst."
-  },
-  {
     "id": "AP1-2-4-1-K8",
     "raum": "AP1",
     "titel": "Vision, Mission und Werte im Leitbild",
@@ -4005,15 +3969,6 @@
     "grund": "Alle Rechte stehen in K2 und K3. Der Fixkauf, bei dem der Rücktritt ohne Frist möglich ist, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
   },
   {
-    "id": "AP1-3-3-3-K7",
-    "raum": "AP1",
-    "titel": "Folgen einer Vertragsstörung für den Lieferanten",
-    "text": "- **Imageverlust:** Der Kunde ist unzufrieden und erzählt es weiter.\n- **Weniger Folgeaufträge:** Der Kunde wählt beim nächsten Mal einen anderen Lieferanten.\n- Je nach Vertrag: **Konventionalstrafe** oder **Schadensersatz**.",
-    "thema": "AP1-18-3-3",
-    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
-    "grund": "Eine Folge des Imageverlusts war in 2026F gefragt (2 Punkte). Sie gehört zum Thema „Vor- und Nachteile und Argumente zu einem Fall finden“."
-  },
-  {
     "id": "AP1-3-3-3-K8",
     "raum": "AP1",
     "titel": "Gewährleistung, Garantie und Kulanz",
@@ -4066,5 +4021,32 @@
     "thema": "AP1-18-3-3",
     "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-3-1-K2",
+    "raum": "AP1",
+    "titel": "Englische Bezeichner und Kommentare im Skript",
+    "text": "Namen und Kommentare im Code verraten, was er tut:\n- `lockAccount` = Konto sperren, `// TODO` = noch zu erledigen.\nVergleichsoperatoren (z. B. in PowerShell):\n- `-lt` less than: kleiner als (<)\n- `-gt` greater than: größer als (>)\n- `-eq` equal: gleich\n- `-ne` not equal: ungleich\n- `-le` / `-ge` less/greater or equal: kleiner/größer gleich\nBeispiel: `if ($tries -gt 3) { lockAccount }` → mehr als drei Versuche: Konto sperren.\nIn der Prüfung steckte im Skript noch ein zweiter Fehler: ein falscher Faktor in der Prozentrechnung (`* 1000` statt `* 100`). Prüf also auch die Zahlen, nicht nur die Operatoren.",
+    "thema": "AP1-19-1-3",
+    "aus": "Englische Fachtexte verstehen",
+    "grund": "Englische Kommentare und die Vergleiche -gt, -lt und -eq stehen im Thema „Kommandozeile“. Die Zeichen -ne, -le und -ge standen in 2021H in der Anleitung dabei, auswendig musste man sie nicht wissen."
+  },
+  {
+    "id": "AP1-2-3-1-K3",
+    "raum": "AP1",
+    "titel": "Englische Fachbegriffe aus Technik und Geschäft",
+    "text": "**Sicherheit**\n- **vulnerability:** Schwachstelle, **unauthorized access:** unbefugter Zugriff\n- **firewall:** filtert Netzverkehr nach Regeln, **encryption:** Verschlüsselung\n- **update / patch:** Aktualisierung / Fehlerkorrektur, **backup:** Datensicherung\n- **threat / malware:** Bedrohung / Schadsoftware\n**Hardware, Netz und Datenblatt**\n- **power supply:** Netzteil, **hard drive:** Festplatte, **motherboard:** Hauptplatine\n- **wired / wireless:** kabelgebunden / kabellos, **bandwidth:** Bandbreite\n- **power consumption:** Leistungsaufnahme, **default:** Voreinstellung, **ingress protection:** Schutzart gegen Staub und Wasser, **operating temperature:** Betriebstemperatur\n**Daten und Betrieb**\n- **record:** Datensatz, **unique identifier:** eindeutiges Kennzeichen\n- **primary key / foreign key:** Primärschlüssel / Fremdschlüssel, **query:** Abfrage\n- **downtime:** Ausfallzeit, **redundancy:** Redundanz, **resilience:** Widerstandsfähigkeit\n**Geschäft**\n- **pricing model:** Preismodell, **subscription:** Abonnement\n- **restructure:** umstrukturieren, **subsequent:** nachfolgend",
+    "thema": "AP1-19-1-3",
+    "aus": "Englische Fachtexte verstehen",
+    "grund": "In K4 stehen nur Wörter, die in einer der elf Prüfungen vorkamen. Power supply, hard drive, encryption, bandwidth, subscription, ingress protection und operating temperature kamen dort nicht vor und stehen auch nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-3-1-K6",
+    "raum": "AP1",
+    "titel": "Englisches Datenblatt: Angaben für die Situation",
+    "text": "Frag: Was bedeutet die Angabe für **diesen** Einsatz?\n- **„operating temperature 0 °C to 40 °C“:** zulässige Betriebstemperatur – in einer ungeheizten Halle oder im Freien wird es im Winter kälter; dann braucht es ein Modell für einen erweiterten Temperaturbereich oder einen anderen Aufstellort.\n- **„IP65“ (ingress protection):** Schutzart – staubdicht und gegen Strahlwasser geschützt, also für draußen geeignet; „IP20“ heißt: nur für trockene Innenräume.\n- **„power consumption 40 W max.“:** Leistungsaufnahme – die Stromversorgung (Netzteil, Steckdose oder PoE, also Strom über das Netzwerkkabel) muss diese Leistung liefern können.\nBegründe, welche Variante zur Situation in der Aufgabe passt.",
+    "thema": "AP1-19-1-3",
+    "aus": "Englische Fachtexte verstehen",
+    "grund": "Wie du eine Angabe mit dem Fall vergleichst, steht in K3. Schutzart (IP65) und Betriebstemperatur waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
   }
 ]

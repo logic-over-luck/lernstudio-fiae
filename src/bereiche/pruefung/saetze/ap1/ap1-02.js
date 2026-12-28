@@ -286,7 +286,7 @@ export default {
         {
           nr: 'db',
           punkte: 4,
-          sp: ['AP1-2-3-1', 'AP1-13-3-3', 'AP1-16-1-1'],
+          sp: ['AP1-19-1-3', 'AP1-13-3-3', 'AP1-16-1-1'],
           text: 'Eine Mitarbeiterin des Onlineshops möchte die Kundendatei (Namen, Anschriften, bisherige Käufe) in die kostenlose Version eines KI-Chatdienstes hochladen, um daraus persönliche Werbe-E-Mails erstellen zu lassen. Sie lesen dazu die Nutzungsbedingungen des Dienstes.\n\nErläutern Sie anhand des Auszugs zwei Gründe, die gegen dieses Vorgehen sprechen.',
           vorgaben: [
             {

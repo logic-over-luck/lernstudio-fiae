@@ -126,15 +126,18 @@ BEREICHE = {
         merksatz='Fast die ganze AP1 ist neu gebaut. Nur „Englisch“ hat noch den alten Stand.',
     ),
     'Prüfungstechnik': dict(
-        id='AP1-19', titel='Prüfungstechnik und Englisch', basis='', nach='AP1-18',
+        id='AP1-19', titel='Prüfungstechnik und Englisch', basis='82b6d63de98ea022624fde384a61360d7300e226', nach='AP1-18',
         bloecke=[
             ('AP1-19-1', 'Aufgaben richtig lösen', 'Aufgaben genau lesen, Vor- und Nachteile zum Fall finden, englische Texte auswerten.', ['T1', 'T2', 'T3']),
         ],
         alt={'T1': [], 'T2': [], 'T3': ['2-3-1']},
         rest={},
         umbenannt={},
+        uebernommen={'AP1-3-3-3-K7': 'T2-K4', 'AP1-2-4-1-K7': 'T2-K4', 'AP1-2-4-1-K6': 'T2-K2', 'AP1-3-2-2-K6': 'T3-K2', 'AP1-3-2-2-K7': 'T3-K2'},
         rang='auto',
-        merksatz='Themen, die seit 2025 viele Punkte gebracht haben, stehen vorn. Was du dafür brauchst, kommt direkt davor.',
+        merksatz='Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben.',
+        vorn=['T1'],  # hat keine eigenen Punkte, hilft aber in jeder Aufgabe
+        prioHinweis={'T1': 'Eigene Aufgaben gibt es dazu nicht, du brauchst es aber in jeder Aufgabe.'},
     ),
 }
 STUFE = {1: 'Wiedergeben', 2: 'Verstehen', 3: 'Anwenden', 4: 'Beurteilen'}
@@ -144,7 +147,7 @@ aus = {a['id']: a for a in json.load(open(f'{A}/auswertung.json'))}
 TA = {t['id']: t for t in json.load(open(f'{A}/teilaufgaben.json'))}
 ID = {c: f'{b[0]}-{i + 1}' for B in BEREICHE.values() for b in B['bloecke'] for i, c in enumerate(b[3])}
 ID.update(C1='AP1-11-1-1', C2='AP1-11-1-2', C3='AP1-11-1-3', C4='AP1-11-2-1', C5='AP1-11-2-2', C6='AP1-11-2-3', C7='AP1-11-3-1', C8='AP1-11-3-2', C9='AP1-11-3-3')  # gebaut mit bau.py
-def auto_rang(gebaut):
+def auto_rang(gebaut, vorn=()):
     """Reihenfolge der neu gebauten Themen: Punkte seit 2025, dann Punkte davor; was ein Thema voraussetzt (BautAuf), kommt direkt davor"""
     th = {}; exec(open(f'{A}/themen.py', encoding='utf-8').read(), th)
     P = {t[0]: [0, 0] for t in th['TH']}
@@ -157,7 +160,7 @@ def auto_rang(gebaut):
         m = re.search(r'^BautAuf: (.*)$', open(f'{A}/themen/{c}.md', encoding='utf-8').read(), re.M)
         for v in re.findall(r'\b[A-Z]\d\b', m[1] if m else ''): rein(v, davor + (c,))
         folge.append(c)
-    for c in sorted(P, key=lambda c: (-P[c][0], -P[c][1])):
+    for c in [*vorn, *sorted(P, key=lambda c: (-P[c][0], -P[c][1]))]:
         if c in ID: rein(c)
     return folge
 bereich_von = {c: B for B in BEREICHE.values() for b in B['bloecke'] for c in b[3]}
@@ -453,9 +456,11 @@ def bauen(name):
             if t['nichtImBuch']:
                 n['nichtImBuch'] = t['nichtImBuch']
             neu[i] = dict(id=i, raum='AP1', ordner=B['id'], block=b[0], pos=pos + 1, titel=t['titel'], art=t['art'],
-                          koennen=[[f"{i}-{k['nr']}", k['satz']] for k in t['k']], gewicht=max(s['gewicht'] for s in vor), klasse=KLASSE[t['art']],
+                          koennen=[[f"{i}-{k['nr']}", k['satz']] for k in t['k']], gewicht=max((s['gewicht'] for s in vor), default=1), klasse=KLASSE[t['art']],
                           punkte=ganz(sum(TA[x]['punkte'] for x in ta)), punkteNeu=ganz(sum(TA[x]['punkte'] for x in ta if x[:4] >= '2025')), rang=0,
                           pruef=[[e, 1 if e >= '2025' else 0.6] for e in ex], ta=ta, quer=quer or None, gegen=t['gegen'], aufgabenWdh=True, neu=n)
+            if c in B.get('prioHinweis', {}):
+                neu[i]['prioHinweis'] = B['prioHinweis'][c]
             for k in t['k']:
                 for j, (vv, h) in enumerate(k['karten']):
                     karten.append(dict(id=f"{i}-{k['nr']}-{j + 1}", sp=i, k=f"{i}-{k['nr']}", v=vv, h=h))
@@ -467,7 +472,7 @@ def bauen(name):
     d['karten'] = [k for k in alteKarten if k['sp'] in fertige] + karten + [k for k in alteKarten if k['sp'] not in fertige]
     d['umleitung'] = {k: um.get(z, z) for k, z in um.items()}
     # Reihenfolge
-    folge = [ID.get(x, x) for x in (auto_rang({*fertige, *neu}) if B['rang'] == 'auto' else B['rang'])]
+    folge = [ID.get(x, x) for x in (auto_rang({*fertige, *neu}, B.get('vorn', ())) if B['rang'] == 'auto' else B['rang'])]
     assert sorted(folge) == sorted([*fertige, *neu]), 'rang: jedes neu gebaute Thema genau einmal'
     for i, x in enumerate(folge):
         d['stichpunkte'][x]['rang'] = i + 1

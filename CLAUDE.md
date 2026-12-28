@@ -7,7 +7,7 @@
   Es gibt keine weitere Quelle und keinen alten Stand. Beim Umbau der AP1 (seit 27.12.2026) kommen zwei Dinge dazu:
   `umleitung` in `AP1.json` (alte ID → neue ID) und `nachschlagewerk.json` (gestrichener Stoff), siehe „Umbau der AP1“.
 - **Lernprompts (alle vier Räume): `inhalt/lernprompts/<RAUM>/<Ordner>/`**, je Stichpunkt eine Datei `<ID> <Titel>.md`
-  (AP1 57, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
+  (AP1 59, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
   Drehbuch mehr). Der Build lädt sie über `tools/inhalt.mjs`;
   `src/bereiche/lernen/lernprompt-neu.js` wählt aus: neu lernen = feste Datei; abgehakt/Wiederholen = Kopf, Stoff und
   Lehrnotiz derselben Datei mit den Wiederholungs-Regeln aus `wiederholRegeln` (seit 12.11.2026; `lernprompt.js` ist
@@ -69,34 +69,33 @@
 
 ## Umbau der AP1 (seit 27.12.2026, Branch `ap1-neu`)
 
-Die AP1 wird bereichsweise neu zugeschnitten: weniger Themen, jede Aussage mit Fundstelle. `main` bleibt unverändert, bis
-Sebastian zustimmt. Fertig sind „Code und Daten“ (`AP1-11`, neun Themen), „Rechnen“ (`AP1-12`, sieben Themen), „Sicherheit und
-Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen), „Projekt und Qualität“ (`AP1-15`, sechs Themen), „Software und Betriebssystem“ (`AP1-16`, fünf Themen), „Hardware und Arbeitsplatz“ (`AP1-17`, sechs Themen) und „Kunde und Betrieb“ (`AP1-18`, acht Themen), erkennbar am Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in
-`arbeit/ap1-neu/`; **vor dem nächsten Bereich `arbeit/ap1-neu/LIESMICH.md` lesen**, dort steht der Ablauf.
+Die AP1 ist neu zugeschnitten: 59 statt 124 Themen, jede Aussage mit Fundstelle. Alle neun Bereiche sind fertig. `main` bleibt
+unverändert, bis Sebastian zustimmt. Die Bereiche: „Code und Daten“ (`AP1-11`, neun Themen), „Rechnen“ (`AP1-12`, sieben Themen), „Sicherheit und
+Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen), „Projekt und Qualität“ (`AP1-15`, sechs Themen), „Software und Betriebssystem“ (`AP1-16`, fünf Themen), „Hardware und Arbeitsplatz“ (`AP1-17`, sechs Themen), „Kunde und Betrieb“ (`AP1-18`, acht Themen) und „Prüfungstechnik und Englisch“ (`AP1-19`, drei Themen), erkennbar am Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in
+`arbeit/ap1-neu/`; der Ablauf steht in `arbeit/ap1-neu/LIESMICH.md` und taugt als Vorlage für PB1, PB2 und WiSo.
 
-- **Neue IDs:** Umgebaute Bereiche bekommen neue Ordnernummern ab 11 (geplant: 11 Code und Daten, 12 Rechnen, 13 Sicherheit,
-  14 Netzwerk, 15 Projekt, 16 Software, 17 Hardware, 18 Kunde und Betrieb, 19 Prüfungstechnik). So kann alter Lernstand
+- **Neue IDs:** Die umgebauten Bereiche haben die Ordnernummern 11 bis 19, die alten (1 bis 10) gibt es nicht mehr. So kann alter Lernstand
   nichts verfälschen; er wird für die AP1 nicht übernommen.
-- **Umleitung:** PB1, PB2, WiSo, Glossar und die alten AP1-Themen nennen weiter die alten IDs. `src/daten/umleitung.js`
+- **Umleitung:** PB1, PB2, WiSo und Glossar nennen weiter die alten IDs. `src/daten/umleitung.js`
   schreibt sie beim Laden um, auch in Texten und Lernprompts (Thema, Aussage oder ganzer Block wie `AP1-7-3`). Diese Dateien deshalb nicht von Hand anpassen.
 - **Nachschlagewerk:** Gestrichenes wird nicht gelöscht, sondern steht mit Grund in `inhalt/nachschlagewerk.json`
   (`id` = alte Können-ID, `thema` = neues Thema). Findbar über Strg K, die Lernplan-Suche und eine eigene Seite; keine Karten,
   kein Einfluss auf den Fortschritt.
-- **Bauen:** Quelle eines umgebauten Themas ist `inhalt/` wie bei allen anderen. `arbeit/ap1-neu/bau_bereich.py` baut einen neuen
-  Bereich aus `arbeit/ap1-neu/themen/` ein und lässt fertige Themen bis auf `rang` in Ruhe; nach Änderungen direkt in `inhalt/` für
-  diesen Bereich nicht noch einmal laufen lassen. `bau.py` (nur „Code und Daten“) ist gesperrt.
-- **Reihenfolge:** Umgebaute Themen stehen vorn (`rang`), geordnet nach Punkten seit 2025, Voraussetzungen davor. Für die
-  übrigen gilt weiter A vor B vor C. „Dein nächster Schritt“ folgt in der AP1 genau diesem `rang`, nicht mehr den Blöcken.
+- **Ändern:** Quelle ist `inhalt/` wie bei allen anderen. `arbeit/ap1-neu/bau_bereich.py` und `bau.py` haben die Bereiche aus
+  `arbeit/ap1-neu/themen/` eingebaut und dürfen für die AP1 nicht mehr laufen, sie würden spätere Änderungen überschreiben.
+- **Reihenfolge:** `rang`. Vorn steht „Aufgabe lesen und Punkte holen“ (`AP1-19-1-1`), es hat keine eigenen Punkte, hilft aber überall
+  (`prioHinweis`). Danach nach Punkten seit 2025, bei Gleichstand nach den Punkten davor, Voraussetzungen davor.
+  „Dein nächster Schritt“ folgt in der AP1 genau diesem `rang`, nicht mehr den Blöcken.
 - **Wiederholung über Aufgaben:** siehe „Lernkarten und Wiederholung“. Eine feste Aufgabe kommt nur hinein, wenn sie das Feld
   `k` mit den geprüften Aussagen hat (`src/bereiche/trainer/wiederholung.js`). Je Thema mindestens sechs, zusammen alle Aussagen
   (`tests/umbau.test.mjs`). Feste Aufgaben ohne Diagramm liegen in `src/bereiche/trainer/feste/`; Code mit Zahlenergebnis und jedes
   Zahlenfeld einer Rechenaufgabe brauchen `probe`, damit der Test nachrechnet. Die Aufgaben zu „Rechnen“ (`feste/rechnen/`) zeigt der
   Trainer „Rechnen wie in der Prüfung“ (Spickzettel in `trainer/rechnen/`), je Thema eine Übungsart; genauso die anderen
-  umgebauten Bereiche („Sicherheit …“, „Netzwerk …“, „Projekt …“, „Software …“, „Hardware …“, „Kunde & Betrieb wie in der Prüfung“), Aufgaben in `feste/<Bereich>/`. Zufallsaufgaben zu Adressen bleiben im Trainer „Subnetze“. Die Seite dazu ist für alle dieselbe: `trainer/rahmen/WieInDerPruefung.jsx`.
+  umgebauten Bereiche („Sicherheit …“, „Netzwerk …“, „Projekt …“, „Software …“, „Hardware …“, „Kunde & Betrieb wie in der Prüfung“, „Prüfungstechnik und Englisch“), Aufgaben in `feste/<Bereich>/`. Zufallsaufgaben zu Adressen bleiben im Trainer „Subnetze“. Die Seite dazu ist für alle dieselbe: `trainer/rahmen/WieInDerPruefung.jsx`.
 
 ## IDs
 
-- Stichpunkt `AP1-6-2-3` = Raum-Ordner-Block-Nummer. Können-Aussage `AP1-6-2-3-K1`. Karte `AP1-6-2-3-K1-2`.
+- Stichpunkt `AP1-14-2-3` = Raum-Ordner-Block-Nummer. Können-Aussage `AP1-14-2-3-K1`. Karte `AP1-14-2-3-K1-2`.
 - IDs nie umbenennen oder wiederverwenden, nur neue vergeben. Fällt eine ID weg, kommt sie in `umleitung`.
 - In Trainern steht `raum: ['AP2']` für „PB1 und PB2“ (siehe `src/bereiche/trainer/rahmen/raum.js`).
 
@@ -124,7 +123,7 @@ Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen)
   Nach Änderungen an `ta`, `art` oder `neu.bautAuf` neu laufen lassen. Ein Rückwärtstest über die
   Altprüfungen ergab: Nur „Rechnen und Zeichnen zuerst“ sagt die nächste Prüfung besser voraus als Zufall.
   `prioHinweis`: Satz am Stichpunkt.
-  Für umgebaute Themen gilt das Skript nicht: `rang` steht fest, `klasse` ist nur noch A = üben, B = Wissen.
+  **Seit dem Umbau gilt das Skript nicht mehr:** `rang` steht fest, `klasse` ist nur noch A = üben, B = Wissen, C gibt es nicht.
   Die App zeigt dann statt „Wichtigkeit“ die Seite „Lernreihenfolge“; `npm run pruefen` prüft die Regeln.
 - `neu.buch` (alle Räume; PB1, PB2 und WiSo am 10.11.2026 gegen den Buchtext geprüft): bis zu 3 Buchstellen `{buch, abschnitt, titel, von, bis}` (Bücher „IT-Berufe“, Hrsg. Gratzke:
   1 = Grundstufe LF 1–5, 2 = Fachstufe LF 6–9, 3 = Fachstufe LF 10–12; Druckseiten). `neu.nichtImBuch`: was in keinem
@@ -157,7 +156,7 @@ Weitere, die Konstanten stehen in `regeln.js`.
 
 ### Umgebaute Themen: gelernt, sitzt, Aufgaben, KI-Zeilen
 
-Alles rechnet `ableiten.js`, die Konstanten stehen in `regeln.js`. Gilt nur für Themen mit `aufgabenWdh`.
+Alles rechnet `ableiten.js`, die Konstanten stehen in `regeln.js`. Gilt nur für Themen mit `aufgabenWdh`, also für die ganze AP1.
 
 - **Gelernt** = abgehakt. **Sitzt** (seit 27.12.2026) = **jede** Aussage des Themas kam mindestens 7 Tage nach dem Abhaken in einer
   geschafften Aufgabe vor (ab 80 % der Punkte im ersten Versuch), und nichts wackelt mehr. Der Nachweis zählt je Aussage: Das Ereignis

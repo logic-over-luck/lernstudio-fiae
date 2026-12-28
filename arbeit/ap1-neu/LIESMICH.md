@@ -12,11 +12,12 @@
 | Software und Betriebssystem | S1 bis S5 | `AP1-16` | fertig, geprüft (28.12.2026) |
 | Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` | fertig, geprüft (28.12.2026) |
 | Kunde, Betrieb und Verträge | K1 bis K8 | `AP1-18` | fertig, geprüft (28.12.2026) |
-| Prüfungstechnik | T1 bis T3 | `AP1-19` geplant | offen |
+| Prüfungstechnik und Englisch | T1 bis T3 | `AP1-19` | fertig, geprüft (28.12.2026) |
 
-Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nach Sebastians Ja.
+Die AP1 ist damit fertig umgebaut, auf dem Branch `ap1-neu`. `main` erst nach Sebastians Ja. Alles Weitere hier ist Protokoll und
+Vorlage für PB1, PB2 und WiSo.
 
-## Was der nächste Chat wissen muss
+## Wie ein Bereich gebaut wird
 
 1. **Quellen holen.** Prüfungen und Katalog liegen auf Sebastians PC (`Desktop\00_quellen\pruefungen\ap1` und `Desktop\00_quellen\katalog`): um
    Lesezugriff bitten, nur die MD-Dateien lesen. Danach diesen Ordner nach `/home/claude/arbeit` kopieren und dort
@@ -25,15 +26,12 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 2. **Bauen mit `bau_bereich.py`**, nicht mit `bau.py` (gesperrt, würde „Code und Daten“ überschreiben). In `BEREICHE` einen Eintrag nach dem
    Vorbild „Rechnen“ ergänzen: `basis` = letzter Commit vor dem Bau, Blöcke, alte Themen, `rang` (`'auto'` rechnet die Reihenfolge
    aus Punkten und Voraussetzungen), `merksatz`. An fertigen Themen ändert das Skript nur `rang`. Solange im Bereich nichts von Hand geändert wurde, darf es mehrmals laufen.
-   Für „Rechnen“, „Sicherheit“, „Netzwerk“, „Software“, „Projekt“, „Hardware“ und „Kunde“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
+   Für „Rechnen“, „Sicherheit“, „Netzwerk“, „Software“, „Projekt“, „Hardware“, „Kunde“ und „Prüfungstechnik“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
    Ordner bekommt einen neuen Namen), `bloeckeUm` (Verweis auf einen ganzen alten Block), `uebernommen` (früher Gestrichenes kommt zurück).
    Danach `python3 test_zahlen.py ALT NEU` für die Anzahlen in den Tests.
-3. **Reste alter Themen.** Dieses alte Thema ist nur zum Teil verbraucht und steht verkleinert weiter im Lernplan:
-   - `AP1-3-3-1` „Kaufvertrag und Vertragsbestandteile“ → gehört zu **K6**
-   Wer K6 baut, nimmt es dort auf und leitet es um. So geht es auch mit neuen Fällen dieser Art: `rest` in `BEREICHE`, Text in
-   `reste_<Bereich>.json`.
-4. **Gestrichenes, das ein späteres Thema braucht** (steht im Nachschlagewerk): Zahlungsverzug (`AP1-3-1-4-K10`) → K7,
-   Lieferfähigkeit (`AP1-3-1-3-K13`) → K2, englischer Angebotstext (`AP1-3-2-2-K6`, `-K7`) → T3.
+3. **Reste alter Themen.** In der AP1 gibt es keine mehr. War ein altes Thema nur zum Teil verbraucht, stand es verkleinert weiter im
+   Lernplan: `rest` in `BEREICHE`, Text in `reste_<Bereich>.json`.
+4. **Gestrichenes, das ein späteres Thema braucht**, steht bis dahin im Nachschlagewerk und kommt mit `uebernommen` zurück.
 5. **Alte IDs im Code.** Nach dem Einbau stehen in Trainern, Probeprüfungen und Tests noch alte IDs. Suchen mit
    `grep -rnE "AP1-7-" src tests` (Beispiel Sicherheit) und umstellen: `trainer/verzeichnis.js`, Aufgabenlisten der Trainer,
    `pruefung/saetze/ap1/`, Tests. PB1, PB2, WiSo und fertige Lernprompts **nicht** anfassen, die laufen über die Umleitung.
@@ -124,5 +122,12 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 - 2023H-A2-f (kostenpflichtige Hotline begründen, 4 Punkte) zählt jetzt zu K2 statt zu K3, dort steht auch der Stoff
 - Zahlungsverzug (`AP1-3-1-4-K10`) ist aus dem Nachschlagewerk zurück (K7-K5). Lieferfähigkeit (`AP1-3-1-3-K13`) bleibt dort: nie gefragt, nicht im Katalog
 - 2026H (GPL) hat keine amtliche Lösung. Die Zuordnung Ursache → Maßnahme (K5-K2) und die Folgen der Schwachstellen (K3-K4) sind Denkhilfen, keine IHK-Vorgaben
+
+**„Prüfungstechnik“: Abweichungen von der Soll-Liste**
+
+- Die Einteilung nennen, beschreiben, erläutern, begründen (T1-K1) und die sechs Blickwinkel (T2-K1) sind aus Aufgaben und Lösungen abgelesen,
+  keine Vorgabe der IHK. So steht es auch in der Lehrnotiz
+- Homeoffice, wirtschaftliche Folgen und Imageschaden (`AP1-2-4-1-K6`, `-K7`, `AP1-3-3-3-K7`) sind aus dem Nachschlagewerk zurück (T2)
+- T1 hat keine eigene Prüfungsaufgabe und deshalb keine Punkte
 
 Die Aufträge und Skripte nennen Pfade der Arbeitsumgebung (`/home/claude/arbeit`).

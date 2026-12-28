@@ -1,0 +1,6 @@
+AP1-2-3-1-K1 -> K1 + K2
+AP1-2-3-1-K2 -> S2-K4 + nachschlagen | Englische Kommentare und die Vergleiche -gt, -lt und -eq stehen im Thema „Kommandozeile“. Die Zeichen -ne, -le und -ge standen in 2021H in der Anleitung dabei, auswendig musste man sie nicht wissen.
+AP1-2-3-1-K3 -> K4 + nachschlagen | In K4 stehen nur Wörter, die in einer der elf Prüfungen vorkamen. Power supply, hard drive, encryption, bandwidth, subscription, ingress protection und operating temperature kamen dort nicht vor und stehen auch nicht im AP1-Teil des Katalogs.
+AP1-2-3-1-K4 -> K2
+AP1-2-3-1-K5 -> R7-K4
+AP1-2-3-1-K6 -> K3 + nachschlagen | Wie du eine Angabe mit dem Fall vergleichst, steht in K3. Schutzart (IP65) und Betriebstemperatur waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.

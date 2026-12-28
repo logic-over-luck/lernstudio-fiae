@@ -2,7 +2,7 @@
   "raum": {
     "id": "AP1",
     "name": "AP1",
-    "merksatz": "Fast die ganze AP1 ist neu gebaut. Nur „Englisch“ hat noch den alten Stand.",
+    "merksatz": "Zuerst lernst du, wie man Aufgaben richtig liest. Danach stehen vorn die Themen, die seit 2025 viele Punkte gebracht haben.",
     "titel": "Einrichten eines IT-gestützten Arbeitsplatzes",
     "ordner": [
       {
@@ -271,15 +271,17 @@
         ]
       },
       {
-        "id": "AP1-2",
-        "titel": "Englisch",
+        "id": "AP1-19",
+        "titel": "Prüfungstechnik und Englisch",
         "bloecke": [
           {
-            "id": "AP1-2-3",
-            "titel": "Englische Texte",
-            "satz": "Englische Fachtexte lesen und auswerten.",
+            "id": "AP1-19-1",
+            "titel": "Aufgaben richtig lösen",
+            "satz": "Aufgaben genau lesen, Vor- und Nachteile zum Fall finden, englische Texte auswerten.",
             "sp": [
-              "AP1-2-3-1"
+              "AP1-19-1-1",
+              "AP1-19-1-2",
+              "AP1-19-1-3"
             ]
           }
         ]
@@ -370,7 +372,7 @@
       "klasse": "A",
       "punkte": 38,
       "punkteNeu": 32,
-      "rang": 1,
+      "rang": 2,
       "pruef": [
         [
           "2024H",
@@ -601,7 +603,7 @@
       "klasse": "A",
       "punkte": 19,
       "punkteNeu": 11,
-      "rang": 18,
+      "rang": 19,
       "pruef": [
         [
           "2021H",
@@ -797,7 +799,7 @@
       "klasse": "B",
       "punkte": 14,
       "punkteNeu": 8,
-      "rang": 24,
+      "rang": 26,
       "pruef": [
         [
           "2024H",
@@ -988,7 +990,7 @@
       "klasse": "A",
       "punkte": 18,
       "punkteNeu": 7,
-      "rang": 28,
+      "rang": 30,
       "pruef": [
         [
           "2023H",
@@ -1137,7 +1139,7 @@
       "klasse": "A",
       "punkte": 13,
       "punkteNeu": 5,
-      "rang": 30,
+      "rang": 32,
       "pruef": [
         [
           "2023F",
@@ -1284,7 +1286,7 @@
       "klasse": "A",
       "punkte": 9,
       "punkteNeu": 9,
-      "rang": 21,
+      "rang": 23,
       "pruef": [
         [
           "2025H",
@@ -1429,7 +1431,7 @@
       "klasse": "A",
       "punkte": 42,
       "punkteNeu": 25,
-      "rang": 2,
+      "rang": 3,
       "pruef": [
         [
           "2022H",
@@ -1617,7 +1619,7 @@
       "klasse": "B",
       "punkte": 16,
       "punkteNeu": 13,
-      "rang": 15,
+      "rang": 16,
       "pruef": [
         [
           "2023H",
@@ -1778,7 +1780,7 @@
       "klasse": "A",
       "punkte": 0,
       "punkteNeu": 0,
-      "rang": 56,
+      "rang": 59,
       "pruef": [],
       "ta": [],
       "quer": null,
@@ -1918,7 +1920,7 @@
       "klasse": "A",
       "punkte": 53,
       "punkteNeu": 15,
-      "rang": 10,
+      "rang": 11,
       "pruef": [
         [
           "2021H",
@@ -2186,7 +2188,7 @@
       "klasse": "A",
       "punkte": 29,
       "punkteNeu": 0,
-      "rang": 42,
+      "rang": 45,
       "pruef": [
         [
           "2023F",
@@ -2373,7 +2375,7 @@
       "klasse": "A",
       "punkte": 29,
       "punkteNeu": 19,
-      "rang": 4,
+      "rang": 5,
       "pruef": [
         [
           "2023F",
@@ -2569,7 +2571,7 @@
       "klasse": "A",
       "punkte": 48,
       "punkteNeu": 7,
-      "rang": 26,
+      "rang": 28,
       "pruef": [
         [
           "2022H",
@@ -2733,7 +2735,7 @@
       "klasse": "A",
       "punkte": 10,
       "punkteNeu": 3,
-      "rang": 6,
+      "rang": 7,
       "pruef": [
         [
           "2022F",
@@ -2914,7 +2916,7 @@
       "klasse": "A",
       "punkte": 39,
       "punkteNeu": 15,
-      "rang": 11,
+      "rang": 12,
       "pruef": [
         [
           "2022F",
@@ -3150,7 +3152,7 @@
       "klasse": "A",
       "punkte": 26,
       "punkteNeu": 9,
-      "rang": 19,
+      "rang": 20,
       "pruef": [
         [
           "2021H",
@@ -3338,7 +3340,7 @@
       "klasse": "A",
       "punkte": 23,
       "punkteNeu": 5,
-      "rang": 12,
+      "rang": 13,
       "pruef": [
         [
           "2021H",
@@ -3547,7 +3549,7 @@
       "klasse": "B",
       "punkte": 20,
       "punkteNeu": 11,
-      "rang": 17,
+      "rang": 18,
       "pruef": [
         [
           "2021H",
@@ -3730,7 +3732,7 @@
       "klasse": "B",
       "punkte": 24,
       "punkteNeu": 8,
-      "rang": 22,
+      "rang": 24,
       "pruef": [
         [
           "2021H",
@@ -3958,7 +3960,7 @@
       "klasse": "B",
       "punkte": 22,
       "punkteNeu": 14,
-      "rang": 13,
+      "rang": 14,
       "pruef": [
         [
           "2023H",
@@ -4164,7 +4166,7 @@
       "klasse": "B",
       "punkte": 12,
       "punkteNeu": 0,
-      "rang": 45,
+      "rang": 48,
       "pruef": [
         [
           "2021H",
@@ -4325,7 +4327,7 @@
       "klasse": "B",
       "punkte": 20,
       "punkteNeu": 2,
-      "rang": 36,
+      "rang": 39,
       "pruef": [
         [
           "2024F",
@@ -4479,7 +4481,7 @@
       "klasse": "B",
       "punkte": 26,
       "punkteNeu": 9,
-      "rang": 20,
+      "rang": 21,
       "pruef": [
         [
           "2023H",
@@ -4661,7 +4663,7 @@
       "klasse": "B",
       "punkte": 22,
       "punkteNeu": 14,
-      "rang": 14,
+      "rang": 15,
       "pruef": [
         [
           "2021H",
@@ -4892,7 +4894,7 @@
       "klasse": "A",
       "punkte": 21,
       "punkteNeu": 11,
-      "rang": 5,
+      "rang": 6,
       "pruef": [
         [
           "2022F",
@@ -5074,7 +5076,7 @@
       "klasse": "B",
       "punkte": 5,
       "punkteNeu": 0,
-      "rang": 50,
+      "rang": 53,
       "pruef": [
         [
           "2022F",
@@ -5228,7 +5230,7 @@
       "klasse": "B",
       "punkte": 7,
       "punkteNeu": 7,
-      "rang": 29,
+      "rang": 31,
       "pruef": [
         [
           "2026H",
@@ -5380,7 +5382,7 @@
       "klasse": "A",
       "punkte": 18,
       "punkteNeu": 11,
-      "rang": 7,
+      "rang": 8,
       "pruef": [
         [
           "2022F",
@@ -5582,7 +5584,7 @@
       "klasse": "A",
       "punkte": 30,
       "punkteNeu": 7,
-      "rang": 27,
+      "rang": 29,
       "pruef": [
         [
           "2022F",
@@ -5781,7 +5783,7 @@
       "klasse": "A",
       "punkte": 18,
       "punkteNeu": 0,
-      "rang": 44,
+      "rang": 47,
       "pruef": [
         [
           "2022F",
@@ -5973,7 +5975,7 @@
       "klasse": "A",
       "punkte": 36,
       "punkteNeu": 17,
-      "rang": 8,
+      "rang": 9,
       "pruef": [
         [
           "2022F",
@@ -6190,7 +6192,7 @@
       "klasse": "A",
       "punkte": 27,
       "punkteNeu": 23,
-      "rang": 3,
+      "rang": 4,
       "pruef": [
         [
           "2023F",
@@ -6401,7 +6403,7 @@
       "klasse": "B",
       "punkte": 6,
       "punkteNeu": 0,
-      "rang": 48,
+      "rang": 51,
       "pruef": [
         [
           "2022F",
@@ -6605,7 +6607,7 @@
       "klasse": "B",
       "punkte": 10,
       "punkteNeu": 2,
-      "rang": 38,
+      "rang": 41,
       "pruef": [
         [
           "2023F",
@@ -6794,7 +6796,7 @@
       "klasse": "B",
       "punkte": 0,
       "punkteNeu": 0,
-      "rang": 55,
+      "rang": 58,
       "pruef": [],
       "ta": [],
       "quer": null,
@@ -6905,7 +6907,7 @@
       "klasse": "A",
       "punkte": 0,
       "punkteNeu": 0,
-      "rang": 54,
+      "rang": 57,
       "pruef": [],
       "ta": [],
       "quer": null,
@@ -7023,7 +7025,7 @@
       "klasse": "A",
       "punkte": 15,
       "punkteNeu": 4,
-      "rang": 33,
+      "rang": 35,
       "pruef": [
         [
           "2021H",
@@ -7204,7 +7206,7 @@
       "klasse": "B",
       "punkte": 10,
       "punkteNeu": 4,
-      "rang": 34,
+      "rang": 37,
       "pruef": [
         [
           "2022H",
@@ -7351,7 +7353,7 @@
       "klasse": "A",
       "punkte": 33,
       "punkteNeu": 16,
-      "rang": 9,
+      "rang": 10,
       "pruef": [
         [
           "2021H",
@@ -7538,7 +7540,7 @@
       "klasse": "A",
       "punkte": 16,
       "punkteNeu": 4,
-      "rang": 32,
+      "rang": 34,
       "pruef": [
         [
           "2023H",
@@ -7706,7 +7708,7 @@
       "klasse": "B",
       "punkte": 0,
       "punkteNeu": 0,
-      "rang": 52,
+      "rang": 55,
       "pruef": [],
       "ta": [],
       "quer": null,
@@ -7840,7 +7842,7 @@
       "klasse": "B",
       "punkte": 0,
       "punkteNeu": 0,
-      "rang": 53,
+      "rang": 56,
       "pruef": [],
       "ta": [],
       "quer": null,
@@ -8009,7 +8011,7 @@
       "klasse": "B",
       "punkte": 23,
       "punkteNeu": 4,
-      "rang": 31,
+      "rang": 33,
       "pruef": [
         [
           "2022F",
@@ -8216,7 +8218,7 @@
       "klasse": "B",
       "punkte": 5,
       "punkteNeu": 0,
-      "rang": 49,
+      "rang": 52,
       "pruef": [
         [
           "2022F",
@@ -8334,7 +8336,7 @@
       "klasse": "B",
       "punkte": 23,
       "punkteNeu": 12,
-      "rang": 16,
+      "rang": 17,
       "pruef": [
         [
           "2022F",
@@ -8492,7 +8494,7 @@
       "klasse": "B",
       "punkte": 18,
       "punkteNeu": 2,
-      "rang": 37,
+      "rang": 40,
       "pruef": [
         [
           "2022H",
@@ -8710,7 +8712,7 @@
       "klasse": "B",
       "punkte": 8,
       "punkteNeu": 4,
-      "rang": 35,
+      "rang": 38,
       "pruef": [
         [
           "2023H",
@@ -8848,7 +8850,7 @@
       "klasse": "B",
       "punkte": 7,
       "punkteNeu": 0,
-      "rang": 47,
+      "rang": 50,
       "pruef": [
         [
           "2021H",
@@ -8975,7 +8977,7 @@
       "klasse": "B",
       "punkte": 26,
       "punkteNeu": 0,
-      "rang": 43,
+      "rang": 46,
       "pruef": [
         [
           "2021H",
@@ -9166,7 +9168,7 @@
       "klasse": "A",
       "punkte": 30,
       "punkteNeu": 0,
-      "rang": 41,
+      "rang": 44,
       "pruef": [
         [
           "2022F",
@@ -9371,7 +9373,7 @@
       "klasse": "B",
       "punkte": 10,
       "punkteNeu": 0,
-      "rang": 46,
+      "rang": 49,
       "pruef": [
         [
           "2021H",
@@ -9571,7 +9573,7 @@
       "klasse": "B",
       "punkte": 14,
       "punkteNeu": 8,
-      "rang": 23,
+      "rang": 25,
       "pruef": [
         [
           "2021H",
@@ -9739,7 +9741,7 @@
       "klasse": "B",
       "punkte": 2,
       "punkteNeu": 0,
-      "rang": 51,
+      "rang": 54,
       "pruef": [
         [
           "2022H",
@@ -9897,7 +9899,7 @@
       "klasse": "B",
       "punkte": 8,
       "punkteNeu": 8,
-      "rang": 25,
+      "rang": 27,
       "pruef": [
         [
           "2025F",
@@ -10030,7 +10032,7 @@
       "klasse": "B",
       "punkte": 7,
       "punkteNeu": 0,
-      "rang": 39,
+      "rang": 42,
       "pruef": [
         [
           "2022H",
@@ -10196,7 +10198,7 @@
       "klasse": "B",
       "punkte": 6,
       "punkteNeu": 2,
-      "rang": 40,
+      "rang": 43,
       "pruef": [
         [
           "2024F",
@@ -10312,50 +10314,265 @@
         ]
       }
     },
-    "AP1-2-3-1": {
-      "id": "AP1-2-3-1",
+    "AP1-19-1-1": {
+      "id": "AP1-19-1-1",
       "raum": "AP1",
-      "ordner": "AP1-2",
-      "block": "AP1-2-3",
+      "ordner": "AP1-19",
+      "block": "AP1-19-1",
       "pos": 1,
-      "titel": "Englische Fachtexte verstehen",
-      "art": "Wissen",
+      "titel": "Aufgabe lesen und Punkte holen: Operatoren, Folgefehler, Ersatzwert",
+      "art": "Schreiben",
       "koennen": [
         [
-          "AP1-2-3-1-K1",
-          "Du kannst aus einem englischen Fachtext – auch einem Absatz von mehreren Sätzen oder einer Datenblatt-Tabelle, zu Themen aus allen Fachgebieten wie Datenbanken, Veränderungsprozessen oder KI – die gefragten Informationen herausziehen und auf Deutsch nennen, zum Beispiel Sicherheitsmaßnahmen oder Lösungen gegen Ausfallzeiten."
+          "AP1-19-1-1-K1",
+          "Du kannst am Arbeitswort erkennen, ob ein Stichwort genügt, ein ganzer Satz verlangt ist oder auch das Warum dazugehört."
         ],
         [
-          "AP1-2-3-1-K2",
-          "Du kannst englische Bezeichner, Kommentare und Befehlsbeschreibungen in einem Skript interpretieren, zum Beispiel -lt als „less than“."
+          "AP1-19-1-1-K2",
+          "Du kannst aus Anzahl, Punkten und Schreibzeilen ablesen, wie viel eine Aufgabe verlangt."
         ],
         [
-          "AP1-2-3-1-K3",
-          "Du kannst die deutsche Bedeutung gängiger englischer Fachbegriffe aus Hardware, Netzwerk, IT-Sicherheit, Datenblättern, Datenbanken, Betrieb und Geschäftsleben nennen, zum Beispiel firewall, vulnerability, backup, unauthorized access, power consumption, default, record, primary key, query, redundancy, downtime, pricing model."
+          "AP1-19-1-1-K3",
+          "Du kannst mit einem Ersatzwert oder deinem eigenen Ergebnis weiterrechnen und den Rechenweg vollständig hinschreiben."
         ],
         [
-          "AP1-2-3-1-K4",
-          "Du kannst den Sinn eines englischen Satzes oder kurzen Absatzes auf Deutsch erläutern, ohne Wort für Wort vorzugehen."
+          "AP1-19-1-1-K4",
+          "Du kannst Rundungsvorgaben unterscheiden und jedes Ergebnis mit der verlangten Einheit angeben."
+        ]
+      ],
+      "gewicht": 1,
+      "klasse": "A",
+      "punkte": 0,
+      "punkteNeu": 0,
+      "rang": 1,
+      "pruef": [],
+      "ta": [],
+      "quer": null,
+      "gegen": [],
+      "aufgabenWdh": true,
+      "neu": {
+        "ziel": "Am Arbeitswort, an der Anzahl, den Punkten und den Schreibzeilen erkennen, wie viel verlangt ist, mit einem Ersatzwert weiterrechnen und jedes Ergebnis richtig gerundet mit Einheit angeben.",
+        "hinweis": "Eigene Aufgaben gibt es dazu in der Prüfung nicht, du brauchst es in jeder Aufgabe. Wie du Datenmengen, Kosten und Skonto rechnest, lernst du bei „Datenmengen und Übertragungszeit“, „Kosten rechnen“ und „Angebot und Rechnung“. Hier sind die Rechnungen absichtlich leicht.",
+        "kurz": "**Du weißt es, und trotzdem fehlen Punkte?** Dann war die Antwort oft zu kurz, die Einheit fehlte, oder Teil b) blieb leer, weil a) nicht geklappt hat. „Nennen“ stand in 76 und „beschreiben“ in 60 der 306 Teilaufgaben aus elf Prüfungen. Hier übst du, was hinter solchen Wörtern steckt.",
+        "bautAuf": [],
+        "koennen": [
+          {
+            "id": "AP1-19-1-1-K1",
+            "kurz": "Nennen, beschreiben, erläutern, begründen",
+            "stufe": 2,
+            "herkunft": [
+              "beleg:2025F-A1-eb",
+              "beleg:2025H-A1-eb",
+              "beleg:2026H-A4-c"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Das Arbeitswort (Operator) sagt, wie tief die Antwort geht. Beispiel: Im Treppenhaus soll Strom gespart werden.\n- **nennen**, benennen, angeben: ein klares Stichwort. „Bewegungsmelder“ (Ausnahme: „Geben Sie eine **Begründung** an“ heißt begründen.)\n- **beschreiben:** ganzer Satz. Was ist es, was passiert? „Ein Bewegungsmelder schaltet das Licht nur ein, wenn jemand kommt.“ Gibt die Aufgabe die Form vor, gilt die: Bei „in Stichpunkten“ (2022H, 2024H) genügen knappe Stichpunkte, bei „in ganzen Sätzen“ (2023H) nicht.\n- **erläutern**, erklären: Aussage **plus Warum oder Folge**. „Das Licht brennt nur, wenn jemand da ist. Deshalb sinkt der Stromverbrauch.“\n- **begründen:** der Grund für eine Aussage oder Entscheidung. „Ich wähle den Bewegungsmelder, weil das Licht sonst die ganze Nacht brennt.“\nGeht es um Gründe, Maßnahmen oder Vor- und Nachteile, prüf bei den letzten beiden: Steht **weil**, **deshalb** oder **dadurch** da?\nGeht es um einen **Begriff** oder einen **Unterschied** („Erläutern Sie den Unterschied …“), sag, was es ist und wie es arbeitet, beim Unterschied zu beiden Seiten.\nEine amtliche Liste gibt es in den Prüfungen nicht. Die Korrekturhinweise sagen nur, dass diese Wörter verschieden viel verlangen. Im Zweifel häng die Folge an.\nTypischer Fehler: bei „erläutern“ nach dem Stichwort aufhören.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-1-K2",
+            "kurz": "Anzahl, Punkte und Zeilen lesen",
+            "stufe": 3,
+            "herkunft": [
+              "beleg:2026F-A1-aa",
+              "beleg:2025H-A1-b"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Drei Angaben helfen dir:\n1. **Anzahl:** „Beschreiben Sie **zwei** …“ heißt zwei verschiedene Antworten.\n2. **Punkte durch Anzahl:** 1 Punkt je Antwort heißt bei „nennen“ ein Stichwort. Steht „beschreiben“ oder „erläutern“ da, schreib auch für 1 Punkt einen kurzen Satz (2024F: drei Empfehlungen erläutern, 3 Punkte, vier Zeilen). 2 Punkte heißen meist ganzer Satz mit Folge, Zweck oder genauer Angabe. Bei 3 oder 4 Punkten für eine Antwort schreib zwei bis drei Sätze: Aussage, wie es abläuft, Folge.\n3. **Schreibzeilen durch Anzahl:** ungefähre Länge.\nBeispiel 2026F: zwei Konsequenzen beschreiben, 4 Punkte, vier Zeilen. Das sind je 2 Punkte und zwei Zeilen, also je ein Satz mit Folge. In 2025H gab es für drei beschriebene Kontrollen 6 Punkte und sieben Zeilen.\nDas ist eine Faustregel, denn die Verteilung der Punkte steht oft nicht dabei. Die Zeilen sind manchmal großzügig: In 2026F gab es für 1 Punkt vier Zeilen. Dann zählen die Punkte.\n**Sicher ist:** Sind fünf Merkmale verlangt und du nennst fünf richtige, bekommst du alle Punkte. So steht es in den Korrekturhinweisen.\nTypischer Fehler: dieselbe Antwort zweimal, nur mit anderen Worten.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-1-K3",
+            "kurz": "Mit Ersatzwert oder Folgefehler weiterrechnen",
+            "stufe": 3,
+            "herkunft": [
+              "beleg:2025H-A2-cb",
+              "beleg:2026F-A1-b",
+              "beleg:2025F-A1-ac",
+              "beleg:2024F-A3-f",
+              "beleg:2024F-A1-b"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Teil b) baut oft auf Teil a) auf. Es gibt zwei Fälle:\n- **Dir fehlt das Ergebnis:** Nimm den **Ersatzwert** aus der Aufgabe („Falls Sie a) nicht lösen konnten, rechnen Sie mit …“) und schreib dazu, dass du ihn benutzt. In 2025H gab es dafür genauso 3 Punkte wie mit dem eigenen Ergebnis.\n- **Du hast ein Ergebnis, bist aber unsicher:** Rechne damit weiter. War es falsch, ist b) ein **Folgefehler**. In 2025F stand für ein anders gewähltes Gerät dabei: kein Abzug.\nBeispiel: Die Heizkosten im Monat fehlen, der Ersatzwert ist 210 €. Gefragt sind fünf Monate: 5 × 210 € = 1.050 € (mit Ersatzwert).\n**Schreib den Rechenweg immer hin.** Für einzelne Schritte gibt es oft Punkte, und nur so sieht man, dass du richtig weitergerechnet hast.\nZu Folgefehlern steht nur in 2024F und 2025F etwas, eine Regel für alle Aufgaben ist das nicht.\nTypischer Fehler: b) leer lassen, weil a) fehlt.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-1-K4",
+            "kurz": "Richtig runden und Einheit angeben",
+            "stufe": 3,
+            "herkunft": [
+              "beleg:2026F-A1-b",
+              "beleg:2025H-A1-ca",
+              "beleg:2025F-A1-ac"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Unterstreich vor dem Rechnen, wie gerundet wird und welche Einheit verlangt ist.\n- **Kaufmännisch auf zwei Stellen:** Die dritte Stelle entscheidet. Bei 0 bis 4 ab, bei 5 bis 9 auf: 7,364 € → 7,36 €\n- **Auf ganze Euro:** genauso, die erste Stelle nach dem Komma entscheidet: 88,41 € → 88 €\n- **Aufrunden:** immer nach oben: 6,2 → 7. Das passt, wenn etwas reichen muss, z. B. Speicher oder Kartons.\nVorsicht: „Runden Sie **auf** ganze Euro“ heißt nicht aufrunden. Nach oben geht es, wenn „aufrunden“ dasteht oder ein eigenes „auf“ dazukommt: „Runden Sie Ihr Ergebnis **auf.**“ (2026F, der Satz endet dort) oder „Runden Sie das Ergebnis auf volle Sekunden **auf** und …“ (2024F). „Runden Sie Ihr Ergebnis auf volle Mbit/s.“ (2026F) ist dagegen kaufmännisch.\nSteht nichts zum Runden da, denk an den Sinn: In 2021H lohnte sich ein Kauf rechnerisch nach 30,58 Monaten, die Lösung sagt: nach 31 Monaten.\n**Einheit:** Schreib sie hinter das Ergebnis, und zwar die verlangte, z. B. € je Monat oder GiB.\nRunde erst am Ende der Teilaufgabe. In 2025H wurden aus 22,604 EUR Skonto 22,60 EUR, in 2026F aus 52,81 TiB aufgerundet 53 TiB.\nTypischer Fehler: richtig rechnen und am Ende die Einheit vergessen.",
+            "karten": 0,
+            "neu": null
+          }
+        ],
+        "kuer": [],
+        "buch": []
+      },
+      "prioHinweis": "Eigene Aufgaben gibt es dazu nicht, du brauchst es aber in jeder Aufgabe."
+    },
+    "AP1-19-1-2": {
+      "id": "AP1-19-1-2",
+      "raum": "AP1",
+      "ordner": "AP1-19",
+      "block": "AP1-19-1",
+      "pos": 2,
+      "titel": "Vor- und Nachteile und Argumente zu einem Fall finden",
+      "art": "Schreiben",
+      "koennen": [
+        [
+          "AP1-19-1-2-K1",
+          "Du kannst mit einem festen Raster zu einer Umstellung im Betrieb Vorteile und Nachteile finden."
         ],
         [
-          "AP1-2-3-1-K5",
-          "Du kannst eine Definition oder Formel aus einem englischen Handbuch anwenden, zum Beispiel Efficiency = useful power output / total power input."
+          "AP1-19-1-2-K2",
+          "Du kannst erkennen, aus wessen Sicht gefragt ist, und nur Argumente für diese Seite nennen."
         ],
         [
-          "AP1-2-3-1-K6",
-          "Du kannst eine Angabe aus einem englischen Datenblatt für die Situation beurteilen, zum Beispiel ob die zulässige Betriebstemperatur (operating temperature) zum Einsatzort passt oder was eine Schutzart wie IP65 für die Aufstellung im Freien bedeutet."
+          "AP1-19-1-2-K3",
+          "Du kannst ein Argument so formulieren, dass es zum Fall passt und eine Folge nennt."
+        ],
+        [
+          "AP1-19-1-2-K4",
+          "Du kannst wirtschaftliche Vorteile eines besseren Ablaufs nennen und eine Folge eines Imageschadens beschreiben."
+        ]
+      ],
+      "gewicht": 1,
+      "klasse": "A",
+      "punkte": 13,
+      "punkteNeu": 4,
+      "rang": 36,
+      "pruef": [
+        [
+          "2022H",
+          0.6
+        ],
+        [
+          "2023H",
+          0.6
+        ],
+        [
+          "2026F",
+          1
+        ]
+      ],
+      "ta": [
+        "2022H-A1-d",
+        "2023H-A2-d",
+        "2026F-A3-bb",
+        "2026F-A3-cb"
+      ],
+      "quer": null,
+      "gegen": [],
+      "aufgabenWdh": true,
+      "neu": {
+        "ziel": "Mit sechs festen Blickwinkeln Vorteile und Nachteile zu einem unbekannten Fall finden, die gefragte Sicht einhalten, jedes Argument an den Fall binden und die Folgen eines besseren Ablaufs oder eines schlechten Rufs beschreiben.",
+        "hinweis": "Vor- und Nachteile eines Chatbots und digitaler Rechnungen stehen bei „KI und digitale Abläufe im Betrieb“, Gründe für und gegen externe Dienstleister bei „Kosten rechnen und Varianten vergleichen“. Welche Rechte Kunden bei verspäteter Lieferung haben, lernst du bei „Wenn der Vertrag nicht erfüllt wird: Mängel und Verzug“.",
+        "kurz": "**Nennen Sie zwei Vorteile und zwei Nachteile, und dir fällt nichts ein?** Dafür gibt es sechs Blickwinkel, die bei Umstellungen im Betrieb fast immer passen. In 2022H, 2023H und 2026F brachten solche Aufgaben zusammen 13 Punkte. Auswendig lernen musst du fast nichts, du übst an neuen Fällen.",
+        "bautAuf": [
+          "AP1-19-1-1"
+        ],
+        "koennen": [
+          {
+            "id": "AP1-19-1-2-K1",
+            "kurz": "Sechs Blickwinkel für Vor- und Nachteile",
+            "stufe": 3,
+            "herkunft": [
+              "beleg:2022H-A1-d",
+              "beleg:2023H-A2-d",
+              "beleg:2023F-A4-a",
+              "beleg:2025H-A2-a"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Geh sechs Blickwinkel durch und frag jedes Mal: Was wird besser, was wird schlechter?\n- **Zeit:** Geht es schneller, muss jemand warten?\n- **Geld:** Was wird billiger, was kostet neu (Anschaffung, Schulung)?\n- **Qualität:** Entstehen weniger oder mehr Fehler? Wer kennt sich aus?\n- **Sicherheit:** Was ist mit Daten, Ausfall, Abhängigkeit von anderen?\n- **Mitarbeiter:** Werden sie entlastet oder überfordert?\n- **Kunde und Image:** Sind Kunden zufriedener? Leidet der Ruf?\nBeispiel 2022H, externer Berater (fünf Vor- und/oder Nachteile, 5 Punkte). In der Lösung stehen u. a.:\n- Vorteile: mehr Erfahrung (Qualität), entlastet das Personal (Mitarbeiter)\n- Nachteile: kostet extra (Geld), macht abhängig (Sicherheit), kennt die Abläufe nicht (Qualität)\nDas Raster ist nur eine Merkhilfe für Fälle, in denen ein Betrieb etwas einführt oder ändert. Vergleicht die Aufgabe Technik, z. B. USB-C mit USB 3 (2022F), brauchst du das Fachwissen dazu. Bei „nennen“ genügt ein klares Stichwort.\nTypischer Fehler: „schneller“ und „spart Zeit“ als zwei Vorteile zählen.",
+            "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-2-K2",
+            "kurz": "Die gefragte Sicht einhalten",
+            "stufe": 3,
+            "herkunft": [
+              "beleg:2023H-A2-d",
+              "beleg:2025F-A4-b"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Unterstreich, **für wen** der Vorteil gelten soll: Betrieb, Kunde oder Beschäftigte. Dasselbe kann für den einen gut und für den anderen schlecht sein.\nBeispiel 2023H: Homeoffice **für die Beschäftigten**, je zwei Vorteile und Nachteile, 4 Punkte. In der Lösung stehen u. a.:\n- **Vorteile:** keine Fahrtkosten, keine Zeit fürs Pendeln, Arbeitszeit flexibler, Beruf und Privatleben besser vereinbar\n- **Nachteile:** Beruf und Privates vermischen sich, weniger Kontakt zu Kollegen, Pausen kommen zu kurz, kein geregeltes Arbeitsende, man braucht Selbstdisziplin\n„Der Betrieb braucht weniger Büros“ stimmt, passt hier aber nicht. Das ist ein Vorteil für den Betrieb.\n**Umdrehen hilft:** Aus „Der Betrieb spart Zeit“ wird für Beschäftigte: „Sie haben mehr Zeit für anspruchsvolle Aufgaben.“ So ähnlich steht es in der Lösung zu 2025F.\nTypischer Fehler: nach den Beschäftigten gefragt werden und Vorteile für die Firma aufzählen.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-2-K3",
+            "kurz": "Jedes Argument an den Fall binden",
+            "stufe": 3,
+            "herkunft": [
+              "beleg:2026F-A3-ba",
+              "beleg:2026F-A3-bb",
+              "beleg:2025F-A4-a"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "„Es geht schneller“ passt zu jeder Aufgabe und sagt deshalb wenig. Bau drei Teile ein:\n1. **Sache aus dem Text:** Lkw, Akte, Termin, Kasse\n2. **Was ändert sich daran?**\n3. **Folge:** „deshalb …“, „dadurch …“\nBeispiel: Eine Bäckerei nimmt Bestellungen per App an.\n- zu allgemein: „spart Zeit“\n- zum Fall: „Die bestellten Brötchen liegen schon fertig in der Tüte. Deshalb wird die Schlange morgens kürzer.“\nSo macht es auch die Lösung zu 2026F. Gefragt war, wie Kameras die An- und Ablieferung unterstützen (3 Punkte). Die Antwort: Ankunft des Lkw erkennen, Bestellung dazu finden, Ladestelle zuweisen.\nBei „nennen“ reicht ein Stichwort, am besten mit einem Wort aus dem Fall: „kürzere Standzeiten der Lkw“ statt „Zeitersparnis“. Fällt dir nur etwas Allgemeines ein, schreib es trotzdem hin: In der Lösung zu 2025H stehen auch „Effizienzsteigerung“ und „Kosteneinsparungen“.\n**Test:** Könnte dein Satz in jeder anderen Aufgabe stehen? Dann fehlt der Fall.\nTypischer Fehler: eine auswendig gelernte Liste hinschreiben, die nicht zum Betrieb passt.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-2-K4",
+            "kurz": "Besserer Ablauf und schlechter Ruf",
+            "stufe": 2,
+            "herkunft": [
+              "beleg:2026F-A3-bb",
+              "beleg:2026F-A3-cb"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "**Wirtschaftlich** heißt: Es geht um Zeit, Kosten, Auslastung oder Umsatz. In 2026F waren zwei wirtschaftliche Vorteile zu nennen, wenn An- und Ablieferungen besser laufen (2 Punkte). Die Lösung nennt u. a.:\n- Lkw stehen kürzer\n- Be- und Entladen geht zügiger\n- Kunden bekommen ihre Bestellung schneller\n- die Ladestellen sind besser ausgelastet\n**Imageschaden** heißt: Der Ruf leidet. Mögliche Folgen, eine war zu beschreiben (2 Punkte):\n- **Kunden springen ab**, der Umsatz sinkt\n- **neue Kunden** sind schwerer zu gewinnen\n- **neue Mitarbeiter** sind schwerer zu finden\nSchreib eine Kette: Anlass → was Menschen tun → Folge für den Betrieb. „Über ein Hotel steht im Netz, die Zimmer seien schmutzig. Reisende buchen woanders, deshalb sinkt der Umsatz.“\nTypischer Fehler: „Das Ansehen wird schlechter.“ Das ist der Imageschaden selbst, noch keine Folge. Auch eine Vertragsstrafe ist keine: Sie kommt vom Vertrag, nicht vom Ruf.",
+            "karten": 1,
+            "neu": null
+          }
+        ],
+        "kuer": [],
+        "buch": []
+      }
+    },
+    "AP1-19-1-3": {
+      "id": "AP1-19-1-3",
+      "raum": "AP1",
+      "ordner": "AP1-19",
+      "block": "AP1-19-1",
+      "pos": 3,
+      "titel": "Englische Texte und Datenblätter auswerten",
+      "art": "Schreiben",
+      "koennen": [
+        [
+          "AP1-19-1-3-K1",
+          "Du kannst in einem englischen Absatz genau die Angaben finden, nach denen gefragt ist."
+        ],
+        [
+          "AP1-19-1-3-K2",
+          "Du kannst Gefundenes auf Deutsch in eigenen Worten oder als Stichwort wiedergeben."
+        ],
+        [
+          "AP1-19-1-3-K3",
+          "Du kannst eine Angabe aus einem englischen Datenblatt verstehen und sagen, was sie für den Fall bedeutet."
+        ],
+        [
+          "AP1-19-1-3-K4",
+          "Du kannst englische Fachwörter übersetzen, die in den Prüfungstexten standen."
         ]
       ],
       "gewicht": 5.8,
       "klasse": "A",
-      "punkte": 1,
-      "rang": 57,
-      "prioHinweis": "Fertigkeit statt Einzelthema: Englische Texte und Werte aus dem Material lesen bringen in jeder Prüfung ein paar Punkte – laufend nebenbei üben, nicht einmal abhaken.",
+      "punkte": 19,
+      "punkteNeu": 9,
+      "rang": 22,
       "pruef": [
-        [
-          "2021H",
-          0.6
-        ],
         [
           "2022F",
           0.6
@@ -10369,10 +10586,6 @@
           1
         ],
         [
-          "2025H",
-          1
-        ],
-        [
           "2026F",
           1
         ],
@@ -10382,22 +10595,11 @@
         ]
       ],
       "ta": [
-        "2021H-A2-a",
-        "2021H-A2-e",
-        "2022F-A2-aa",
-        "2022F-A2-ab",
         "2022F-A4-a",
         "2023H-A1-da",
         "2023H-A1-db",
         "2023H-A1-dc",
         "2025F-A1-ea",
-        "2025H-A4-aa",
-        "2025H-A4-ab",
-        "2025H-A4-ac",
-        "2026F-A1-aa",
-        "2026F-A1-ab",
-        "2026F-A1-ca",
-        "2026F-A1-cb",
         "2026F-A3-ea",
         "2026H-A4-f"
       ],
@@ -10405,86 +10607,77 @@
       "gegen": [
         "PB2-4-1-1"
       ],
+      "aufgabenWdh": true,
       "neu": {
-        "ziel": "Aus englischen Datenblättern, Handbüchern und Texten die gefragten Angaben entnehmen, deuten und anwenden.",
-        "hinweis": "Die Fachinhalte der Teilaufgaben (Energiekosten, Skript, Sicherheitsmaßnahmen, Kamera) werden in den jeweiligen Fachordnern gelernt; hier zählt das Verstehen des englischen Materials. Englisches Material steht seit 2025 in jeder Prüfung (1–3 Texte oder Datenblätter, auch zu Datenbank, Change Management und KI); geübt wird hier an eigenen kurzen Übungstexten im Prüfungsformat.",
-        "kurz": "**Datenblatt, Handbuch, Skript – alles auf Englisch?** Hier lernst du, aus englischen Fachtexten das Wichtige herauszuziehen, Fachbegriffe zu verstehen und die Angaben anzuwenden.",
+        "ziel": "In einem kurzen englischen Text oder Datenblatt die gefragte Stelle finden, sie auf Deutsch wiedergeben und auf den Fall anwenden, dazu die Fachwörter kennen, die in den Prüfungen vorkamen.",
+        "hinweis": "Hier geht es ums Lesen. Was ein Primärschlüssel ist, warum es kein Standardpasswort geben soll oder wozu eine Kamera eine Heizung hat, lernst du bei „Datenbank-Grundlagen“, „Anmeldung, Passwort und Rechte“ und „Geräte für einen Arbeitsplatz auswählen“. Englischen Code liest du bei „Code lesen: Schreibtischtest“.",
+        "kurz": "**Ein englischer Absatz, eine deutsche Frage, und die Antwort steht schon da.** Reine Leseaufgaben brachten 19 Punkte in fünf Prüfungen, davon 9 seit 2025. Du musst nicht den ganzen Text übersetzen, nur die richtige Stelle finden und sie auf Deutsch wiedergeben. Einzelne Fachwörter lernst du mit Karten.",
         "bautAuf": [],
         "koennen": [
           {
-            "id": "AP1-2-3-1-K1",
-            "kurz": "Gefragte Angaben aus englischem Fachtext",
-            "stufe": 1,
-            "herkunft": [
-              "beleg:2025F-A1-ea",
-              "beleg:2026H-A4-f",
-              "katalog:AP1.02.03.4"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "So gehst du vor:\n- Klären, **was gesucht ist** (steht in der Aufgabe).\n- Text **überfliegen** und nach Schlüsselwörtern suchen, z. B. „security“, „downtime“, „key“.\n- Die passende Stelle **genau lesen**.\n- **Sinngemäß auf Deutsch** wiedergeben – in eigenen Worten, nicht wörtlich übersetzt.\nIn den Prüfungen seit 2025 sind die Texte oft ein **ganzer Absatz** (drei bis acht Sätze) oder eine **Datenblatt-Tabelle**, und das Thema kann aus jedem Fachgebiet kommen: Datenbanken, Change Management, KI, Verfügbarkeit, Preise. Bei einer Tabelle suchst du zuerst die Zeile, die zur Frage passt (z. B. „Operating temperature“), und vergleichst den Wert mit der Situation.\nDu musst nicht jedes Wort verstehen, nur die gefragte Information.",
-            "karten": 6,
-            "neu": null
-          },
-          {
-            "id": "AP1-2-3-1-K2",
-            "kurz": "Englische Bezeichner und Kommentare im Skript",
-            "stufe": 2,
-            "herkunft": [
-              "beleg:2021H-A2-e"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "Namen und Kommentare im Code verraten, was er tut:\n- `lockAccount` = Konto sperren, `// TODO` = noch zu erledigen.\nVergleichsoperatoren (z. B. in PowerShell):\n- `-lt` less than: kleiner als (<)\n- `-gt` greater than: größer als (>)\n- `-eq` equal: gleich\n- `-ne` not equal: ungleich\n- `-le` / `-ge` less/greater or equal: kleiner/größer gleich\nBeispiel: `if ($tries -gt 3) { lockAccount }` → mehr als drei Versuche: Konto sperren.\nIn der Prüfung steckte im Skript noch ein zweiter Fehler: ein falscher Faktor in der Prozentrechnung (`* 1000` statt `* 100`). Prüf also auch die Zahlen, nicht nur die Operatoren.",
-            "karten": 3,
-            "neu": null
-          },
-          {
-            "id": "AP1-2-3-1-K3",
-            "kurz": "Englische Fachbegriffe aus Technik und Geschäft",
-            "stufe": 1,
-            "herkunft": [
-              "katalog:AP1.02.03.4"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "**Sicherheit**\n- **vulnerability:** Schwachstelle, **unauthorized access:** unbefugter Zugriff\n- **firewall:** filtert Netzverkehr nach Regeln, **encryption:** Verschlüsselung\n- **update / patch:** Aktualisierung / Fehlerkorrektur, **backup:** Datensicherung\n- **threat / malware:** Bedrohung / Schadsoftware\n**Hardware, Netz und Datenblatt**\n- **power supply:** Netzteil, **hard drive:** Festplatte, **motherboard:** Hauptplatine\n- **wired / wireless:** kabelgebunden / kabellos, **bandwidth:** Bandbreite\n- **power consumption:** Leistungsaufnahme, **default:** Voreinstellung, **ingress protection:** Schutzart gegen Staub und Wasser, **operating temperature:** Betriebstemperatur\n**Daten und Betrieb**\n- **record:** Datensatz, **unique identifier:** eindeutiges Kennzeichen\n- **primary key / foreign key:** Primärschlüssel / Fremdschlüssel, **query:** Abfrage\n- **downtime:** Ausfallzeit, **redundancy:** Redundanz, **resilience:** Widerstandsfähigkeit\n**Geschäft**\n- **pricing model:** Preismodell, **subscription:** Abonnement\n- **restructure:** umstrukturieren, **subsequent:** nachfolgend",
-            "karten": 10,
-            "neu": null
-          },
-          {
-            "id": "AP1-2-3-1-K4",
-            "kurz": "Sinn eines englischen Satzes oder Absatzes",
-            "stufe": 2,
-            "herkunft": [
-              "katalog:AP1.02.03.4"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "Übersetze den **Sinn**, nicht jedes Wort einzeln.\n- „The printer is out of order.“ → „Der Drucker ist defekt.“ (nicht: „außer Ordnung“)\n- „end of support“ → „Der Hersteller liefert keine Updates mehr.“\n- „plug and play“ → „anschließen und sofort nutzen, ohne Einrichtung“\nBei einem **Absatz** fasst du Satz für Satz die Kernaussage zusammen und nennst nur, was die Frage verlangt – oft als kurze Liste auf Deutsch.\nPrüfe am Ende: Klingt der deutsche Satz so, wie ein Mensch ihn sagen würde?",
-            "karten": 5,
-            "neu": null
-          },
-          {
-            "id": "AP1-2-3-1-K5",
-            "kurz": "Definition oder Formel aus englischem Handbuch",
+            "id": "AP1-19-1-3-K1",
+            "kurz": "Die gefragte Stelle im Text finden",
             "stufe": 3,
             "herkunft": [
-              "beleg:2021H-A2-a"
+              "beleg:2025F-A1-ea",
+              "beleg:2026F-A3-ea",
+              "beleg:2026H-A4-f",
+              "beleg:2022F-A4-a",
+              "katalog:AP1.02.03"
             ],
             "vorgegeben": null,
-            "erklaerung": "Übertrage die Formel ins Deutsche und setze die Werte ein:\n„Efficiency = useful power output / total power input“\n→ **Wirkungsgrad (efficiency)** = **abgegebene Leistung (useful power output)** ÷ **aufgenommene Leistung (total power input)**\nBeispiel Netzteil: Es gibt 450 W ab und nimmt 500 W auf → 450 W ÷ 500 W = 0,9 = **90 %**.\nIst der Wirkungsgrad gegeben und die aufgenommene Leistung gesucht, stellst du um: aufgenommene Leistung = abgegebene Leistung ÷ Wirkungsgrad, z. B. 60 W ÷ 0,75 = 80 W. Steht der Wirkungsgrad in Prozent da, rechnest du mit der Dezimalzahl (75 % = 0,75). In der Prüfung waren danach noch die Stromkosten zu berechnen: Leistung in kW × Stunden × Preis je kWh.\nAchte darauf, was „output“ und was „input“ ist – vertauscht ergibt sich ein Wert über 100 %, das kann nicht stimmen.",
-            "karten": 1,
+            "erklaerung": "1. **Zuerst die deutsche Frage lesen:** Was wird gesucht, und wie viele?\n2. **Dann nach Signalwörtern suchen:**\n- **such as**, for example: Dahinter stehen Beispiele.\n- **first**, also, additionally, further, finally: Hier beginnt der nächste Punkt.\n- **must** = muss, **must not** = darf nicht, **may** = darf oder kann, **should** = soll\n- **up to** = bis zu, höchstens; **at least** = mindestens; **without** = ohne\n3. **Nur das Gefragte aufschreiben.**\n**Kein Signalwort da?** Such das Fachwort aus der Frage auf Englisch, in 2026H z. B. Ausfallzeiten → downtime. Oder geh Satz für Satz und frag: Wovon handelt er? In 2022F begannen zwei Sätze mit „The patch management“ und „The integrated license management“. Das waren schon zwei Leistungsmerkmale.\nBeispiel: “Do two things before you leave. First, close the window. Further, switch off the light.” Gefragt sind zwei Aufgaben: Fenster schließen, Licht ausschalten.\nSo war es auch in den Prüfungen: In 2026F standen die Beispiele hinter „such as“, in 2025F begannen die Maßnahmen mit First, Further on, Also und Additionally.\n**Falle:** In 2022F waren Leistungsmerkmale gefragt. Voraussetzungen (prerequisite) standen auch im Text, zählten aber nicht.\nTypischer Fehler: „must not“ als „muss nicht“ lesen.",
+            "karten": 0,
             "neu": null
           },
           {
-            "id": "AP1-2-3-1-K6",
-            "kurz": "Englisches Datenblatt: Angaben für die Situation",
+            "id": "AP1-19-1-3-K2",
+            "kurz": "Auf Deutsch und kurz wiedergeben",
+            "stufe": 2,
+            "herkunft": [
+              "beleg:2023H-A1-da",
+              "beleg:2023H-A1-db",
+              "beleg:2023H-A1-dc",
+              "beleg:2025H-A4-aa",
+              "katalog:AP1.02.04"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Übertrage den **Sinn**, nicht jedes Wort. Bei „nennen“ genügt ein Stichwort, bei „beschreiben“ ein ganzer Satz.\nBeispiel 2023H, ein Text über Preise:\n- “you may be rejected by customers” → Kunden gehen verloren\n- “you will not cover your costs” → Der Betrieb deckt seine Kosten nicht.\n- vier Punkte zur Preisfindung → Kosten berechnen, Kunden kennen, Markt beobachten, Preismodell wählen\nDafür gab es 1, 1 und 4 Punkte, also einen je Angabe.\n**Antworte immer auf Deutsch.** 2023H, 2025H und 2026H verlangten das ausdrücklich. In 2025F stand in der Lösung, dass auch Englisch zählt. Darauf kannst du dich nicht verlassen.\n**Ein Wort fehlt dir?** Lies den Satz ohne das Wort. Oft genügt der Rest, oder du erkennst einen Teil. In `easily guessable` steckt „guess“ (raten), also: leicht zu erraten.\nSchreib nur, was im Text steht. Eigenes Wissen zählt hier nicht als Fundstelle.\nTypischer Fehler: englische Satzteile abschreiben und nur die kleinen Wörter übersetzen.",
+            "karten": 0,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-3-K3",
+            "kurz": "Englisches Datenblatt auf den Fall anwenden",
             "stufe": 4,
             "herkunft": [
               "beleg:2026F-A1-aa",
               "beleg:2026F-A1-ab",
-              "katalog:AP1.02.03.4"
+              "katalog:AP1.02.03"
             ],
             "vorgegeben": null,
-            "erklaerung": "Frag: Was bedeutet die Angabe für **diesen** Einsatz?\n- **„operating temperature 0 °C to 40 °C“:** zulässige Betriebstemperatur – in einer ungeheizten Halle oder im Freien wird es im Winter kälter; dann braucht es ein Modell für einen erweiterten Temperaturbereich oder einen anderen Aufstellort.\n- **„IP65“ (ingress protection):** Schutzart – staubdicht und gegen Strahlwasser geschützt, also für draußen geeignet; „IP20“ heißt: nur für trockene Innenräume.\n- **„power consumption 40 W max.“:** Leistungsaufnahme – die Stromversorgung (Netzteil, Steckdose oder PoE, also Strom über das Netzwerkkabel) muss diese Leistung liefern können.\nBegründe, welche Variante zur Situation in der Aufgabe passt.",
-            "karten": 1,
+            "erklaerung": "1. **Zeile suchen**, die zur Frage passt.\n2. **Grenze lesen:** Typical = üblicher Wert, Max. oder up to = höchstens, at least = mindestens, without = ohne, only = nur.\n3. **Mit dem Fall vergleichen.**\n4. **Satz schreiben:** Angabe, dann ihre Bedeutung für den Fall.\nBeispiel: “Max. load: 15 kg” bei einer Monitorhalterung. Der Monitor wiegt 17 kg. Antwort: „Die Halterung trägt höchstens 15 kg. Der Monitor ist mit 17 kg zu schwer, sie passt nicht.“\nIn 2026F ging es um eine Kamera:\n- “no default passwords”, zwei Konsequenzen beschreiben (4 Punkte): Man muss ein eigenes sicheres Passwort setzen. Und nicht alle Geräte des Herstellers haben dasselbe.\n- Zweck von “with IR” und “with heater” (2 Punkte): Aufnahmen bei Nacht, Schutz vor Eis und Beschlag.\nVerlangt war also, **was die Angabe für den Einsatz heißt**, nicht nur die Übersetzung.\nTypischer Fehler: den üblichen Wert nehmen, obwohl der Höchstwert zählt, z. B. bei der Stromversorgung.",
+            "karten": 0,
+            "neu": null
+          },
+          {
+            "id": "AP1-19-1-3-K4",
+            "kurz": "Englische Fachwörter aus den Prüfungen",
+            "stufe": 1,
+            "herkunft": [
+              "beleg:2022F-A4-a",
+              "beleg:2023H-A1-dc",
+              "beleg:2025F-A1-ea",
+              "beleg:2026F-A3-ea",
+              "beleg:2026H-A4-f",
+              "beleg:2026F-A1-ab",
+              "beleg:2025H-A4-aa",
+              "beleg:2021H-A2-a",
+              "katalog:AP1.02.04"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Alle Wörter auf den Karten standen in einer der elf AP1-Prüfungen. Lern sie nach Gruppen:\n- **Sicherheit:** unauthorized access = unbefugter Zugriff, vulnerability = Schwachstelle, to enable = einschalten\n- **Betrieb:** downtime = Ausfallzeit, redundancy = Redundanz, remote = aus der Ferne\n- **Software verwalten:** software distribution = Softwareverteilung, inventory = Bestandsaufnahme\n- **Datenblatt:** power consumption = Leistungsaufnahme, default = Voreinstellung\n- **Geschäft:** pricing = Preisgestaltung, surcharge = Zuschlag, business process = Geschäftsprozess\n**Lange Wörter zerlegen:** un- heißt meist „nicht“, re- oft „wieder“ oder „neu“, -able „-bar“. So wird aus `redefine` neu festlegen.\nManche Wörter sind im Deutschen gleich: Backup, Firewall, Patch, Update. Die darfst du stehen lassen.\nTypischer Fehler: `default` mit „defekt“ verwechseln. Es ist die Einstellung ab Werk, und sie lässt sich ändern.",
+            "karten": 15,
             "neu": null
           }
         ],
@@ -14642,186 +14835,172 @@
       "h": "Verzugszinsen und Ersatz weiterer Kosten, z. B. für ein Inkassobüro."
     },
     {
-      "id": "AP1-2-3-1-K1-1",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K1",
-      "v": "Welche Informationen enthält dieser Herstellertext? „The device supports Wi-Fi 6 and is compatible with Windows 11. Firmware updates are provided for three years after purchase.“",
-      "h": "- Das Gerät unterstützt Wi-Fi 6.\n- Es ist mit Windows 11 kompatibel.\n- Firmware-Updates gibt es drei Jahre lang ab Kauf."
+      "id": "AP1-19-1-1-K1-1",
+      "sp": "AP1-19-1-1",
+      "k": "AP1-19-1-1-K1",
+      "v": "Was schreibst du bei „nennen“, was bei „erläutern“?",
+      "h": "- nennen: ein klares Stichwort\n- erläutern: eine Aussage und dazu das Warum oder die Folge\n\nAuch richtig bei „erläutern“: Bei einem Begriff oder Unterschied sagen, was es ist und wie es arbeitet."
     },
     {
-      "id": "AP1-2-3-1-K1-2",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K1",
-      "v": "Wie gehst du vor, um aus einem englischen Fachtext gezielt eine Information herauszuziehen?",
-      "h": "- klären, was genau gesucht ist\n- Text überfliegen, nach Schlüsselwörtern suchen\n- die passende Stelle genau lesen\n- den Inhalt sinngemäß auf Deutsch wiedergeben"
+      "id": "AP1-19-1-1-K1-2",
+      "sp": "AP1-19-1-1",
+      "k": "AP1-19-1-1-K1",
+      "v": "Was gehört in die Antwort a) bei „beschreiben“, b) bei „begründen“?",
+      "h": "- a) ein ganzer Satz: was es ist oder was passiert\n- b) der Grund für eine Aussage oder Entscheidung (weil …)\nAuch richtig bei a): Gibt es 2 Punkte je Antwort, kommt noch die Folge oder der Zweck dazu."
     },
     {
-      "id": "AP1-2-3-1-K1-3",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K1",
-      "v": "Was sagt dieser Satz eines Herstellers aus? „This product has reached end of support. No further security updates will be released.“",
-      "h": "Der Hersteller unterstützt das Produkt nicht mehr; es erscheinen keine Sicherheitsupdates mehr."
+      "id": "AP1-19-1-1-K2-1",
+      "sp": "AP1-19-1-1",
+      "k": "AP1-19-1-1-K2",
+      "v": "Du sollst zwei Dinge beschreiben. Es gibt 4 Punkte und sechs Schreibzeilen. Wie sieht jede der beiden Antworten aus?",
+      "h": "2 Punkte und etwa drei Zeilen je Antwort: ein ganzer Satz, dazu eine Folge, ein Zweck oder eine genauere Angabe."
     },
     {
-      "id": "AP1-2-3-1-K1-4",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K1",
-      "v": "Lies den Text aus der Dokumentation eines Ticketsystems und nenne auf Deutsch zwei Regeln, die für Tickets gelten.\n\n„Every support request is stored as a record in the table tickets. The ticket number is generated automatically and serves as a unique identifier, so two tickets can never have the same number. Each ticket also contains the customer number, which refers to the matching entry in the table customers. A customer can only be deleted once all of their tickets have been closed and archived.“",
-      "h": "- Jedes Ticket bekommt automatisch eine eindeutige Ticketnummer; keine Nummer kommt doppelt vor.\n- Jedes Ticket enthält die Kundennummer, die auf den passenden Kunden in der Kundentabelle verweist.\n- Ein Kunde darf erst gelöscht werden, wenn alle seine Tickets geschlossen und archiviert sind."
+      "id": "AP1-19-1-1-K3-1",
+      "sp": "AP1-19-1-1",
+      "k": "AP1-19-1-1-K3",
+      "v": "Für Teil b) brauchst du das Ergebnis aus Teil a), hast aber keins. In der Aufgabe steht ein Ersatzwert. Was schreibst du hin?",
+      "h": "Den Ersatzwert mit dem Vermerk, dass du ihn benutzt, dann den ganzen Rechenweg und das Ergebnis mit Einheit."
     },
     {
-      "id": "AP1-2-3-1-K1-5",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K1",
-      "v": "Lies die Mitteilung zur Softwareumstellung und nenne auf Deutsch drei Maßnahmen, mit denen das Unternehmen die Beschäftigten unterstützt.\n\n„Next month our company will replace its old accounting software. All staff will attend a two-hour training session before the switch. In every department, one key user will receive additional training and will be the first point of contact for questions. The old software will remain available in read-only mode for three months. Employees can send feedback through an online form, which the project team reviews every week.“",
-      "h": "- zweistündige Schulung für alle vor der Umstellung\n- je Abteilung ein Key-User mit Zusatzschulung als erste Ansprechperson\n- alte Software bleibt drei Monate lang lesend verfügbar\n- Rückmeldungen über ein Online-Formular, das das Projektteam wöchentlich auswertet"
+      "id": "AP1-19-1-2-K1-1",
+      "sp": "AP1-19-1-2",
+      "k": "AP1-19-1-2-K1",
+      "v": "Ein Betrieb führt etwas Neues ein. Mit welchen sechs Blickwinkeln findest du Vor- und Nachteile?",
+      "h": "- Zeit und Geld\n- Qualität und Sicherheit\n- Mitarbeiter und Kunde (mit Image)"
     },
     {
-      "id": "AP1-2-3-1-K1-6",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K1",
-      "v": "Lies die interne Richtlinie und nenne auf Deutsch zwei Regeln für die Nutzung des KI-Assistenten.\n\n„Our service team now uses an AI assistant to draft replies to customer emails. Every draft must be checked by an employee before it is sent, because the assistant sometimes produces statements that sound convincing but are wrong. Personal data such as names or contract numbers must not be entered into the free public version of the tool. Only the company account, which does not use the input for training, may be used for this.“",
-      "h": "- Jeder Entwurf muss vor dem Versand von einem Mitarbeiter geprüft werden, weil der Assistent überzeugend klingende, aber falsche Aussagen erzeugen kann.\n- Personenbezogene Daten (Namen, Vertragsnummern) dürfen nicht in die kostenlose öffentliche Version eingegeben werden; dafür nur das Firmenkonto nutzen, dessen Eingaben nicht zum Training verwendet werden."
+      "id": "AP1-19-1-2-K1-2",
+      "sp": "AP1-19-1-2",
+      "k": "AP1-19-1-2-K1",
+      "v": "Ein Betrieb führt eine neue Technik ein. Nenne zwei Nachteile, die bei fast jeder Umstellung passen.",
+      "h": "- Kosten für die Anschaffung\n- Kosten oder Zeit für Schulungen\nAuch richtig: Bedenken der Mitarbeiter, neue Sicherheitsrisiken, Abhängigkeit von der Technik."
     },
     {
-      "id": "AP1-2-3-1-K2-1",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K2",
-      "v": "Was bewirkt diese Zeile? `if (failedLogins > maxAttempts) { lockAccount(user); }`",
-      "h": "Wenn die Zahl der fehlgeschlagenen Anmeldungen die erlaubte Höchstzahl überschreitet, wird das Benutzerkonto gesperrt."
+      "id": "AP1-19-1-2-K2-1",
+      "sp": "AP1-19-1-2",
+      "k": "AP1-19-1-2-K2",
+      "v": "Nenne zwei Vorteile und zwei Nachteile von Homeoffice für die Beschäftigten.",
+      "h": "Zum Beispiel:\n- Vorteile: keine Fahrtkosten, keine Zeit fürs Pendeln\n- Nachteile: Beruf und Privates vermischen sich, weniger Kontakt zu Kollegen\nAuch richtig: flexiblere Arbeitszeit, vertraute Umgebung, Arbeitsplatz selbst gestalten, Beruf und Familie besser vereinbar; Pausen kommen zu kurz, kein klares Arbeitsende, Selbstdisziplin nötig, erschwerte berufliche Weiterentwicklung."
     },
     {
-      "id": "AP1-2-3-1-K2-2",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K2",
-      "v": "Was sagt dieser Kommentar aus? `// TODO: validate input before saving to database`",
-      "h": "Noch zu erledigen: Die Eingabe muss geprüft werden, bevor sie in der Datenbank gespeichert wird."
+      "id": "AP1-19-1-2-K3-1",
+      "sp": "AP1-19-1-2",
+      "k": "AP1-19-1-2-K3",
+      "v": "Dein Argument „spart Zeit“ ist zu allgemein. Mit welchen drei Teilen wird daraus eine gute Antwort?",
+      "h": "1. eine Sache aus dem Text nennen\n2. sagen, was sich daran ändert\n3. die Folge anhängen (deshalb, dadurch)"
     },
     {
-      "id": "AP1-2-3-1-K2-3",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K2",
-      "v": "In einem Skript steht: `if ($freeSpace -lt 10GB)`. Was prüft die Bedingung?",
-      "h": "Ob der freie Speicherplatz kleiner als 10 GB ist: `-lt` steht für „less than“."
+      "id": "AP1-19-1-2-K4-1",
+      "sp": "AP1-19-1-2",
+      "k": "AP1-19-1-2-K4",
+      "v": "Der Ruf eines Betriebs leidet. Nenne drei mögliche Folgen für den Betrieb.",
+      "h": "- Kunden springen ab, der Umsatz sinkt\n- neue Kunden sind schwerer zu gewinnen\n- neue Mitarbeiter sind schwerer zu finden\nAuch richtig: Preise lassen sich schwerer durchsetzen, Geschäftspartner werden vorsichtiger."
     },
     {
-      "id": "AP1-2-3-1-K3-1",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeutet „vulnerability“?",
-      "h": "Schwachstelle, Sicherheitslücke: ein Fehler in Hard- oder Software, den ein Angreifer ausnutzen kann."
+      "id": "AP1-19-1-3-K4-1",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über Preise. Was heißt: a) pricing, b) to cover costs, c) to be rejected, d) to pay attention to?",
+      "h": "- a) Preisgestaltung\n- b) Kosten decken\n- c) abgelehnt werden\n- d) achten auf"
     },
     {
-      "id": "AP1-2-3-1-K3-2",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeutet „unauthorized access“?",
-      "h": "Unbefugter Zugriff: Zugriff auf ein System oder Daten ohne Berechtigung."
+      "id": "AP1-19-1-3-K4-2",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über Sicherheit. Was heißt: a) unauthorized access, b) vulnerability, c) to prevent, d) crucial?",
+      "h": "- a) unbefugter Zugriff\n- b) Schwachstelle, Sicherheitslücke\n- c) verhindern\n- d) entscheidend, sehr wichtig"
     },
     {
-      "id": "AP1-2-3-1-K3-3",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten „firewall“, „update“ und „backup“?",
-      "h": "- firewall: filtert Netzwerkverkehr nach festgelegten Regeln\n- update: Aktualisierung einer Software\n- backup: Datensicherung"
+      "id": "AP1-19-1-3-K4-3",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über Sicherheit. Was heißt: a) measures, b) to enable, c) to fix bugs, d) easily guessable?",
+      "h": "- a) Maßnahmen\n- b) einschalten, aktivieren\n- c) Fehler beheben\n- d) leicht zu erraten"
     },
     {
-      "id": "AP1-2-3-1-K3-4",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten „encryption“, „threat“, „patch“ und „malware“?",
-      "h": "- encryption: Verschlüsselung\n- threat: Bedrohung\n- patch: Korrektur, die Fehler oder Lücken in einer Software behebt\n- malware: Schadsoftware"
+      "id": "AP1-19-1-3-K4-4",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über eine Firewall. Was heißt: a) incoming, b) outgoing, c) network traffic, d) unwanted connections?",
+      "h": "- a) eingehend\n- b) ausgehend\n- c) Netzwerkverkehr, Datenverkehr\n- d) unerwünschte Verbindungen"
     },
     {
-      "id": "AP1-2-3-1-K3-5",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten „power supply“, „hard drive“ und „motherboard“?",
-      "h": "- power supply: Netzteil\n- hard drive: Festplatte\n- motherboard: Hauptplatine"
+      "id": "AP1-19-1-3-K4-5",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Software verwaltet viele PCs. Was heißt: a) software distribution, b) patch management, c) license management, d) inventory?",
+      "h": "- a) Softwareverteilung\n- b) Updates und Patches verwalten (Patchmanagement)\n- c) Lizenzverwaltung\n- d) Bestandsaufnahme, Inventur"
     },
     {
-      "id": "AP1-2-3-1-K3-6",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten „wired“, „wireless“ und „bandwidth“?",
-      "h": "- wired: kabelgebunden\n- wireless: kabellos, per Funk\n- bandwidth: Bandbreite, die Übertragungskapazität einer Verbindung"
+      "id": "AP1-19-1-3-K4-6",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über eine Installation. Was heißt: a) prerequisite, b) user input, c) customized, d) immediately?",
+      "h": "- a) Voraussetzung\n- b) Eingabe des Benutzers\n- c) angepasst\n- d) sofort"
     },
     {
-      "id": "AP1-2-3-1-K3-7",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten in einem Datenblatt „power consumption“, „default“, „ingress protection“ und „operating temperature“?",
-      "h": "- power consumption: Leistungsaufnahme, Stromverbrauch\n- default: Voreinstellung, Standardwert (default settings = Werkseinstellungen)\n- ingress protection: Schutzart gegen Eindringen von Staub und Wasser, z. B. IP65\n- operating temperature: zulässige Betriebstemperatur"
+      "id": "AP1-19-1-3-K4-7",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über Geräteverwaltung. Was heißt: a) remotely, b) device, c) available, d) procurement?",
+      "h": "- a) aus der Ferne\n- b) Gerät\n- c) verfügbar, vorhanden\n- d) Beschaffung"
     },
     {
-      "id": "AP1-2-3-1-K3-8",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten „record“, „unique identifier“, „primary key“ und „foreign key“?",
-      "h": "- record: Datensatz\n- unique identifier: eindeutiges Kennzeichen\n- primary key: Primärschlüssel, identifiziert jeden Datensatz einer Tabelle eindeutig\n- foreign key: Fremdschlüssel, verweist auf den Primärschlüssel einer anderen Tabelle"
+      "id": "AP1-19-1-3-K4-8",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über Ausfälle. Was heißt: a) downtime, b) hardware failure, c) to recover, d) redundancy?",
+      "h": "- a) Ausfallzeit\n- b) Hardwareausfall, Hardwaredefekt\n- c) sich erholen, wieder laufen; bei Daten: wiederherstellen\n- d) Redundanz: Wichtiges ist mehrfach vorhanden"
     },
     {
-      "id": "AP1-2-3-1-K3-9",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten „query“, „downtime“, „redundancy“ und „resilience“?",
-      "h": "- query: Abfrage (z. B. an eine Datenbank)\n- downtime: Ausfallzeit\n- redundancy: Redundanz, mehrfach vorhandene Komponenten oder Daten, damit ein Ausfall nicht alles lahmlegt\n- resilience: Widerstandsfähigkeit, ein System übersteht Störungen oder erholt sich schnell davon"
+      "id": "AP1-19-1-3-K4-9",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Datenblatt. Was heißt: a) power consumption, b) power source, c) default, d) heater?",
+      "h": "- a) Leistungsaufnahme, Stromverbrauch\n- b) Stromversorgung, Stromquelle\n- c) Voreinstellung, ab Werk eingestellt\n- d) Heizung"
     },
     {
-      "id": "AP1-2-3-1-K3-10",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K3",
-      "v": "Was bedeuten „pricing model“, „subscription“, „restructure“ und „subsequent“?",
-      "h": "- pricing model: Preismodell, Art der Preisberechnung\n- subscription: Abonnement\n- restructure: umstrukturieren, neu ordnen\n- subsequent: nachfolgend, anschließend"
+      "id": "AP1-19-1-3-K4-10",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Datenblatt einer Kamera. Was heißt: a) resolution, b) frame rate, c) night vision, d) installation only?",
+      "h": "- a) Auflösung\n- b) Bildrate, Bilder je Sekunde\n- c) Nachtsicht\n- d) nur für die Installation (Einrichtung)"
     },
     {
-      "id": "AP1-2-3-1-K4-1",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K4",
-      "v": "Übersetze sinngemäß: „Please make sure to back up your data before installing the update.“",
-      "h": "Bitte sichern Sie Ihre Daten, bevor Sie das Update installieren."
+      "id": "AP1-19-1-3-K4-11",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über Veränderungen im Betrieb. Was heißt: a) restructure, b) to redefine, c) business process, d) leaders?",
+      "h": "- a) Umstrukturierung, umstrukturieren\n- b) neu festlegen\n- c) Geschäftsprozess\n- d) Führungskräfte"
     },
     {
-      "id": "AP1-2-3-1-K4-2",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K4",
-      "v": "Übersetze sinngemäß: „Unauthorized access to this system is prohibited.“",
-      "h": "Der unbefugte Zugriff auf dieses System ist verboten."
+      "id": "AP1-19-1-3-K4-12",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über mehrere Monitore. Was heißt: a) in a series, b) subsequent, c) previous, d) instead of?",
+      "h": "- a) in Reihe, hintereinander\n- b) nachfolgend, nächster\n- c) vorheriger\n- d) statt, anstatt"
     },
     {
-      "id": "AP1-2-3-1-K4-3",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K4",
-      "v": "Was bedeutet „The printer is out of order.“ – und warum hilft hier keine Wort-für-Wort-Übersetzung?",
-      "h": "„Der Drucker ist defekt (außer Betrieb).“ Wörtlich „außer Ordnung“ ergibt keinen Sinn: Redewendungen und Satzbau muss man sinngemäß übertragen."
+      "id": "AP1-19-1-3-K4-13",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Text über Datenbanken. Was heißt: a) record, b) unique, c) to link, d) query?",
+      "h": "- a) Datensatz\n- b) eindeutig\n- c) verknüpfen\n- d) Abfrage"
     },
     {
-      "id": "AP1-2-3-1-K4-4",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K4",
-      "v": "Beschreibe auf Deutsch, wie sich der Preis des Dienstes zusammensetzt.\n\n„We charge for our cloud backup service per user and month. The Basic plan includes 100 GB of storage per user; additional storage is billed in blocks of 50 GB. Customers who pay for a full year in advance receive a 15 % discount. There is no setup fee, and the contract can be cancelled at the end of any month.“",
-      "h": "- Grundpreis je Benutzer und Monat, darin 100 GB Speicher je Benutzer\n- zusätzlicher Speicher wird in Blöcken zu 50 GB extra berechnet\n- 15 % Rabatt, wenn ein ganzes Jahr im Voraus bezahlt wird\n- keine Einrichtungsgebühr; zum Ende jedes Monats kündbar"
+      "id": "AP1-19-1-3-K4-14",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Namen und Meldungen im Code. Was heißt: a) quantity, b) to exceed, c) surcharge, d) discount?",
+      "h": "- a) Menge\n- b) überschreiten\n- c) Zuschlag, Aufpreis\n- d) Rabatt"
     },
     {
-      "id": "AP1-2-3-1-K4-5",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K4",
-      "v": "Beschreibe auf Deutsch, wie der Onlineshop laut Text vor Ausfällen geschützt ist.\n\n„To keep downtime as low as possible, our online shop runs on two servers in separate data centres. If one server fails, the other one takes over automatically within a few seconds. The database is replicated continuously, so no orders are lost. This redundancy makes the shop resilient: customers usually do not notice when a component fails.“",
-      "h": "- Der Shop läuft auf zwei Servern in getrennten Rechenzentren (Redundanz).\n- Fällt ein Server aus, übernimmt der andere automatisch innerhalb weniger Sekunden.\n- Die Datenbank wird laufend gespiegelt (repliziert), daher gehen keine Bestellungen verloren.\n- Folge: kaum Ausfallzeit, Kunden bemerken einen Defekt meist nicht."
-    },
-    {
-      "id": "AP1-2-3-1-K5-1",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K5",
-      "v": "Ein Handbuch definiert: „Efficiency = useful power output / total power input“. Ein Netzteil nimmt 500 W auf und gibt 450 W ab. Wie hoch ist der Wirkungsgrad?",
-      "h": "450 W ÷ 500 W = 0,9, also 90 %."
-    },
-    {
-      "id": "AP1-2-3-1-K6-3",
-      "sp": "AP1-2-3-1",
-      "k": "AP1-2-3-1-K6",
-      "v": "Auszug aus dem Datenblatt eines Switches:\n- Ports: 8 × RJ45 1 GbE (PoE+), 2 × SFP\n- PoE budget: 120 W total\n- Power consumption: 10 W idle, 140 W max.\n- Operating temperature: 0 °C to 40 °C\n\nDer Switch soll in einer ungeheizten Lagerhalle (im Winter bis −10 °C) acht Kameras mit je 12 W versorgen. Eignet er sich? Begründe.",
-      "h": "Nein. Das PoE-Budget reicht zwar (8 × 12 W = 96 W, höchstens 120 W erlaubt), aber die zulässige Betriebstemperatur beginnt erst bei 0 °C; bei −10 °C darf der Switch nicht betrieben werden. Lösung: Switch in einen beheizten Raum setzen oder ein Modell für einen erweiterten Temperaturbereich wählen."
+      "id": "AP1-19-1-3-K4-15",
+      "sp": "AP1-19-1-3",
+      "k": "AP1-19-1-3-K4",
+      "v": "Handbuch. Was heißt: a) power output, b) power input, c) less than, d) greater than?",
+      "h": "- a) abgegebene Leistung\n- b) aufgenommene Leistung\n- c) kleiner als\n- d) größer als"
     }
   ],
   "umleitung": {
@@ -15027,8 +15206,8 @@
     "AP1-3-2-2-K3": "AP1-12-2-2-K5",
     "AP1-3-2-2-K4": "AP1-12-2-1-K1",
     "AP1-3-2-2-K5": "AP1-12-2-2-K5",
-    "AP1-3-2-2-K6": "AP1-12-2-1",
-    "AP1-3-2-2-K7": "AP1-12-2-1",
+    "AP1-3-2-2-K6": "AP1-19-1-3-K2",
+    "AP1-3-2-2-K7": "AP1-19-1-3-K2",
     "AP1-3-2-2-K8": "AP1-12-2-1",
     "AP1-3-2-3": "AP1-12-2-2",
     "AP1-3-2-3-K1": "AP1-12-2-2-K1",
@@ -15765,8 +15944,8 @@
     "AP1-2-4-1-K1": "AP1-18-2-2-K3",
     "AP1-2-4-1-K2": "AP1-18-2-2-K3",
     "AP1-2-4-1-K3": "AP1-18-2-2-K3",
-    "AP1-2-4-1-K6": "AP1-16-1-1-K5",
-    "AP1-2-4-1-K7": "AP1-18-2-2",
+    "AP1-2-4-1-K6": "AP1-19-1-2-K2",
+    "AP1-2-4-1-K7": "AP1-19-1-2-K4",
     "AP1-2-4-1-K8": "AP1-18-2-2",
     "AP1-2-4-1-K9": "AP1-18-2-2",
     "AP1-2-4-1-K10": "AP1-18-2-2-K3",
@@ -15835,12 +16014,19 @@
     "AP1-3-3-3-K4": "AP1-18-3-3-K4",
     "AP1-3-3-3-K5": "AP1-18-3-3-K2",
     "AP1-3-3-3-K6": "AP1-18-3-3-K1",
-    "AP1-3-3-3-K7": "AP1-18-3-3",
+    "AP1-3-3-3-K7": "AP1-19-1-2-K4",
     "AP1-3-3-3-K8": "AP1-18-3-3-K3",
     "AP1-3-3-3-K9": "AP1-18-3-3-K4",
     "AP1-3-3-3-K10": "AP1-18-3-3-K1",
     "AP1-3-3-3-K11": "AP1-18-3-3-K2",
     "AP1-3-3-3-K12": "AP1-18-3-3-K4",
-    "AP1-3-3-3-K13": "AP1-18-3-3"
+    "AP1-3-3-3-K13": "AP1-18-3-3",
+    "AP1-2-3-1": "AP1-19-1-3",
+    "AP1-2-3-1-K1": "AP1-19-1-3-K1",
+    "AP1-2-3-1-K2": "AP1-16-2-3-K4",
+    "AP1-2-3-1-K3": "AP1-19-1-3-K4",
+    "AP1-2-3-1-K4": "AP1-19-1-3-K2",
+    "AP1-2-3-1-K5": "AP1-12-3-3-K4",
+    "AP1-2-3-1-K6": "AP1-19-1-3-K3"
   }
 }
