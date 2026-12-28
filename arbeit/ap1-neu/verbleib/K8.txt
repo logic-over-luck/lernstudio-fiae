@@ -1,0 +1,16 @@
+AP1-3-4-1-K1 -> K1
+AP1-3-4-1-K2 -> K2 + nachschlagen | Die drei Begriffe stehen in K2. Dass man OEM-Lizenzen in der EU auch einzeln weiterverkaufen darf, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-3-4-1-K4 -> K3
+AP1-3-4-1-K7 -> K1 + nachschlagen | Entstehung, Nutzungsrecht und Arbeitgeber stehen in K1. Der Unterschied zwischen einfachem und ausschließlichem Nutzungsrecht war nie gefragt und steht nicht im AP1-Teil des Katalogs.
+AP1-3-4-1-K8 -> K3 + nachschlagen | Das Copyleft der GPL steht in K3. LGPL, MIT, BSD und Apache waren in keiner der elf Prüfungen gefragt, der Katalog nennt als Beispiele nur EULA, OEM und GNU.
+AP1-3-4-2-K1 -> K4
+AP1-3-4-2-K2 -> K4
+AP1-3-4-2-K3 -> K4
+AP1-3-4-2-K4 -> K4
+AP1-3-4-2-K5 -> K4
+AP1-3-4-2-K6 -> K4 + nachschlagen | Dass ein Gratisprogramm nicht automatisch Open Source ist, steht in K4. Freeware, Shareware und Public Domain waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-4-3-K1 -> K1
+AP1-3-4-3-K2 -> R2-K6
+AP1-3-4-3-K3 -> R2-K6
+AP1-3-4-3-K4 -> nachschlagen | Die Bindung an Gerät, Person oder Lizenzserver war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-3-4-3-K5 -> R2-K6 + nachschlagen | Pay-per-Use steht bei R2-K6. Die übrigen Preismodelle für die Cloud (Reserved, Combined, Pay as you grow) waren nie gefragt und stehen nicht im AP1-Teil des Katalogs.

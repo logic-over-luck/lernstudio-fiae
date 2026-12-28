@@ -1,0 +1,26 @@
+AP1-1-3-1-K1 -> K1
+AP1-1-3-1-K2 -> K2
+AP1-1-3-1-K3 -> K2
+AP1-1-3-1-K4 -> K2
+AP1-1-3-1-K5 -> R1-K8
+AP1-1-3-1-K6 -> K4
+AP1-1-3-1-K7 -> K3 + K2
+AP1-1-3-1-K8 -> K1 + nachschlagen | Dass der First Level alle Anfragen annimmt und Ansprechpartner bleibt, steht in K1. Der Begriff Single Point of Contact war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-1-3-1-K9 -> S4-K5 + nachschlagen | Chatbots stehen bei S4-K5. Self-Service-Portal, Wissensdatenbank und automatische Statusmeldungen von Geräten waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-1-3-1-K10 -> K2 + nachschlagen | Störung und Serviceanfrage unterscheidet K2. Tickets nach Fachgebiet einzuteilen und die Klassen Problem und Change waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-1-3-2-K2 -> K3
+AP1-1-3-2-K4 -> K3
+AP1-1-3-2-K5 -> K3 + K2
+AP1-1-3-2-K6 -> K4
+AP1-1-3-2-K7 -> K2
+AP1-1-3-2-K8 -> K3 + nachschlagen | Dass man bei wiederkehrenden Störungen die gemeinsame Ursache dauerhaft beseitigt, steht in K3. Die Begriffe Incident und Problem waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur Störungs-Management und Fehlermanagement.
+AP1-1-3-2-K10 -> K3 + nachschlagen | Auswirkung und Dringlichkeit stehen in K3. Eine Prioritätsmatrix mit Lösungszeiten und der Begriff Major Incident waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-1-4-1-K1 -> K5
+AP1-1-4-1-K2 -> K6
+AP1-1-4-1-K3 -> K5
+AP1-1-4-1-K4 -> K6
+AP1-1-4-2-K1 -> K7
+AP1-1-4-2-K2 -> K7
+AP1-1-4-2-K3 -> K8
+AP1-1-4-2-K5 -> K8
+AP1-1-4-2-K6 -> K7 + nachschlagen | Wozu das Protokoll dient, steht in K7. Messwerte und Fotos als Belege und die Pflichten des Betreibers waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur den Inhalt des Abnahmeprotokolls.

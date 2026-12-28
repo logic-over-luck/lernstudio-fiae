@@ -109,6 +109,24 @@ export const TRAINER = [
     ],
   },
   {
+    id: 'kunde',
+    name: 'Kunde & Betrieb wie in der Prüfung',
+    kurz: 'Kunde & Betrieb',
+    icon: 'factory',
+    text: 'Lastenheft, Angebot, Service, Umstellung, Organisation, Verträge, Lizenzen',
+    modi: [
+      // Feste Aufgaben zum Bereich „Kunde und Betrieb“ (trainer/feste/kunde/); auch die Wiederholung über Aufgaben zieht daraus.
+      { id: 'bedarf', name: 'Bedarf, Lasten- & Pflichtenheft', sp: ['AP1-18-1-1'] },
+      { id: 'kundengespraech', name: 'Angebot & Gespräch', sp: ['AP1-18-1-2'] },
+      { id: 'service', name: 'Service & Übergabe', sp: ['AP1-18-1-3'] },
+      { id: 'umstellung', name: 'Veränderungen einführen', sp: ['AP1-18-2-1'] },
+      { id: 'betrieb', name: 'Markt & Organisation', sp: ['AP1-18-2-2'] },
+      { id: 'lizenzen', name: 'Lizenzen & Open Source', sp: ['AP1-18-3-1'] },
+      { id: 'vertraege', name: 'Verträge & SLA', sp: ['AP1-18-3-2'] },
+      { id: 'verzug', name: 'Mängel & Verzug', sp: ['AP1-18-3-3'] },
+    ],
+  },
+  {
     id: 'zahlen',
     name: 'Zahlen & IT-Rechnen',
     kurz: 'Zahlen',

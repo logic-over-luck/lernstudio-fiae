@@ -720,15 +720,6 @@
     "grund": "Der ganze Ablauf einer Beschaffung war in keiner der elf Prüfungen verlangt. Der Katalog nennt für die AP1 nur einzelne Schritte daraus, z. B. Angebote einholen und bewerten."
   },
   {
-    "id": "AP1-3-1-4-K10",
-    "raum": "AP1",
-    "titel": "Zahlungsverzug ohne Mahnung und seine Folgen",
-    "text": "Normalerweise kommt ein Kunde erst durch eine **Mahnung** in Zahlungsverzug. Ohne Mahnung geht es,\n- wenn ein Zahlungstermin **nach dem Kalender** vereinbart ist – Verzug mit Ablauf dieses Tages,\n- sonst spätestens **30 Tage nach Fälligkeit und Zugang der Rechnung**; bei Verbrauchern nur, wenn die Rechnung darauf hinweist.\nDeshalb steht auf Rechnungen oft: „Ab dem … tritt auch ohne weitere Nachricht Verzug ein.“\nDann kann der Lieferant verlangen:\n- weiter den Rechnungsbetrag,\n- **Verzugszinsen** auf den offenen Betrag,\n- Ersatz **weiterer Verzugsschäden**, z. B. Kosten eines Inkassos.",
-    "thema": "AP1-12-2-1",
-    "aus": "Rechnung prüfen: Positionen, Rabatt, Umsatzsteuer, Skonto",
-    "grund": "War in keiner der elf Prüfungen verlangt. Der Zahlungsverzug kommt mit dem Thema „Wenn der Vertrag nicht erfüllt wird“ wieder in den Lernplan."
-  },
-  {
     "id": "AP1-3-1-4-Z1",
     "raum": "AP1",
     "titel": "Höhe der Verzugszinsen und 40-Euro-Pauschale",
@@ -3255,6 +3246,825 @@
     "text": "Recht auf Reparatur (Richtlinie (EU) 2024/1799): Hersteller bestimmter Geräte, etwa Smartphones und Tablets, müssen auch nach Ablauf der Gewährleistung eine Reparatur zu angemessenem Preis anbieten. Die Mitgliedstaaten mussten die Richtlinie bis 31.07.2026 umsetzen – Stand 10/2026, unbestätigt, ob und seit wann sie in Deutschland gilt.",
     "thema": "AP1-17-3-2",
     "aus": "Energieeffizienz, Gütesiegel und ökologische Aspekte",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-2-1-K7",
+    "raum": "AP1",
+    "titel": "Interview, Fragebogen und Beobachtung im Vergleich",
+    "text": "Jede Methode hat ihre Stärke – du wählst nach **Zahl der Befragten, gewünschter Tiefe und Aufwand**.\n- **Interview:** Du kannst nachhaken und Unklares sofort klären. Dafür dauert es lange, und du erfährst nur die Sicht des Befragten.\n- **Fragebogen:** viele Personen auf einmal, Antworten (bei geschlossenen Fragen) leicht auszuwerten. Aber keine Rückfragen möglich, und viele schicken ihn nicht zurück.\n- **Beobachtung:** Du siehst, wie wirklich gearbeitet wird, und kannst Zeiten und Mengen messen. Sie ist aber aufwendig, zeigt nur einen Ausschnitt, und Beobachtete verhalten sich oft anders als sonst.\nBeispiel: Für 200 Beschäftigte eignet sich ein Fragebogen, für die Abläufe der drei Personen im Lager eher ein Interview mit anschließender Beobachtung.",
+    "thema": "AP1-18-1-1",
+    "aus": "Bedarfsanalyse: Daten erheben und auswerten",
+    "grund": "Die wichtigsten Vor- und Nachteile stehen in K1. In 2023H waren die Methoden nur zu nennen. Rücklauf, Subjektivität und verändertes Verhalten bei der Beobachtung waren in keiner der elf Prüfungen gefragt."
+  },
+  {
+    "id": "AP1-2-2-1-K8",
+    "raum": "AP1",
+    "titel": "Primärerhebung und Sekundärerhebung",
+    "text": "Der Unterschied liegt darin, **ob die Daten für genau diese Frage neu gewonnen werden**.\n- **Primärerhebung:** eigene Befragung, Beobachtung, Selbstaufschreibung oder Messung. Vorteil: genau auf die Frage zugeschnitten und aktuell. Nachteil: teuer und langsam.\n- **Sekundärerhebung:** Auswertung vorhandener Daten wie Inventarliste, Ticketstatistik oder Marktstudien. Vorteil: schnell und günstig. Nachteil: für einen anderen Zweck erhoben, eventuell veraltet.\nDeshalb gilt: **erst prüfen, was schon da ist**, und nur die Lücken selbst erheben.\nBeispiel: Die Zahl der Arbeitsplätze steht in der Inventarliste (sekundär); welche Software die Beschäftigten künftig brauchen, erfährst du nur durch eine Befragung (primär).",
+    "thema": "AP1-18-1-1",
+    "aus": "Bedarfsanalyse: Daten erheben und auswerten",
+    "grund": "Selbst erheben und Vorhandenes auswerten steht in K1. Die Fachwörter Primär- und Sekundärerhebung waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-2-1-K9",
+    "raum": "AP1",
+    "titel": "Interne und externe Datenquellen",
+    "text": "Gefragt ist, **woher** die vorhandenen Daten stammen.\n- **Intern:** aus dem eigenen Unternehmen – Auftrags- und Umsatzstatistiken, Ticketsystem, Inventar, Berichte des Außendienstes, Kundenbeschwerden. Schnell abrufbar, kostet kaum etwas, passt zum eigenen Betrieb.\n- **Extern:** von außen – Marktstudien, Statistisches Bundesamt, Branchenverbände, Fachzeitschriften. Oft kostenpflichtig, und du musst prüfen, wie aktuell und zuverlässig sie sind.\nBeispiel: Wie oft fallen die Drucker aus? → Ticketsystem (intern). Wie entwickelt sich der Markt für Cloud-Telefonie? → Marktstudie (extern).",
+    "thema": "AP1-18-1-1",
+    "aus": "Bedarfsanalyse: Daten erheben und auswerten",
+    "grund": "Interne und externe Datenquellen zu unterscheiden war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-2-1-Z1",
+    "raum": "AP1",
+    "titel": "Kombination und weitere Erhebungsmethoden",
+    "text": "Erhebungsmethoden werden meist kombiniert und auf den Kunden abgestimmt; weitere Methoden sind die Analyse vorhandener Dokumente, Brainstorming, Workshops und Simulationen.",
+    "thema": "AP1-18-1-1",
+    "aus": "Bedarfsanalyse: Daten erheben und auswerten",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-2-2-K6",
+    "raum": "AP1",
+    "titel": "Schriftliche statt mündliche Anforderungen",
+    "text": "Mündliche Absprachen wie „ein schnelles System“ versteht jeder anders. Am Ende streiten Kunde und Dienstleister darüber, was eigentlich bestellt war.\nSchriftliche, konkrete Anforderungen\n- schaffen eine **gemeinsame Grundlage** für Planung, Angebot und Abnahme,\n- verhindern **Fehlplanung**, weil Unklarheiten vorher auffallen,\n- legen fest, **was geschuldet ist**: Was nicht spezifiziert ist, kann der Auftraggeber später grundsätzlich nicht verlangen (ohne Absprache geschuldet ist nur, was für die übliche Verwendung nötig ist, § 633 Abs. 2 BGB) – Zusatzwünsche werden gesondert vereinbart und berechnet.\nBeispiel: Steht im Pflichtenheft nichts von einer Datenübernahme aus dem Altsystem, muss der Dienstleister sie nicht kostenlos erledigen.",
+    "thema": "AP1-18-1-1",
+    "aus": "Lastenheft und Pflichtenheft",
+    "grund": "Dass das Pflichtenheft die schriftliche Grundlage für Umsetzung und Abnahme ist, steht in K4. Warum mündliche Absprachen nicht reichen, war in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-2-2-K7",
+    "raum": "AP1",
+    "titel": "Ablauf von der Kundenanfrage bis zur Abnahme",
+    "text": "Jeder Schritt baut auf dem vorigen auf:\n- **Anfrage:** Ein interner oder externer Kunde meldet einen Bedarf.\n- **Bedarfsgespräch:** Ziele, Rahmen und Wünsche klären.\n- **Lastenheft:** Der Auftraggeber hält fest, *was* er braucht.\n- **Ist-Analyse:** Der Auftragnehmer nimmt den Bestand auf und skizziert eine Lösung.\n- **Angebot:** Preis und Bedingungen auf Grundlage von Lastenheft und Ist-Analyse; nimmt der Kunde an, wird daraus der **Auftrag**.\n- **Pflichtenheft:** Erst jetzt beschreibt der Auftragnehmer, *wie und womit* er die Anforderungen umsetzt; mit der **Freigabe** durch den Auftraggeber wird es Vertragsgrundlage.\n- **Umsetzung und Abnahme:** Geprüft wird gegen die Abnahmekriterien aus dem Pflichtenheft.\nBeispiel: Eine Arztpraxis fragt nach neuen Arbeitsplätzen – nach Gespräch, Lastenheft und Bestandsaufnahme kann das Systemhaus seriös kalkulieren; das ausführliche Pflichtenheft entsteht nach dem Auftrag.\nBei großen Vorhaben liegt dem Angebot manchmal schon ein Grobkonzept oder ein Pflichtenheft-Entwurf bei – die Grundlage des Angebots bleibt das Lastenheft.",
+    "thema": "AP1-18-1-1",
+    "aus": "Lastenheft und Pflichtenheft",
+    "grund": "Was dem Angebot vorausgeht und wie die beiden Hefte aufeinander folgen, steht in K4 und K5. Der ganze Ablauf von der Anfrage bis zur Abnahme war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-2-2-K8",
+    "raum": "AP1",
+    "titel": "Andere Namen für Lasten- und Pflichtenheft",
+    "text": "Das Lastenheft heißt auch Anforderungskatalog (englisch Customer Requirements Specification), das Pflichtenheft auch Sollkonzept, Fachspezifikation oder Functional bzw. System Requirements Specification.",
+    "thema": "AP1-18-1-1",
+    "aus": "Lastenheft und Pflichtenheft",
+    "grund": "Andere Namen für die beiden Hefte waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur Zweck, Urheber und Inhalt."
+  },
+  {
+    "id": "AP1-2-1-2-K6",
+    "raum": "AP1",
+    "titel": "Marktsegmentierung nach Region, Alter, Einkommen",
+    "text": "Kein Anbieter kann „alle“ Kunden gleich gut ansprechen. Deshalb teilt man den Markt in **Segmente** mit ähnlichen Bedürfnissen und richtet sich gezielt an eines oder wenige davon.\n- **geografisch:** Stadt, Region, Land\n- **demografisch:** Alter, Geschlecht, Haushaltsgröße\n- **sozioökonomisch:** Einkommen, Beruf, Bildung\n- **verhaltensbezogen:** Kaufgewohnheiten, Mediennutzung, Markentreue\n**Streuverlust** heißt: Werbung erreicht Menschen, die das Produkt nie kaufen würden – das Geld ist verloren.\nBeispiel: Ein Systemhaus wirbt für ein Backup-Paket nicht im Radio, sondern gezielt bei Steuerberatungen und Arztpraxen im Umkreis von 50 km.",
+    "thema": "AP1-18-1-1",
+    "aus": "Zielgruppen definieren und abgrenzen",
+    "grund": "Der AP1-Teil des Katalogs nennt nur Definition und Abgrenzung der Zielgruppe. Marktsegmentierung und Streuverlust waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-2-1-2-Z1",
+    "raum": "AP1",
+    "titel": "Geschäftsbeziehungen B2B, B2C und B2G",
+    "text": "Geschäftsbeziehungen B2B, B2C und B2G.",
+    "thema": "AP1-18-1-1",
+    "aus": "Zielgruppen definieren und abgrenzen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-1-2-Z2",
+    "raum": "AP1",
+    "titel": "Kundenarten, Kaufverhalten und ABC-Analyse",
+    "text": "Kunden lassen sich in Bestands- und Neukunden einteilen und nach ihrem Kaufverhalten (Impuls-, Gewohnheits-, Ziel- oder Notkauf). Die ABC-Analyse ordnet sie nach Umsatz: Wenige A-Kunden bringen den Großteil des Umsatzes und werden intensiv betreut, die vielen C-Kunden bedient man über aufwandsarme Wege wie Onlineberatung.",
+    "thema": "AP1-18-1-1",
+    "aus": "Zielgruppen definieren und abgrenzen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-1-2-Z3",
+    "raum": "AP1",
+    "titel": "B2C-Angebote im Netz und das BFSG",
+    "text": "Wer digitale Angebote für Verbraucher (B2C) macht, etwa einen Onlineshop oder Online-Banking, muss seit 28.6.2025 die Anforderungen des Barrierefreiheitsstärkungsgesetzes (BFSG) beachten; für reine B2B-Angebote gilt es nicht. Mehr dazu in der Kür von AP1-4-3-2.",
+    "thema": "AP1-18-1-1",
+    "aus": "Zielgruppen definieren und abgrenzen",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-2-3-K7",
+    "raum": "AP1",
+    "titel": "Metakommunikation und Kommunikationsarten",
+    "text": "Metakommunikation heißt, darüber zu sprechen, wie man miteinander kommuniziert (Du oder Sie, wer in CC steht, wie schnell geantwortet wird), um Missverständnissen vorzubeugen. Kommunikation lässt sich außerdem als synchron (Telefonat, Videokonferenz) oder asynchron (E-Mail, Ticket) und als verbal oder nonverbal (Mimik, Gestik, Stimme) einordnen.",
+    "thema": "AP1-18-1-2",
+    "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
+    "grund": "Metakommunikation sowie synchrone und nonverbale Kommunikation waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-2-3-K8",
+    "raum": "AP1",
+    "titel": "Ablauf eines Servicegesprächs",
+    "text": "Ein Servicegespräch folgt einem Ablauf: vorbereiten, freundlich einsteigen, mit gezielten Fragen das Problem klären, die Lösung durch Rückfragen absichern, zusammenfassen und das weitere Vorgehen samt Ticketnummer nennen; bei eigenen Anrufen stellt man sich und den Anlass vor und hält das Ergebnis per E-Mail fest. Dabei helfen aktives Zuhören (ausreden lassen, nachfragen, das Gehörte mit eigenen Worten zusammenfassen) und verbindliche, positive Formulierungen statt Weichmachern wie „eigentlich“ oder „ich versuche es“.",
+    "thema": "AP1-18-1-2",
+    "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
+    "grund": "Erst zuhören und einfache Worte wählen steht in K6. Die Phasen eines Servicegesprächs waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-2-3-Z1",
+    "raum": "AP1",
+    "titel": "Kommunikationsebenen, Eisbergmodell und Deeskalation",
+    "text": "Verbale, paraverbale und nonverbale Kommunikation; Eisbergmodell; Konfliktgespräche deeskalieren.",
+    "thema": "AP1-18-1-2",
+    "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-2-3-Z2",
+    "raum": "AP1",
+    "titel": "Beziehungs- und Sachebene in Besprechungen",
+    "text": "In Besprechungen auf beide Ebenen achten: auf der Beziehungsebene für eine gute Atmosphäre sorgen und Kritik sachlich halten, auf der Sachebene Ziel, Ablauf und Spielregeln vorab klären und alle gleich informieren.",
+    "thema": "AP1-18-1-2",
+    "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-2-3-Z3",
+    "raum": "AP1",
+    "titel": "Beschwerden und schwierige Gesprächspartner",
+    "text": "Bei Beschwerden und schwierigen Gesprächspartnern ruhig und respektvoll bleiben, ausreden lassen, das Anliegen ernst nehmen, Fehler zugeben und freundlich Grenzen setzen; je nach Typ anders reagieren, etwa Vielredner mit geschlossenen Fragen lenken und Zurückhaltende gezielt einbeziehen. Das Ergebnis einer Reklamation fasst man am Ende zusammen und bestätigt es per E-Mail.",
+    "thema": "AP1-18-1-2",
+    "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-2-4-K6",
+    "raum": "AP1",
+    "titel": "Bindungsdauer an ein Angebot",
+    "text": "Ein Angebot bindet nicht ewig – der Anbieter muss wissen, wie lange er zu seinem Preis stehen muss.\n- **Unter Anwesenden** (auch Telefon, Videokonferenz): Die Annahme muss **sofort** im Gespräch erfolgen.\n- **Unter Abwesenden** (Brief, E-Mail): so lange, wie man üblicherweise auf eine Antwort wartet – Übermittlungsweg plus Bedenkzeit. Auf eine E-Mail ist die Antwort schneller zu erwarten als auf einen Brief.\n- **Mit Frist** („gültig bis 30. Juni“): bis zum Fristende.\n- **Freizeichnungsklauseln** wie „freibleibend“ oder „unverbindlich“ heben die Bindung auf; „solange der Vorrat reicht“ begrenzt sie auf die vorhandene Menge.\nZurücknehmen kann der Anbieter sein Angebot nur, wenn die Rücknahme den Kunden **vor dem Angebot oder zusammen mit ihm** erreicht. Eine verspätete Annahme gilt als neues Angebot des Kunden.",
+    "thema": "AP1-18-1-2",
+    "aus": "Angebot unterbreiten: Informationen sammeln und Leistungen kundengerecht beschreiben",
+    "grund": "Wie lange ein Angebot bindet, steht in K3. Rücknahme und verspätete Annahme eines Angebots waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-2-4-K7",
+    "raum": "AP1",
+    "titel": "Ablauf eines Beratungsgesprächs",
+    "text": "Ein gutes Beratungsgespräch folgt einem roten Faden:\n- **Vorbereitung:** Infos über den Kunden, Ort, Zeit, Unterlagen und Argumente bereitlegen.\n- **Eröffnung:** freundlich begrüßen, eine angenehme Atmosphäre schaffen.\n- **Bedarfsermittlung:** mit offenen Fragen und aktivem Zuhören herausfinden, was der Kunde wirklich braucht.\n- **Lösungen vorstellen:** wenige passende Angebote, jeweils mit dem **Nutzen** für den Kunden statt nur mit technischen Merkmalen.\n- **Einwände und Abschluss:** Bedenken ernst nehmen und entkräften, dann die Entscheidung herbeiführen.\n- **Nachbereitung:** Ergebnis und wichtige Angaben in der Kundendatei festhalten.\nBeispiel: Statt „Das Notebook hat 32 GB RAM“ sagst du „Damit laufen Ihre Entwicklungsumgebung und mehrere Testsysteme gleichzeitig flüssig.“",
+    "thema": "AP1-18-1-2",
+    "aus": "Angebot unterbreiten: Informationen sammeln und Leistungen kundengerecht beschreiben",
+    "grund": "Den Nutzen statt der Technik zu nennen, steht in K1. Die Phasen eines Beratungsgesprächs waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-3-2-K2",
+    "raum": "AP1",
+    "titel": "Wichtige Angaben aus Fachtexten für Kunden",
+    "text": "Wähle nach dem Bedarf des Kunden aus – nicht alles, was im Text steht. In der Prüfung ist der Text oft englisch (Lesetechnik: AP1-2-3-1).\n- Technischer Text: Leistungsdaten, Kompatibilität mit vorhandenen Systemen, Systemanforderungen.\n- Kaufmännischer Text: Preis, Lieferzeit, Garantie, Lizenzmodell, Aspekte der Preisbestimmung (z. B. Preis je Nutzer oder je Monat).\nBeispiel: Der Kunde braucht eine Software für 12 Mitarbeiter → wichtig ist der Preis je Nutzer und ob sie auf seinem Betriebssystem läuft.",
+    "thema": "AP1-18-1-2",
+    "aus": "Informationen beschaffen, Quellen auswerten und aufbereiten",
+    "grund": "Für den Kunden das Wichtige zusammenzufassen, steht in K7. In den Prüfungen waren solche Angaben aus englischen Texten zu entnehmen, das gehört zum Thema über englische Texte."
+  },
+  {
+    "id": "AP1-2-3-3-K6",
+    "raum": "AP1",
+    "titel": "Behaltensquote und Aufmerksamkeit der Zuhörer",
+    "text": "Für die Prüfung gelten die Lehrbuch-Faustwerte der Behaltensquote: nur Hören etwa 20 %, Hören und Sehen 50 %, dazu darüber sprechen 70 %, selber tun 90 %. Wissenschaftlich belegt sind diese Zahlen nicht, das Prinzip dahinter stimmt aber.\nMehrere Sinne und Aufnahmefähigkeit der Zuhörer: Was man hört, sieht, bespricht und selbst ausprobiert, bleibt besser hängen als reines Zuhören, und je nach Tageszeit und Dauer lässt die Aufmerksamkeit nach.",
+    "thema": "AP1-18-1-2",
+    "aus": "Präsentieren und Medienkompetenz",
+    "grund": "Die Behaltensquote war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Die Prozentwerte sind außerdem nicht wissenschaftlich belegt."
+  },
+  {
+    "id": "AP1-1-3-1-K8",
+    "raum": "AP1",
+    "titel": "Servicedesk als Single Point of Contact",
+    "text": "**Single Point of Contact (SPOC)** heißt: Nutzer müssen nicht wissen, wer intern zuständig ist – sie wenden sich immer an dieselbe Stelle.\n- Der Servicedesk nimmt jedes Anliegen an, egal über welchen Kanal (Telefon, E-Mail, Portal, Chat).\n- Er erfasst es als Ticket, löst einfache Fälle selbst (First Level) und gibt andere an Second oder Third Level weiter.\n- Er bleibt Ansprechpartner des Nutzers und informiert über den Stand, bis das Ticket geschlossen ist.\nVorteil: Nichts geht verloren, alle Anliegen sind erfasst und auswertbar. Beispiel: Ob der Drucker streikt oder jemand einen neuen Zugang braucht – alle wenden sich an die Hotline des IT-Supports.",
+    "thema": "AP1-18-1-3",
+    "aus": "Support-Level, Ticketsystem und Bearbeitungsstatus",
+    "grund": "Dass der First Level alle Anfragen annimmt und Ansprechpartner bleibt, steht in K1. Der Begriff Single Point of Contact war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-1-3-1-K9",
+    "raum": "AP1",
+    "titel": "Self Service und automatische Statusmeldungen",
+    "text": "- **Self Service:** Nutzer lösen einfache, wiederkehrende Anliegen selbst – über ein Self-Service-Portal mit **Wissensdatenbank**, **FAQ** oder einem **Chatbot**, z. B. Passwort zurücksetzen oder eine Bedienfrage klären. Das entlastet den First Level, auch außerhalb der Hotline-Zeiten.\n- **Grenze:** Was Nutzer nicht selbst lösen können (Störungen, Programmfehler), muss weiter als Ticket beim Servicedesk ankommen und läuft durch die Support-Stufen. Self Service ergänzt den Servicedesk, ersetzt ihn aber nicht.\n- **Automatische Statusmeldungen (Events):** Geräte melden ihren Zustand oder eine Störung selbst; daraus entsteht automatisch ein Ticket, ohne dass jemand anruft – auch nachts. Das lohnt sich, wenn nur echte Störungen gemeldet werden und jemand die Tickets zeitnah bearbeitet.",
+    "thema": "AP1-18-1-3",
+    "aus": "Support-Level, Ticketsystem und Bearbeitungsstatus",
+    "grund": "Chatbots stehen bei S4-K5. Self-Service-Portal, Wissensdatenbank und automatische Statusmeldungen von Geräten waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-1-3-1-K10",
+    "raum": "AP1",
+    "titel": "Tickets kategorisieren und klassifizieren",
+    "text": "Ein Ticket wird kategorisiert (fachlich, z. B. Hardware, Netzwerk, Cloud) und klassifiziert (Art des Vorgangs: Serviceanfrage, Incident, Problem oder Change); beides steuert, wer das Ticket bekommt und wie es ausgewertet wird.\n- **Serviceanfrage:** Wunsch nach einer Leistung, z. B. ein neues Benutzerkonto\n- **Incident:** etwas funktioniert nicht mehr (Störung), z. B. der Drucker druckt nicht\n- **Problem:** die tatsächliche oder mögliche Ursache hinter einem oder mehreren Incidents, die dauerhaft beseitigt werden soll, z. B. ein fehlerhaftes Update\n- **Change:** eine geplante Änderung an der IT, z. B. ein Update einspielen",
+    "thema": "AP1-18-1-3",
+    "aus": "Support-Level, Ticketsystem und Bearbeitungsstatus",
+    "grund": "Störung und Serviceanfrage unterscheidet K2. Tickets nach Fachgebiet einzuteilen und die Klassen Problem und Change waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-1-3-1-Z1",
+    "raum": "AP1",
+    "titel": "Kontaktwege zum Servicedesk",
+    "text": "Kontaktwege zum Servicedesk: Live-Chat mit einem Mitarbeiter, Chatbot mit automatischen KI-Antworten oder Hybrid-Chatbot, der bei Bedarf an einen Menschen übergibt; eine automatische Anrufverteilung (ACD) leitet Anrufe und Nachrichten aller Kanäle an passende Bearbeiter weiter, oft nach Vorauswahl über ein Sprachmenü (IVR) und mit Anbindung an das CRM.",
+    "thema": "AP1-18-1-3",
+    "aus": "Support-Level, Ticketsystem und Bearbeitungsstatus",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-1-3-1-Z2",
+    "raum": "AP1",
+    "titel": "Vertragsgrundlage und Rollen im Service-Management",
+    "text": "Vor der Bearbeitung einer Anfrage klärt der Servicedesk die Vertragsgrundlage (Wartungs- oder Rahmenvertrag, SLA, sonst neuer Auftrag) und nennt dem Kunden die daraus folgende Reaktionszeit. Ein Service-Management-System bündelt Regeln, Prozesse, Rollen und Werkzeuge eines Servicebereichs, mit Rollen wie Service Owner (verantwortet einen Service), Case Owner (einen Kundenfall) und Process Owner (einen Ablauf wie die Störungsbearbeitung).",
+    "thema": "AP1-18-1-3",
+    "aus": "Support-Level, Ticketsystem und Bearbeitungsstatus",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-1-3-1-Z3",
+    "raum": "AP1",
+    "titel": "Ticket als verknüpfter Datensatz",
+    "text": "Ticket als verknüpfter Datensatz: Ein Ticketsystem speichert jeden Fall als Datensatz, der mit Kunde, Bearbeitern, betroffenem Gerät oder System, Vertrag, Klassifizierung und passenden Einträgen der Wissensdatenbank verknüpft ist und jeden Bearbeitungsschritt festhält.",
+    "thema": "AP1-18-1-3",
+    "aus": "Support-Level, Ticketsystem und Bearbeitungsstatus",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-1-3-2-K8",
+    "raum": "AP1",
+    "titel": "Incident gegenüber Problem",
+    "text": "**Incident Management** will den Betrieb so schnell wie möglich wiederherstellen – notfalls mit einer Behelfslösung. **Problem Management** fragt dagegen: Warum passiert das (immer wieder)?\n- **Incident:** eine einzelne Störung, z. B. „Bei Frau Kaya startet die Buchhaltungssoftware nicht.“ Ziel: Sie kann schnell wieder arbeiten.\n- **Problem:** die tatsächliche oder mögliche Ursache, z. B. ein fehlerhaftes Update, wegen dem die Software auf 30 Rechnern abstürzt. Ziel: Ursache finden und dauerhaft beseitigen.\nHäufen sich gleichartige Incidents, werden sie gebündelt und einem Problem zugeordnet. Ein Problem kann aber auch schon erkannt werden, bevor etwas ausfällt (proaktiv), etwa wenn eine Herstellerwarnung zu einer eingesetzten Software erscheint.",
+    "thema": "AP1-18-1-3",
+    "aus": "Fehler- und Störungsmanagement, Kundenkommunikation im Service",
+    "grund": "Dass man bei wiederkehrenden Störungen die gemeinsame Ursache dauerhaft beseitigt, steht in K3. Die Begriffe Incident und Problem waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur Störungs-Management und Fehlermanagement."
+  },
+  {
+    "id": "AP1-1-3-2-K10",
+    "raum": "AP1",
+    "titel": "Störungspriorität aus Dringlichkeit und Auswirkung",
+    "text": "Nicht jede Störung ist gleich wichtig. Die **Priorität** ergibt sich aus zwei Fragen:\n- **Dringlichkeit:** Wie schnell wird die Lösung gebraucht? Kann der Nutzer noch weiterarbeiten?\n- **Auswirkung:** Wie groß ist der Schaden? Ein Nutzer, eine Abteilung, das ganze Unternehmen, ein wichtiger Geschäftsprozess?\nIn der **Prioritätsmatrix** liest man aus beiden Werten die Priorität ab. Zu jeder Stufe legt das Unternehmen bzw. der Vertrag eine maximale Lösungszeit fest (die Werte gibt die Aufgabe vor).\nBeispiel: Das Kassensystem aller Filialen fällt aus (hohe Dringlichkeit, hohe Auswirkung) → höchste Priorität, ein **Major Incident** (schwerwiegende Störung, die wichtige Geschäftsprozesse erheblich unterbricht). Bei einem Mitarbeiter geht die Webcam nicht, Besprechungen laufen auch per Telefon → niedrige Priorität.",
+    "thema": "AP1-18-1-3",
+    "aus": "Fehler- und Störungsmanagement, Kundenkommunikation im Service",
+    "grund": "Auswirkung und Dringlichkeit stehen in K3. Eine Prioritätsmatrix mit Lösungszeiten und der Begriff Major Incident waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-1-3-2-Z1",
+    "raum": "AP1",
+    "titel": "Ursachenanalyse: 5-Why, Kepner-Tregoe, Ishikawa, Pareto",
+    "text": "Methoden der Ursachenanalyse: 5-Why (so lange nach dem Warum fragen, bis statt des Symptoms die Ursache sichtbar ist), Ist/Ist-nicht-Analyse nach Kepner-Tregoe (für Was, Wo, Wann und Wie viel vergleichen, wo der Fehler auftritt und wo nicht – auch im Kundengespräch) und Ishikawa-Diagramm (mögliche Ursachen nach Kategorien wie Hardware, Software, Netzwerk und Mensch ordnen und einzeln prüfen). Nach dem Pareto-Prinzip erklärt ein kleiner Teil der Ursachen den Großteil der Fälle (etwa 20 zu 80), deshalb deckt eine Lösungsdatenbank zuerst die häufigsten Fehlerbilder ab.",
+    "thema": "AP1-18-1-3",
+    "aus": "Fehler- und Störungsmanagement, Kundenkommunikation im Service",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-1-3-2-Z2",
+    "raum": "AP1",
+    "titel": "Problem Management: reaktiv oder proaktiv",
+    "text": "Problem Management arbeitet reaktiv (Ursache nach aufgetretenen Störungen beseitigen) oder proaktiv (über Trendanalysen der Incidents Probleme erkennen, bevor größere Störungen entstehen).",
+    "thema": "AP1-18-1-3",
+    "aus": "Fehler- und Störungsmanagement, Kundenkommunikation im Service",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-1-3-2-Z3",
+    "raum": "AP1",
+    "titel": "Workaround und bekannter Fehler (Known Error)",
+    "text": "Umgang mit einem Workaround: Die Behelfslösung stellt den Betrieb schnell wieder her; der Fehler wird als bekannter Fehler (Known Error) samt Workaround dokumentiert, und für die dauerhafte Lösung werden Termin und Verantwortliche festgelegt, statt den Fall einfach abzuschließen.",
+    "thema": "AP1-18-1-3",
+    "aus": "Fehler- und Störungsmanagement, Kundenkommunikation im Service",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-1-4-1-Z1",
+    "raum": "AP1",
+    "titel": "Zusätzliche Vorgaben je Kundengruppe",
+    "text": "Je Kundengruppe gelten zusätzliche Vorgaben: bei Privatkunden Verbraucherschutz und die Regeln für Fernabsatzverträge, bei Großunternehmen Einkaufsrichtlinien, Rahmenverträge und einheitliche Ausstattungsstandards, bei Behörden das Vergaberecht.",
+    "thema": "AP1-18-1-3",
+    "aus": "Leistungserbringung vor Ort oder remote und Kundenvorgaben",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-1-4-2-K6",
+    "raum": "AP1",
+    "titel": "Belege im Abnahmeprotokoll: warum sie zählen",
+    "text": "Mit Inbetriebnahme und Abnahme wechselt die Verantwortung – deshalb braucht es einen **Nachweis**, dass zu diesem Zeitpunkt alles funktioniert hat.\n- **Zahlung:** Bei Werkleistungen wird die Vergütung meist erst mit der Abnahme fällig.\n- **Zustand bei der Übergabe:** Das Protokoll hält fest, was beim Übergeben funktionierte, und schützt so beide Seiten vor Streit. Welche Folgen die Abnahme für die Beweislast hat, lernst du in AP1-3-3-2.\n- **Betreiberpflichten:** Ab der Inbetriebnahme ist der Betreiber (der Kunde, der das System nun nutzt) für den sicheren Betrieb verantwortlich, z. B. für regelmäßige Prüfungen.\nBelege sind Testprotokolle mit erwartetem und tatsächlichem Ergebnis, Messprotokolle, Fotos und Screenshots, bestätigt durch Unterschriften. Beispiel: Beim neuen WLAN kommt die gemessene Signalstärke jedes Raums ins Abnahmeprotokoll.",
+    "thema": "AP1-18-1-3",
+    "aus": "Abnahme, Übergabe und Einweisung: Abnahmeprotokoll",
+    "grund": "Wozu das Protokoll dient, steht in K7. Messwerte und Fotos als Belege und die Pflichten des Betreibers waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur den Inhalt des Abnahmeprotokolls."
+  },
+  {
+    "id": "AP1-2-5-1-K8",
+    "raum": "AP1",
+    "titel": "Drei-Phasen-Modell nach Lewin",
+    "text": "Nach Kurt Lewin steht eine Organisation im Gleichgewicht zwischen **treibenden Kräften** (z. B. neue Technik, Kundenanforderungen, Kostendruck) und **hemmenden Kräften** (Gewohnheit, Angst, fehlende Zeit oder Ressourcen).\n- **Auftauen:** den Bedarf sichtbar machen, informieren, Betroffene beteiligen – die hemmenden Kräfte schwächen.\n- **Bewegen:** das Neue einführen, schulen, ausprobieren lassen.\n- **Einfrieren:** das Neue verankern – Abläufe anpassen, alte Wege abschalten, Erfolge zeigen.\nBeispiel Ticketsystem: zeigen, wie viele Störungsmeldungen per E-Mail untergehen (Auftauen), das System einführen und schulen (Bewegen), das alte Störungspostfach schließen (Einfrieren).",
+    "thema": "AP1-18-2-1",
+    "aus": "Veränderungsprozesse: Schritte, Chancen und Einbeziehung der Mitarbeiter",
+    "grund": "Das Modell von Lewin war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Dort heißt es nur, dass man Veränderungsschritte darstellen soll, das steht in K6."
+  },
+  {
+    "id": "AP1-2-5-1-K9",
+    "raum": "AP1",
+    "titel": "Sieben-Phasen-Modell der Veränderung",
+    "text": "Sieben-Phasen-Modell der Veränderung: Auf Schock und Verneinung folgen Einsicht und Akzeptanz, danach Ausprobieren, Erkenntnis und Integration; weil die selbst empfundene Kompetenz nach dem Schock in der Verneinung kurz wieder steigt (falsche Sicherheit), dann bis zur Akzeptanz auf den Tiefpunkt sinkt und erst danach dauerhaft steigt, braucht es früh Information, Transparenz und Training.",
+    "thema": "AP1-18-2-1",
+    "aus": "Veränderungsprozesse: Schritte, Chancen und Einbeziehung der Mitarbeiter",
+    "grund": "Das Modell von Streich war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Information und Schulung als Maßnahmen stehen in K2."
+  },
+  {
+    "id": "AP1-2-5-1-Z1",
+    "raum": "AP1",
+    "titel": "KI-Kompetenz der Beschäftigten (Art. 4)",
+    "text": "Wer KI-Werkzeuge einführt, muss nach Art. 4 der EU-KI-Verordnung (seit 2.2.2025) für ausreichende KI-Kompetenz der Beschäftigten sorgen, etwa durch Schulung. Ob und wie der „Digital Omnibus“ 2026 diese Pflicht abgeschwächt hat, ist offen (Stand 10/2026, unbestätigt).",
+    "thema": "AP1-18-2-1",
+    "aus": "Veränderungsprozesse: Schritte, Chancen und Einbeziehung der Mitarbeiter",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-5-3-K5",
+    "raum": "AP1",
+    "titel": "Stufenweise Einführung und Piloteinführung",
+    "text": "Vier Wege, ein neues System einzuführen:\n- **Direkt (Sofortumstellung):** Stichtag, alles auf einmal – schnell, aber riskant.\n- **Parallel:** Alt und Neu laufen eine Zeit lang nebeneinander – sicher, aber doppelter Aufwand.\n- **Stufenweise:** ein Bereich oder Modul nach dem anderen, z. B. erst die Buchhaltung, dann das Lager. Fehler treffen nur den aktuellen Teil; dafür dauert die Einführung länger, und alte und neue Teile müssen zeitweise zusammenarbeiten.\n- **Pilot- oder Probeeinführung:** Erst eine kleine Gruppe, z. B. eine Filiale, nutzt das neue System, alle anderen arbeiten noch mit dem alten. Ihre Erfahrungen fließen ein, bevor alle umgestellt werden. Fehler treffen nur diese Gruppe, dafür dauert die Einführung länger.\nBeispiel: Ein neues Ticketsystem startet zuerst im Support einer Niederlassung, nach vier Wochen folgen die übrigen Standorte.",
+    "thema": "AP1-18-2-1",
+    "aus": "Umstellung einführen: Sofortumstellung oder Parallelbetrieb",
+    "grund": "In 2026F war nur die Sofortumstellung gegen den Parallelbetrieb gefragt. Stufenweise Einführung und Piloteinführung waren nie verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-5-3-Z1",
+    "raum": "AP1",
+    "titel": "Planung eines Rollouts von Soft- und Hardware",
+    "text": "Rollout von Software und Hardware planen: Kompatibilität, Verteilung, Zeitpunkt, Datenmigration, Pilotbetrieb.",
+    "thema": "AP1-18-2-1",
+    "aus": "Umstellung einführen: Sofortumstellung oder Parallelbetrieb",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-1-1-K5",
+    "raum": "AP1",
+    "titel": "Folgen einer veränderten Marktsituation",
+    "text": "Frag: Wird es für mein Unternehmen leichter oder schwerer, Kunden zu halten und Preise durchzusetzen?\nBeispiel: Aus einem Oligopol wird ein Polypol, weil neue Anbieter auf den Markt kommen.\n- Mehr Wettbewerb, Kunden wechseln leichter.\n- Preisdruck, die Gewinnspanne sinkt.\n- Reaktion: Kosten senken oder sich über Service, Qualität oder Spezialisierung abheben.\nUmgekehrt: Fallen Mitbewerber weg, wächst der Spielraum bei den Preisen.",
+    "thema": "AP1-18-2-2",
+    "aus": "Marktformen und Käufer-/Verkäufermarkt",
+    "grund": "Der Wechsel vom Oligopol zum Polypol mit mehr Wettbewerb und Druck auf die Preise steht in K1. Wie ein Betrieb darauf reagiert, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-2-1-1-Z1",
+    "raum": "AP1",
+    "titel": "Marktformen auf der Nachfrageseite",
+    "text": "Marktformen lassen sich auch nach der Zahl der Nachfrager unterscheiden: Nachfragemonopol (ein Nachfrager, viele Anbieter), Nachfrageoligopol (wenige Nachfrager) und zweiseitiges Monopol (je ein Anbieter und ein Nachfrager); die Marktmacht liegt bei der Seite mit wenigen Teilnehmern.",
+    "thema": "AP1-18-2-2",
+    "aus": "Marktformen und Käufer-/Verkäufermarkt",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-1-3-K4",
+    "raum": "AP1",
+    "titel": "Marketing und seine Rolle im Käufermarkt",
+    "text": "Marketing ist mehr als Werbung: Es bedeutet, das **ganze Unternehmen vom Kunden her** zu denken – vom Produkt über den Preis bis zum Vertriebsweg.\nWarum das im **Käufermarkt** nötig ist:\n- Das Angebot ist größer als die Nachfrage, die Kunden haben die Wahl.\n- Wer nicht weiß, was Kunden wollen, und es ihnen nicht zeigt, verkauft nichts.\nIm **Verkäufermarkt** (knappe Ware) verkauft sich fast alles von selbst – Marketing ist dort weniger dringend.\nBeispiel: Für Webhosting gibt es unzählige Anbieter; ein Hoster gewinnt Kunden nur, wenn Leistung, Preis und Ansprache genau zur Zielgruppe passen.",
+    "thema": "AP1-18-2-2",
+    "aus": "Vertriebsformen: direkter und indirekter Vertrieb",
+    "grund": "Was Marketing ist, steht in K2. Seine Rolle im Käufermarkt war in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt beim Marketing nur Nutzwertanalyse und Vertriebsformen."
+  },
+  {
+    "id": "AP1-2-1-3-K5",
+    "raum": "AP1",
+    "titel": "AIDA-Formel und AIDCA",
+    "text": "Die AIDA-Formel beschreibt die Stufen der Kundenansprache: Aufmerksamkeit, Interesse, Wunsch, Handlung; die Erweiterung AIDCA ergänzt Vertrauen (Confidence) für eine langfristige Kundenbindung.",
+    "thema": "AP1-18-2-2",
+    "aus": "Vertriebsformen: direkter und indirekter Vertrieb",
+    "grund": "AIDA und AIDCA waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-1-3-Z1",
+    "raum": "AP1",
+    "titel": "Marketing-Begriffe von AIDA bis Upselling",
+    "text": "Marketing-Begriffe: AIDA-Formel, ABC-Analyse, Produktlebenszyklus, Cross- und Upselling.",
+    "thema": "AP1-18-2-2",
+    "aus": "Vertriebsformen: direkter und indirekter Vertrieb",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-1-3-Z2",
+    "raum": "AP1",
+    "titel": "Cross-Selling und Upselling im After Sales",
+    "text": "In der Nachbetreuung nach dem Verkauf (After Sales) bieten sich Cross-Selling (ergänzende Leistung, z. B. ein Wartungsvertrag zum Server) und Upselling (höherwertige Variante, z. B. ein größeres Cloud-Paket) an.",
+    "thema": "AP1-18-2-2",
+    "aus": "Vertriebsformen: direkter und indirekter Vertrieb",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-4-1-K6",
+    "raum": "AP1",
+    "titel": "Vor- und Nachteile einer Maßnahme in Tabelle",
+    "text": "Lege eine Tabelle an: Zeilen wirtschaftlich und sozial, Spalten Vorteile und Nachteile.\nBeispiel **Homeoffice**:\n- wirtschaftlich +: weniger Bürofläche nötig\n- wirtschaftlich −: Kosten für Geräte und sichere Verbindung\n- sozial +: keine Fahrzeit, Familie und Beruf besser vereinbar\n- sozial −: weniger Kontakt zu Kollegen, Arbeit und Freizeit vermischen sich\nBeispiel **KI-Chatbot**: wirtschaftlich + Anfragen rund um die Uhr ohne Personal, − Einführung und Pflege kosten; sozial + Entlastung von Routinefragen, − Arbeitsplätze fallen weg, kein persönlicher Ansprechpartner.\nManche Argumente wirken doppelt, z. B. die Entlastung der Servicemitarbeiter (weniger Personalkosten und weniger Routine). Sie zählen in beiden Zeilen, wenn du die Zuordnung begründest.\nFragt die Aufgabe auch nach ökologischen Folgen, kommt eine dritte Zeile dazu, z. B. Stromverbrauch, Material und Entsorgung alter Geräte oder weniger Fahrten zur Arbeit.",
+    "thema": "AP1-18-2-2",
+    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
+    "grund": "Die Tabelle für einen Chatbot (2023F, 4 Punkte) steht bei S4-K5. Vor- und Nachteile von Homeoffice (2023H, 4 Punkte) gehören zur Prüfungstechnik, wo du Argumente zu einem Fall suchst."
+  },
+  {
+    "id": "AP1-2-4-1-K7",
+    "raum": "AP1",
+    "titel": "Wirtschaftliche Folgen einer Maßnahme",
+    "text": "Wirtschaftliche Folgen sind Auswirkungen auf **Kosten, Umsatz und Gewinn**:\n- Bessere Abläufe → weniger Arbeitszeit → **Kostensenkung**.\n- Imageschaden, z. B. nach einem Datenschutzvorfall → Kunden wandern ab → **Umsatzverlust**, dazu Kosten für die Aufarbeitung und mögliche Bußgelder.\nBeschreibe immer die Kette: Maßnahme → was passiert → Folge für Geld.",
+    "thema": "AP1-18-2-2",
+    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
+    "grund": "In 2026F waren zwei wirtschaftliche Vorteile und die Folge eines Imageverlusts gefragt (zusammen 4 Punkte). Das gehört zur Prüfungstechnik, wo du Argumente zu einem Fall suchst."
+  },
+  {
+    "id": "AP1-2-4-1-K8",
+    "raum": "AP1",
+    "titel": "Vision, Mission und Werte im Leitbild",
+    "text": "Ein Leitbild beantwortet drei Fragen:\n- **Vision – wohin?** Ein Zukunftsbild, das Richtung gibt: „Wir wollen der führende Anbieter für sichere Cloud-Lösungen im Mittelstand unserer Region werden.“\n- **Mission – was?** Zweck und Kernkompetenz: „Wir betreuen die IT kleiner Unternehmen, damit sie sich auf ihr Geschäft konzentrieren können.“\n- **Werte – wie?** Das Verhalten nach innen und außen: Kundenorientierung, Zuverlässigkeit, Fairness, Nachhaltigkeit.\nAus Vision und Mission leitet die Unternehmensleitung die konkreten Ziele ab; die Werte zeigen dir, wie du dich gegenüber Kunden und Kollegen verhalten sollst.",
+    "thema": "AP1-18-2-2",
+    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
+    "grund": "Vision, Mission und Werte waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das Leitbild mit ökonomischen, ökologischen und sozialen Zielen."
+  },
+  {
+    "id": "AP1-2-4-1-K9",
+    "raum": "AP1",
+    "titel": "Strategische, taktische und operative Ziele",
+    "text": "Ziele bilden eine Kette vom Leitbild bis zum Arbeitsplatz:\n- **Strategisch:** langfristig (mehrere Jahre), betreffen das ganze Unternehmen, festgelegt von der Unternehmensleitung. Beispiel: „In fünf Jahren 30 % des Umsatzes mit Cloud-Diensten.“\n- **Taktisch:** mittelfristig (etwa ein bis drei Jahre), setzen die Strategie für einen Bereich um, z. B. Vertrieb oder IT. Beispiel: „In zwei Jahren den Anteil der Cloud-Verträge im Vertrieb verdoppeln.“\n- **Operativ:** kurzfristig (Wochen bis etwa ein Jahr), konkret für eine Abteilung oder ein Team. Beispiel: „Bis Jahresende 20 Bestandskunden auf das Cloud-Backup umstellen.“\nUnterschied zur Vision: Die Vision ist ein Zukunftsbild ohne Messgröße; das strategische Ziel macht daraus etwas Konkretes und Messbares.\nJede Ebene ist aus der darüberliegenden abgeleitet – im Arbeitsalltag arbeitest du meist an operativen Zielen.",
+    "thema": "AP1-18-2-2",
+    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
+    "grund": "Strategische, taktische und operative Ziele waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-2-4-1-Z1",
+    "raum": "AP1",
+    "titel": "Markt-, Technologieführerschaft und Geschäftsmodell",
+    "text": "Marktführerschaft heißt, den größten Marktanteil zu haben, Technologieführerschaft, dass andere den eigenen Neuerungen folgen. Das Geschäftsmodell fasst in einem Schlagwort zusammen, womit ein Unternehmen sein Geld verdient, z. B. IT-Services oder Cloud-Providing.",
+    "thema": "AP1-18-2-2",
+    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-4-1-Z2",
+    "raum": "AP1",
+    "titel": "Corporate Identity und Corporate Design",
+    "text": "Corporate Identity und Corporate Design: Die Corporate Identity ist das Selbstbild, mit dem ein Unternehmen auftritt (Werte, Verhalten, Kommunikation); das Corporate Design ist ihr sichtbarer Teil – Logo, Farben, Schriften und Gestaltungsraster, die überall gleich eingesetzt werden, damit man das Unternehmen wiedererkennt.",
+    "thema": "AP1-18-2-2",
+    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-4-1-Z3",
+    "raum": "AP1",
+    "titel": "Transparenzpflicht für KI-Chatbots (Art. 50)",
+    "text": "KI-Chatbot im Kundenservice: Nach Art. 50 der EU-KI-Verordnung muss seit 2.8.2026 erkennbar sein, dass Kunden mit einer KI und nicht mit einem Menschen sprechen (Transparenzpflicht).",
+    "thema": "AP1-18-2-2",
+    "aus": "Unternehmensziele und Leitbild: ökonomisch, ökologisch, sozial",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-4-2-Z1",
+    "raum": "AP1",
+    "titel": "Führungsstile, Managementtechniken, Leitungstitel",
+    "text": "Beim autoritären Führungsstil entscheiden Vorgesetzte allein und kontrollieren laufend, beim kooperativen werden die Beschäftigten beteiligt und arbeiten eigenverantwortlich; Managementtechniken sind etwa Management by Objectives (Führen über vereinbarte Ziele) und by Delegation (Aufgaben samt Verantwortung übertragen). Leitungsfunktionen tragen oft englische Titel wie CEO (Geschäftsführung), CFO (Finanzen), CTO (Technik) und CIO (IT).",
+    "thema": "AP1-18-2-2",
+    "aus": "Aufbauorganisation: Einlinien-, Mehrlinien-, Matrixorganisation",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-2-4-3-K4",
+    "raum": "AP1",
+    "titel": "Umfang und Grenzen der Prokura",
+    "text": "Die Prokura ist die **weitestgehende Vollmacht** im Handelsrecht – weiter als jede Handlungsvollmacht.\nErlaubt sind auch **außergewöhnliche** Geschäfte, z. B. einen Kredit aufnehmen, einen großen Rechenzentrumsvertrag abschließen oder ein Grundstück kaufen. (Personal einstellen ist dagegen ein gewöhnliches Geschäft – das darf schon ein Handlungsbevollmächtigter.)\nNicht erlaubt sind Handlungen, die dem Inhaber vorbehalten sind:\n- Bilanz und Steuererklärung unterschreiben\n- Prokura erteilen\n- Gesellschafter aufnehmen, das Unternehmen verkaufen oder auflösen\nGrundstücke verkaufen oder belasten darf der Prokurist nur mit **besonderer Befugnis**. Er unterschreibt mit „ppa.“; Beschränkungen im Innenverhältnis gelten gegenüber Kunden nicht.",
+    "thema": "AP1-18-2-2",
+    "aus": "Handlungsspielräume und Vollmachten",
+    "grund": "Die wichtigsten Grenzen der Prokura stehen in K5. Die ganze Liste war in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur Vollmachten."
+  },
+  {
+    "id": "AP1-2-4-3-K5",
+    "raum": "AP1",
+    "titel": "Arten der Handlungsvollmacht",
+    "text": "Die Handlungsvollmacht gibt es als allgemeine (alle gewöhnlichen Geschäfte), Art- (bestimmte wiederkehrende Geschäfte) und Einzelvollmacht (ein einzelnes Geschäft); sie wird formlos erteilt und nicht ins Handelsregister eingetragen. Grundstücke veräußern oder belasten, Wechselverbindlichkeiten eingehen, Darlehen aufnehmen und Prozesse führen darf der Handlungsbevollmächtigte nur mit besonderer Befugnis (§ 54 Abs. 2 HGB). Der Prokurist zeichnet mit einem Zusatz, der die Prokura andeutet, üblich ist „ppa.“ (§ 51 HGB); Handlungsbevollmächtigte müssen mit einem Zusatz zeichnen, der das Vollmachtsverhältnis ausdrückt und nicht auf Prokura hindeutet (§ 57 HGB), üblich ist „i. V.“, bei Art- und Einzelvollmacht oft „i. A.“ (die Kürzel selbst sind Konvention).",
+    "thema": "AP1-18-2-2",
+    "aus": "Handlungsspielräume und Vollmachten",
+    "grund": "Dass die Handlungsvollmacht nur gewöhnliche Geschäfte deckt, steht in K5. Art- und Einzelvollmacht, besondere Befugnisse und die Zusätze ppa., i. V. und i. A. waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-5-K3",
+    "raum": "AP1",
+    "titel": "Stufen der Wertschöpfungskette",
+    "text": "- **Beschaffung:** Material, Geräte und Leistungen einkaufen.\n- **Leistungserstellung:** daraus die eigene Leistung machen – herstellen, montieren, einrichten.\n- **Absatz:** die Leistung an den Kunden verkaufen und liefern.",
+    "thema": "AP1-18-2-2",
+    "aus": "Wertschöpfung",
+    "grund": "Die Stufen der Wertschöpfungskette waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das Stichwort Wertschöpfung."
+  },
+  {
+    "id": "AP1-3-1-5-K5",
+    "raum": "AP1",
+    "titel": "Verteilung der Wertschöpfung und Kennzahlen",
+    "text": "Die **Nettowertschöpfung** (Bruttowertschöpfung minus Abschreibungen) verteilt sich auf Mitarbeiter (Löhne), Kreditgeber (Zinsen), Staat (Steuern) und Eigentümer (Gewinn). Kennzahlen:\n- **Wertschöpfung je Mitarbeiter** = Wertschöpfung ÷ Zahl der Mitarbeiter\n- **Wertschöpfungstiefe** = Wertschöpfung ÷ Gesamtleistung × 100 %\nDie **Gesamtleistung** ist der Umsatz plus oder minus Bestandsveränderung. Gerechnet wird mit der Bruttowertschöpfung (Gesamtleistung minus zugekaufte Vorleistungen), außer die Aufgabe verlangt ausdrücklich die Nettowertschöpfung.",
+    "thema": "AP1-18-2-2",
+    "aus": "Wertschöpfung",
+    "grund": "Verteilung der Wertschöpfung, Wertschöpfung je Mitarbeiter und Wertschöpfungstiefe waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das Stichwort Wertschöpfung."
+  },
+  {
+    "id": "AP1-3-1-5-K6",
+    "raum": "AP1",
+    "titel": "Brutto- und Nettowertschöpfung berechnen",
+    "text": "Brutto- und Nettowertschöpfung eines Unternehmens: Umsatz (netto) plus oder minus Bestandsveränderung an eigenen Erzeugnissen bzw. unfertigen Leistungen (Lager gewachsen: plus, geschrumpft: minus), minus zugekaufte Vorleistungen ergibt die Bruttowertschöpfung; zieht man die Abschreibungen (jährlicher Wertverlust von Geräten und Gebäuden) ab, erhält man die Nettowertschöpfung.",
+    "thema": "AP1-18-2-2",
+    "aus": "Wertschöpfung",
+    "grund": "Umsatz minus Vorleistungen steht in K6. Bestandsveränderungen, Abschreibungen und der Unterschied zwischen brutto und netto waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-1-5-K7",
+    "raum": "AP1",
+    "titel": "Kernprozesse und Supportprozesse",
+    "text": "Kernprozesse sind kundennah, beruhen auf der Kernkompetenz und schaffen den Großteil der Wertschöpfung (z. B. Softwareentwicklung eines IT-Dienstleisters); Supportprozesse schaffen selbst keinen Wert für den Kunden, sind aber für die Kernprozesse nötig (z. B. Buchhaltung, Lohnabrechnung).",
+    "thema": "AP1-18-2-2",
+    "aus": "Wertschöpfung",
+    "grund": "Kern- und Supportprozesse waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs spricht nur allgemein von Geschäfts- und Leistungsprozessen."
+  },
+  {
+    "id": "AP1-3-1-5-Z1",
+    "raum": "AP1",
+    "titel": "Geschäftsprozess: Auslöser, Ergebnis, Managementprozesse",
+    "text": "Ein Geschäftsprozess beginnt mit einem Auslöser wie einer Kundenanfrage, läuft immer gleich ab und endet mit einem Ergebnis von wirtschaftlichem Wert. Neben Kern- und Unterstützungsprozessen gibt es Managementprozesse, die das Unternehmen steuern, etwa Controlling oder Qualitätsmanagement.",
+    "thema": "AP1-18-2-2",
+    "aus": "Wertschöpfung",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-4-1-K2",
+    "raum": "AP1",
+    "titel": "EULA, OEM-Lizenz und GNU GPL",
+    "text": "- **EULA** (End User License Agreement): der Endbenutzer-Lizenzvertrag, dem du bei der Installation zustimmst – „Ich akzeptiere“.\n- **OEM-Lizenz:** wird zusammen mit einem Gerät verkauft, z. B. das vorinstallierte Betriebssystem, und ist nach den Herstellerbedingungen **an dieses Gerät gebunden**. Nach der Rechtsprechung (Erschöpfungsgrundsatz, gilt in Deutschland und der EU) darf sie trotzdem ohne das Gerät weiterverkauft werden; in der Prüfung zählt „an das Gerät gebunden“.\n- **GNU GPL:** eine Lizenz für **freie Software**, die Nutzung, Veränderung und Weitergabe erlaubt.",
+    "thema": "AP1-18-3-1",
+    "aus": "Urheberrecht und Lizenzarten: EULA, OEM, GNU GPL",
+    "grund": "Die drei Begriffe stehen in K2. Dass man OEM-Lizenzen in der EU auch einzeln weiterverkaufen darf, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-4-1-K7",
+    "raum": "AP1",
+    "titel": "Entstehung des Urheberrechts und Nutzungsrechte",
+    "text": "- Das Urheberrecht **entsteht automatisch** mit der Erstellung des Werks – keine Anmeldung nötig.\n- Der Urheber behält es; wer die Rechte an der Software hat, kann anderen **Nutzungsrechte** einräumen:\n- **einfaches** Nutzungsrecht: der Berechtigte darf nutzen, der Urheber kann es auch anderen geben.\n- **ausschließliches** Nutzungsrecht: nur der Berechtigte darf nutzen.\n- Schreibt ein Angestellter Software im Rahmen seiner Arbeit, erhält der **Arbeitgeber** die Rechte zur Verwertung, sofern nichts anderes vereinbart ist.",
+    "thema": "AP1-18-3-1",
+    "aus": "Urheberrecht und Lizenzarten: EULA, OEM, GNU GPL",
+    "grund": "Entstehung, Nutzungsrecht und Arbeitgeber stehen in K1. Der Unterschied zwischen einfachem und ausschließlichem Nutzungsrecht war nie gefragt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-4-1-K8",
+    "raum": "AP1",
+    "titel": "Strenges und schwaches Copyleft, freizügige Lizenzen",
+    "text": "Die Frage dahinter: **Darf ich das in mein eigenes, geschlossenes Produkt einbauen?**\n- **GPL (strenges Copyleft):** Wer GPL-Code einbaut und das Ergebnis weitergibt, muss das Ganze unter die GPL stellen und den Quelltext offenlegen.\n- **LGPL (schwaches Copyleft):** Eine LGPL-Bibliothek darf man in eigene, auch proprietäre Programme **einbinden**; nur wer die Bibliothek selbst ändert, muss diese Änderungen offenlegen (vereinfacht: der Nutzer muss die Bibliothek außerdem austauschen können, z. B. weil sie dynamisch eingebunden ist).\n- **MIT, BSD, Apache (freizügig):** Fast alles erlaubt, auch proprietäre Nutzung – Lizenztext und Urheberhinweis müssen mitgeliefert werden.\nBeispiel: Ein Unternehmen verkauft eine geschlossene Desktop-App. Eine MIT- oder LGPL-Bibliothek kann es nutzen, eine GPL-Bibliothek nur, wenn es die App selbst unter die GPL stellt.",
+    "thema": "AP1-18-3-1",
+    "aus": "Urheberrecht und Lizenzarten: EULA, OEM, GNU GPL",
+    "grund": "Das Copyleft der GPL steht in K3. LGPL, MIT, BSD und Apache waren in keiner der elf Prüfungen gefragt, der Katalog nennt als Beispiele nur EULA, OEM und GNU."
+  },
+  {
+    "id": "AP1-3-4-1-Z1",
+    "raum": "AP1",
+    "titel": "Weitere Lizenzen: MIT, Apache, Creative Commons",
+    "text": "Weitere Lizenzen: MIT, Apache, Creative Commons.",
+    "thema": "AP1-18-3-1",
+    "aus": "Urheberrecht und Lizenzarten: EULA, OEM, GNU GPL",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-4-1-Z2",
+    "raum": "AP1",
+    "titel": "Markenschutz und Creative-Commons-Lizenzen",
+    "text": "Marken (Namen, Logos, Klänge) sind geschützt; fremde Marken darf man nur mit Erlaubnis verwenden. Mit Creative-Commons-Lizenzen erlaubt ein Urheber vorab die Nutzung seiner Werke unter Bedingungen, etwa mit Namensnennung (BY) oder nur nicht kommerziell (NC).",
+    "thema": "AP1-18-3-1",
+    "aus": "Urheberrecht und Lizenzarten: EULA, OEM, GNU GPL",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-4-2-K6",
+    "raum": "AP1",
+    "titel": "Freeware, Shareware und gemeinfreie Software",
+    "text": "**Kostenlos ist nicht gleich offen:**\n- **Freeware:** kostet nichts und darf meist unverändert weitergegeben werden, ist aber meist **proprietär** – kein Quelltext, Ändern nicht erlaubt, oft nur für private Nutzung. Beispiel: ein kostenloser PDF-Betrachter.\n- **Shareware:** Testversion; nach der Testzeit oder für alle Funktionen muss man **zahlen**.\n- **Gemeinfrei (Public Domain):** keine Bedingungen, jeder darf alles. In Deutschland kann ein Urheber auf sein Urheberrecht nicht ganz verzichten; praktisch erreicht man dasselbe mit sehr weiten Lizenzen wie CC0.\n- **Open Source:** Quelltext offen, Nutzung und Änderung nach den Bedingungen der Lizenz.\nMerke: „Freeware“ beschreibt den **Preis**, „Open Source“ die **Rechte** am Quelltext.",
+    "thema": "AP1-18-3-1",
+    "aus": "Open Source und proprietäre Software",
+    "grund": "Dass ein Gratisprogramm nicht automatisch Open Source ist, steht in K4. Freeware, Shareware und Public Domain waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-4-3-K4",
+    "raum": "AP1",
+    "titel": "Lizenzmodelle nach der Bindung",
+    "text": "- **Node-locked:** an ein Gerät gebunden, oft über eine Hardware-Kennung. Passt für Spezialsoftware an einem festen Messplatz.\n- **Named User:** an eine Person gebunden; sie darf die Software auf Notebook, PC und Tablet nutzen. Passt, wenn feste Personen viel damit arbeiten.\n- **Floating / Concurrent:** Ein **Lizenzserver** gibt z. B. 10 Lizenzen an beliebige Nutzer aus – der elfte muss warten, bis jemand das Programm schließt. Passt, wenn viele ein Programm nur gelegentlich brauchen.\nBeispiel: 40 Konstrukteure nutzen ein CAD-Programm, aber nie mehr als 12 gleichzeitig → 12 Floating-Lizenzen statt 40 Named-User-Lizenzen.",
+    "thema": "AP1-18-3-1",
+    "aus": "Lizenzvertrag und Abrechnungsmodelle: Kauf, Abonnement, Pay-per-Use",
+    "grund": "Die Bindung an Gerät, Person oder Lizenzserver war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-4-3-K5",
+    "raum": "AP1",
+    "titel": "Preismodelle von Cloud-Diensten",
+    "text": "Cloud-Preismodelle: On-Demand rechnet nur die tatsächliche Nutzung ab, Reserved bindet eine feste Menge über eine Laufzeit gegen Rabatt, oft kombiniert man reservierte Grundlast mit On-Demand-Spitzen (Combined); Pay as you grow startet oft kostenlos oder günstig, der Preis steigt stufenweise bis zum Normalpreis.",
+    "thema": "AP1-18-3-1",
+    "aus": "Lizenzvertrag und Abrechnungsmodelle: Kauf, Abonnement, Pay-per-Use",
+    "grund": "Pay-per-Use steht bei R2-K6. Die übrigen Preismodelle für die Cloud (Reserved, Combined, Pay as you grow) waren nie gefragt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-4-3-Z1",
+    "raum": "AP1",
+    "titel": "Geschäftsmodelle Freemium und In-Game-Payment",
+    "text": "Geschäftsmodelle wie Freemium und In-Game-Payment.",
+    "thema": "AP1-18-3-1",
+    "aus": "Lizenzvertrag und Abrechnungsmodelle: Kauf, Abonnement, Pay-per-Use",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-4-3-Z2",
+    "raum": "AP1",
+    "titel": "Serverlizenzen: CAL oder Prozessorkerne",
+    "text": "Serversoftware wird über Zugriffslizenzen (CAL je Benutzer oder Gerät, das auf den Serverdienst zugreift) oder nach der Zahl der Prozessorkerne des Servers lizenziert; nach Kernen lohnt es sich bei sehr vielen oder unbekannt vielen Nutzern, etwa bei einer Webanwendung.",
+    "thema": "AP1-18-3-1",
+    "aus": "Lizenzvertrag und Abrechnungsmodelle: Kauf, Abonnement, Pay-per-Use",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-3-1-K7",
+    "raum": "AP1",
+    "titel": "Vertragsstrafe ohne Nachweis eines Schadens",
+    "text": "Eine **Vertragsstrafe** wird vorher vereinbart, z. B. „je Werktag Verzug 0,2 % des Auftragswerts, höchstens 5 %“.\n- Sie wird fällig, sobald der Auftragnehmer die Pflicht schuldhaft verletzt, z. B. den Termin durch eigenes Verschulden verpasst. Der Auftraggeber muss **keinen Schaden beweisen**.\n- Sie ist ein **Druckmittel**: Der Auftragnehmer hat einen klaren Anreiz, Termine zu halten.\n- Ist der tatsächliche Schaden höher, kann zusätzlich Schadensersatz verlangt werden; die Strafe wird darauf angerechnet.\n- Davon zu trennen ist der **pauschalierte Schadensersatz**: Er ersetzt einen vermuteten Schaden in fester Höhe und ist kein Druckmittel.\nIn vorformulierten Vertragsbedingungen muss die Strafe angemessen begrenzt sein, sonst ist sie unwirksam.",
+    "thema": "AP1-18-3-2",
+    "aus": "Kaufvertrag und Vertragsbestandteile",
+    "grund": "Betrag, Zweck und der fehlende Nachweis stehen in K5. Der pauschalierte Schadensersatz und die Grenzen in vorformulierten Bedingungen waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-1-K8",
+    "raum": "AP1",
+    "titel": "SaaS-Vertrag: Miete und Werkvertrag",
+    "text": "Für Software as a Service gibt es keinen eigenen Vertragstyp im Gesetz. Die Teile werden bekannten Verträgen zugeordnet:\n- **Nutzung** der Anwendung und **Speicherplatz** gegen laufende Gebühr → **Mietvertrag**: Überlassung auf Zeit, der Anbieter muss die Software nutzbar halten.\n- **Anpassung** (Customizing) an die Abläufe des Kunden mit festem Ergebnis → **Werkvertrag**\n- Schulung oder Beratung nach Aufwand → **Dienstvertrag**\nEndet der Vertrag, endet auch das Nutzungsrecht – anders als bei einer gekauften Lizenz.",
+    "thema": "AP1-18-3-2",
+    "aus": "Kaufvertrag und Vertragsbestandteile",
+    "grund": "Was SaaS ist, steht bei S3-K7. Zu welcher Vertragsart ein SaaS-Vertrag gehört, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-1-K10",
+    "raum": "AP1",
+    "titel": "Verpflichtungs- und Erfüllungsgeschäft",
+    "text": "Verpflichtungs- und Erfüllungsgeschäft: Mit dem Kaufvertrag (Verpflichtungsgeschäft) verpflichtet sich der Verkäufer, die Sache rechtzeitig, mangelfrei und in der vereinbarten Menge zu übergeben und das Eigentum zu übertragen, der Käufer, sie abzunehmen und zu bezahlen; erfüllt sind die Pflichten erst, wenn das tatsächlich geschieht (Erfüllungsgeschäft).\nDas Eigentum geht mit der Übergabe über, nicht schon mit dem Vertrag. Ausnahme: Der Verkäufer behält es sich vor, bis bezahlt ist (Eigentumsvorbehalt).",
+    "thema": "AP1-18-3-2",
+    "aus": "Kaufvertrag und Vertragsbestandteile",
+    "grund": "Die Pflichten von Verkäufer und Käufer stehen bei K7-K1. Die Begriffe Verpflichtungs- und Erfüllungsgeschäft waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-1-Z1",
+    "raum": "AP1",
+    "titel": "Arten von Kaufverträgen",
+    "text": "Kaufverträge lassen sich nach dem Termin (Fixkauf, Kauf auf Abruf), nach der Art der Ware (Kauf auf Probe, mit Umtauschrecht), nach dem Ort der Übergabe (Platz- oder Versendungskauf) und nach der Zahlung (Zielkauf) unterscheiden.",
+    "thema": "AP1-18-3-2",
+    "aus": "Kaufvertrag und Vertragsbestandteile",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-3-2-K7",
+    "raum": "AP1",
+    "titel": "Folgen der Abnahme eines Werks",
+    "text": "Mit der Abnahme bestätigt der Kunde, dass das Werk im Wesentlichen vertragsgemäß ist. Die Folgen:\n- Die Leistung **gilt als erbracht**.\n- Die **Vergütung wird fällig**.\n- Die **Gefahr geht über**: Geht das Werk danach zufällig unter oder wird beschädigt, trägt das der Besteller (der Auftraggeber), vorher der Unternehmer (der Auftragnehmer).\n- Die **Gewährleistungsfrist beginnt**.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "Dass der Kunde das Werk abnimmt und in der Regel erst dann zahlt, steht in K3. Die übrigen Folgen der Abnahme (Gefahrübergang, Beginn der Gewährleistung) waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-2-K8",
+    "raum": "AP1",
+    "titel": "IT-Service-Vertrag: Haftung, Datenschutz, Kündigung",
+    "text": "Beim SaaS liegen Anwendung **und Daten** beim Anbieter. Der Kunde ist abhängig – deshalb regelt der Vertrag mehr als Umfang und Preis:\n- **Leistungsgüte:** Verfügbarkeit, Reaktionszeiten → meist in einem **SLA**\n- **Nutzungsrechte:** wer, wie viele Nutzer, wie lange\n- **Haftung und Gewährleistung:** Was gilt bei Ausfall oder Datenverlust?\n- **Mitwirkung des Kunden:** z. B. Ansprechpartner, eigene Internetanbindung, Pflege der Benutzerkonten\n- **Datensicherung und Datenschutz:** Backups, Serverstandort, Vertrag zur **Auftragsverarbeitung** nach DSGVO\n- **Laufzeit und Kündigung:** Herausgabe der Daten in einem weiter nutzbaren Format und danach Löschung – sonst droht ein Lock-in\n- **Wartungsfenster:** Wann darf der Dienst für Updates ausfallen?",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "Der AP1-Teil des Katalogs nennt Servicevertrag und SLA nur als Stichworte. Was ein Vertrag über SaaS im Einzelnen regeln muss, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-3-2-K9",
+    "raum": "AP1",
+    "titel": "Prüfung vor der Abnahme und Abnahmeprotokoll",
+    "text": "Die Abnahme ist der Wendepunkt beim Werkvertrag:\n- **Vor der Abnahme** muss der Auftragnehmer zeigen, dass sein Werk mangelfrei ist.\n- **Nach der Abnahme** kehrt sich das um: Der Auftraggeber muss einen Mangel **nachweisen**.\n- Nimmt er ab, obwohl er einen Mangel **kennt**, und behält sich seine Rechte nicht vor, verliert er Ansprüche wie Nacherfüllung oder Minderung.\nDeshalb: vor der Abnahme gegen Vertrag bzw. Pflichtenheft testen und jeden bekannten Mangel mit Frist zur Behebung ins **Abnahmeprotokoll** schreiben.\nBeispiel: Beim Abnahmetest fehlt der PDF-Export. Steht das im Protokoll, muss der Auftragnehmer nachbessern.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "Was in ein Abnahmeprotokoll gehört, steht in K3-K7. Wer vor und nach der Abnahme einen Mangel beweisen muss, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-3-3-2-K11",
+    "raum": "AP1",
+    "titel": "Rechte des Bestellers bei mangelhaftem Werk",
+    "text": "Ist ein Werk mangelhaft, etwa eine bestellte Software mit Fehlern, hat der Besteller (der Auftraggeber) diese Rechte:\n- Zuerst **Nacherfüllung**: Der **Unternehmer** (der Auftragnehmer) wählt, ob er den Fehler behebt oder das Werk neu herstellt. (Beim Kauf wählt dagegen der Käufer zwischen Reparatur und Ersatzlieferung.)\n- Nach erfolgloser Frist: **Selbstvornahme** – den Mangel selbst beseitigen oder beseitigen lassen und die Kosten verlangen,\n- oder **Rücktritt** bzw. **Minderung** der Vergütung,\n- dazu **Schadensersatz**, wenn der Unternehmer den Mangel zu vertreten hat.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "Die Rechte bei Mängeln stehen bei K7-K3 für den Kauf. Die Besonderheiten beim Werkvertrag (der Auftragnehmer wählt, Selbstvornahme) waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-2-K12",
+    "raum": "AP1",
+    "titel": "Break/Fix-Service und Managed Service",
+    "text": "Beim Break/Fix-Service kommt der Dienstleister nur bei einer Störung und rechnet Zeit, Anfahrt und Teile ab; ein Managed Service betreut Systeme dauerhaft zum Pauschalpreis nach SLA und überwacht sie aus der Ferne, um Ausfällen vorzubeugen.\nBeispiel: Ein Büro mit wenigen, stabilen PCs und seltenen Störungen fährt mit Break/Fix meist günstiger. Ist ein Ausfall teuer, etwa für ein Lager im Schichtbetrieb, passt ein Managed Service besser: Ausfällen wird vorgebeugt, und die Kosten sind planbar.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "Break/Fix-Service und Managed Service waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-2-K13",
+    "raum": "AP1",
+    "titel": "SLA, OLA und Underpinning Contract",
+    "text": "Neben dem SLA mit dem Kunden schließt ein Serviceanbieter intern OLAs (Operational Level Agreements: Vereinbarungen zwischen eigenen Abteilungen) und mit Zulieferern Underpinning Contracts, damit er die zugesagten Werte selbst einhalten kann.\nBeispiel: Ein Systemhaus sagt dem Kunden 4 Stunden Reaktionszeit zu (SLA). Intern vereinbart der Servicedesk mit dem Netzwerkteam 2 Stunden (OLA), und mit dem Hardwarehersteller einen Ersatzteilversand am selben Tag (Underpinning Contract).",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "OLA und Underpinning Contract waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das SLA."
+  },
+  {
+    "id": "AP1-3-3-2-K14",
+    "raum": "AP1",
+    "titel": "Servicezeit, Supportzeit und Dringlichkeit",
+    "text": "In SLAs unterscheidet man die Servicezeit (der Dienst steht zur Verfügung) von der Supportzeit (der Support ist erreichbar) und Störungen nach Dringlichkeit, etwa eingeschränkte Nutzung gegenüber vollständigem Ausfall.\nBeispiel: Ein Webshop steht rund um die Uhr zur Verfügung (Servicezeit 24/7), der Support ist aber nur werktags von 8 bis 18 Uhr erreichbar (Supportzeit). Fällt der Shop nachts aus, zählt das trotzdem gegen die Verfügbarkeit: Sie wird über die Servicezeit gemessen. Fällt der Shop ganz aus, ist das dringender, als wenn nur die Suche langsam ist.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "Die Servicezeit steht in K4, wie man die Priorität einer Störung begründet, in K3-K3. Der Unterschied zur Supportzeit und feste Stufen der Dringlichkeit waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-2-K15",
+    "raum": "AP1",
+    "titel": "Abnahmepflicht, stillschweigende und fiktive Abnahme",
+    "text": "Der Auftraggeber muss ein Werk abnehmen, wenn nur unwesentliche Mängel bestehen; die Abnahme kann auch stillschweigend geschehen, etwa durch vorbehaltlose Zahlung, oder als erfolgt gelten, wenn eine vom Auftragnehmer gesetzte Frist ohne Mängelrüge verstreicht.\nBeispiel: Eine Website wird übergeben, nur im Impressum steht noch ein Tippfehler – ein unwesentlicher Mangel. Der Kunde muss abnehmen; den Tippfehler muss der Auftragnehmer trotzdem beheben.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "Abnahmepflicht, stillschweigende und fiktive Abnahme waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-2-Z1",
+    "raum": "AP1",
+    "titel": "Werklieferungsvertrag als Begriff",
+    "text": "Werklieferungsvertrag.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-3-2-Z2",
+    "raum": "AP1",
+    "titel": "Qualitätssicherung beim Dienstvertrag ohne Abnahme",
+    "text": "Qualitätssicherung beim Dienstvertrag ohne Abnahme: Die Eignung des Dienstleisters vorab über Nachweise und Referenzen prüfen, die Arbeit laufend kontrollieren und bei Schlechtleistung abmahnen oder kündigen.",
+    "thema": "AP1-18-3-2",
+    "aus": "Werkvertrag, Dienstvertrag, Servicevertrag und Service Level Agreement",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-3-3-3-K5",
+    "raum": "AP1",
+    "titel": "Rechte des Käufers bei Mangel und Lieferverzug",
+    "text": "**Bei einem Mangel**\n- Zuerst **Nacherfüllung** nach Wahl des Käufers: Nachbesserung (Reparatur) oder Ersatzlieferung.\n- Schlägt sie fehl: **Minderung** (Preis senken) oder **Rücktritt** (Vertrag rückgängig) – eins von beiden.\n- Zusätzlich **Schadensersatz**, wenn der Verkäufer den Mangel zu vertreten hat.\n**Bei Lieferverzug**\n- Weiter **Lieferung** verlangen.\n- Lieferung **und Ersatz des Verzögerungsschadens**, z. B. Miete für ein Ersatzgerät.\n- Nach einer erfolglosen **Nachfrist**: **Rücktritt und/oder Schadensersatz statt der Leistung** – beides lässt sich verbinden.\n- Jeder Schadensersatz setzt voraus, dass der Verkäufer die Verspätung **zu vertreten** hat; der Rücktritt nicht – er ist nach erfolgloser Nachfrist auch bei unverschuldeter Verspätung möglich (rechtlich ist das dann kein Verzug).\n- **Fixkauf** (der Termin ist wesentlich, z. B. „fix zum 1. Juni“): Rücktritt **ohne Nachfrist**.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
+    "grund": "Alle Rechte stehen in K2 und K3. Der Fixkauf, bei dem der Rücktritt ohne Frist möglich ist, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-3-K7",
+    "raum": "AP1",
+    "titel": "Folgen einer Vertragsstörung für den Lieferanten",
+    "text": "- **Imageverlust:** Der Kunde ist unzufrieden und erzählt es weiter.\n- **Weniger Folgeaufträge:** Der Kunde wählt beim nächsten Mal einen anderen Lieferanten.\n- Je nach Vertrag: **Konventionalstrafe** oder **Schadensersatz**.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
+    "grund": "Eine Folge des Imageverlusts war in 2026F gefragt (2 Punkte). Sie gehört zum Thema „Vor- und Nachteile und Argumente zu einem Fall finden“."
+  },
+  {
+    "id": "AP1-3-3-3-K8",
+    "raum": "AP1",
+    "titel": "Gewährleistung, Garantie und Kulanz",
+    "text": "Drei Gründe, warum eine Reparatur für den Kunden kostenlos sein kann:\n- **Gewährleistung:** steht im Gesetz, richtet sich gegen den **Verkäufer** und betrifft Mängel, die schon bei der Übergabe da waren. Beim Kauf gilt sie in der Regel **zwei Jahre ab Übergabe**, beim Werkvertrag beginnt die Frist mit der Abnahme. Verkauft ein Unternehmer an einen Verbraucher (Verbrauchsgüterkauf), kann er sie nicht im Voraus ausschließen; ein privater Verkäufer darf sie vertraglich ausschließen (außer er verschweigt einen Mangel arglistig).\n- **Garantie:** freiwilliges Versprechen, meist vom **Hersteller**, z. B. Vor-Ort-Austausch für drei Jahre. Inhalt und Dauer bestimmt der Garantiegeber; sie gilt **zusätzlich** zur Gewährleistung.\n- **Kulanz:** Der Händler hilft, obwohl kein Anspruch mehr besteht – um den Kunden zu halten.\nBeispiel: Ein Akku fällt kurz nach Ende der Gewährleistung aus. Gibt es eine Herstellergarantie, greift diese; sonst kann der Händler nur noch aus Kulanz helfen.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
+    "grund": "Die Gewährleistung steht in K3. Garantie und Kulanz waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-3-K9",
+    "raum": "AP1",
+    "titel": "Warenannahme in zwei Schritten",
+    "text": "**1. Äußere Prüfung – sofort, solange der Fahrer da ist**\n- Ist die Sendung für uns? Stimmt die Zahl der Pakete?\n- Ist die Verpackung beschädigt? → Schaden auf dem Frachtbrief (dem Begleitpapier des Transporteurs) bestätigen lassen oder die Annahme verweigern. Später lässt sich kaum beweisen, dass der Schaden beim Transport entstand.\n**2. Genaue Prüfung – unverzüglich (ohne schuldhaftes Zögern) nach dem Auspacken**\n- **Art:** richtige Artikel? (sonst Falschlieferung)\n- **Menge:** vollständig? (sonst Minderlieferung)\n- **Qualität:** funktionsfähig, unbeschädigt? (sonst Schlechtleistung)\nAbweichungen festhalten, dem Lieferanten melden und die Ware im Warenwirtschaftssystem erfassen. Unter Kaufleuten ist die sofortige Prüfung Pflicht – wer zu spät rügt, verliert seine Rechte.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
+    "grund": "Dass man die Ware sofort prüft und Mängel meldet, steht in K4. Der genaue Ablauf der Warenannahme in zwei Schritten war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-3-K10",
+    "raum": "AP1",
+    "titel": "Sachmangel und Rechtsmangel",
+    "text": "**Sachmangel** – mit der Sache selbst stimmt etwas nicht. Seit 1.1.2022 ist eine Sache nur mangelfrei, wenn sie bei Übergabe **alle** Anforderungen zugleich erfüllt:\n- **vereinbarte Beschaffenheit** (16 GB RAM bestellt, 8 GB eingebaut → Mangel),\n- **gewöhnliche Verwendung und übliche Beschaffenheit** (Notebook startet nicht → Mangel, auch wenn dazu nichts vereinbart war),\n- **richtige Montage**, wenn der Verkäufer montiert.\n- Ebenso Sachmängel: falsche Art, zu geringe Menge, unbrauchbare Anleitung.\n- Kein Mangel: Die Sache gefällt nur nicht.\n**Rechtsmangel** – die Sache funktioniert, aber ein **Dritter** hat Rechte daran:\n- PCs werden mit einem Betriebssystem ohne gültige Lizenz geliefert; der Rechteinhaber kann die Nutzung untersagen.\n- Ein gebraucht gekauftes Gerät gehört noch einer Leasinggesellschaft.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
+    "grund": "Die drei Mängelarten stehen in K1. Der Unterschied zwischen Sachmangel und Rechtsmangel war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-3-K12",
+    "raum": "AP1",
+    "titel": "Offene und versteckte Mängel",
+    "text": "- **Offener Mangel:** bei der Prüfung der Ware sofort erkennbar. **Versteckter Mangel:** trotz ordnungsgemäßer Prüfung zunächst nicht erkennbar, zeigt sich erst später.\n- **Verbrauchsgüterkauf** (Unternehmer verkauft an Verbraucher) und **einseitiger Handelskauf** (nur eine Seite ist Kaufmann): keine Prüfpflicht des Käufers; Mängel innerhalb der Gewährleistungszeit geltend machen (Verjährung, in der Regel 2 Jahre). Die Beweislastumkehr im ersten Jahr gilt nur beim Verbrauchsgüterkauf.\n- **Zweiseitiger Handelskauf** (beide sind Kaufleute, betreiben also ein Handelsgewerbe): Ware unverzüglich prüfen; offene Mängel unverzüglich nach Lieferung, versteckte unverzüglich nach Entdeckung rügen (dem Verkäufer melden) – sonst gilt die Ware als genehmigt (§ 377 HGB). Eine feste Höchstfrist für die Rüge gibt es nicht; davon getrennt verjähren die Mängelansprüche in der Regel 2 Jahre nach der Ablieferung. Keine Beweislastumkehr.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
+    "grund": "Dass Unternehmen untereinander Mängel schnell melden müssen, steht in K4. Offene und versteckte Mängel und die Fristen dazu waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-3-K13",
+    "raum": "AP1",
+    "titel": "Beweislastumkehr beim Verbrauchsgüterkauf",
+    "text": "Kauft ein Verbraucher von einem Unternehmer (Verbrauchsgüterkauf) und **zeigt sich** ein Mangel im ersten Jahr nach der Übergabe, wird vermutet, dass er schon bei der Übergabe bestand (Beweislastumkehr); der Verkäufer muss das Gegenteil beweisen.\nEntscheidend ist, wann sich der Mangel zeigt – nicht, wann der Käufer ihn meldet. Zeigt er sich erst nach dem ersten Jahr, gilt die Gewährleistung bis zum Ende der zwei Jahre weiter, aber der Käufer muss beweisen, dass der Mangel schon bei der Übergabe bestand.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
+    "grund": "Die Beweislastumkehr war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-3-3-3-Z1",
+    "raum": "AP1",
+    "titel": "Ausschluss von Mängelrechten, digitale Produkte",
+    "text": "Mängel lassen sich nach Erkennbarkeit (offen, versteckt, arglistig verschwiegen) und Ausmaß einteilen; wer einen Mangel beim Kauf kannte oder grob fahrlässig übersah, hat meist keine Mängelrechte. Eine Leistung entfällt, wenn sie unmöglich ist oder in grobem Missverhältnis zum Nutzen stünde, und digitale Produkte muss ein Unternehmer Verbrauchern mangelfrei und ohne Vereinbarung sofort bereitstellen.",
+    "thema": "AP1-18-3-3",
+    "aus": "Vertragsstörungen und Mängelarten: Schlechtleistung, Falschlieferung, Minderlieferung",
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
   }
 ]

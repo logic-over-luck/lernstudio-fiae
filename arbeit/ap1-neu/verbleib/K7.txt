@@ -1,0 +1,12 @@
+AP1-3-3-3-K1 -> K1 + K5
+AP1-3-3-3-K3 -> K1
+AP1-3-3-3-K4 -> K4
+AP1-3-3-3-K5 -> K2 + K3 + nachschlagen | Alle Rechte stehen in K2 und K3. Der Fixkauf, bei dem der Rücktritt ohne Frist möglich ist, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-3-3-3-K6 -> K1 + K4
+AP1-3-3-3-K7 -> nachschlagen | Eine Folge des Imageverlusts war in 2026F gefragt (2 Punkte). Sie gehört zum Thema „Vor- und Nachteile und Argumente zu einem Fall finden“.
+AP1-3-3-3-K8 -> K3 + nachschlagen | Die Gewährleistung steht in K3. Garantie und Kulanz waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-3-K9 -> K4 + nachschlagen | Dass man die Ware sofort prüft und Mängel meldet, steht in K4. Der genaue Ablauf der Warenannahme in zwei Schritten war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-3-3-3-K10 -> K1 + nachschlagen | Die drei Mängelarten stehen in K1. Der Unterschied zwischen Sachmangel und Rechtsmangel war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-3-3-3-K11 -> K2
+AP1-3-3-3-K12 -> K4 + nachschlagen | Dass Unternehmen untereinander Mängel schnell melden müssen, steht in K4. Offene und versteckte Mängel und die Fristen dazu waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-3-K13 -> nachschlagen | Die Beweislastumkehr war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.

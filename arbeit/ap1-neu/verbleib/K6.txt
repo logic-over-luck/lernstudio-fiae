@@ -1,0 +1,19 @@
+AP1-3-3-1-K4 -> K1
+AP1-3-3-1-K5 -> K2 + K6
+AP1-3-3-1-K6 -> K6
+AP1-3-3-1-K7 -> K5 + nachschlagen | Betrag, Zweck und der fehlende Nachweis stehen in K5. Der pauschalierte Schadensersatz und die Grenzen in vorformulierten Bedingungen waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-1-K8 -> S3-K7 + nachschlagen | Was SaaS ist, steht bei S3-K7. Zu welcher Vertragsart ein SaaS-Vertrag gehört, war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-3-3-1-K10 -> K7-K1 + nachschlagen | Die Pflichten von Verkäufer und Käufer stehen bei K7-K1. Die Begriffe Verpflichtungs- und Erfüllungsgeschäft waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-2-K1 -> K3
+AP1-3-3-2-K2 -> K3
+AP1-3-3-2-K3 -> K4
+AP1-3-3-2-K5 -> K4
+AP1-3-3-2-K6 -> K3
+AP1-3-3-2-K7 -> K3 + nachschlagen | Dass der Kunde das Werk abnimmt und in der Regel erst dann zahlt, steht in K3. Die übrigen Folgen der Abnahme (Gefahrübergang, Beginn der Gewährleistung) waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-2-K8 -> nachschlagen | Der AP1-Teil des Katalogs nennt Servicevertrag und SLA nur als Stichworte. Was ein Vertrag über SaaS im Einzelnen regeln muss, war in keiner der elf Prüfungen verlangt.
+AP1-3-3-2-K9 -> K3-K7 + nachschlagen | Was in ein Abnahmeprotokoll gehört, steht in K3-K7. Wer vor und nach der Abnahme einen Mangel beweisen muss, war in keiner der elf Prüfungen verlangt.
+AP1-3-3-2-K11 -> K7-K3 + nachschlagen | Die Rechte bei Mängeln stehen bei K7-K3 für den Kauf. Die Besonderheiten beim Werkvertrag (der Auftragnehmer wählt, Selbstvornahme) waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-2-K12 -> nachschlagen | Break/Fix-Service und Managed Service waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-2-K13 -> nachschlagen | OLA und Underpinning Contract waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur das SLA.
+AP1-3-3-2-K14 -> K4 + K3-K3 + nachschlagen | Die Servicezeit steht in K4, wie man die Priorität einer Störung begründet, in K3-K3. Der Unterschied zur Supportzeit und feste Stufen der Dringlichkeit waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-3-3-2-K15 -> nachschlagen | Abnahmepflicht, stillschweigende und fiktive Abnahme waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.

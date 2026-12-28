@@ -109,7 +109,7 @@ BEREICHE = {
         merksatz='„Kunde und Betrieb“ und „Englisch“ haben noch den alten Stand und kommen später dran. Alle anderen Bereiche sind neu gebaut und stehen deshalb vorn.',
     ),
     'Kunde': dict(
-        id='AP1-18', titel='Kunde und Betrieb', basis='', nach='AP1-17',
+        id='AP1-18', titel='Kunde und Betrieb', basis='73a8329cb57685383048f87d0b3d572392c6cab0', nach='AP1-17',
         bloecke=[
             ('AP1-18-1', 'Kunden beraten und betreuen', 'Bedarf ermitteln, Angebote und Gespräche vorbereiten, Störungen bearbeiten, Arbeit übergeben.', ['K1', 'K2', 'K3']),
             ('AP1-18-2', 'Betrieb und Veränderung', 'Mitarbeiter bei einer Umstellung mitnehmen, Markt, Ziele und Aufbau eines Betriebs einordnen.', ['K5', 'K4']),
@@ -119,6 +119,7 @@ BEREICHE = {
              'K4': ['2-1-1', '2-1-3', '2-4-1', '2-4-2', '2-4-3', '3-1-5'], 'K5': ['2-5-1', '2-5-2', '2-5-3'], 'K6': ['3-3-1', '3-3-2'], 'K7': ['3-3-3'],
              'K8': ['3-4-1', '3-4-2', '3-4-3']},
         rest={},
+        uebernommen={'AP1-3-1-4-K10': 'K7-K5'},
         umbenannt={'AP1-2-3': ('Englische Texte', 'Englische Fachtexte lesen und auswerten.')},
         ordnerNeu={'AP1-2': 'Englisch'},
         rang='auto',

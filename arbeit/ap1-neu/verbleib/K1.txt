@@ -1,0 +1,23 @@
+AP1-2-2-1-K1 -> K1
+AP1-2-2-1-K2 -> K1 + K2
+AP1-2-2-1-K4 -> K1
+AP1-2-2-1-K5 -> K2
+AP1-2-2-1-K6 -> K1 + K2
+AP1-2-2-1-K7 -> K1 + nachschlagen | Die wichtigsten Vor- und Nachteile stehen in K1. In 2023H waren die Methoden nur zu nennen. Rücklauf, Subjektivität und verändertes Verhalten bei der Beobachtung waren in keiner der elf Prüfungen gefragt.
+AP1-2-2-1-K8 -> K1 + nachschlagen | Selbst erheben und Vorhandenes auswerten steht in K1. Die Fachwörter Primär- und Sekundärerhebung waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-2-2-1-K9 -> nachschlagen | Interne und externe Datenquellen zu unterscheiden war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-2-2-1-K10 -> K5
+AP1-2-2-1-K11 -> K2
+AP1-2-2-1-K12 -> K5
+AP1-2-2-2-K1 -> K3
+AP1-2-2-2-K2 -> K4
+AP1-2-2-2-K3 -> K3 + K4
+AP1-2-2-2-K4 -> K4
+AP1-2-2-2-K5 -> K2 + K3
+AP1-2-2-2-K6 -> K4 + nachschlagen | Dass das Pflichtenheft die schriftliche Grundlage für Umsetzung und Abnahme ist, steht in K4. Warum mündliche Absprachen nicht reichen, war in keiner der elf Prüfungen gefragt und steht nicht im AP1-Teil des Katalogs.
+AP1-2-2-2-K7 -> K4 + K5 + nachschlagen | Was dem Angebot vorausgeht und wie die beiden Hefte aufeinander folgen, steht in K4 und K5. Der ganze Ablauf von der Anfrage bis zur Abnahme war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-2-2-2-K8 -> nachschlagen | Andere Namen für die beiden Hefte waren in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur Zweck, Urheber und Inhalt.
+AP1-2-1-2-K1 -> K6
+AP1-2-1-2-K2 -> K6
+AP1-2-1-2-K5 -> K6
+AP1-2-1-2-K6 -> nachschlagen | Der AP1-Teil des Katalogs nennt nur Definition und Abgrenzung der Zielgruppe. Marktsegmentierung und Streuverlust waren in keiner der elf Prüfungen verlangt.

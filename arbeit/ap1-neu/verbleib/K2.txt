@@ -1,0 +1,25 @@
+AP1-2-2-3-K1 -> K5
+AP1-2-2-3-K2 -> K4
+AP1-2-2-3-K3 -> K4
+AP1-2-2-3-K4 -> K5 + K6
+AP1-2-2-3-K5 -> K5
+AP1-2-2-3-K6 -> K6
+AP1-2-2-3-K7 -> nachschlagen | Metakommunikation sowie synchrone und nonverbale Kommunikation waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-2-2-3-K8 -> K6 + nachschlagen | Erst zuhören und einfache Worte wählen steht in K6. Die Phasen eines Servicegesprächs waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-2-2-4-K1 -> K1-K5
+AP1-2-2-4-K2 -> K3
+AP1-2-2-4-K3 -> K1
+AP1-2-2-4-K4 -> K1
+AP1-2-2-4-K5 -> K3
+AP1-2-2-4-K6 -> K3 + nachschlagen | Wie lange ein Angebot bindet, steht in K3. Rücknahme und verspätete Annahme eines Angebots waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-2-2-4-K7 -> K1 + nachschlagen | Den Nutzen statt der Technik zu nennen, steht in K1. Die Phasen eines Beratungsgesprächs waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-2-3-2-K1 -> K7
+AP1-2-3-2-K2 -> K7 + nachschlagen | Für den Kunden das Wichtige zusammenzufassen, steht in K7. In den Prüfungen waren solche Angaben aus englischen Texten zu entnehmen, das gehört zum Thema über englische Texte.
+AP1-2-3-2-K3 -> K7
+AP1-2-3-2-K6 -> K7
+AP1-2-3-3-K1 -> K2
+AP1-2-3-3-K2 -> K2
+AP1-2-3-3-K3 -> K1 + K2
+AP1-2-3-3-K4 -> K2
+AP1-2-3-3-K5 -> K2
+AP1-2-3-3-K6 -> nachschlagen | Die Behaltensquote war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Die Prozentwerte sind außerdem nicht wissenschaftlich belegt.

@@ -28,10 +28,10 @@ test('Datumsrechnung auf Tagesebene, auch über die Zeitumstellung', () => {
   assert.equal(tagVon(datumAusTag('2026-02-28')), '2026-02-28');
 });
 
-test('Inhalt: 4 Räume, 73 Blöcke, 244 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
+test('Inhalt: 4 Räume, 67 Blöcke, 226 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
   assert.equal(index.raeume.size, 4);
-  assert.equal(index.bloecke.size, 73);
-  assert.equal(index.sp.size, 244);
+  assert.equal(index.bloecke.size, 67);
+  assert.equal(index.sp.size, 226);
   for (const k of index.karten.values()) assert.ok(index.sp.has(k.sp), k.id);
 });
 
@@ -77,7 +77,7 @@ test('Offene Karten: Abhak-Reihenfolge, bewertete fallen heraus, Wieder-Öffnen 
 });
 
 test('Alte Wiederholungs-Phasen: Ereignisse bleiben lesbar und behalten ihre Punkte', () => {
-  const b = index.bloecke.get('AP1-2-1');
+  const b = index.bloecke.get('AP1-18-1');
   const ev = b.sp.map((id) => ({ t: T0, e: 'sp', id, an: true }));
   const ohne = ableiten(ev, index, heute).xp;
   const s = ableiten([...ev, { t: T0 + TAG, e: 'wdh', id: b.id, p: 1 }], index, heute);
@@ -246,7 +246,7 @@ test('Heute im Fokus: AP1 folgt genau der Lernreihenfolge, auch wenn Blöcke ang
   let f = heuteImFokus(ableiten([], index, heute), index, 'AP1');
   assert.deepEqual([f.haupt, ...f.weitere].map((v) => v.sp.id), reihe.slice(0, 4).map((s) => s.id));
   // Thema 1 und 3 abgehakt, dazu eins weit hinten: als Nächstes 2, dann 4, 5, 6
-  const ev = [0, 2, 60].map((i, n) => ({ t: T0 + n, e: 'sp', id: reihe[i].id, an: true }));
+  const ev = [0, 2, 50].map((i, n) => ({ t: T0 + n, e: 'sp', id: reihe[i].id, an: true }));
   f = heuteImFokus(ableiten(ev, index, heute), index, 'AP1');
   assert.deepEqual([f.haupt, ...f.weitere].map((v) => v.sp.id), [1, 3, 4, 5].map((i) => reihe[i].id));
 });
@@ -254,8 +254,8 @@ test('Heute im Fokus: AP1 folgt genau der Lernreihenfolge, auch wenn Blöcke ang
 test('Tempo bis zur Prüfung', () => {
   const s = ableiten([{ t: T0, e: 'termin', r: 'AP1', d: tagPlus(heute, 70) }], index, heute);
   const t = tempo(s, index, 'AP1');
-  assert.equal(t.offen, 75);
-  assert.equal(t.jeWoche, 8);
+  assert.equal(t.offen, 57);
+  assert.equal(t.jeWoche, 6);
 });
 
 test('Sicherung: erstellen, lesen, Versionsprüfung, Zusammenführen', () => {
@@ -297,7 +297,7 @@ test('Router: kaputte Prozent-Kodierung im Link verhindert den Start nicht', () 
 });
 
 // Offen: Diese Rechen- und Schreib-Stichpunkte haben noch keinen Trainer, der auf sie verweist.
-const OHNE_TRAINER = new Set(['AP1-2-3-3', 'PB1-7-1-2', 'PB2-1-1-3', 'PB2-2-1-4', 'PB2-5-1-5']);
+const OHNE_TRAINER = new Set(['PB1-7-1-2', 'PB2-1-1-3', 'PB2-2-1-4', 'PB2-5-1-5']);
 
 test('Trainer-Zuordnung: jeder Stichpunkt außer „Wissen" wird geübt; SQL nur in PB2', () => {
   for (const sp of index.sp.values()) {

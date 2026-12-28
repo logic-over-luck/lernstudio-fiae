@@ -26,6 +26,7 @@ export function Hilfe({ raum }) {
   // Ordner, deren Themen alle neu gebaut sind (Wiederholung über Aufgaben): „Code und Daten“, „Rechnen“ …
   const neueOrdner = (inhalt.raeume.get(raum)?.ordner ?? []).filter((o) => o.bloecke.every((b) => b.sp.every((id) => inhalt.sp.get(id).aufgabenWdh))).map((o) => `„${o.titel}“`);
   const mitAufgaben = neueOrdner.length > 0;
+  const alleNeu = neueOrdner.length === (inhalt.raeume.get(raum)?.ordner ?? []).length;
   return (
     <div class="hilfe">
       <header class="seitenkopf">
@@ -61,9 +62,9 @@ export function Hilfe({ raum }) {
         <Abschnitt icon="trending-up" titel="Wichtigkeit">
           {inhalt.raeume.get(raum)?.wichtig?.system === 'klassen' ? (
             <p>
-              Jeder Stichpunkt zeigt, wann du ihn am besten lernst:{' '}
-              {KLASSEN.map((k) => [<StufenMarke key={k.nr} nr={k.nr} system="klassen" />, ' '])}
-              Zuerst die neu gebauten Themen, dann A, B und C. Fahr mit der Maus darüber, dann siehst du, wie oft das Thema dran war. Ein
+              Jeder Stichpunkt zeigt, {alleNeu ? 'wie' : 'wann'} du ihn am besten lernst:{' '}
+              {KLASSEN.filter((k) => !alleNeu || k.nr < 3).map((k) => [<StufenMarke key={k.nr} nr={k.nr} system="klassen" />, ' '])}
+              {alleNeu ? 'A heißt üben, B heißt verstehen und merken. Die Reihenfolge folgt den Punkten seit Frühjahr 2025.' : 'Zuerst die neu gebauten Themen, dann A, B und C.'} Fahr mit der Maus darüber, dann siehst du, wie oft das Thema dran war. Ein
               Block zeigt seine früheste Stufe.
             </p>
           ) : (
@@ -82,7 +83,7 @@ export function Hilfe({ raum }) {
         {mitAufgaben && (
           <Abschnitt icon="target" titel="Gelernt und sitzt">
             <p>
-              Neu gebaute Themen (zurzeit {neueOrdner.length > 1 ? `${neueOrdner.slice(0, -1).join(', ')} und ${neueOrdner.at(-1)}` : neueOrdner[0]}) wiederholst du nicht nur mit Karten, sondern auch mit <strong>Aufgaben</strong> wie in der Prüfung.
+              {alleNeu ? 'Jedes Thema' : `Neu gebaute Themen (zurzeit ${neueOrdner.length > 1 ? `${neueOrdner.slice(0, -1).join(', ')} und ${neueOrdner.at(-1)}` : neueOrdner[0]})`} wiederholst du nicht nur mit Karten, sondern auch mit <strong>Aufgaben</strong> wie in der Prüfung.
             </p>
             <ul>
               <li>

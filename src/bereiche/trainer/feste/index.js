@@ -11,5 +11,6 @@ import { NETZWERK } from './netzwerk/index.js';
 import { SOFTWARE } from './software/index.js';
 import { PROJEKT } from './projekt/index.js';
 import { HARDWARE } from './hardware/index.js';
+import { KUNDE } from './kunde/index.js';
 
-export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK, ...SOFTWARE, ...PROJEKT, ...HARDWARE };
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK, ...SOFTWARE, ...PROJEKT, ...HARDWARE, ...KUNDE };

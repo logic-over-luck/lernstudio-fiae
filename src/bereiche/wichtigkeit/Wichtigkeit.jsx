@@ -80,7 +80,7 @@ function WichtigkeitKlassen({ raum }) {
 
       {neue.length > 0 && (
         <section class="flaeche flaeche--gross wichtigkeit__neu" aria-label="Neu gebaute Themen">
-          <h2 class="hilfe-abschnitt__titel">Zuerst: die neu gebauten Themen</h2>
+          <h2 class="hilfe-abschnitt__titel">{alte.length ? 'Zuerst: die neu gebauten Themen' : 'Alle Themen der Reihe nach'}</h2>
           <p class="gedaempft">Geordnet nach den Punkten in den Prüfungen seit Frühjahr 2025. Was ein Thema voraussetzt, steht davor.</p>
           <ol class="wichtigkeit__liste wichtigkeit__liste--nummern">
             {neue.map((x) => (
@@ -96,122 +96,146 @@ function WichtigkeitKlassen({ raum }) {
               </li>
             ))}
           </ol>
-          <p class="gedaempft">Danach kommen die Bereiche, die noch den alten Stand haben, in der bisherigen Reihenfolge A, B, C.</p>
+          {alte.length > 0 && <p class="gedaempft">Danach kommen die Bereiche, die noch den alten Stand haben, in der bisherigen Reihenfolge A, B, C.</p>}
         </section>
       )}
 
-      <section class="flaeche flaeche--gross wichtigkeit__stufen" aria-label="Die drei Stufen">
-        {KLASSEN.map((k, i) => (
-          <div key={k.nr} class="wichtigkeit__stufe">
-            <button class="wichtigkeit__kopf" aria-expanded={offen === k.nr} onClick={() => setOffen(offen === k.nr ? null : k.nr)}>
-              <span class="wichtigkeit__etikett">
-                <StufenMarke nr={k.nr} system="klassen" />
-              </span>
-              <span class="wichtigkeit__grenze mono">{i === 0 ? 'zuerst' : i === 1 ? 'danach' : 'zum Schluss'}</span>
-              <span class="wichtigkeit__text">
-                <strong>{k.name.split(' · ')[1]}</strong> – {k.text}
-              </span>
-              <span class="wichtigkeit__zahl tabellenziffern">{jeKlasse[i].length}</span>
-              <Icon name="chevron-down" groesse={16} class="wichtigkeit__pfeil" />
-            </button>
-            <Aufklapp offen={offen === k.nr}>
-              <ol class="wichtigkeit__liste">
-                {jeKlasse[i].map((x) => (
-                  <li key={x.id}>
-                    <a class={`wichtigkeit__sp ${stand.spErledigt.has(x.id) ? 'wichtigkeit__sp--erledigt' : ''}`} href={link(raum, 'lernen', null, { sp: x.id })}>
-                      <span class="wichtigkeit__sp-titel">
-                        {x.titel}
-                        {x.wichtig.name !== k.name && <span class="gedaempft"> · Grundlage</span>}
-                      </span>
-                      <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${x.wichtig.x} von ${x.wichtig.n}${x.wichtig.punkte ? ` · ${zahl(x.wichtig.punkte)} P.` : ''}` : '–'}</span>
-                      <Icon name="arrow-right" groesse={13} />
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </Aufklapp>
-          </div>
-        ))}
-      </section>
+      {alte.length > 0 && (
+        <section class="flaeche flaeche--gross wichtigkeit__stufen" aria-label="Die drei Stufen">
+          {KLASSEN.map((k, i) => (
+            <div key={k.nr} class="wichtigkeit__stufe">
+              <button class="wichtigkeit__kopf" aria-expanded={offen === k.nr} onClick={() => setOffen(offen === k.nr ? null : k.nr)}>
+                <span class="wichtigkeit__etikett">
+                  <StufenMarke nr={k.nr} system="klassen" />
+                </span>
+                <span class="wichtigkeit__grenze mono">{i === 0 ? 'zuerst' : i === 1 ? 'danach' : 'zum Schluss'}</span>
+                <span class="wichtigkeit__text">
+                  <strong>{k.name.split(' · ')[1]}</strong> – {k.text}
+                </span>
+                <span class="wichtigkeit__zahl tabellenziffern">{jeKlasse[i].length}</span>
+                <Icon name="chevron-down" groesse={16} class="wichtigkeit__pfeil" />
+              </button>
+              <Aufklapp offen={offen === k.nr}>
+                <ol class="wichtigkeit__liste">
+                  {jeKlasse[i].map((x) => (
+                    <li key={x.id}>
+                      <a class={`wichtigkeit__sp ${stand.spErledigt.has(x.id) ? 'wichtigkeit__sp--erledigt' : ''}`} href={link(raum, 'lernen', null, { sp: x.id })}>
+                        <span class="wichtigkeit__sp-titel">
+                          {x.titel}
+                          {x.wichtig.name !== k.name && <span class="gedaempft"> · Grundlage</span>}
+                        </span>
+                        <span class="gedaempft wichtigkeit__sp-zahl">{x.wichtig.x ? `${x.wichtig.x} von ${x.wichtig.n}${x.wichtig.punkte ? ` · ${zahl(x.wichtig.punkte)} P.` : ''}` : '–'}</span>
+                        <Icon name="arrow-right" groesse={13} />
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </Aufklapp>
+            </div>
+          ))}
+        </section>
+      )}
 
       <div class="hilfe-raster">
-        <Abschnitt icon="calculator" titel="Warum A zuerst">
-          <p>
-            In A steht alles, was du in der Prüfung <strong>rechnest oder zeichnest</strong> – Netzplan, Kalkulation, Nutzwertanalyse, Datenmengen, Subnetting,
-            UML, ER-Modell, Schreibtischtest. Das sind etwa {anteilA} % des Stoffs, brachten aber in fast jeder Prüfung ein Drittel bis die Hälfte der
-            Punkte. Und es braucht Übung – je früher du anfängst, desto öfter wiederholst du.
-          </p>
-          <p>
-            Dazu kommen die <strong>Grundlagen</strong>, ohne die A nicht geht (z. B. Pseudocode vor dem Schreibtischtest, IPv4-Konfiguration vor dem
-            Subnetting), und Englisch: Englische Texte und Werte aus dem Material lesen bringen in jeder Prüfung ein paar Punkte – das übst du laufend mit.
-          </p>
-          <p>
-            Welches <strong>Wissensthema</strong> in der nächsten Prüfung drankommt, lässt sich kaum vorhersagen – das haben wir an allen Prüfungen seit
-            2023 nachgeprüft. Deshalb gibt es nur diese grobe Reihenfolge und keine Prozente.
-          </p>
-        </Abschnitt>
+        {alte.length === 0 && (
+          <Abschnitt icon="layers" titel="Warum diese Reihenfolge">
+            <p>
+              Vorn steht, was seit Frühjahr 2025 die meisten Punkte gebracht hat, denn seitdem gilt der neue Prüfungskatalog. Bei Gleichstand zählen die Punkte
+              davor. Was du früh lernst, wiederholst du bis zur Prüfung am öftesten.
+            </p>
+            <p>
+              Was in der nächsten Prüfung drankommt, lässt sich <strong>nicht vorhersagen</strong>. Auch die Themen am Ende stehen im Prüfungskatalog, und
+              einige brachten vor 2025 viele Punkte. Weglassen solltest du sie nicht.
+            </p>
+            <p>
+              Die Marke am Thema sagt, wie du es lernst: <strong>A</strong> heißt rechnen, zeichnen oder schreiben üben, <strong>B</strong> heißt verstehen und
+              merken.
+            </p>
+          </Abschnitt>
+        )}
+        {alte.length > 0 && (
+          <Abschnitt icon="calculator" titel="Warum A zuerst">
+            <p>
+              In A steht alles, was du in der Prüfung <strong>rechnest oder zeichnest</strong> – Netzplan, Kalkulation, Nutzwertanalyse, Datenmengen, Subnetting,
+              UML, ER-Modell, Schreibtischtest. Das sind etwa {anteilA} % des Stoffs, brachten aber in fast jeder Prüfung ein Drittel bis die Hälfte der
+              Punkte. Und es braucht Übung – je früher du anfängst, desto öfter wiederholst du.
+            </p>
+            <p>
+              Dazu kommen die <strong>Grundlagen</strong>, ohne die A nicht geht (z. B. Pseudocode vor dem Schreibtischtest, IPv4-Konfiguration vor dem
+              Subnetting), und Englisch: Englische Texte und Werte aus dem Material lesen bringen in jeder Prüfung ein paar Punkte – das übst du laufend mit.
+            </p>
+            <p>
+              Welches <strong>Wissensthema</strong> in der nächsten Prüfung drankommt, lässt sich kaum vorhersagen – das haben wir an allen Prüfungen seit
+              2023 nachgeprüft. Deshalb gibt es nur diese grobe Reihenfolge und keine Prozente.
+            </p>
+          </Abschnitt>
+        )}
 
-        <Abschnitt icon="list-checks" titel="Was du mit A, B und C geschafft hättest">
-          <p>
-            Obergrenze je Prüfung nach neuem Katalog – <strong>wenn alles Gelernte voll sitzt</strong>; in Klammern die Note. In echt rechne lieber mit etwa
-            einer Note schlechter.
-          </p>
-          <div class="ls-tabelle-huelle">
-          <table class="ls-tabelle">
-            <thead>
-              <tr>
-                <th>Prüfung</th>
-                <th>nur A</th>
-                <th>A + B</th>
-                <th>A + B + C</th>
-                <th>+ Englisch, Material</th>
-              </tr>
-            </thead>
-            <tbody>
-              {tabelle.map((z) => (
-                <tr key={z.pruefung}>
-                  <td>
-                    {terminName(z.pruefung)}
-                    {z.erfasst < 100 && <span class="gedaempft">*</span>}
-                  </td>
-                  <td>
-                    <Wert x={z.a} />
-                  </td>
-                  <td>
-                    <Wert x={z.ab} />
-                  </td>
-                  <td>
-                    <Wert x={z.abc} />
-                  </td>
-                  <td>
-                    <Wert x={z.mitTransfer} />
-                  </td>
+        {alte.length > 0 && (
+          <Abschnitt icon="list-checks" titel="Was du mit A, B und C geschafft hättest">
+            <p>
+              Obergrenze je Prüfung nach neuem Katalog – <strong>wenn alles Gelernte voll sitzt</strong>; in Klammern die Note. In echt rechne lieber mit etwa
+              einer Note schlechter.
+            </p>
+            <div class="ls-tabelle-huelle">
+            <table class="ls-tabelle">
+              <thead>
+                <tr>
+                  <th>Prüfung</th>
+                  <th>nur A</th>
+                  <th>A + B</th>
+                  <th>A + B + C</th>
+                  <th>+ Englisch, Material</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-          </div>
-          <p class="gedaempft">
-            Gerechnet mit dem alten Zuschnitt vor dem Umbau. A nach damaliger Einteilung; B und C jeweils nur aus den Prüfungen davor – so, wie du es damals gewusst hättest.
-            {tabelle.some((z) => z.erfasst < 100) &&
-              ` * nicht alle Aufgaben erfasst (${tabelle
-                .filter((z) => z.erfasst < 100)
-                .map((z) => `${terminName(z.pruefung)}: ${zahl(z.erfasst)} von 100 Punkten`)
-                .join(', ')}).`}{' '}
-            Note 1 ab 92 Punkten.
-          </p>
-        </Abschnitt>
+              </thead>
+              <tbody>
+                {tabelle.map((z) => (
+                  <tr key={z.pruefung}>
+                    <td>
+                      {terminName(z.pruefung)}
+                      {z.erfasst < 100 && <span class="gedaempft">*</span>}
+                    </td>
+                    <td>
+                      <Wert x={z.a} />
+                    </td>
+                    <td>
+                      <Wert x={z.ab} />
+                    </td>
+                    <td>
+                      <Wert x={z.abc} />
+                    </td>
+                    <td>
+                      <Wert x={z.mitTransfer} />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            </div>
+            <p class="gedaempft">
+              Gerechnet mit dem alten Zuschnitt vor dem Umbau. A nach damaliger Einteilung; B und C jeweils nur aus den Prüfungen davor – so, wie du es damals gewusst hättest.
+              {tabelle.some((z) => z.erfasst < 100) &&
+                ` * nicht alle Aufgaben erfasst (${tabelle
+                  .filter((z) => z.erfasst < 100)
+                  .map((z) => `${terminName(z.pruefung)}: ${zahl(z.erfasst)} von 100 Punkten`)
+                  .join(', ')}).`}{' '}
+              Note 1 ab 92 Punkten.
+            </p>
+          </Abschnitt>
+        )}
 
-        <Abschnitt icon="layers" titel="Reihenfolge im Einzelnen">
-          <p>
-            In A und B steht zuerst, was bisher <strong>pro Lernaufwand</strong> die meisten Punkte brachte – eine grobe Sortierung. Voraussetzungen stehen
-            direkt vor dem Thema, das sie braucht. C folgt dem Lernplan.
-          </p>
-          <p>
-            „Dein nächster Schritt“ nimmt immer das oberste offene Thema: erst die neu gebauten, dann A, B und C. Der Lernplan selbst bleibt nach
-            Themenbereichen sortiert.
-          </p>
-        </Abschnitt>
+        {alte.length > 0 && (
+          <Abschnitt icon="layers" titel="Reihenfolge im Einzelnen">
+            <p>
+              In A und B steht zuerst, was bisher <strong>pro Lernaufwand</strong> die meisten Punkte brachte – eine grobe Sortierung. Voraussetzungen stehen
+              direkt vor dem Thema, das sie braucht. C folgt dem Lernplan.
+            </p>
+            <p>
+              „Dein nächster Schritt“ nimmt immer das oberste offene Thema: erst die neu gebauten, dann A, B und C. Der Lernplan selbst bleibt nach
+              Themenbereichen sortiert.
+            </p>
+          </Abschnitt>
+        )}
 
         <Abschnitt icon="info" titel="Woher die Zahlen kommen">
           <p>

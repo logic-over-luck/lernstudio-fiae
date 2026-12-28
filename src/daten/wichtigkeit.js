@@ -56,8 +56,8 @@ export const BEREICH = [0.1, 0.9];
 // C in Lernplan-Reihenfolge). Welches Wissensthema drankommt, lässt sich kaum vorhersagen – deshalb nur drei Stufen
 // und keine Prozente. Für eine gute Note braucht man alle drei.
 export const KLASSEN = [
-  { nr: 1, kurz: 'A', name: 'A · Rechnen & Zeichnen', icon: null, text: 'Kommt in jeder Prüfung, bringt viele Punkte und braucht Übung – zuerst lernen.' },
-  { nr: 2, kurz: 'B', name: 'B · Wissen, schon geprüft', icon: null, text: 'Wissensthemen, die schon in Prüfungen dran waren.' },
+  { nr: 1, kurz: 'A', name: 'A · Üben', icon: null, text: 'Rechnen, zeichnen oder schreiben – das lernst du nur durch Üben.' },
+  { nr: 2, kurz: 'B', name: 'B · Wissen', icon: null, text: 'Wissen zum Verstehen und Merken.' },
   { nr: 3, kurz: 'C', name: 'C · Wissen, noch nie geprüft', icon: null, text: 'Stand bisher nur im Katalog – kann trotzdem kommen.' },
 ];
 export const GRUNDLAGE_NAME = 'A · Grundlage';

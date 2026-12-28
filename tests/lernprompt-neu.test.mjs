@@ -26,7 +26,7 @@ const mitFest = ['AP1', 'PB1', 'PB2', 'WISO'].filter((r) => alle.some((s) => s.r
 const ohneFest = ['PB1', 'PB2', 'WISO'].filter((r) => !mitFest.includes(r));
 
 test('Jeder Stichpunkt eines Raums mit festen Prompts hat genau seinen Prompt, Wort für Wort wie die Datei', () => {
-  assert.equal(ap1.length, 75);
+  assert.equal(ap1.length, 57);
   assert.ok(mitFest.includes('AP1'));
   for (const r of mitFest) {
     for (const sp of alle.filter((s) => s.raum === r)) {
@@ -89,9 +89,9 @@ test('Räume ohne feste Prompts bleiben beim erzeugten Prompt', () => {
   }
 });
 
-test('Block in AP1: fester Prompt des nächsten offenen Stichpunkts, alles abgehakt = Wiederholung', () => {
+test('Block: fester Prompt des nächsten offenen Stichpunkts, alles abgehakt = Wiederholung', () => {
   // ein Block, der noch nicht umgebaut ist: Dort kommt der Prompt ohne den Auftrag für die KI-Zeilen
-  const block = index.bloecke.get('AP1-2-2');
+  const block = index.bloecke.get('PB1-7-1');
   assert.ok(hatFesteBlockPrompts(block, index));
   const [erster, zweiter] = block.sp;
   const neu = promptBlock(block, index, stand());

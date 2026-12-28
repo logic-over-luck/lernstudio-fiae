@@ -85,7 +85,7 @@ test('Hand-Beispiel AP1: Netzplan in A mit Fakten; übrige Räume: gleiche Zahl,
   assert.equal(p.wichtig.system, 'klassen');
   assert.equal(p.klasse, 'A');
   assert.equal(p.wichtig.stufe, 1);
-  assert.equal(wichtigkeitText(p.wichtig), 'A · Rechnen & Zeichnen · In 3 von 11 Prüfungen dran, zuletzt Frühjahr 2026 · zusammen 33 Punkte · auch in 1 von 10 PB1-Prüfungen');
+  assert.equal(wichtigkeitText(p.wichtig), 'A · Üben · In 3 von 11 Prüfungen dran, zuletzt Frühjahr 2026 · zusammen 33 Punkte · auch in 1 von 10 PB1-Prüfungen');
   // keine Vorhersage im Text, auch nicht in den übrigen Räumen
   for (const r of RAEUME) for (const s of spIn(r)) assert.doesNotMatch(wichtigkeitText(s.wichtig), /wahrscheinlich|%/, s.id);
   for (const r of OHNE_KLASSEN) {
@@ -175,7 +175,7 @@ test('Lernreihenfolge: Hand-Beispiel', () => {
   const { raum, je } = wichtigkeitRaum(liste);
   assert.equal(raum.system, 'klassen');
   assert.deepEqual(['n', 'p', 'w', 'c'].map((id) => je.get(id).stufe), [1, 1, 2, 3]);
-  assert.equal(je.get('n').name, 'A · Rechnen & Zeichnen');
+  assert.equal(je.get('n').name, 'A · Üben');
   assert.equal(je.get('p').name, 'A · Grundlage');
   assert.equal(wichtigkeitText(je.get('c')), 'C · Wissen, noch nie geprüft · In keiner der 2 ausgewerteten Prüfungen dran – kann trotzdem kommen');
   // Reihenfolge folgt dem Rang
@@ -187,7 +187,7 @@ test('Lernreihenfolge AP1: neu gebaute Themen vorn, dahinter A, B, C wie bisher,
   const alleSps = spIn('AP1');
   const neue = alleSps.filter((s) => s.aufgabenWdh);
   const sps = alleSps.filter((s) => !s.aufgabenWdh);
-  assert.equal(neue.length, 48);
+  assert.equal(neue.length, 56);
   assert.ok(neue.every((s) => s.rang <= neue.length));
   // in den neuen Themen jede Voraussetzung vor ihrem Thema, und nach Punkten: das stärkste Thema zuerst
   for (const s of neue) for (const v of s.neu.bautAuf) if (index.sp.get(v).raum === 'AP1') assert.ok(index.sp.get(v).rang < s.rang, `${v} vor ${s.id}`);
