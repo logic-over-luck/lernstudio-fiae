@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: Netzwerk › Verbindungen einrichten und Fehler finden › WLAN-Zugang: Pre-shared Key und Enterprise
+Thema: Netzwerk › WLAN einrichten und Fehler finden › WLAN-Zugang: Pre-shared Key und Enterprise
 
 ## So läuft unsere Sitzung
 

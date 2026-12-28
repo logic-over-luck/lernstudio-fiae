@@ -7,7 +7,8 @@ Du siehst nur Quellen und Ergebnis, alles unter /home/claude/arbeit:
 
 - **Quellen:** `pruefung/<C>.md` (echte Aufgaben mit Musterlösung; 2026H hat keine amtliche), dazu der Katalog
   `/mnt/user-data/uploads/katalog/Pruefungskatalog.md`. Für C-Themen: AP1-Teil Zeilen 392–464, UML-Notation 1954–2062, EPK/BPMN
-  1683–1731. Für R-Themen: AP1-Teil vor allem Zeilen 258–265, 340–391, 555–612, Präfixe 2144–2171, Musterrechnung 2175–2231; suche mit
+  1683–1731. Für R-Themen: AP1-Teil vor allem Zeilen 258–265, 340–391, 555–612, Präfixe 2144–2171, Musterrechnung 2175–2231. Für D-Themen: AP1-Teil Zeilen 496–552, VPN
+  427–435. Für N-Themen: AP1-Teil vor allem Zeilen 300–340 und 427–435, Symbole für Netzwerkpläne 1802–1826; suche mit
   grep auch nach den Begriffen des Themas.
 - **Ergebnis:** `themen/<C>.md` (Stoff, Karten, Lehrnotiz), `verbleib/<C>.txt` (wohin alte Aussagen gingen; der alte Wortlaut
   steht in `alt/<C>.md`) und die Übungen: `uebungen/<C>.md` (Text, Felder, Lösung, Prüfliste), bei C-Themen mit Bildern in

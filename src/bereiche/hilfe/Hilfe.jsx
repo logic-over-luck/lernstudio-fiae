@@ -23,7 +23,9 @@ function Abschnitt({ icon, titel, children }) {
 
 export function Hilfe({ raum }) {
   const karten = inhalt.karten.size;
-  const mitAufgaben = inhalt.raeume.get(raum)?.bloeckeListe.some((b) => b.sp.some((id) => inhalt.sp.get(id).aufgabenWdh));
+  // Ordner, deren Themen alle neu gebaut sind (Wiederholung über Aufgaben): „Code und Daten“, „Rechnen“ …
+  const neueOrdner = (inhalt.raeume.get(raum)?.ordner ?? []).filter((o) => o.bloecke.every((b) => b.sp.every((id) => inhalt.sp.get(id).aufgabenWdh))).map((o) => `„${o.titel}“`);
+  const mitAufgaben = neueOrdner.length > 0;
   return (
     <div class="hilfe">
       <header class="seitenkopf">
@@ -80,7 +82,7 @@ export function Hilfe({ raum }) {
         {mitAufgaben && (
           <Abschnitt icon="target" titel="Gelernt und sitzt">
             <p>
-              Neu gebaute Themen (zurzeit „Code und Daten“ und „Rechnen“) wiederholst du nicht nur mit Karten, sondern auch mit <strong>Aufgaben</strong> wie in der Prüfung.
+              Neu gebaute Themen (zurzeit {neueOrdner.length > 1 ? `${neueOrdner.slice(0, -1).join(', ')} und ${neueOrdner.at(-1)}` : neueOrdner[0]}) wiederholst du nicht nur mit Karten, sondern auch mit <strong>Aufgaben</strong> wie in der Prüfung.
             </p>
             <ul>
               <li>

@@ -3,7 +3,8 @@
 // `umleitung`, wohin jede alte ID führt (Thema und Können-Aussage). Hier werden Verweise und Texte beim Laden umgeschrieben.
 // Rein, ohne Browser-Abhängigkeit.
 
-const ID_IM_TEXT = /(?<![\w-])(AP1-\d+-\d+-\d+)(-K\d+)?(?![\w-])/g;
+// Thema, Aussage oder ganzer Block (AP1-7-3)
+const ID_IM_TEXT = /(?<![\w-])(AP1-\d+-\d+(?:-\d+)?)(-K\d+)?(?![\w-])/g;
 
 export const textUmleiten = (t, u) => (typeof t === 'string' && t.includes('AP1-') ? t.replace(ID_IM_TEXT, (alles, sp, k) => u[alles] ?? (k ? u[sp] : null) ?? alles) : t);
 

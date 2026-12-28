@@ -7,7 +7,7 @@
   Es gibt keine weitere Quelle und keinen alten Stand. Beim Umbau der AP1 (seit 27.12.2026) kommen zwei Dinge dazu:
   `umleitung` in `AP1.json` (alte ID → neue ID) und `nachschlagewerk.json` (gestrichener Stoff), siehe „Umbau der AP1“.
 - **Lernprompts (alle vier Räume): `inhalt/lernprompts/<RAUM>/<Ordner>/`**, je Stichpunkt eine Datei `<ID> <Titel>.md`
-  (AP1 110, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
+  (AP1 100, PB1 76, PB2 23, WiSo 70). **Alle vier Räume seit 11.11.2026: Kopf + Regelblock + Stoff + Lehrnotiz** (kein
   Drehbuch mehr). Der Build lädt sie über `tools/inhalt.mjs`;
   `src/bereiche/lernen/lernprompt-neu.js` wählt aus: neu lernen = feste Datei; abgehakt/Wiederholen = Kopf, Stoff und
   Lehrnotiz derselben Datei mit den Wiederholungs-Regeln aus `wiederholRegeln` (seit 12.11.2026; `lernprompt.js` ist
@@ -70,20 +70,20 @@
 ## Umbau der AP1 (seit 27.12.2026, Branch `ap1-neu`)
 
 Die AP1 wird bereichsweise neu zugeschnitten: weniger Themen, jede Aussage mit Fundstelle. `main` bleibt unverändert, bis
-Sebastian zustimmt. Fertig sind „Code und Daten“ (`AP1-11`, neun Themen) und „Rechnen“ (`AP1-12`, sieben Themen), erkennbar am
-Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in
+Sebastian zustimmt. Fertig sind „Code und Daten“ (`AP1-11`, neun Themen), „Rechnen“ (`AP1-12`, sieben Themen) und „Sicherheit und
+Datenschutz“ (`AP1-13`, acht Themen), erkennbar am Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste und Quelltexte der neuen Themen liegen in
 `arbeit/ap1-neu/`; **vor dem nächsten Bereich `arbeit/ap1-neu/LIESMICH.md` lesen**, dort steht der Ablauf.
 
 - **Neue IDs:** Umgebaute Bereiche bekommen neue Ordnernummern ab 11 (geplant: 11 Code und Daten, 12 Rechnen, 13 Sicherheit,
   14 Netzwerk, 15 Projekt, 16 Software, 17 Hardware, 18 Kunde und Betrieb, 19 Prüfungstechnik). So kann alter Lernstand
   nichts verfälschen; er wird für die AP1 nicht übernommen.
 - **Umleitung:** PB1, PB2, WiSo, Glossar und die alten AP1-Themen nennen weiter die alten IDs. `src/daten/umleitung.js`
-  schreibt sie beim Laden um, auch in Texten und Lernprompts. Diese Dateien deshalb nicht von Hand anpassen.
+  schreibt sie beim Laden um, auch in Texten und Lernprompts (Thema, Aussage oder ganzer Block wie `AP1-7-3`). Diese Dateien deshalb nicht von Hand anpassen.
 - **Nachschlagewerk:** Gestrichenes wird nicht gelöscht, sondern steht mit Grund in `inhalt/nachschlagewerk.json`
   (`id` = alte Können-ID, `thema` = neues Thema). Findbar über Strg K, die Lernplan-Suche und eine eigene Seite; keine Karten,
   kein Einfluss auf den Fortschritt.
 - **Reste:** `AP1-3-1-6` und `AP1-3-3-1` sind nur zum Teil in „Rechnen“ aufgegangen. Der Rest steht verkleinert unter der alten ID
-  im Lernplan, bis S4 und K6 gebaut werden.
+  im Lernplan, bis S4 und K6 gebaut werden. Vom alten Ordner `AP1-7` ist nur die Risikomatrix (`AP1-7-2-3`) übrig, sie gehört zu P1.
 - **Bauen:** Quelle eines umgebauten Themas ist `inhalt/` wie bei allen anderen. `arbeit/ap1-neu/bau_bereich.py` baut einen neuen
   Bereich aus `arbeit/ap1-neu/themen/` ein und lässt fertige Themen bis auf `rang` in Ruhe; nach Änderungen direkt in `inhalt/` für
   diesen Bereich nicht noch einmal laufen lassen. `bau.py` (nur „Code und Daten“) ist gesperrt.
@@ -93,7 +93,8 @@ Feld `aufgabenWdh: true`. Plan, Auswertung aller 306 Teilaufgaben, Soll-Liste un
   `k` mit den geprüften Aussagen hat (`src/bereiche/trainer/wiederholung.js`). Je Thema mindestens sechs, zusammen alle Aussagen
   (`tests/umbau.test.mjs`). Feste Aufgaben ohne Diagramm liegen in `src/bereiche/trainer/feste/`; Code mit Zahlenergebnis und jedes
   Zahlenfeld einer Rechenaufgabe brauchen `probe`, damit der Test nachrechnet. Die Aufgaben zu „Rechnen“ (`feste/rechnen/`) zeigt der
-  Trainer „Rechnen wie in der Prüfung“ (`trainer/rechnen/`), je Thema eine Übungsart.
+  Trainer „Rechnen wie in der Prüfung“ (Spickzettel in `trainer/rechnen/`), je Thema eine Übungsart; genauso „Sicherheit wie in der
+  Prüfung“ (`feste/sicherheit/`, `trainer/sicherheit/`). Die Seite dazu ist für alle dieselbe: `trainer/rahmen/WieInDerPruefung.jsx`.
 
 ## IDs
 

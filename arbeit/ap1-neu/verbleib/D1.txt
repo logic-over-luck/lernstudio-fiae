@@ -1,0 +1,32 @@
+AP1-7-1-1-K1 -> K1
+AP1-7-1-1-K2 -> K1 + K4
+AP1-7-1-1-K5 -> K2
+AP1-7-1-1-K6 -> K1
+AP1-7-1-4-K2 -> K7
+AP1-7-1-4-K3 -> K7
+AP1-7-1-4-K4 -> K7
+AP1-7-1-4-K5 -> K8
+AP1-7-1-4-K6 -> D8-K7
+AP1-7-1-4-K7 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Im Katalog steht nur das Stichwort „IT-Sicherheitsmanagement“.
+AP1-7-1-4-K8 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Im Katalog steht nur das Stichwort „IT-Sicherheitsmanagement“, der Kreislauf aus Planen, Umsetzen, Prüfen und Verbessern steht in K7.
+AP1-7-1-4-K9 -> K8 + nachschlagen | Dass die Leitung entscheidet und verantwortet, steht in K8. Leitlinie und Risikoentscheidung waren in keiner der elf Prüfungen verlangt.
+AP1-7-2-1-K1 -> K6
+AP1-7-2-1-K2 -> K6
+AP1-7-2-1-K3 -> D8-K1 + D4-K4 + nachschlagen | Minimalkonfiguration, getrenntes Netz und Updates stehen jetzt beim Härten, unbekannte USB-Sticks bei Schadsoftware und Phishing. Das Sperren des Bildschirms war als Empfehlung nie vorgegeben.
+AP1-7-2-1-K4 -> K6 + nachschlagen | Die Schritte stehen in K6 in einem Satz. Als Reihenfolge waren sie in keiner der elf Prüfungen verlangt.
+AP1-7-2-1-K5 -> D8-K2 + D2-K4
+AP1-7-2-1-K6 -> K6 + nachschlagen | Was Modellierung heißt und ein Beispiel für ein Notebook stehen in K6. Der Katalog nennt die Modellierung für den Arbeitsplatz, eine Aufgabe dazu gab es in keiner der elf Prüfungen.
+AP1-7-2-1-K7 -> nachschlagen | Die Reihenfolge der Anforderungen war in keiner der elf Prüfungen verlangt und steht nicht im Katalog. In 2021H kam nur das Wort „Basis-Anforderungen“ vor.
+AP1-7-2-1-K8 -> nachschlagen | Die drei Begriffe zu unterscheiden war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-7-2-1-K9 -> K6 + nachschlagen | Was Modellierung heißt, steht in K6. Zielobjekt und Risikoanalyse waren in keiner der elf Prüfungen verlangt.
+AP1-7-2-1-K10 -> nachschlagen | Was in einem Sicherheitskonzept steht, war in keiner der elf Prüfungen verlangt. Der Katalog nennt nur das Wort.
+AP1-7-2-1-K11 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-7-2-2-K1 -> K3
+AP1-7-2-2-K2 -> K5
+AP1-7-2-2-K3 -> K3
+AP1-7-2-2-K4 -> K4
+AP1-7-2-2-K5 -> K5
+AP1-7-2-2-K6 -> K3 + nachschlagen | Die Schadensarten stehen in K3. Dass jeder Betrieb die Grenzen selbst festlegt und wie man direkte und indirekte Schäden trennt, war in keiner der elf Prüfungen verlangt.
+AP1-7-2-2-K7 -> nachschlagen | Ausnahmen vom Maximumprinzip waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-7-2-2-K8 -> K5
+AP1-7-2-2-K9 -> K3 + nachschlagen | Die Frage „Wie lange geht es ohne?“ steht in K3. Die Beispiele zur Ausfallzeit waren in keiner der elf Prüfungen verlangt.

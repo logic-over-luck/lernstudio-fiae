@@ -363,7 +363,7 @@ export default {
         {
           nr: 'e',
           punkte: 2,
-          sp: ['AP1-6-3-1', 'AP1-7-1-2'],
+          sp: ['AP1-6-3-1', 'AP1-13-2-1'],
           text: 'Begründen Sie, warum das Gäste-WLAN im Wartebereich ein eigenes Netz erhält und nicht in das Netz der Arbeitsplätze eingebunden wird.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [
@@ -391,14 +391,14 @@ export default {
       art: 'sicherheit',
       titel: 'Mandantendaten schützen',
       punkte: 25,
-      sp: ['AP1-7-1-1'],
+      sp: ['AP1-13-1-1'],
       situation:
         'Die Kanzlei verarbeitet Einkommens-, Vermögens- und Familiendaten ihrer Mandantinnen und Mandanten. Mit dem Umzug soll das Sicherheitskonzept überarbeitet werden. Die Berufsträger arbeiten zudem häufig mit Notebooks bei Mandanten, unterwegs und im Homeoffice.',
       teile: [
         {
           nr: 'a',
           punkte: 4,
-          sp: ['AP1-7-2-2', 'AP1-7-1-1'],
+          sp: ['AP1-13-1-1'],
           text: 'Für eine Schutzbedarfsanalyse nach BSI-Standard werden die Kategorien „normal“, „hoch“ und „sehr hoch“ verwendet. Ergänzen Sie die Tabelle um die Schutzbedarfskategorie und eine Begründung. Die erste Zeile ist ein Beispiel.',
           antwort: {
             art: 'tabelle',
@@ -425,7 +425,7 @@ export default {
         {
           nr: 'b',
           punkte: 3,
-          sp: ['AP1-7-3-5'],
+          sp: ['AP1-13-2-3'],
           text: 'Die Kanzlei sichert ihre Daten bisher täglich auf eine zweite Festplatte im NAS, das im Serverraum steht. Erläutern Sie anhand der 3-2-1-Regel, was an dieser Datensicherung verbessert werden muss.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [
@@ -436,7 +436,7 @@ export default {
         {
           nr: 'c',
           punkte: 6,
-          sp: ['AP1-7-4-1', 'AP1-7-1-2'],
+          sp: ['AP1-13-3-2'],
           text: 'Beschreiben Sie zu jeder Situation beim mobilen Arbeiten eine Gefahr und eine geeignete Schutzmaßnahme. Die erste Zeile ist ein Beispiel.',
           antwort: {
             art: 'tabelle',
@@ -466,7 +466,7 @@ export default {
         {
           nr: 'd',
           punkte: 4,
-          sp: ['AP1-7-4-1', 'AP1-7-1-3'],
+          sp: ['AP1-13-3-1'],
           text: 'Eine Steuerfachangestellte leitet Ihnen folgende E-Mail weiter. Die Kanzlei nutzt die Kanzleisoftware „Fiskalo“; der Hersteller verschickt seine E-Mails sonst von der Domain fiskalo-software.de.\n\nNennen Sie vier Merkmale, an denen Sie erkennen, dass es sich um eine Phishing-E-Mail handelt.',
           vorgaben: [
             {
@@ -483,7 +483,7 @@ export default {
         {
           nr: 'e',
           punkte: 2,
-          sp: ['AP1-6-3-1'],
+          sp: ['AP1-13-3-2'],
           text: 'Im Homeoffice greifen die Mitarbeitenden über ein VPN auf das Kanzleinetz zu. Erklären Sie das Grundprinzip eines VPN.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [
@@ -494,7 +494,7 @@ export default {
         {
           nr: 'f',
           punkte: 4,
-          sp: ['AP1-2-3-1', 'AP1-7-3-4'],
+          sp: ['AP1-2-3-1', 'AP1-13-2-1'],
           text: 'Der Hersteller des neuen NAS hat folgenden Sicherheitshinweis veröffentlicht. Nennen Sie vier empfohlene Maßnahmen auf Deutsch.',
           vorgaben: [
             {
@@ -511,7 +511,7 @@ export default {
         {
           nr: 'g',
           punkte: 2,
-          sp: ['AP1-7-5-1'],
+          sp: ['AP1-13-3-3'],
           text: 'Nennen Sie zwei Rechte, die Mandantinnen und Mandanten als betroffene Personen nach der DSGVO gegenüber der Kanzlei haben.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [

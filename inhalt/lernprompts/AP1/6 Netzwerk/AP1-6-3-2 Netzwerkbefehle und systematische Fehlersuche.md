@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: Netzwerk › Verbindungen einrichten und Fehler finden › Netzwerkbefehle und systematische Fehlersuche
+Thema: Netzwerk › WLAN einrichten und Fehler finden › Netzwerkbefehle und systematische Fehlersuche
 
 ## So läuft unsere Sitzung
 

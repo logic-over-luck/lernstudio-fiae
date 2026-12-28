@@ -31,6 +31,43 @@ BEREICHE = {
         rang=['AP1-11-1-1', 'AP1-11-3-1', 'R3', 'R1', 'R6', 'R5', 'AP1-11-3-2', 'AP1-11-1-2', 'R7', 'AP1-11-2-3', 'AP1-11-1-3', 'R4', 'AP1-11-2-1', 'AP1-11-2-2', 'R2', 'AP1-11-3-3'],
         merksatz='„Code und Daten“ und „Rechnen“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
     ),
+    'Sicherheit': dict(
+        id='AP1-13', titel='Sicherheit und Datenschutz', basis='a2c92df4eadd4980e49ae9dfe314dd0f9f7a9ccc', nach='AP1-12',
+        bloecke=[
+            ('AP1-13-1', 'Schutzziele und Zugang', 'Was geschützt werden soll, wie viel Schutz es braucht und wer was darf.', ['D1', 'D2']),
+            ('AP1-13-2', 'Technisch schützen', 'Systeme härten, Daten verschlüsseln und signieren, Datensicherungen planen.', ['D8', 'D3', 'D6']),
+            ('AP1-13-3', 'Gefahren im Alltag und Datenschutz', 'Schadsoftware und Phishing erkennen, unterwegs sicher arbeiten, personenbezogene Daten schützen.', ['D4', 'D5', 'D7']),
+        ],
+        alt={'D1': ['7-1-1', '7-1-4', '7-2-1', '7-2-2'], 'D2': ['7-1-3', '7-3-3'], 'D3': ['7-3-1', '7-3-2'], 'D4': ['7-4-1', '7-4-2'],
+             'D5': ['7-4-3', '6-3-3'], 'D6': ['7-3-5'], 'D7': ['7-5-1', '7-5-2', '7-5-3'], 'D8': ['7-1-2', '7-3-4']},
+        rest={},
+        umbenannt={'AP1-7-2': ('Risiken einstufen', 'Risiken nach Wahrscheinlichkeit und Schaden einordnen.'),
+                   'AP1-6-3': ('WLAN einrichten und Fehler finden', 'Einen Arbeitsplatz ins WLAN bringen und Netzwerkfehler systematisch eingrenzen.')},
+        # Alte Ordner, die fast leer sind und sonst fast so heißen würden wie der neue Bereich
+        ordnerNeu={'AP1-7': 'Risiken'},
+        # Verweis auf einen ganzen Block, den es nicht mehr gibt (WISO-5-2-2 „Verschlüsselung in AP1-7-3“)
+        bloeckeUm={'AP1-7-3': 'D3'},
+        rang=['AP1-11-1-1', 'AP1-11-3-1', 'AP1-12-2-1', 'AP1-12-1-1', 'AP1-12-3-1', 'AP1-12-3-2', 'D1', 'D7', 'D3', 'AP1-11-3-2', 'D2', 'AP1-11-1-2', 'AP1-12-3-3',
+              'AP1-11-2-3', 'D5', 'AP1-11-1-3', 'D8', 'AP1-12-2-2', 'AP1-11-2-1', 'AP1-11-2-2', 'D4', 'D6', 'AP1-12-1-2', 'AP1-11-3-3'],
+        merksatz='„Code und Daten“, „Rechnen“ und „Sicherheit und Datenschutz“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
+    ),
+    'Netzwerk': dict(
+        id='AP1-14', titel='Netzwerk', basis='a2c92df4eadd4980e49ae9dfe314dd0f9f7a9ccc', nach='AP1-13',
+        bloecke=[
+            ('AP1-14-1', 'Schichten, Geräte und Leitungen', 'Schichten und Protokolle zuordnen, Netzwerkgeräte und Kabel auswählen.', ['N1', 'N2', 'N7']),
+            ('AP1-14-2', 'Adressen', 'IPv4 rechnen und eintragen, IPv6 lesen und kürzen, Ausgaben von DHCP und ARP lesen.', ['N3', 'N4', 'N5']),
+            ('AP1-14-3', 'Fehler finden', 'Netzwerkfehler mit den passenden Befehlen eingrenzen.', ['N6']),
+        ],
+        alt={'N1': ['6-1-1', '6-1-2'], 'N2': ['6-1-3', '6-1-5', '6-1-6', '6-3-1'], 'N7': ['6-1-4'], 'N3': ['6-2-1', '6-2-2'], 'N4': ['6-2-3', '6-2-5'],
+             'N5': ['6-2-4'], 'N6': ['6-3-2', '6-3-4']},
+        uebernommen={'AP1-7-3-1-K8': 'N1-K6'},
+        rest={},
+        umbenannt={},
+        rang=['AP1-11-1-1', 'AP1-11-3-1', 'AP1-12-2-1', 'AP1-12-3-1', 'N1', 'N3', 'N6', 'AP1-12-1-1', 'AP1-12-3-2', 'AP1-13-1-1', 'AP1-13-3-3', 'AP1-13-2-2',
+              'AP1-11-3-2', 'AP1-13-1-2', 'AP1-11-1-2', 'AP1-12-3-3', 'AP1-11-2-3', 'AP1-13-3-2', 'AP1-11-1-3', 'AP1-13-2-1', 'N4', 'N7', 'AP1-12-2-2', 'AP1-11-2-1',
+              'AP1-11-2-2', 'AP1-13-3-1', 'N5', 'N2', 'AP1-13-2-3', 'AP1-12-1-2', 'AP1-11-3-3'],
+        merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“ und „Netzwerk“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
+    ),
 }
 STUFE = {1: 'Wiedergeben', 2: 'Verstehen', 3: 'Anwenden', 4: 'Beurteilen'}
 KLASSE = {'Rechnen': 'A', 'Zeichnen': 'A', 'Schreiben': 'A', 'Wissen': 'B'}
@@ -253,6 +290,13 @@ def bauen(name):
                 for i, k in enumerate(s['neu']['kuer']):
                     nach.append(dict(id=f'{a}-Z{i + 1}', raum='AP1', titel=k.get('kurz') or k['text'][:60], text=k['text'], thema=ID[c], aus=s['titel'],
                                      grund='War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor.'))
+    # Früher Gestrichenes, das dieser Bereich wieder aufnimmt: raus aus dem Nachschlagewerk, Verweis auf die neue Aussage
+    for k, z in B.get('uebernommen', {}).items():
+        assert any(e['id'] == k for e in nach), k
+        nach = [e for e in nach if e['id'] != k]
+        um[k] = ziel(None, z)
+    for b, c in B.get('bloeckeUm', {}).items():
+        um[b] = ID[c]
     # Reste alter Themen: gleiche ID, weniger Aussagen
     for a, l in B['rest'].items():
         s, r = sp[a], reste[a]
@@ -300,6 +344,11 @@ def bauen(name):
             if b['id'] in B['umbenannt']:
                 altBlock[b['id']] = b['titel']
                 b['titel'], b['satz'] = B['umbenannt'][b['id']]
+    altOrdner = {}
+    for o in ordner:
+        if o['id'] in B.get('ordnerNeu', {}):
+            altOrdner[o['id']] = o['titel']
+            o['titel'] = B['ordnerNeu'][o['id']]
     raum['merksatz'] = B['merksatz']
     # Neue Themen
     neu, karten = {}, []
@@ -361,6 +410,14 @@ def bauen(name):
                 prompt(B['titel'], b[1], t['titel'], t['ziel'], t['k'], t['notiz'], t['hinweis'], regel))
     otitel = {o['id']: o['titel'] for o in raum['ordner']}
     btitel = {b['id']: b['titel'] for o in raum['ordner'] for b in o['bloecke']}
+    # Umbenannte Ordner: Verzeichnis und Zeile „Thema:“
+    for o, vorher in altOrdner.items():
+        von, nach_ = f'{lp}/{o[4:]} {vorher}', f'{lp}/{o[4:]} {otitel[o]}'
+        if os.path.isdir(von):
+            os.rename(von, nach_)
+        for x in os.listdir(nach_):
+            y = open(f'{nach_}/{x}', encoding='utf-8', newline='').read()
+            open(f'{nach_}/{x}', 'w', encoding='utf-8', newline='').write(y.replace(f'\nThema: {vorher} › ', f'\nThema: {otitel[o]} › ', 1))
     # Umbenannte Blöcke: Zeile „Thema:“ in den Prompts, die sonst unverändert bleiben
     for i, s in uebrige.items():
         if s['block'] in altBlock and i not in B['rest']:

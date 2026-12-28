@@ -1,0 +1,20 @@
+AP1-7-5-1-K1 -> K1
+AP1-7-5-1-K2 -> K1 + K3
+AP1-7-5-1-K3 -> K5
+AP1-7-5-1-K4 -> K4
+AP1-7-5-1-K5 -> K2
+AP1-7-5-1-K6 -> K6
+AP1-7-5-1-K7 -> K6
+AP1-7-5-1-K8 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein die Grundzüge der Datenschutzgesetze.
+AP1-7-5-1-K9 -> K4 + nachschlagen | K4 nennt vier der sechs Rechtsgrundlagen. Lebenswichtige Interessen und öffentliche Aufgabe waren nie gefragt.
+AP1-7-5-1-K10 -> K5 + nachschlagen | Das passende Recht zu finden steht in K5. Die Information schon bei der Erhebung und der Schutz vor rein automatisierten Entscheidungen waren nie gefragt.
+AP1-7-5-2-K1 -> K8
+AP1-7-5-2-K2 -> K8
+AP1-7-5-2-K3 -> K8
+AP1-7-5-2-K4 -> K8
+AP1-7-5-3-K1 -> K6
+AP1-7-5-3-K2 -> K3
+AP1-7-5-3-K3 -> K7 + nachschlagen | Die Pflichten aus der Lösung zu 2026F stehen in K7. Die Beteiligung des Betriebsrats kommt dort nicht vor.
+AP1-7-5-3-K4 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Zweckbindung, Datensparsamkeit und Speicherbegrenzung stehen in K6, die übrigen Grundsätze nennt der Katalog nicht einzeln.
+AP1-7-5-3-K5 -> D5-K3 + nachschlagen | Als eigene Frage nie verlangt. Dass nach einem Diebstahl eine Meldung an die Aufsicht und ein Bußgeld drohen, steht beim Arbeiten unterwegs.
+AP1-7-5-3-K6 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.

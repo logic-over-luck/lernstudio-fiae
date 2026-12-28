@@ -198,7 +198,7 @@ export function Uebung({ erzeuge, trainerId, modusId, spIds = [], spickzettel, a
               </Marke>
             )}
           </div>
-          <Spickzettel text={spickzettel} />
+          <Spickzettel text={spickzettel} titel={loesungName === 'Rechenweg' ? undefined : 'Regeln zum Nachlesen'} />
         </div>
       )}
       {arten?.length > 1 && (

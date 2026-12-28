@@ -1,0 +1,10 @@
+AP1-7-3-5-K1 -> K1
+AP1-7-3-5-K2 -> K2 + K4
+AP1-7-3-5-K3 -> K5
+AP1-7-3-5-K4 -> K6
+AP1-7-3-5-K5 -> K3 + nachschlagen | Die Regel und der Rat, eine Sicherung vom Rechner zu trennen, stehen in K3 und K4. Dass eine Sicherung auch unveränderbar gespeichert sein kann, war in keiner der elf Prüfungen verlangt.
+AP1-7-3-5-K6 -> K4
+AP1-7-3-5-K7 -> K2
+AP1-7-3-5-K9 -> nachschlagen | Die Wahl zwischen zweitem Rechenzentrum, Band und Cloud nach Betriebsgröße war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-7-3-5-K10 -> nachschlagen | Der Unterschied zwischen Image und dateibasierter Sicherung war in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein „Backup-Verfahren“.
+AP1-7-3-5-K11 -> K6 + nachschlagen | Was ein NAS besser kann als eine einzelne USB-Festplatte, steht in K6. Der USB-Speicher am Router war in keiner der elf Prüfungen verlangt und steht nicht im Katalog.

@@ -1,0 +1,19 @@
+// node aufgaben_check.mjs D1 …: prüft Format der Übungen und ob k alle Aussagen aus themen/<C>.md abdeckt
+import fs from 'node:fs';
+const W='/home/claude/lernstudio-fiae/';
+const { pruefeAufgabe } = await import(W+'tests/hilfen/aufgabe-pruefen.mjs');
+const M={"D1": ["sicherheit/schutzbedarf", "AP1-13-1-1"], "D2": ["sicherheit/anmeldung", "AP1-13-1-2"], "D8": ["sicherheit/haerten", "AP1-13-2-1"], "D3": ["sicherheit/krypto", "AP1-13-2-2"], "D6": ["sicherheit/sicherung", "AP1-13-2-3"], "D4": ["sicherheit/angriffe", "AP1-13-3-1"], "D5": ["sicherheit/unterwegs", "AP1-13-3-2"], "D7": ["sicherheit/datenschutz", "AP1-13-3-3"], "N1": ["netzwerk/osi", "AP1-14-1-1"], "N2": ["netzwerk/netzgeraete", "AP1-14-1-2"], "N7": ["netzwerk/kabel", "AP1-14-1-3"], "N3": ["netzwerk/ipv4", "AP1-14-2-1"], "N4": ["netzwerk/ipv6adressen", "AP1-14-2-2"], "N5": ["netzwerk/dhcparp", "AP1-14-2-3"], "N6": ["netzwerk/netzfehler", "AP1-14-3-1"]};
+let schlecht=0;
+for(const c of process.argv.slice(2)){
+  const [m,sp]=M[c]; const l=(await import(W+'src/bereiche/trainer/feste/'+m+'.js?'+Date.now())).default;
+  const ks=[...fs.readFileSync('/home/claude/arbeit/themen/'+c+'.md','utf8').matchAll(/^## (K\d+) – /gm)].map(x=>x[1]); const ids=new Set(), da={}; const f=[];
+  for(const a of l){ try{ pruefeAufgabe(a,a.id) }catch(e){ f.push(e.message.split('\n')[0]) }
+    if(ids.has(a.id)) f.push(a.id+' doppelt'); ids.add(a.id); if(a.sp!==sp) f.push(a.id+': sp muss '+sp+' sein');
+    if(a.art==='rechnen'){const w=a.probe?.()??{}; for(const x of a.felder) if(x.typ==='zahl'&&typeof w[x.id]!=='number') f.push(a.id+': Zahlenfeld '+x.id+' fehlt in probe')}
+    for(const k of a.k??[]){ if(!ks.includes(k)) f.push(a.id+': '+k+' gibt es nicht'); (da[k]??=[]).push(a.id) } }
+  const mit=l.filter(a=>a.k); if(mit.length<6) f.push('nur '+mit.length+' Aufgaben mit k'); for(const k of ks) if(!da[k]) f.push(k+' ohne Aufgabe');
+  if(!mit.some(a=>['zeichnen','schreiben','rechnen'].includes(a.art))) f.push('keine Aufgabe zum Schreiben oder Rechnen');
+  const schnitt=(mit.reduce((n,a)=>n+a.k.length,0)/Math.max(1,mit.length)).toFixed(1);
+  console.log(c,l.length,'Aufgaben, Ø',schnitt,'Aussagen je Aufgabe',f.length?'':'· OK'); f.forEach(x=>console.log('  '+x)); schlecht+=f.length;
+}
+process.exit(schlecht?1:0);

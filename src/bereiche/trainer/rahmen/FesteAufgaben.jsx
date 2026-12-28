@@ -164,6 +164,7 @@ export function PapierAufgabe({ a, trainerId, modus, weiter, onErgebnis }) {
                 {n}/{haken.length}
               </span>
             </div>
+            {a.art === 'schreiben' && <p class="gedaempft">Sinngemäß reicht. Hast du statt eines Punktes etwas anderes genannt, das auch stimmt und zur Frage passt, setz den Haken trotzdem.</p>}
             {a.pruefliste.map((p, i) => (
               <label key={i} class="modell__punkt">
                 <Haken an={haken[i]} label={p} onWechsel={(v) => setHaken(haken.map((h, j) => (j === i ? v : h)))} />

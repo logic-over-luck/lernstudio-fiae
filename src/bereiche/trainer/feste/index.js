@@ -6,5 +6,6 @@ import erklaeren from './fehler.js';
 import sprachen from './sprachen.js';
 import datenbank from './datenbank.js';
 import { RECHNEN } from './rechnen/index.js';
+import { SICHERHEIT } from './sicherheit/index.js';
 
-export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN };
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT };

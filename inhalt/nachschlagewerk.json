@@ -970,5 +970,626 @@
     "thema": "AP1-12-3-3",
     "aus": "Leistung, Energie, Wirkungsgrad und Stromkosten berechnen",
     "grund": "Mehrere Stufen hintereinander kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-7-1-1-Z1",
+    "raum": "AP1",
+    "titel": "Authentizität und Verbindlichkeit als Schutzziele",
+    "text": "Authentizität und Verbindlichkeit als weitere Schutzziele.",
+    "thema": "AP1-13-1-1",
+    "aus": "Schutzziele: Vertraulichkeit, Integrität, Verfügbarkeit",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-1-1-Z2",
+    "raum": "AP1",
+    "titel": "Informationssicherheit gegen IT-Sicherheit",
+    "text": "Informationssicherheit gegen IT-Sicherheit: Informationssicherheit schützt alle Informationen eines Betriebs, ob digital, auf Papier oder als Wissen der Mitarbeiter; IT-Sicherheit ist der Teil davon, der IT-Systeme und die darin verarbeiteten Daten betrifft.",
+    "thema": "AP1-13-1-1",
+    "aus": "Schutzziele: Vertraulichkeit, Integrität, Verfügbarkeit",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-1-4-K7",
+    "raum": "AP1",
+    "titel": "Organisation des Sicherheitsprozesses",
+    "text": "Zur Organisation des Sicherheitsprozesses gehört, Zuständigkeiten, Vorgehen, Kommunikationswege und Terminplan festzulegen und die Ergebnisse nachvollziehbar zu dokumentieren und abzulegen. „Protokollierung“ heißt hier: Ergebnisse schriftlich festhalten – nicht das automatische Logging aus K6.\nBeispiel: Zuständig ist die IT-Sicherheitsbeauftragte, gearbeitet wird nach IT-Grundschutz, Sicherheitsvorfälle meldet jeder sofort an sie, das Konzept steht bis Ende des Quartals, und jede Prüfung wird mit Datum und Ergebnis protokolliert.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Sicherheitsbeauftragter, Datenschutzbeauftragter, ISMS und IT-Sicherheitsmanagement",
+    "grund": "War in keiner der elf Prüfungen verlangt. Im Katalog steht nur das Stichwort „IT-Sicherheitsmanagement“."
+  },
+  {
+    "id": "AP1-7-1-4-K8",
+    "raum": "AP1",
+    "titel": "Phasen des Sicherheitsprozesses",
+    "text": "Phasen des Sicherheitsprozesses nach IT-Grundschutz: Die Leitung stößt den Prozess an, beschließt eine Leitlinie und richtet eine Sicherheitsorganisation ein; dann wird das Sicherheitskonzept erstellt, umgesetzt und im laufenden Betrieb aufrechterhalten und verbessert – ein Kreislauf zurück zur Sicherheitskonzeption.\nWarum jede Phase nötig ist: Wird eine Phase übersprungen, fehlt der nächsten die Grundlage. Ohne Leitlinie gibt es keine festgelegten Ziele und keine Rückendeckung der Leitung; ohne Aufrechterhaltung veraltet das Konzept, sobald sich IT oder Bedrohungen ändern.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Sicherheitsbeauftragter, Datenschutzbeauftragter, ISMS und IT-Sicherheitsmanagement",
+    "grund": "War in keiner der elf Prüfungen verlangt. Im Katalog steht nur das Stichwort „IT-Sicherheitsmanagement“, der Kreislauf aus Planen, Umsetzen, Prüfen und Verbessern steht in K7."
+  },
+  {
+    "id": "AP1-7-1-4-K9",
+    "raum": "AP1",
+    "titel": "Gesamtverantwortung der obersten Leitung",
+    "text": "Die oberste Leitung trägt die Gesamtverantwortung für die Informationssicherheit: Sie entscheidet über Risiken, stellt Geld und Personal bereit und beschließt die Leitlinie; Aufgaben kann sie übertragen, die Verantwortung nicht.\nBeispiel: Lehnt die Geschäftsführung eine empfohlene Maßnahme aus Kostengründen ab, ist das ihre Risikoentscheidung – verantwortlich ist sie, nicht die IT-Sicherheitsbeauftragte; die Ablehnung wird dokumentiert.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Sicherheitsbeauftragter, Datenschutzbeauftragter, ISMS und IT-Sicherheitsmanagement",
+    "grund": "Dass die Leitung entscheidet und verantwortet, steht in K8. Leitlinie und Risikoentscheidung waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-1-4-Z1",
+    "raum": "AP1",
+    "titel": "Pflicht zum Datenschutzbeauftragten",
+    "text": "Einen Datenschutzbeauftragten muss ein Betrieb in Deutschland benennen, wenn in der Regel mindestens 20 Personen ständig personenbezogene Daten automatisiert verarbeiten – unabhängig von der Zahl immer dann, wenn seine Kerntätigkeit die umfangreiche Verarbeitung besonders sensibler Daten oder die systematische Überwachung von Personen ist. Ebenfalls unabhängig von der Zahl braucht ein Betrieb einen Datenschutzbeauftragten, wenn er Verarbeitungen vornimmt, für die eine Datenschutz-Folgenabschätzung vorgeschrieben ist. Stand 10/2026: Die 20-Personen-Schwelle gilt noch; die Bundesregierung hat angekündigt, sie bis Ende 2026 abzuschaffen (unbestätigt, zum Jahreswechsel prüfen).",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Sicherheitsbeauftragter, Datenschutzbeauftragter, ISMS und IT-Sicherheitsmanagement",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-2-1-K3",
+    "raum": "AP1",
+    "titel": "Begründung einer Grundschutz-Empfehlung",
+    "text": "Begründe, gegen welche Gefahr die Empfehlung schützt:\n- **Präsentationsrechner mit Minimalkonfiguration im getrennten Netz:** Dort werden fremde Datenträger angeschlossen. Eine Minimalkonfiguration bietet weniger Angriffsmöglichkeiten, ist einfacher zu pflegen und weniger fehleranfällig; im getrennten Netz kommen Rechner und Nutzer nicht an Daten im Firmennetz, und eine Infektion erreicht es nicht.\n- **Bildschirm sperren:** sonst kann jemand unter fremdem Konto arbeiten.\n- **USB-Datenträger nur kontrolliert zulassen:** gegen Schadsoftware und unbemerkten Datenabfluss.\n- **Sicherheitsupdates zeitnah:** bekannte Lücken werden sonst ausgenutzt.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "Minimalkonfiguration, getrenntes Netz und Updates stehen jetzt beim Härten, unbekannte USB-Sticks bei Schadsoftware und Phishing. Das Sperren des Bildschirms war als Empfehlung nie vorgegeben."
+  },
+  {
+    "id": "AP1-7-2-1-K4",
+    "raum": "AP1",
+    "titel": "Vorgehen nach IT-Grundschutz in Schritten",
+    "text": "- **Bestand erfassen** (Fachwort: Strukturanalyse): Welche Anwendungen, Systeme, Räume, Verbindungen gibt es?\n- **Schutzbedarf feststellen:** Wie schlimm wäre ein Schaden?\n- **Bausteine zuordnen** (Fachwort: Modellierung): Welcher Baustein passt zu welchem Gegenstand?\n- **IT-Grundschutz-Check:** Für jede Anforderung vergleichen, ob sie umgesetzt ist (**Soll-Ist-Vergleich**); Stand: ja, teilweise, nein oder entbehrlich.\n- **Fehlende Maßnahmen umsetzen und prüfen.**",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "Die Schritte stehen in K6 in einem Satz. Als Reihenfolge waren sie in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-2-1-K6",
+    "raum": "AP1",
+    "titel": "Bausteine für einen Arbeitsplatz",
+    "text": "Frag: Aus welchen Gegenständen besteht der Arbeitsplatz?\nBeispiel: Ein Mitarbeiter arbeitet mit einem Windows-Notebook im Büro und unterwegs:\n- das Betriebssystem → **Allgemeiner Client** bzw. **Clients unter Windows**\n- das tragbare Gerät → **Laptops**\n- der Arbeitsplatz im Büro → **Büroarbeitsplatz**\n- das Arbeiten unterwegs → **Mobiler Arbeitsplatz**\nDie Kürzel (z. B. SYS.3.1) musst du nicht lernen, die Namen schon.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "Was Modellierung heißt und ein Beispiel für ein Notebook stehen in K6. Der Katalog nennt die Modellierung für den Arbeitsplatz, eine Aufgabe dazu gab es in keiner der elf Prüfungen."
+  },
+  {
+    "id": "AP1-7-2-1-K7",
+    "raum": "AP1",
+    "titel": "Reihenfolge: Basis-, Standard-, erhöhte Anforderungen",
+    "text": "Jeder Baustein teilt seine Anforderungen in drei Stufen:\n- **Basis:** Mindestschutz, formuliert mit **MUSS / DARF NICHT** – zuerst umsetzen, weil sie mit wenig Aufwand viel Schutz bringen.\n- **Standard:** formuliert mit **SOLLTE** – zusammen mit der Basis ergibt das angemessene Sicherheit für normalen Schutzbedarf.\n- **Erhöhter Schutzbedarf:** zusätzliche Anforderungen, nur wenn der Schutzbedarf hoch oder sehr hoch ist.\n„SOLLTE“ heißt nicht freiwillig: Wer eine Standard-Anforderung weglässt, muss begründen, warum.\nBeispiel: Ein kleiner Betrieb mit knappem Budget setzt zuerst überall die Basis-Anforderungen um, statt einen einzigen Server mit allen Anforderungen perfekt abzusichern.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "Die Reihenfolge der Anforderungen war in keiner der elf Prüfungen verlangt und steht nicht im Katalog. In 2021H kam nur das Wort „Basis-Anforderungen“ vor."
+  },
+  {
+    "id": "AP1-7-2-1-K8",
+    "raum": "AP1",
+    "titel": "Bedrohung, Schwachstelle und Gefährdung",
+    "text": "- **Bedrohung:** etwas, das Schaden anrichten könnte – Schadsoftware, Feuer, ein Innentäter.\n- **Schwachstelle:** eine Lücke, durch die die Bedrohung wirken kann – veraltete Software, offener Port, fehlender Brandschutz.\n- **Gefährdung:** Bedrohung **und** Schwachstelle treffen bei einem konkreten Objekt zusammen.\nBeispiel: Ransomware ist eine Bedrohung. Für einen aktuell gepatchten Server mit Offline-Backup ist sie eine geringe Gefährdung, für einen ungepatchten Rechner ohne Backup eine große.\nDaraus folgt: Bedrohungen kann man selten abschaffen, Schwachstellen aber schließen.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "Die drei Begriffe zu unterscheiden war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-7-2-1-K9",
+    "raum": "AP1",
+    "titel": "Modellierung nach IT-Grundschutz",
+    "text": "**Zielobjekte** sind die konkreten Dinge im Betrieb, die geschützt werden: das ERP-System, der Dateiserver, der Serverraum, die USB-Schnittstellen der Clients.\n**Modellierung** heißt: Jedem Zielobjekt werden die passenden Bausteine aus dem Kompendium zugeordnet.\n- Dateiserver → Bausteine für Server allgemein und sein Betriebssystem\n- Serverraum → Baustein Serverraum\n- Notebook im Außendienst → Bausteine Laptop und mobiles Arbeiten\nErgebnis ist eine Liste, welche Anforderungen wo gelten. Eine zusätzliche **Risikoanalyse** braucht man erst danach, wenn der Schutzbedarf hoch oder sehr hoch ist oder kein Baustein passt.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "Was Modellierung heißt, steht in K6. Zielobjekt und Risikoanalyse waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-2-1-K10",
+    "raum": "AP1",
+    "titel": "Inhalt eines Sicherheitskonzepts",
+    "text": "Ein **Sicherheitskonzept** legt für einen abgegrenzten Bereich fest, was geschützt werden muss und wie. Es baut sich in Schritten auf:\n- **Strukturanalyse:** Geschäftsprozesse, Anwendungen, IT-Systeme (auch virtuelle Server), Räume und Verbindungen erfassen, meist in Tabellen, dazu ein **Netzplan** und die Zuordnung, welche Anwendung auf welchem System in welchem Raum läuft\n- **Schutzbedarf** je Objekt feststellen\n- **Modellierung:** jedem Objekt die passenden Bausteine zuordnen\n- **Maßnahmen** aus den Anforderungen ableiten und ihren Umsetzungsstand festhalten\nDer betrachtete Bereich heißt **Informationsverbund**, z. B. die Buchhaltung mit ihren Räumen, Mitarbeitern und Systemen.\nBeispiel: Die Lohnbuchhaltung läuft auf einem virtuellen Server, der auf einem Host im Serverraum steht – alle drei kommen in die Tabellen.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "Was in einem Sicherheitskonzept steht, war in keiner der elf Prüfungen verlangt. Der Katalog nennt nur das Wort."
+  },
+  {
+    "id": "AP1-7-2-1-K11",
+    "raum": "AP1",
+    "titel": "Zuständige Rollen in Grundschutz-Bausteinen",
+    "text": "Jeder Baustein des Grundschutz-Kompendiums nennt die zuständigen Rollen, etwa Informationssicherheitsbeauftragte, IT-Betrieb, Benutzende oder Entwickelnde. **Grundsätzlich zuständig** ist die Rolle, die für alle Anforderungen des Bausteins sorgt (oft der IT-Betrieb); **zusätzlich zuständig** sind weitere Rollen bei einzelnen Anforderungen.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-7-2-1-Z1",
+    "raum": "AP1",
+    "titel": "IT-Sicherheitsgesetz und BSI-Standards",
+    "text": "IT-Sicherheitsgesetz und BSI-Standards.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-2-1-Z2",
+    "raum": "AP1",
+    "titel": "BSI-Standards 200-1 bis 200-4 und Schichten",
+    "text": "Das BSI beschreibt sein Vorgehen in den BSI-Standards 200-1 (Managementsysteme), 200-2 (Grundschutz-Vorgehen), 200-3 (Risikoanalyse) und 200-4 (Notfallmanagement). Das Kompendium gliedert die Bausteine in Prozess-Schichten (ISMS, ORP, CON, OPS, DER) und System-Schichten (APP, SYS, IND, NET, INF) und führt 47 elementare Gefährdungen (z. B. Feuer, Diebstahl, Schadprogramme), die über eine Kreuzreferenztabelle mit den Anforderungen jedes Bausteins verknüpft sind.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-2-1-Z3",
+    "raum": "AP1",
+    "titel": "Informationsverbund als Geltungsbereich",
+    "text": "Der Bereich, für den ein Sicherheitskonzept gilt, heißt Informationsverbund: alle Räume, Abläufe, Personen und Technik, die zu einer Aufgabe gehören, z. B. zur Personalabteilung.",
+    "thema": "AP1-13-1-1",
+    "aus": "IT-Grundschutz-Kompendium und Bausteine",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-2-2-K6",
+    "raum": "AP1",
+    "titel": "Festlegung der Kategorien mit Schadensszenarien",
+    "text": "„Hoch“ bedeutet in einem Kleinbetrieb etwas anderes als in einem Konzern. Deshalb legt jeder Betrieb fest, **ab wann** ein Schaden normal, hoch oder sehr hoch ist.\nDazu dienen die sechs **Schadensszenarien** des BSI:\n- **Verstoß gegen Gesetze, Vorschriften oder Verträge**\n- **Beeinträchtigung der informationellen Selbstbestimmung** (personenbezogene Daten werden bekannt oder missbraucht)\n- **Beeinträchtigung der persönlichen Unversehrtheit** (Gefahr für Leib und Leben, z. B. falsche Medikation)\n- **Beeinträchtigung der Aufgabenerfüllung** (Arbeit bleibt liegen oder verzögert sich)\n- **negative Innen- oder Außenwirkung** (Imageschaden, Vertrauensverlust)\n- **finanzielle Auswirkungen** (Umsatzausfall, Bußgeld, Vertragsstrafe)\nDie Schäden können **direkt/materiell** (Geld, Stillstand) oder **indirekt/immateriell** (Image, Persönlichkeitsrecht) sein.\nBeispiel: Ein Handwerksbetrieb legt fest: finanzieller Schaden unter 5.000 € = normal, bis 50.000 € = hoch, darüber oder existenzbedrohend = sehr hoch.",
+    "thema": "AP1-13-1-1",
+    "aus": "Schutzbedarfsanalyse und Schutzbedarfskategorien",
+    "grund": "Die Schadensarten stehen in K3. Dass jeder Betrieb die Grenzen selbst festlegt und wie man direkte und indirekte Schäden trennt, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-2-2-K7",
+    "raum": "AP1",
+    "titel": "Kumulations- und Verteilungseffekt",
+    "text": "Grundregel: Ein System übernimmt den höchsten Schutzbedarf der Anwendungen, die darauf laufen (Maximumprinzip). Zwei Effekte verschieben das:\n- **Kumulationseffekt:** Viele kleine Schäden ergeben zusammen einen großen. Ein Host mit 20 virtuellen Servern, jeder „normal“, kann insgesamt „hoch“ sein – fällt er aus, steht alles.\n- **Verteilungseffekt:** Läuft eine Anwendung auf mehreren Servern mit Lastausgleich, verkraftet sie den Ausfall eines einzelnen; dessen Bedarf an Verfügbarkeit sinkt.\nDer Verteilungseffekt gilt vor allem für die **Verfügbarkeit** – vertrauliche Daten bleiben auf jedem Server vertraulich.\nNeben den beiden Effekten zählen bei der Bewertung auch die tolerierbare Ausfallzeit (siehe K9) und der schlimmste realistische Fall.",
+    "thema": "AP1-13-1-1",
+    "aus": "Schutzbedarfsanalyse und Schutzbedarfskategorien",
+    "grund": "Ausnahmen vom Maximumprinzip waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-7-2-2-K9",
+    "raum": "AP1",
+    "titel": "Verfügbarkeit nach tolerierbarer Ausfallzeit",
+    "text": "Für die Verfügbarkeit fragst du: **Wie lange darf das System ausfallen, bevor ein spürbarer Schaden entsteht?**\n- Büro-PC, auf den man eine Woche verzichten kann, oder Ersatzlaptop im Schrank → **normal**\n- Warenwirtschaft, ohne die nach einem Tag keine Lieferung mehr hinausgeht → **hoch**\n- Onlineshop als einzige Einnahmequelle: Jede Stunde Ausfall kostet Umsatz, ein längerer Ausfall bedroht die Existenz → **sehr hoch**\nAusweichmöglichkeiten senken den Bedarf: Ein Ersatzgerät, ein Papierformular oder ein zweiter Server machen den Ausfall verkraftbar.",
+    "thema": "AP1-13-1-1",
+    "aus": "Schutzbedarfsanalyse und Schutzbedarfskategorien",
+    "grund": "Die Frage „Wie lange geht es ohne?“ steht in K3. Die Beispiele zur Ausfallzeit waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-1-3-K3",
+    "raum": "AP1",
+    "titel": "Passwort-Policy und sichere Passwörter",
+    "text": "Prüfe die Policy gegen diese Kriterien:\n- **Länge vor Komplexität:** Ein langes Passwort hat viel mehr Kombinationen als ein kurzes mit Sonderzeichen und ist schwerer durchzuprobieren.\n- **Richtwerte:** BSI **mindestens 8 Zeichen aus vier Zeichenarten** oder **mindestens 25 Zeichen** mit weniger Zeichenarten (z. B. eine Wortfolge). NIST verlangt ohne zweiten Faktor mindestens 15 Zeichen und lehnt feste Zeichenart-Regeln ab – IHK-Lösungen werten Zeichenvielfalt trotzdem weiter als Kriterium.\n- **Sperrliste:** Neue Passwörter werden gegen eine Liste bekannter oder geleakter Passwörter geprüft.\n- **Keine Wörterbuchbegriffe**, Namen oder Muster wie „123456“ – Programme probieren ganze Wortlisten durch (**Wörterbuchangriff**).\n- **Für jeden Zugang ein eigenes Passwort** – wird eines bekannt, bleiben die anderen Zugänge sicher; ein Passwortmanager hilft dabei.\n- **Zweiter Faktor** für wichtige Zugänge.\n- **Sperre nach Fehlversuchen** gegen automatisches Durchprobieren.\nZum Zwangswechsel: BSI und NIST empfehlen heute **keinen regelmäßigen Wechsel ohne Anlass** – er führt zu schwachen, leicht abgewandelten Passwörtern. Gewechselt wird bei Verdacht. Ältere Richtlinien verlangen ihn noch.\nBeispiel: „6 Kleinbuchstaben, unbegrenzte Versuche“ → unsicher; länger machen, Sperre einführen, zweiter Faktor.",
+    "thema": "AP1-13-1-2",
+    "aus": "Sicherheitsrichtlinien, Passwort-Policy und Sicherheitsbewusstsein: Security by Design, Security by Default",
+    "grund": "Die Merkmale und das Bewerten stehen in K1. Sperrlisten, genaue Richtwerte des BSI und die Empfehlungen aus den USA (NIST) waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-1-3-K4",
+    "raum": "AP1",
+    "titel": "Security by Design und Security by Default",
+    "text": "- **Security by Design:** Sicherheit wird **von Anfang an** bei der Entwicklung eingeplant – nicht erst nachträglich angebaut.\n- **Security by Default:** Die **Voreinstellungen** sind die sicheren. Wer nichts ändert, ist trotzdem geschützt. Beispiel: Die Firewall ist ab Werk eingeschaltet, es gibt kein Standardpasswort.\n- **Privacy by Design und by Default:** dasselbe Prinzip im Datenschutz – Datenschutz von Anfang an einplanen, und die Voreinstellungen verarbeiten nur die nötigen personenbezogenen Daten (z. B. Profil standardmäßig nicht öffentlich).",
+    "thema": "AP1-13-1-2",
+    "aus": "Sicherheitsrichtlinien, Passwort-Policy und Sicherheitsbewusstsein: Security by Design, Security by Default",
+    "grund": "Security by Design und by Default stehen beim Härten. Datenschutz durch Technikgestaltung und Voreinstellungen (Privacy by Design und by Default) war nie gefragt."
+  },
+  {
+    "id": "AP1-7-1-3-K8",
+    "raum": "AP1",
+    "titel": "Mensch als größte Schwachstelle",
+    "text": "Technische Schutzmaßnahmen helfen nur, solange niemand sie aushebelt – und das tun oft die eigenen Mitarbeiter, meist ohne Absicht.\n- **Fehlbedienung:** versehentlich gelöschte Daten, falsch gesetzte Freigaben\n- **Unachtsamkeit:** Rechner nicht gesperrt, Passwort auf dem Zettel, Mail an den falschen Empfänger\n- **Täuschbarkeit:** Phishing-Mail oder Anruf eines angeblichen Supportmitarbeiters\nAngreifer wissen das und greifen deshalb oft den Menschen statt der Technik an.\nDie Antwort sind personelle Maßnahmen: regelmäßige Schulung, klare Regeln und ein Meldeweg, auf dem niemand Angst haben muss, einen Fehler zuzugeben.",
+    "thema": "AP1-13-1-2",
+    "aus": "Sicherheitsrichtlinien, Passwort-Policy und Sicherheitsbewusstsein: Security by Design, Security by Default",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der Katalog nennt nur die Entwicklung des Sicherheitsbewusstseins, das geschieht durch Schulungen."
+  },
+  {
+    "id": "AP1-7-1-3-K9",
+    "raum": "AP1",
+    "titel": "Sicherheitsleitlinie gegen Sicherheitsrichtlinien",
+    "text": "Sicherheitsleitlinie gegen Sicherheitsrichtlinien: Die Leitlinie ist das Grundsatzdokument der Leitung mit dem Stellenwert der Sicherheit, ihren Zielen, dem angestrebten Sicherheitsniveau und den Verantwortlichkeiten; Richtlinien wie die Passwort-Policy regeln daraus abgeleitet einzelne Themen verbindlich.",
+    "thema": "AP1-13-1-2",
+    "aus": "Sicherheitsrichtlinien, Passwort-Policy und Sicherheitsbewusstsein: Security by Design, Security by Default",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der Katalog nennt nur Richtlinien wie die Passwort-Policy, die Leitlinie der Geschäftsleitung nicht."
+  },
+  {
+    "id": "AP1-7-1-3-Z1",
+    "raum": "AP1",
+    "titel": "Typische Inhalte einer Sicherheitsleitlinie",
+    "text": "Typische Inhalte einer Sicherheitsleitlinie: Geltungsbereich, Stellenwert der Sicherheit, Verantwortung der Leitung, zu beachtende Gesetze, wichtige Geschäftsprozesse, Sicherheitsorganisation, Schulung und Folgen von Verstößen.",
+    "thema": "AP1-13-1-2",
+    "aus": "Sicherheitsrichtlinien, Passwort-Policy und Sicherheitsbewusstsein: Security by Design, Security by Default",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-1-3-Z2",
+    "raum": "AP1",
+    "titel": "EU-Pflicht zu sicheren Voreinstellungen",
+    "text": "Die EU schreibt sichere Voreinstellungen zunehmend vor: Für Funkgeräte gelten seit 1.8.2025 Cybersicherheitsanforderungen nach der Funkanlagenrichtlinie (delegierte Verordnung 2022/30), und der Cyber Resilience Act verlangt ab 11.12.2027 für fast alle Produkte mit digitalen Elementen „secure by default“. Stand 10/2026, unbestätigt: Ob die Vorgaben Standardpasswörter wörtlich verbieten, ist nicht am Primärtext geprüft.",
+    "thema": "AP1-13-1-2",
+    "aus": "Sicherheitsrichtlinien, Passwort-Policy und Sicherheitsbewusstsein: Security by Design, Security by Default",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-3-3-K7",
+    "raum": "AP1",
+    "titel": "Zugangs- und Zugriffskontrolle passend zum Schutzbedarf",
+    "text": "Je höher der Schutzbedarf, desto stärker die Kontrolle:\n- **Zugang** bei hohem Schutzbedarf: **Zwei-Faktor-Anmeldung**.\n- **Zugriff:** Rechte **nur nach Bedarf** – jeder sieht nur, was er braucht.\n- **Durchsetzung:** zentral über Berechtigungen und **Gruppenrichtlinien** – Einstellungen, die der Administrator zentral für viele Rechner vorgibt und die Benutzer nicht ändern können.\nBeispiel: Personalabteilung mit Gesundheitsdaten → Zwei-Faktor-Anmeldung, Zugriff auf den Personalordner nur für die Personalabteilung.",
+    "thema": "AP1-13-1-2",
+    "aus": "Authentifizierung, Zwei-Faktor-Verfahren, Zugangs- und Zugriffskontrolle",
+    "grund": "Rechte nur nach Bedarf stehen in K4, die Zwei-Faktor-Anmeldung in K3, passende Maßnahmen zu einem Schutzbedarf in D8-K6. Gruppenrichtlinien als Werkzeug dafür waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-3-3-K8",
+    "raum": "AP1",
+    "titel": "Passkeys: Anmelden ohne Passwort",
+    "text": "Ein **Passkey** ersetzt das Passwort durch ein **Schlüsselpaar** – dieselbe Idee wie bei der asymmetrischen Verschlüsselung:\n- Der **öffentliche Schlüssel** wird beim Dienst gespeichert.\n- Der **private Schlüssel** bleibt geschützt auf deinem Gerät (Smartphone, PC oder FIDO2-Sicherheitsstick).\n- Beim Anmelden gibst du ihn mit **PIN, Fingerabdruck oder Gesicht** frei; das Gerät beweist damit, dass es den passenden privaten Schlüssel hat.\nWarum das sicherer ist:\n- **Phishing läuft ins Leere:** Der Passkey ist an die echte Domain gebunden und funktioniert auf einer gefälschten Seite nicht.\n- **Nichts zu stehlen:** Beim Dienst liegt nur der öffentliche Schlüssel; ein Datenleck verrät kein Passwort.\nDas BSI empfiehlt Passkeys seit 2024 ausdrücklich. Tipp: Ein Ersatzgerät oder zweiter Sicherheitsstick verhindert, dass man sich bei Verlust aussperrt.",
+    "thema": "AP1-13-1-2",
+    "aus": "Authentifizierung, Zwei-Faktor-Verfahren, Zugangs- und Zugriffskontrolle",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der Katalog nennt bei der Authentifizierung nur Zweifaktor als Beispiel."
+  },
+  {
+    "id": "AP1-7-1-2-K3",
+    "raum": "AP1",
+    "titel": "Schutzmaßnahmen für einen Arbeitsplatz",
+    "text": "Frag: Was kann an **diesem** Arbeitsplatz passieren – und was hilft dagegen?\n- **Notebook in einer Werkstatt mit Kundenverkehr:** Werkstatt beim Verlassen abschließen, Kabelschloss gegen Diebstahl, Festplattenverschlüsselung (bei Diebstahl nicht lesbar), regelmäßige Backups.\n- **Büro mit Publikumsverkehr:** Bildschirm sperren, Blickschutz, Unterlagen wegschließen, Besucher begleiten.\nBegründe jede Maßnahme mit der Gefahr, die sie abwehrt.",
+    "thema": "AP1-13-2-1",
+    "aus": "TOM: technische, organisatorische und personelle Maßnahmen",
+    "grund": "Abschließen, Kabelschloss, Backup und Verschlüsselung stehen in K5 und K6. Das Beispiel mit dem Büro und Publikumsverkehr war so in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-1-2-K6",
+    "raum": "AP1",
+    "titel": "Vorhandene Maßnahmen am Schutzbedarf messen",
+    "text": "Der **Schutzbedarf** (normal, hoch, sehr hoch) sagt, wie schlimm ein Schaden wäre; **Grundschutz-Anforderungen** sind Vorgaben des BSI für einen Gegenstand wie den Arbeitsplatzrechner.\nGeh die Schutzziele durch und prüfe, ob die Maßnahmen die Gefahren wirklich abdecken.\nBeispiel: Ein Notebook mit Kundendaten, Vertraulichkeit **hoch**. Vorhanden sind Virenschutz und Passwort.\n- Wird das Notebook gestohlen, kann man die Festplatte ausbauen und lesen → **reicht nicht**.\n- Ergänzen: Festplattenverschlüsselung, Zwei-Faktor-Anmeldung, automatische Bildschirmsperre.\nJe höher der Schutzbedarf, desto mehr und stärkere Maßnahmen.\nSo gehst du bei einer vorgegebenen Checkliste vor (**Soll-Ist-Vergleich**): Jede Anforderung mit dem Ist-Zustand vergleichen, als erfüllt, teilweise oder nicht erfüllt einstufen und für jede Lücke eine Maßnahme nennen.",
+    "thema": "AP1-13-2-1",
+    "aus": "TOM: technische, organisatorische und personelle Maßnahmen",
+    "grund": "Welche Maßnahme zu welchem Schutzziel passt, steht in K6. Der Vergleich einer Checkliste mit dem vorhandenen Zustand war in keiner der elf Prüfungen verlangt, der Katalog nennt das Überprüfen nur allgemein."
+  },
+  {
+    "id": "AP1-7-1-2-K7",
+    "raum": "AP1",
+    "titel": "DSGVO-Pflicht zu angemessenen Schutzmaßnahmen",
+    "text": "Die DSGVO schreibt keine festen Einzelmaßnahmen vor, sondern verlangt ein **dem Risiko angemessenes Schutzniveau**. Abgewogen werden Stand der Technik, Kosten sowie Art, Umfang und Zweck der Verarbeitung.\nAusdrücklich genannt werden (Art. 32 DSGVO, die Nummer musst du nicht lernen):\n- **Pseudonymisierung und Verschlüsselung** personenbezogener Daten\n- **Vertraulichkeit, Integrität, Verfügbarkeit und Belastbarkeit** der Systeme auf Dauer sichern (Belastbarkeit: Die Systeme arbeiten auch bei hoher Last oder Störungen weiter)\n- nach einem Zwischenfall die Daten **rasch wiederherstellen** können (Backup, Notfallplan)\n- die Wirksamkeit der Maßnahmen **regelmäßig prüfen**\nBeispiel: Eine Arztpraxis braucht für Patientendaten stärkere Maßnahmen (Verschlüsselung, Zwei-Faktor-Anmeldung) als ein Sportverein für seine Mitgliederliste.",
+    "thema": "AP1-13-2-1",
+    "aus": "TOM: technische, organisatorische und personelle Maßnahmen",
+    "grund": "Die Abkürzung TOM steht in K6. Was die DSGVO dazu im Einzelnen verlangt, war in keiner der elf Prüfungen gefragt, und der Katalog nennt nur das Stichwort."
+  },
+  {
+    "id": "AP1-7-1-2-K8",
+    "raum": "AP1",
+    "titel": "Kontrollziele: Zutritt, Zugang, Zugriff und mehr",
+    "text": "Die Kontrollziele sind eine **Checkliste**: Decken die Maßnahmen alle Wege ab, auf denen Daten in falsche Hände geraten, verändert werden oder verloren gehen?\n- **Zutritt / Zugang / Zugriff:** Raum (Schließanlage) → System (Anmeldung) → Daten (Berechtigungen)\n- **Weitergabe und Transport:** Verschlüsselung, VPN, verschlüsselte Datenträger\n- **Eingabe:** Protokoll, wer wann welche Daten eingegeben oder geändert hat\n- **Auftrag:** Vertrag und Weisungen, wenn ein Dienstleister Daten verarbeitet\n- **Verfügbarkeit:** Backup, USV, Brandschutz, Updates\n- **Trennung:** Daten für verschiedene Zwecke getrennt halten, z. B. Kunden- und Bewerberdaten\nBeispiel: Das Admin-Konto lässt sich nur mit Hardware-Token anmelden → Zugangskontrolle.",
+    "thema": "AP1-13-2-1",
+    "aus": "TOM: technische, organisatorische und personelle Maßnahmen",
+    "grund": "Zutritt, Zugang und Zugriff stehen bei Anmeldung und Rechten, sichere Datenübertragung und Transport von Datenträgern bei der Telearbeit (2023H). Eingabe-, Auftrags- und Trennungskontrolle waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-7-1-2-K9",
+    "raum": "AP1",
+    "titel": "Kriterien für die Auswahl einer Schutzmaßnahme",
+    "text": "Die beste Maßnahme auf dem Papier nützt nichts, wenn sie im Alltag umgangen wird oder mehr kostet, als der Schaden wäre.\n- **Wirksamkeit:** Hilft sie gegen genau diese Gefährdung?\n- **Eignung:** Passt sie zur vorhandenen Technik und Umgebung?\n- **Praktikabilität und Akzeptanz:** Wird sie im Alltag tatsächlich genutzt oder umgangen?\n- **Wirtschaftlichkeit:** Stehen Kosten und Aufwand im Verhältnis zum möglichen Schaden?\nBeispiel: Ein sehr langes Passwort mit Wechsel alle 14 Tage landet auf einem Zettel am Monitor – Passwortmanager plus Zwei-Faktor-Anmeldung ist wirksamer und wird akzeptiert.\nAuch die DSGVO verlangt Maßnahmen, die dem Risiko **angemessen** sind.",
+    "thema": "AP1-13-2-1",
+    "aus": "TOM: technische, organisatorische und personelle Maßnahmen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-7-1-2-K10",
+    "raum": "AP1",
+    "titel": "Infrastrukturelle Maßnahmen für Raum und Standort",
+    "text": "Nicht nur Hacker bedrohen die IT – auch **Feuer, Wasser, Staub, Hitze und Strom**. Das BSI zählt solche Gefahren zu den **elementaren Gefährdungen**; auf seiner Liste stehen auch Diebstahl, Abhören und Schadprogramme. Gegen Gefahren für Raum und Standort helfen **infrastrukturelle Maßnahmen**:\n- **Diebstahl:** Raum abschließen, Geräte mit Kabelschloss sichern\n- **Feuer:** Rauchmelder, Feuerlöscher, Brandschutztüren\n- **Wasser:** Geräte nicht unter Wasserleitungen oder direkt am Boden aufstellen\n- **Staub und Schmutz:** Schutzschrank, Staubfilter\n- **Hitze:** Klimatisierung, ausreichende Belüftung\n- **Stromausfall, Überspannung:** USV, Überspannungsschutz\n- **lose Kabel:** geordnete Verkabelung in Kabelkanälen\nBeispiel Tischlerwerkstatt: abschließen und Kabelschloss gegen Diebstahl, Schutzschrank und Staubfilter gegen Holzstaub.",
+    "thema": "AP1-13-2-1",
+    "aus": "TOM: technische, organisatorische und personelle Maßnahmen",
+    "grund": "Die wichtigsten Gefahren mit Maßnahme stehen in K5. Die elementaren Gefährdungen des BSI und der Überspannungsschutz waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-1-2-K11",
+    "raum": "AP1",
+    "titel": "Datenschutz bei Netzwerkdruckern",
+    "text": "Bei Netzwerkdruckern schützt man vertrauliche Ausdrucke und Druckdaten: Gerät nicht frei zugänglich aufstellen, Ausdruck erst nach Anmeldung per PIN oder Karte, gespeicherte Druckdaten verschlüsseln und regelmäßig löschen.",
+    "thema": "AP1-13-2-1",
+    "aus": "TOM: technische, organisatorische und personelle Maßnahmen",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht im AP1-Teil des Katalogs nicht als eigener Punkt."
+  },
+  {
+    "id": "AP1-7-3-4-K8",
+    "raum": "AP1",
+    "titel": "Virenschutz: Signaturen und Heuristik",
+    "text": "- **Signaturerkennung:** Jede bekannte Schadsoftware hat typische Merkmale (Signatur – nicht zu verwechseln mit der digitalen Signatur). Der Scanner vergleicht Dateien damit – zuverlässig, aber nur für **bekannte** Schädlinge. Darum laufend aktualisieren.\n- **Heuristik:** Der Scanner sucht nach verdächtigen Codemustern, z. B. Code, der sich selbst verschleiert.\n- **Verhaltensüberwachung:** Ein Programm, das plötzlich hunderte Dateien verschlüsselt, wird gestoppt, auch wenn es unbekannt ist.\nHeuristik findet auch Neues, meldet aber manchmal harmlose Programme (Fehlalarm).\nKein Virenschutz erkennt alles – er ist eine Schutzschicht neben Updates, knappen Rechten und Backups.",
+    "thema": "AP1-13-2-1",
+    "aus": "Betriebssystem härten, Virenschutz und Personal Firewall",
+    "grund": "Dass Virensignaturen aktuell sein müssen, steht in K2. Wie Heuristik und Verhaltensüberwachung arbeiten, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-3-4-K9",
+    "raum": "AP1",
+    "titel": "Makros in Office-Dokumenten einschränken",
+    "text": "Makros automatisieren Arbeitsschritte in Office – genau das nutzen Angreifer: Eine angebliche Rechnung als Office-Datei im Mailanhang verlangt „Inhalt aktivieren“ und lädt dann Ransomware nach.\n- Makros **standardmäßig deaktivieren**, mindestens das automatische Ausführen verhindern.\n- Nur **signierte** Makros oder Makros aus vertrauenswürdigen Ablageorten zulassen.\n- Dokumente aus Mails und dem Internet zuerst in der **geschützten Ansicht** oder einem Viewer öffnen.\nMerksatz: Ein Dokument mit Makros aus unbekannter Quelle ist ein Programm aus unbekannter Quelle.",
+    "thema": "AP1-13-2-1",
+    "aus": "Betriebssystem härten, Virenschutz und Personal Firewall",
+    "grund": "Makros aus fremden Dateien nicht zu aktivieren steht im Thema „Schadsoftware und Phishing“. Signierte Makros und die geschützte Ansicht waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-3-4-K10",
+    "raum": "AP1",
+    "titel": "Client gegen fremde Datenträger absichern",
+    "text": "Wer einen Rechner von einem eigenen Stick startet, umgeht alles, was das installierte Betriebssystem schützt: Anmeldung, Rechte, Virenschutz. Er kann die Festplatte lesen oder Schadsoftware einschleusen.\n- **Startreihenfolge** festlegen: nur von der internen Platte starten.\n- **Firmware-Passwort** setzen (die Firmware, BIOS oder UEFI, ist die Startsoftware des Geräts), damit niemand die Einstellung zurückdreht; Secure Boot lässt nur signierte Startprogramme zu.\n- Nicht genutzte Firmware-Funktionen und Schnittstellen deaktivieren.\n- An Systemen mit hohem Schutzbedarf, z. B. in der Buchhaltung oder Produktionssteuerung, **USB-Speicher sperren** – so kommt keine Schadsoftware herein und es fließen keine Daten ab.\nWie streng man sperrt, hängt von der Art der Daten und der Einbindung des Systems ab.",
+    "thema": "AP1-13-2-1",
+    "aus": "Betriebssystem härten, Virenschutz und Personal Firewall",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt BIOS und UEFI bei der Einrichtung und bei den Einstellungsmöglichkeiten, aber nicht als Schutz vor fremden Datenträgern."
+  },
+  {
+    "id": "AP1-7-3-1-K4",
+    "raum": "AP1",
+    "titel": "Hybride Verschlüsselung mit Sitzungsschlüssel",
+    "text": "Hybride Verschlüsselung verbindet die Vorteile beider:\n- Die **Daten** werden **symmetrisch** mit einem zufälligen **Sitzungsschlüssel** verschlüsselt – schnell.\n- Der **Sitzungsschlüssel** wird **asymmetrisch** mit dem öffentlichen Schlüssel des Empfängers verschlüsselt und mitgeschickt – sicherer Austausch.\n- Der Empfänger entschlüsselt mit seinem privaten Schlüssel den Sitzungsschlüssel und damit die Daten.\nAuch HTTPS mit **TLS** verbindet beide Verfahren. Heute übliches TLS schickt den Sitzungsschlüssel allerdings nicht verschlüsselt mit: Beim zertifikatsbasierten Verbindungsaufbau vereinbaren beide Seiten das Schlüsselmaterial per Diffie-Hellman; das Zertifikat bestätigt dabei die Echtheit des Servers. Gleich bleibt: Die Nutzdaten werden symmetrisch verschlüsselt.",
+    "thema": "AP1-13-2-2",
+    "aus": "Symmetrische, asymmetrische und hybride Verschlüsselung",
+    "grund": "Wie HTTPS mit TLS den Sitzungsschlüssel vereinbart, war in keiner der elf Prüfungen verlangt. Hybride Verschlüsselung selbst steht in K1."
+  },
+  {
+    "id": "AP1-7-3-1-K8",
+    "raum": "AP1",
+    "titel": "SSH statt Telnet für Fernzugriff",
+    "text": "- **Telnet** und eine **serielle Verbindung** (direktes Kabel zum Gerät) übertragen Benutzername, Passwort und alle Befehle **unverschlüsselt**. Wer die Verbindung mitliest, sieht alles im Klartext und kann sich selbst anmelden.\n- **SSH** verschlüsselt die **gesamte Verbindung**.\nDeshalb: Für einen Fernzugriff über ein Netz immer SSH.",
+    "thema": "AP1-13-2-2",
+    "aus": "Symmetrische, asymmetrische und hybride Verschlüsselung",
+    "grund": "Kam in 2025F mit 2 Punkten dran, gehört aber zum Fernzugriff mit SSH und kommt mit dem Bereich Netzwerk wieder in den Lernplan."
+  },
+  {
+    "id": "AP1-7-3-2-K8",
+    "raum": "AP1",
+    "titel": "Zweistufige Prüfung eines Installationsabbilds",
+    "text": "Ein Angreifer, der einen Download-Server übernimmt, kann die Datei **und** die daneben stehende Prüfsumme austauschen – der Vergleich stimmt dann trotzdem.\n- **Stufe 1 – Prüfsumme** (= Hashwert der Datei, z. B. SHA-256) selbst berechnen und vergleichen → Die Datei ist **unversehrt**, also weder beschädigt noch gegenüber der Prüfsummendatei verändert.\n- **Stufe 2 – Signatur** der Prüfsummendatei mit dem öffentlichen Schlüssel des Herausgebers prüfen → Die Prüfsummen stammen **wirklich vom Herausgeber**.\nBeispiel: Linux-Distributionen veröffentlichen neben dem Abbild eine Datei mit Prüfsummen und eine Signaturdatei dazu.\nErst beide Stufen zusammen sichern Integrität und Herkunft.",
+    "thema": "AP1-13-2-2",
+    "aus": "Hashwerte, Zertifikate und digitale Signatur",
+    "grund": "Dass ein Angreifer Datei und Hashwert zusammen austauschen kann, steht in K4. Die Prüfung in zwei Stufen mit signierter Prüfsummendatei war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-3-2-K10",
+    "raum": "AP1",
+    "titel": "Website-Zertifikat und Browserwarnung",
+    "text": "Ein Website-Zertifikat ist ihr **digitaler Ausweis**. Es enthält:\n- **Inhaber** (Domain, z. B. `www.meinebank.de`)\n- **öffentlichen Schlüssel** des Inhabers\n- **Aussteller** (Zertifizierungsstelle, CA)\n- **Gültigkeitszeitraum**\n- **Signatur der CA**, die alles bestätigt\n**Vertrauenskette:** Der Browser prüft die Signatur und verfolgt die Kette bis zu einem **Stammzertifikat** zurück, das in Browser oder Betriebssystem als vertrauenswürdig hinterlegt ist.\n**Warnung beurteilen:** Der Browser warnt, wenn das Zertifikat **abgelaufen** ist, der **Name nicht zur Adresse passt** oder es **selbst signiert** bzw. von einer unbekannten Stelle ist. Dann ist die Echtheit nicht bestätigt → nicht fortfahren, keine Zugangsdaten eingeben, Adresse prüfen und die IT informieren.",
+    "thema": "AP1-13-2-2",
+    "aus": "Hashwerte, Zertifikate und digitale Signatur",
+    "grund": "Inhalt des Zertifikats und Browserwarnung stehen in K6. Vertrauenskette und Stammzertifikat waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-3-2-K11",
+    "raum": "AP1",
+    "titel": "Qualifizierte elektronische Signatur nach eIDAS",
+    "text": "Die qualifizierte elektronische Signatur nach der EU-Verordnung eIDAS ist der eigenhändigen Unterschrift rechtlich gleichgestellt; der Schlüssel liegt in einer qualifizierten Signaturerstellungseinheit (QSEE), z. B. einer Signaturkarte, das Zertifikat stellt ein qualifizierter Vertrauensdiensteanbieter aus. Für Organisationen gibt es das elektronische Siegel.",
+    "thema": "AP1-13-2-2",
+    "aus": "Hashwerte, Zertifikate und digitale Signatur",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur digitale Signaturen allgemein, nicht die qualifizierte Signatur nach eIDAS."
+  },
+  {
+    "id": "AP1-7-3-5-K5",
+    "raum": "AP1",
+    "titel": "3-2-1-Regel der Datensicherung",
+    "text": "- **3** Kopien der Daten (das Original und zwei Sicherungen)\n- auf **2** verschiedenen Medien (z. B. NAS und externe Festplatte)\n- **1** Kopie **außer Haus** (z. B. in der Cloud oder im Bankschließfach)\nSo überleben die Daten auch einen Brand oder Einbruch.\nZusätzlich: Mindestens eine Sicherung **offline** (getrennt) oder **unveränderbar** aufbewahren – sonst verschlüsselt Ransomware sie gleich mit.",
+    "thema": "AP1-13-2-3",
+    "aus": "Datensicherung und Verfügbarkeit: Backup-Verfahren, NAS",
+    "grund": "Die Regel und der Rat, eine Sicherung vom Rechner zu trennen, stehen in K3 und K4. Dass eine Sicherung auch unveränderbar gespeichert sein kann, war in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-3-5-K9",
+    "raum": "AP1",
+    "titel": "Sicherungsziel passend zur Betriebsgröße",
+    "text": "Die Sicherung muss **getrennt** vom Original liegen, damit Brand, Wasser oder Ransomware nicht beides treffen.\n- **Zweites Rechenzentrum** an einem entfernten Standort: für große Betriebe; der Abstand muss so groß sein, dass ein regionales Ereignis wie Hochwasser nicht beide trifft.\n- **Band:** günstig für große Datenmengen, lässt sich offline und außer Haus lagern.\n- **Cloud-Backup:** für jede Betriebsgröße, kein eigener zweiter Standort nötig.\nVor einem Cloud-Backup prüfen: Wie verfügbar ist der Dienst, was passiert bei seinem Ausfall, wie lange dauert die Wiederherstellung großer Datenmengen, wo liegen die Daten (EU, DSGVO), und sind sie vor Zugriff geschützt (z. B. vor dem Hochladen selbst verschlüsseln)?",
+    "thema": "AP1-13-2-3",
+    "aus": "Datensicherung und Verfügbarkeit: Backup-Verfahren, NAS",
+    "grund": "Die Wahl zwischen zweitem Rechenzentrum, Band und Cloud nach Betriebsgröße war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-7-3-5-K10",
+    "raum": "AP1",
+    "titel": "Image-Sicherung gegen dateibasierte Sicherung",
+    "text": "- **Image-Backup:** Der ganze Datenträger wird blockweise kopiert, üblicherweise nur die belegten Blöcke; ein sektorweises Image kopiert alle Blöcke, egal was darin steht. Nach einem Plattendefekt spielt man das Image zurück und hat ein startfähiges System mit allen Programmen und Einstellungen. Nachteil: groß; einzelne Dateien herauszuholen ist umständlicher.\n- **Dateibasierte Sicherung:** Nur ausgewählte Dateien und Ordner, z. B. die Projektdaten. Klein und flexibel, aber nach einem Totalausfall muss das System erst neu installiert werden.\nWeil ein sektorweises Image auch Reste gelöschter Dateien enthält, nutzt man es in der **Forensik**, um Beweise zu sichern.\nIn der Praxis kombiniert man oft: ein Image des Systems und regelmäßige Dateisicherungen der Daten.",
+    "thema": "AP1-13-2-3",
+    "aus": "Datensicherung und Verfügbarkeit: Backup-Verfahren, NAS",
+    "grund": "Der Unterschied zwischen Image und dateibasierter Sicherung war in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein „Backup-Verfahren“."
+  },
+  {
+    "id": "AP1-7-3-5-K11",
+    "raum": "AP1",
+    "titel": "USB-Speicher am Router statt NAS",
+    "text": "Ein USB-Speicher am Router ersetzt für einen Betrieb kein NAS: kaum Rechteverwaltung, keine Redundanz und für viele gleichzeitige Zugriffe zu langsam.\nBeispiel: Personalakten sollen nur für die Leitung lesbar sein – am USB-Speicher des Routers lässt sich das kaum einstellen. Fällt der eine Speicher aus, sind alle Daten weg, während ein NAS mit zwei gespiegelten Laufwerken weiterläuft.",
+    "thema": "AP1-13-2-3",
+    "aus": "Datensicherung und Verfügbarkeit: Backup-Verfahren, NAS",
+    "grund": "Was ein NAS besser kann als eine einzelne USB-Festplatte, steht in K6. Der USB-Speicher am Router war in keiner der elf Prüfungen verlangt und steht nicht im Katalog."
+  },
+  {
+    "id": "AP1-7-3-5-Z1",
+    "raum": "AP1",
+    "titel": "Hot- und Cold-Backup, Spiegelung",
+    "text": "Hot- und Cold-Backup; Spiegelung.",
+    "thema": "AP1-13-2-3",
+    "aus": "Datensicherung und Verfügbarkeit: Backup-Verfahren, NAS",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-4-1-K9",
+    "raum": "AP1",
+    "titel": "Keylogger und Schutz durch zweiten Faktor",
+    "text": "Ein **Keylogger** ist eine Art Spyware: Er schneidet alles mit, was getippt wird – Passwörter, PINs, Mails.\n- **Software-Keylogger** kommen meist als Teil eines Trojaners auf den Rechner.\n- **Hardware-Keylogger** sind kleine Zwischenstecker zwischen Tastatur und Rechner, z. B. an einem frei zugänglichen PC.\nAbwehr: Virenschutz und Updates gegen Software-Keylogger, Anschlüsse und Geräte kontrollieren gegen Hardware-Keylogger.\nDer wichtigste Schutz ist die **Zwei-Faktor-Anmeldung**: Ein mitgeschnittenes Passwort nützt dem Angreifer wenig, wenn zusätzlich ein Code aus der App oder ein Sicherheitsschlüssel nötig ist. Den getippten App-Code kann der Keylogger zwar auch mitschneiden, er gilt aber nur kurz und nur einmal – ohne das Gerät kann der Angreifer keinen neuen erzeugen.",
+    "thema": "AP1-13-3-1",
+    "aus": "Schadsoftware erkennen und abwehren",
+    "grund": "Was ein Keylogger tut, steht in K2. Zwischenstecker an der Tastatur und der Schutz durch einen zweiten Faktor waren in diesem Zusammenhang nie gefragt."
+  },
+  {
+    "id": "AP1-7-4-1-K10",
+    "raum": "AP1",
+    "titel": "Infektionswege für Schadsoftware",
+    "text": "- **Mailanhänge:** z. B. eine angebliche Rechnung als Office-Dokument mit Makro oder als ZIP-Datei.\n- **Drive-by-Download:** Schon das **Aufrufen** einer manipulierten Webseite genügt, wenn Browser, Plugins oder Betriebssystem eine ungepatchte Lücke haben – der Nutzer klickt nichts an. Betroffen sind auch seriöse Seiten mit manipulierten Werbebannern.\n- **Soziale Netzwerke und Messenger:** Links von scheinbar bekannten Kontakten.\n- **Gezielte Mails (Spear-Phishing):** auf eine Person zugeschnitten, mit echten Namen und Projekten und deshalb glaubwürdig.\nDaraus folgen die Gegenmaßnahmen: Updates gegen Drive-by-Downloads, Makros sperren und Schulung gegen Anhänge und gezielte Mails.",
+    "thema": "AP1-13-3-1",
+    "aus": "Schadsoftware erkennen und abwehren",
+    "grund": "Anhänge, Links, Downloads und USB-Sticks stehen in K4. Der Drive-by-Download und gezielte Mails an eine Person waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-4-1-Z1",
+    "raum": "AP1",
+    "titel": "Angreifergruppen, Adware und PUA",
+    "text": "Angriffe auf Unternehmen gehen am häufigsten von organisierter Kriminalität aus, daneben von Einzeltätern, (ehemaligen) Beschäftigten – oft ohne Absicht – und der Konkurrenz. Weitere unerwünschte Software: Adware (blendet Werbung ein) und PUA (ungefragt mit Freeware installierte Zusatzprogramme, die oft nach der Deinstallation bleiben).",
+    "thema": "AP1-13-3-1",
+    "aus": "Schadsoftware erkennen und abwehren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-4-2-K4",
+    "raum": "AP1",
+    "titel": "Gefälschte Domains in Links und Absendern",
+    "text": "Phishing-Links sollen wie die echte Adresse aussehen. Lies den Teil zwischen `https://` und dem nächsten `/` (bei einer Mailadresse den Teil nach dem `@`), und dort den Namen direkt vor der Endung samt Endung (z. B. `meinebank.de`): Das ist die Domain, die wirklich aufgerufen wird.\n- **Name plus Zusatz:** `meinebank-login.de` gehört nicht zu `meinebank.de`.\n- **Tippfehler-Domain:** `meinebnak.de` oder `rneinebank.de` (rn sieht aus wie m).\n- **Echter Name nur vorn oder im Pfad:** `meinebank.de.konto-check.com` oder `konto-check.com/meinebank.de` → beide führen zu `konto-check.com`. Eine **Subdomain** (Zusatz mit Punkt vor der Domain) der echten Domain ist dagegen in Ordnung: `hilfe.meinebank.de` gehört zu `meinebank.de`.\nVor dem Klicken mit der Maus über den Link fahren und das Ziel prüfen; im Zweifel die Seite selbst über ein Lesezeichen aufrufen.",
+    "thema": "AP1-13-3-1",
+    "aus": "Phishing erkennen und abwehren",
+    "grund": "Worauf es bei einer Adresse ankommt, steht kurz in K3. Alle Tricks mit gefälschten Adressen waren in keiner der elf Prüfungen verlangt."
+  },
+  {
+    "id": "AP1-7-4-2-Z1",
+    "raum": "AP1",
+    "titel": "Spear-Phishing und CEO-Betrug",
+    "text": "Spear-Phishing und CEO-Betrug.",
+    "thema": "AP1-13-3-1",
+    "aus": "Phishing erkennen und abwehren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-4-2-Z2",
+    "raum": "AP1",
+    "titel": "Deepfake-Anruf und Rückruf",
+    "text": "Mit KI gefälschte Stimmen oder Videos (Deepfakes) geben sich am Telefon oder in Videokonferenzen als Chef oder Kollegin aus und fordern z. B. eine eilige Überweisung (CEO-Betrug). Schutz: ungewöhnliche Anweisungen über eine bekannte Nummer zurückrufen und das Vier-Augen-Prinzip einhalten.",
+    "thema": "AP1-13-3-1",
+    "aus": "Phishing erkennen und abwehren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-4-2-Z3",
+    "raum": "AP1",
+    "titel": "Prompt Injection bei KI-Assistenten",
+    "text": "Prompt Injection: Versteckte Anweisungen in einer Mail, Webseite oder Datei bringen einen KI-Assistenten dazu, etwas anderes zu tun als gewollt, z. B. vertrauliche Daten herauszugeben. KI-Assistenten deshalb nur mit den nötigen Rechten und Daten arbeiten lassen und ihre Ergebnisse prüfen.",
+    "thema": "AP1-13-3-1",
+    "aus": "Phishing erkennen und abwehren",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-4-3-K4",
+    "raum": "AP1",
+    "titel": "Bring Your Own Device als Risiko",
+    "text": "Bei **BYOD** nutzen Beschäftigte ihr eigenes Smartphone oder Notebook auch dienstlich. Das spart dem Betrieb Geräte und ist bequem, aber:\n- Der Admin weiß nicht, ob Updates eingespielt sind und welche Apps laufen – eine verseuchte App sitzt dann im Firmennetz.\n- Firmendaten liegen neben privaten; bei Verlust, Verkauf oder Kündigung ist unklar, wer sie löscht.\n- Der Betrieb darf private Daten der Beschäftigten nicht einfach kontrollieren.\nLösungen: **gestellte, zentral eingerichtete Geräte** oder BYOD nur mit klarer Richtlinie, zentraler Geräteverwaltung und getrenntem Firmenbereich auf dem Gerät; sonst private Geräte nur ins Gäste-WLAN.",
+    "thema": "AP1-13-3-2",
+    "aus": "Sicher mobil und in Telearbeit arbeiten",
+    "grund": "Das Risiko steht in K5. Die ausführliche Abwägung zwischen privaten und gestellten Geräten war nie verlangt."
+  },
+  {
+    "id": "AP1-7-4-3-K5",
+    "raum": "AP1",
+    "titel": "Datenaustausch über mobile Datenträger",
+    "text": "USB-Sticks und externe Festplatten gehen leicht verloren und bringen leicht Schadsoftware mit. Für jeden Austausch gilt:\n- **Verschlüsseln** – ein verlorener Stick verrät dann nichts.\n- **Prüfsumme oder Signatur** mitgeben – der Empfänger erkennt Veränderungen.\n- **Auf Schadsoftware prüfen** vor dem Versenden und nach dem Empfang.\n- **Sicherungskopie** behalten und den Datenträger **kennzeichnen**, ohne den Inhalt zu verraten.\nBeispiel: Projektdaten für einen Kunden auf einem verschlüsselten Stick, das Passwort getrennt per Telefon.",
+    "thema": "AP1-13-3-2",
+    "aus": "Sicher mobil und in Telearbeit arbeiten",
+    "grund": "Verschlüsseln und sicher übergeben stehen in K4. Prüfsumme, Virenprüfung und Kennzeichnung beim Datenträgeraustausch waren nie gefragt."
+  },
+  {
+    "id": "AP1-7-4-3-K6",
+    "raum": "AP1",
+    "titel": "MDM und MAM für mobile Geräte",
+    "text": "Mit Mobile Device Management (MDM) und Mobile Application Management (MAM) verwaltet ein Betrieb Smartphones, Tablets und Notebooks samt Apps zentral, setzt Sicherheitsvorgaben durch und trennt dienstliche von privaten Daten.\n- **MDM** verwaltet das **ganze Gerät**: z. B. Bildschirmsperre und Verschlüsselung erzwingen, Updates verteilen, bei Verlust aus der Ferne sperren oder löschen.\n- **MAM** verwaltet **einzelne Apps**: nur freigegebene Apps zulassen, dienstliche Apps und ihre Daten in einem eigenen, geschützten Bereich halten.\nBeispiel: Das dienstliche Tablet wird komplett per MDM verwaltet. Auf dem privaten Smartphone einer Mitarbeiterin verwaltet der Betrieb per MAM nur die dienstliche Mail-App – private Fotos und Apps bleiben außen vor.",
+    "thema": "AP1-13-3-2",
+    "aus": "Sicher mobil und in Telearbeit arbeiten",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der Katalog nennt mobile Geräte, aber nicht ihre zentrale Verwaltung."
+  },
+  {
+    "id": "AP1-7-4-3-Z1",
+    "raum": "AP1",
+    "titel": "Risiken mobiler Datenträger und Datenträgerverwaltung",
+    "text": "Mobile Datenträger (USB-Stick, externe Platte, Speicherkarte) gehen leicht verloren, werden beschädigt, bringen Schadsoftware mit oder enthalten noch Restdaten. Organisatorisch helfen eine Richtlinie für Mitnahme und Versand, eine Datenträgerverwaltung und die Pflicht, Verluste sofort zu melden; wiedergefundene Datenträger werden auf Manipulation geprüft.",
+    "thema": "AP1-13-3-2",
+    "aus": "Sicher mobil und in Telearbeit arbeiten",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-5-1-K8",
+    "raum": "AP1",
+    "titel": "Rechenschaftspflicht nach der DSGVO",
+    "text": "Im Datenschutz liegt die **Beweislast beim Unternehmen**: Fragt die Aufsichtsbehörde nach, genügt „wir machen das ordentlich“ nicht – es muss belegt werden.\nTypische Nachweise:\n- **Verzeichnis der Verarbeitungstätigkeiten** (welche Daten, wozu, wie lange, wer bekommt sie)\n- dokumentierte **Rechtsgrundlagen**, z. B. gespeicherte Einwilligungen\n- Beschreibung der **technischen und organisatorischen Maßnahmen**, Verträge mit Dienstleistern, Schulungsnachweise\nBeispiel: Ein Kunde beschwert sich über Werbemails. Der Shop muss zeigen können, wann und wie der Kunde eingewilligt hat – sonst gilt die Verarbeitung als unrechtmäßig.",
+    "thema": "AP1-13-3-3",
+    "aus": "DSGVO und BDSG: personenbezogene Daten, Betroffenenrechte, Einwilligung",
+    "grund": "War in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein die Grundzüge der Datenschutzgesetze."
+  },
+  {
+    "id": "AP1-7-5-1-K9",
+    "raum": "AP1",
+    "titel": "Rechtsgrundlage für jede Verarbeitung",
+    "text": "Das **Recht auf informationelle Selbstbestimmung** leitet das Bundesverfassungsgericht aus dem Persönlichkeitsrecht ab: Jeder soll wissen und mitbestimmen, wer was über ihn weiß.\nDaraus folgt das Prinzip der DSGVO: Verarbeiten ist **verboten, außer** eine Rechtsgrundlage erlaubt es. Die sechs Rechtsgrundlagen:\n- **Einwilligung** (Newsletter) und **Vertrag** (Lieferadresse für die Bestellung)\n- **rechtliche Pflicht** (Rechnungen aufbewahren) und **lebenswichtige Interessen** (Notfall)\n- **öffentliche Aufgabe** (Behörden) und **berechtigtes Interesse**, wenn die Interessen der Person nicht überwiegen (z. B. Betrugsabwehr)\nDie Einwilligung ist also nur eine von sechs Grundlagen – für die Lieferadresse braucht ein Shop keine.",
+    "thema": "AP1-13-3-3",
+    "aus": "DSGVO und BDSG: personenbezogene Daten, Betroffenenrechte, Einwilligung",
+    "grund": "K4 nennt vier der sechs Rechtsgrundlagen. Lebenswichtige Interessen und öffentliche Aufgabe waren nie gefragt."
+  },
+  {
+    "id": "AP1-7-5-1-K10",
+    "raum": "AP1",
+    "titel": "Passendes Betroffenenrecht zu einem Anliegen",
+    "text": "- **Information:** Schon bei der Erhebung sagt der Betrieb, wer verarbeitet, wozu, wie lange und welche Rechte bestehen (Datenschutzerklärung, Aushang, Infoblatt).\n- **Auskunft** („Welche Daten haben Sie über mich?“), **Berichtigung** falscher und **Löschung** nicht mehr benötigter Daten.\n- **Einschränkung:** Daten werden gesperrt statt gelöscht, z. B. solange strittig ist, ob sie richtig sind.\n- **Datenübertragbarkeit:** die eigenen Daten in gängigem Format, um zu einem anderen Anbieter zu wechseln.\n- **Widerspruch**, z. B. gegen Werbung; **keine rein automatisierte Entscheidung** mit erheblicher Wirkung, z. B. eine Kreditablehnung allein durch einen Algorithmus.\nAnfragen muss der Betrieb in der Regel innerhalb eines Monats beantworten.",
+    "thema": "AP1-13-3-3",
+    "aus": "DSGVO und BDSG: personenbezogene Daten, Betroffenenrechte, Einwilligung",
+    "grund": "Das passende Recht zu finden steht in K5. Die Information schon bei der Erhebung und der Schutz vor rein automatisierten Entscheidungen waren nie gefragt."
+  },
+  {
+    "id": "AP1-7-5-1-Z1",
+    "raum": "AP1",
+    "titel": "Persönlichkeitsrechte und Recht am eigenen Bild",
+    "text": "Persönlichkeitsrechte und Recht am eigenen Bild.",
+    "thema": "AP1-13-3-3",
+    "aus": "DSGVO und BDSG: personenbezogene Daten, Betroffenenrechte, Einwilligung",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-5-1-Z2",
+    "raum": "AP1",
+    "titel": "Verzeichnis der Verarbeitungstätigkeiten",
+    "text": "Intern führt der Verantwortliche ein Verzeichnis der Verarbeitungstätigkeiten und benennt, wenn nötig, einen Datenschutzbeauftragten.",
+    "thema": "AP1-13-3-3",
+    "aus": "DSGVO und BDSG: personenbezogene Daten, Betroffenenrechte, Einwilligung",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-5-2-Z1",
+    "raum": "AP1",
+    "titel": "EuGH-Urteil 2025 zu pseudonymisierten Daten",
+    "text": "Laut EuGH (Urteil vom 4.9.2025) können pseudonymisierte Daten für einen Empfänger, der die Zuordnung nicht kennt und nicht beschaffen kann, als nicht personenbezogen gelten.",
+    "thema": "AP1-13-3-3",
+    "aus": "Anonymisierung und Pseudonymisierung",
+    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+  },
+  {
+    "id": "AP1-7-5-3-K3",
+    "raum": "AP1",
+    "titel": "Pflichten beim Einsatz von Videokameras",
+    "text": "- **Auf die Aufnahme hinweisen** – z. B. mit einem Schild vor dem erfassten Bereich.\n- **Nur für einen festgelegten Zweck** aufnehmen – z. B. Diebstahlschutz im Lager.\n- **Aufnahmen fristgerecht löschen**, sobald sie nicht mehr gebraucht werden – Richtwert der Aufsichtsbehörden: in der Regel nach **72 Stunden**.\n- Werden **Beschäftigte** erfasst, muss der **Betriebsrat** beteiligt werden.\n- Nur die **nötigen Bereiche** erfassen – nicht z. B. Pausenräume.",
+    "thema": "AP1-13-3-3",
+    "aus": "Datenschutz in der Praxis: Protokollierung, Videoaufnahmen, Gesundheitsdaten",
+    "grund": "Die Pflichten aus der Lösung zu 2026F stehen in K7. Die Beteiligung des Betriebsrats kommt dort nicht vor."
+  },
+  {
+    "id": "AP1-7-5-3-K4",
+    "raum": "AP1",
+    "titel": "Weitere Grundsätze der DSGVO",
+    "text": "Neben Zweckbindung, Datenminimierung und Speicherbegrenzung nennt die DSGVO weitere Grundsätze:\n- **Rechtmäßigkeit, Treu und Glauben:** nur mit Rechtsgrundlage und ohne die Person zu täuschen oder zu übervorteilen.\n- **Transparenz:** Die Person kann erkennen, wer welche Daten wozu verarbeitet.\n- **Richtigkeit:** Falsche oder veraltete Daten werden berichtigt oder gelöscht.\n- **Integrität und Vertraulichkeit:** Technische und organisatorische Maßnahmen schützen vor unbefugtem Zugriff, Veränderung und Verlust.\nBeispiel: Ein Onlineshop liefert weiter an eine Adresse, die der Kunde längst geändert hat → Verstoß gegen die Richtigkeit.",
+    "thema": "AP1-13-3-3",
+    "aus": "Datenschutz in der Praxis: Protokollierung, Videoaufnahmen, Gesundheitsdaten",
+    "grund": "War in keiner der elf Prüfungen verlangt. Zweckbindung, Datensparsamkeit und Speicherbegrenzung stehen in K6, die übrigen Grundsätze nennt der Katalog nicht einzeln."
+  },
+  {
+    "id": "AP1-7-5-3-K5",
+    "raum": "AP1",
+    "titel": "Meldepflicht bei einer Datenpanne",
+    "text": "Eine **Datenpanne** liegt vor, wenn personenbezogene Daten verloren gehen, gestohlen werden oder an Unbefugte gelangen – z. B. ein verlorenes Notebook, eine Mail an den falschen Verteiler, ein Angriff auf den Kundenserver.\n- **Intern sofort melden:** an Vorgesetzte, IT bzw. den Datenschutzbeauftragten – jede Stunde zählt.\n- **Aufsichtsbehörde:** Der Betrieb (Verantwortlicher) meldet **unverzüglich, möglichst binnen 72 Stunden**. Die Meldung entfällt nur, wenn voraussichtlich **kein Risiko** für die Betroffenen besteht.\n- **Betroffene:** Bei **hohem Risiko** müssen auch die Personen selbst benachrichtigt werden – außer die Daten waren z. B. wirksam verschlüsselt.\nBeispiel: Ein unverschlüsseltes Notebook mit Kundendaten wird gestohlen → intern melden, Meldung an die Aufsichtsbehörde, Kunden benachrichtigen. Wer nicht meldet, riskiert zusätzlich ein Bußgeld.",
+    "thema": "AP1-13-3-3",
+    "aus": "Datenschutz in der Praxis: Protokollierung, Videoaufnahmen, Gesundheitsdaten",
+    "grund": "Als eigene Frage nie verlangt. Dass nach einem Diebstahl eine Meldung an die Aufsicht und ein Bußgeld drohen, steht beim Arbeiten unterwegs."
+  },
+  {
+    "id": "AP1-7-5-3-K6",
+    "raum": "AP1",
+    "titel": "Auftragsverarbeitung durch externe Dienstleister",
+    "text": "Viele Betriebe lassen personenbezogene Daten von **Dienstleistern** verarbeiten: Cloud-Backup, Fernwartung, gemietete Software (SaaS), externe Lohnabrechnung.\n- Dafür braucht es einen **Vertrag zur Auftragsverarbeitung (AV-Vertrag)**.\n- Der Dienstleister verarbeitet die Daten **nur nach Weisung** des Auftraggebers und schützt sie mit eigenen Maßnahmen.\n- **Verantwortlich bleibt der Auftraggeber** – er muss den Dienstleister sorgfältig auswählen.\nBeispiel: Ein IT-Dienstleister wartet per Fernzugriff die Praxissoftware einer Arztpraxis und kann dabei Patientendaten sehen → AV-Vertrag nötig.",
+    "thema": "AP1-13-3-3",
+    "aus": "Datenschutz in der Praxis: Protokollierung, Videoaufnahmen, Gesundheitsdaten",
+    "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
   }
 ]

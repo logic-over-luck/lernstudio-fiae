@@ -1,0 +1,21 @@
+AP1-7-1-2-K1 -> K6
+AP1-7-1-2-K2 -> K6 + K4
+AP1-7-1-2-K3 -> K5 + K6 + nachschlagen | Abschließen, Kabelschloss, Backup und Verschlüsselung stehen in K5 und K6. Das Beispiel mit dem Büro und Publikumsverkehr war so in keiner der elf Prüfungen verlangt.
+AP1-7-1-2-K4 -> K3 + D5-K5
+AP1-7-1-2-K5 -> K6
+AP1-7-1-2-K6 -> K6 + nachschlagen | Welche Maßnahme zu welchem Schutzziel passt, steht in K6. Der Vergleich einer Checkliste mit dem vorhandenen Zustand war in keiner der elf Prüfungen verlangt, der Katalog nennt das Überprüfen nur allgemein.
+AP1-7-1-2-K7 -> K6 + nachschlagen | Die Abkürzung TOM steht in K6. Was die DSGVO dazu im Einzelnen verlangt, war in keiner der elf Prüfungen gefragt, und der Katalog nennt nur das Stichwort.
+AP1-7-1-2-K8 -> D2-K5 + D5-K4 + nachschlagen | Zutritt, Zugang und Zugriff stehen bei Anmeldung und Rechten, sichere Datenübertragung und Transport von Datenträgern bei der Telearbeit (2023H). Eingabe-, Auftrags- und Trennungskontrolle waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs.
+AP1-7-1-2-K9 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs.
+AP1-7-1-2-K10 -> K5 + nachschlagen | Die wichtigsten Gefahren mit Maßnahme stehen in K5. Die elementaren Gefährdungen des BSI und der Überspannungsschutz waren in keiner der elf Prüfungen verlangt.
+AP1-7-1-2-K11 -> nachschlagen | War in keiner der elf Prüfungen verlangt und steht im AP1-Teil des Katalogs nicht als eigener Punkt.
+AP1-7-3-4-K1 -> K1
+AP1-7-3-4-K2 -> K1
+AP1-7-3-4-K3 -> K1
+AP1-7-3-4-K4 -> K4
+AP1-7-3-4-K5 -> K4 + K2
+AP1-7-3-4-K6 -> K4
+AP1-7-3-4-K7 -> K2
+AP1-7-3-4-K8 -> K2 + nachschlagen | Dass Virensignaturen aktuell sein müssen, steht in K2. Wie Heuristik und Verhaltensüberwachung arbeiten, war in keiner der elf Prüfungen verlangt.
+AP1-7-3-4-K9 -> D4-K4 + nachschlagen | Makros aus fremden Dateien nicht zu aktivieren steht im Thema „Schadsoftware und Phishing“. Signierte Makros und die geschützte Ansicht waren in keiner der elf Prüfungen verlangt.
+AP1-7-3-4-K10 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt BIOS und UEFI bei der Einrichtung und bei den Einstellungsmöglichkeiten, aber nicht als Schutz vor fremden Datenträgern.

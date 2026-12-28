@@ -1,0 +1,18 @@
+AP1-7-3-1-K1 -> K1
+AP1-7-3-1-K2 -> K2
+AP1-7-3-1-K3 -> K3
+AP1-7-3-1-K4 -> K1 + nachschlagen | Wie HTTPS mit TLS den Sitzungsschlüssel vereinbart, war in keiner der elf Prüfungen verlangt. Hybride Verschlüsselung selbst steht in K1.
+AP1-7-3-1-K6 -> K7
+AP1-7-3-1-K7 -> K8
+AP1-7-3-1-K8 -> nachschlagen | Kam in 2025F mit 2 Punkten dran, gehört aber zum Fernzugriff mit SSH und kommt mit dem Bereich Netzwerk wieder in den Lernplan.
+AP1-7-3-1-K10 -> K1
+AP1-7-3-2-K1 -> K4
+AP1-7-3-2-K2 -> K4
+AP1-7-3-2-K3 -> K5
+AP1-7-3-2-K4 -> K5
+AP1-7-3-2-K5 -> K6
+AP1-7-3-2-K6 -> K6
+AP1-7-3-2-K7 -> K5 + K4 + K6
+AP1-7-3-2-K8 -> K4 + nachschlagen | Dass ein Angreifer Datei und Hashwert zusammen austauschen kann, steht in K4. Die Prüfung in zwei Stufen mit signierter Prüfsummendatei war in keiner der elf Prüfungen verlangt.
+AP1-7-3-2-K10 -> K6 + nachschlagen | Inhalt des Zertifikats und Browserwarnung stehen in K6. Vertrauenskette und Stammzertifikat waren in keiner der elf Prüfungen verlangt.
+AP1-7-3-2-K11 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur digitale Signaturen allgemein, nicht die qualifizierte Signatur nach eIDAS.

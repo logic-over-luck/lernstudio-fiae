@@ -2,7 +2,9 @@
 alt/<C>_kurz.md ohne Lehrnotizen. Aufruf im Ordner dieser Datei: python3 quellen.py R1 R2 …
 Prüfungen und Katalog liegen auf Sebastians PC und müssen erst nach U kopiert werden. pruefung/, alt/ und uebungen/ NIE ins Repo."""
 import json,re,subprocess,sys
-U='/mnt/user-data/uploads/ap1/'; W='/home/claude/lernstudio-fiae'
+import os
+U=os.environ.get('PRUEFUNGEN','/mnt/user-data/uploads/pruefungen/ap1/')  # Ordner mit 2021H_AP1.md usw.
+W='/home/claude/lernstudio-fiae'
 aus=json.load(open('auswertung.json')); ta={t['id']:t for t in json.load(open('teilaufgaben.json'))}
 th={}; exec(open('themen.py').read(),th)
 ALT={t[0]:['AP1-'+x for x in t[5]] for t in th['TH']}

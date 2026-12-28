@@ -1,0 +1,10 @@
+AP1-7-4-3-K1 -> K3
+AP1-7-4-3-K2 -> K3
+AP1-7-4-3-K3 -> K4
+AP1-7-4-3-K4 -> K5 + nachschlagen | Das Risiko steht in K5. Die ausführliche Abwägung zwischen privaten und gestellten Geräten war nie verlangt.
+AP1-7-4-3-K5 -> K4 + nachschlagen | Verschlüsseln und sicher übergeben stehen in K4. Prüfsumme, Virenprüfung und Kennzeichnung beim Datenträgeraustausch waren nie gefragt.
+AP1-7-4-3-K6 -> nachschlagen | War in keiner der elf Prüfungen verlangt. Der Katalog nennt mobile Geräte, aber nicht ihre zentrale Verwaltung.
+AP1-6-3-3-K1 -> K1
+AP1-6-3-3-K2 -> K1
+AP1-6-3-3-K3 -> K1
+AP1-6-3-3-K5 -> K2

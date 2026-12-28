@@ -4,11 +4,15 @@ import fs from 'node:fs';
 const W=process.env.LERNSTUDIO??'/home/claude/lernstudio-fiae/'; const A=new URL('./uebungen/',import.meta.url).pathname;
 const { poolFuer } = await import(W+'src/bereiche/trainer/wiederholung.js?'+Date.now());
 const ID={C1:'AP1-11-1-1',C2:'AP1-11-1-2',C3:'AP1-11-1-3',C4:'AP1-11-2-1',C5:'AP1-11-2-2',C6:'AP1-11-2-3',C7:'AP1-11-3-1',C8:'AP1-11-3-2',C9:'AP1-11-3-3',
-  R1:'AP1-12-1-1',R2:'AP1-12-1-2',R3:'AP1-12-2-1',R4:'AP1-12-2-2',R6:'AP1-12-3-1',R5:'AP1-12-3-2',R7:'AP1-12-3-3'};
+  R1:'AP1-12-1-1',R2:'AP1-12-1-2',R3:'AP1-12-2-1',R4:'AP1-12-2-2',R6:'AP1-12-3-1',R5:'AP1-12-3-2',R7:'AP1-12-3-3',
+  D1:'AP1-13-1-1',D2:'AP1-13-1-2',D8:'AP1-13-2-1',D3:'AP1-13-2-2',D6:'AP1-13-2-3',D4:'AP1-13-3-1',D5:'AP1-13-3-2',D7:'AP1-13-3-3',
+  N1:'AP1-14-1-1',N2:'AP1-14-1-2',N7:'AP1-14-1-3',N3:'AP1-14-2-1',N4:'AP1-14-2-2',N5:'AP1-14-2-3',N6:'AP1-14-3-1'};
+// Bereiche mit eigener Aufgabendatei je Thema: direkt lesen, dann geht der Export auch vor dem Einbau
+const DATEI={"D1": ["sicherheit/schutzbedarf", "AP1-13-1-1"], "D2": ["sicherheit/anmeldung", "AP1-13-1-2"], "D8": ["sicherheit/haerten", "AP1-13-2-1"], "D3": ["sicherheit/krypto", "AP1-13-2-2"], "D6": ["sicherheit/sicherung", "AP1-13-2-3"], "D4": ["sicherheit/angriffe", "AP1-13-3-1"], "D5": ["sicherheit/unterwegs", "AP1-13-3-2"], "D7": ["sicherheit/datenschutz", "AP1-13-3-3"], "N1": ["netzwerk/osi", "AP1-14-1-1"], "N2": ["netzwerk/netzgeraete", "AP1-14-1-2"], "N7": ["netzwerk/kabel", "AP1-14-1-3"], "N3": ["netzwerk/ipv4", "AP1-14-2-1"], "N4": ["netzwerk/ipv6adressen", "AP1-14-2-2"], "N5": ["netzwerk/dhcparp", "AP1-14-2-3"], "N6": ["netzwerk/netzfehler", "AP1-14-3-1"]};
 fs.mkdirSync(A,{recursive:true});
 const tab=(t)=>t?[t.kopf?.join(' | '),...t.zeilen.map(z=>(z.zellen??z).map(x=>x?.feld?`[${x.feld}]`:(x?.text??x)).join(' | '))].filter(Boolean).join('\n'):'';
 for(const c of (process.argv.slice(2).length?process.argv.slice(2):Object.keys(ID))){
-  const p=poolFuer(ID[c]); const o=[`# Übungen zu ${c}: ${p.length} Aufgaben${c[0]==='C'?` (Bilder in uebungen/${c}/, sie zeigen auch die Lösung)`:''}\n`,'# TEIL 1: Aufgaben – erst selbst lösen'];
+  const p=DATEI[c]?(await import(W+'src/bereiche/trainer/feste/'+DATEI[c][0]+'.js?'+Date.now())).default.filter(a=>a.k).map(a=>({a})):poolFuer(ID[c]); const o=[`# Übungen zu ${c}: ${p.length} Aufgaben${c[0]==='C'?` (Bilder in uebungen/${c}/, sie zeigen auch die Lösung)`:''}\n`,'# TEIL 1: Aufgaben – erst selbst lösen'];
   for(const {a} of p){ o.push(`\n## ${a.id} · ${a.art} · ${a.titel} · prüft ${a.k.join(', ')} · ${a.raum.join('+')}\n${a.text}`);
     if(a.code) o.push('```\n'+a.code.split('\n').map((z,i)=>String(i+1).padStart(2)+'  '+z).join('\n')+'\n```');
     if(a.tabelle) o.push('Tabelle:\n'+tab(a.tabelle)); if(a.rechenblatt) o.push('Rechenblatt zum Ausfüllen, [x] = Lücke:\n'+tab(a.rechenblatt)); if(a.diagramm) o.push('(mit Diagramm, siehe Bild)'); if(a.vorlage) o.push('(mit Vorlage, siehe Bild)');

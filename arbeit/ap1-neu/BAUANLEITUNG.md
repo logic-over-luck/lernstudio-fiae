@@ -99,6 +99,20 @@ Sie sind das Wichtigste: Der Lernende wiederholt jedes Thema über Monate mit Au
 - Soll aufgerundet werden, einen Wert mit Nachkommateil unter 0,5 nehmen. Sonst merkt niemand, wenn kaufmännisch gerundet wurde.
 - Wo gerundete Zwischenwerte zu einem anderen Ergebnis führen können: entweder vorgeben, womit weitergerechnet wird, oder `toleranz` setzen.
 
+## Was die Prüfer bisher am häufigsten gefunden haben
+
+- **Prüfliste gegen Frage:** Die Prüfliste verlangt nur, wonach die Aufgabe ausdrücklich fragt. Soll etwas dazu (Folge, Grund, zweiter Vorteil),
+  muss es in der Aufgabe stehen. Darf der Lernende frei wählen („Nennen Sie drei …“), hakt die Prüfliste „erste / zweite, andere / dritte, andere
+  Antwort aus dieser Liste“ ab und nicht drei bestimmte. Je Punkt nur ein Merkmal.
+- **Karten:** Naheliegende weitere richtige Antworten als letzte Zeile „Auch richtig: …“ dazuschreiben.
+- **Fehlende Annahme im Fall:** Zeitpunkt, Zustand (gesperrt oder nicht, wird überschrieben oder nicht, was wird mitgestohlen) so nennen, dass genau
+  eine Lösung stimmt.
+- **Auswahltexte** nicht zweideutig formulieren und nicht so, dass die Antwort einer Frage in den Auswahltexten einer anderen steht.
+- **Zu absolute Sätze:** Bedingung dazuschreiben („das ausgeschaltete Gerät“), und innerhalb der Themen nicht widersprechen.
+- **Grund im Verbleib** muss wahr sein: vorher mit grep in `pruefung/` und im AP1-Teil des Katalogs nachsehen. Nennt der Katalog etwas ausdrücklich, gehört
+  wenigstens ein Satz davon in den Stoff.
+- Steht in der Musterlösung „z. B.“ oder genügt eine Kurzform, sagt die Erklärung das dazu.
+
 ## Prüfe dich selbst, bevor du abgibst
 
 1. `python3 /home/claude/arbeit/bau_bereich.py pruef <C>` meldet OK, `python3 nachrechnen.py themen/<C>.md` findet keinen Rechenfehler.

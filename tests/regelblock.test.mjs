@@ -33,7 +33,7 @@ test('Im Repo hat jeder Prompt den Regelblock aus der _regelblock.md seines Raum
   assert.deepEqual(
     erg.map((e) => [e.raum, e.zahl, e.fehler, e.abweichler]),
     [
-      ['AP1', 110, [], []],
+      ['AP1', 100, [], []],
       ['PB1', 76, [], []],
       ['PB2', 23, [], []],
       ['WISO', 70, [], []],
@@ -62,7 +62,7 @@ test('Alle vier Vorlagen tragen die Regeln vom 26.11.2026 (Raum-Fassungen laufen
 test('_regelblock.md wird nicht als Lernprompt geladen (der Build lässt sie weg)', () => {
   for (const r of RAEUME) assert.ok(fs.existsSync(path.join(wurzel, regelblockPfad(r))), r);
   const { prompts } = ladeLernprompts(wurzel);
-  assert.equal(Object.keys(prompts).length, 279);
+  assert.equal(Object.keys(prompts).length, 269);
   assert.ok(!Object.values(prompts).some((p) => p.datei.endsWith(REGELBLOCK_DATEI)));
 });
 
@@ -158,7 +158,7 @@ test('Auslesen legt die Vorlage nur an, wenn alle Prompts des Raums denselben Re
 
     fs.rmSync(ziel);
     const erg = leseRegelblockAus(tmp, 'AP1');
-    assert.deepEqual([erg.angelegt, erg.zahl, erg.fehler], [true, 110, []]);
+    assert.deepEqual([erg.angelegt, erg.zahl, erg.fehler], [true, 100, []]);
     assert.equal(fs.readFileSync(ziel, 'utf8'), original);
 
     // ein Abweichler: Abbruch, die Datei wird genannt, nichts wird angelegt
@@ -167,7 +167,7 @@ test('Auslesen legt die Vorlage nur an, wenn alle Prompts des Raums denselben Re
     fs.writeFileSync(path.join(tmp, datei), lies(tmp, datei).replace('Antworte auf Deutsch.', 'Antworte auf Deutsch, bitte.'));
     const ab = leseRegelblockAus(tmp, 'AP1');
     assert.equal(ab.angelegt, false);
-    assert.match(ab.fehler[0], /2 verschiedene Regelblöcke; 109 von 110 Prompts sind gleich/);
+    assert.match(ab.fehler[0], /2 verschiedene Regelblöcke; 99 von 100 Prompts sind gleich/);
     assert.deepEqual(ab.fehler.slice(1), [`  ${datei}`]);
     assert.ok(!fs.existsSync(ziel));
   });

@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: IT-Sicherheit und Datenschutz › BSI IT-Grundschutz › Risiken klassifizieren mit der Risikomatrix
+Thema: Risiken › Risiken einstufen › Risiken klassifizieren mit der Risikomatrix
 
 ## So läuft unsere Sitzung
 

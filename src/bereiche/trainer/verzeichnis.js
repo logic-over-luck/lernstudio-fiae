@@ -25,6 +25,24 @@ export const TRAINER = [
     ],
   },
   {
+    id: 'sicherheit',
+    name: 'Sicherheit wie in der Prüfung',
+    kurz: 'Sicherheit',
+    icon: 'lock',
+    text: 'Schutzziele, Anmeldung, Verschlüsselung, Datensicherung, Phishing, VPN, Datenschutz',
+    modi: [
+      // Feste Aufgaben zum Bereich „Sicherheit und Datenschutz“ (trainer/feste/sicherheit/); auch die Wiederholung über Aufgaben zieht daraus.
+      { id: 'schutzbedarf', name: 'Schutzziele & Schutzbedarf', sp: ['AP1-13-1-1'] },
+      { id: 'anmeldung', name: 'Anmeldung & Rechte', sp: ['AP1-13-1-2'] },
+      { id: 'haerten', name: 'Härten & Schützen', sp: ['AP1-13-2-1'] },
+      { id: 'krypto', name: 'Verschlüsselung & Signatur', sp: ['AP1-13-2-2'] },
+      { id: 'sicherung', name: 'Datensicherung', sp: ['AP1-13-2-3'] },
+      { id: 'angriffe', name: 'Schadsoftware & Phishing', sp: ['AP1-13-3-1'] },
+      { id: 'unterwegs', name: 'Unterwegs & VPN', sp: ['AP1-13-3-2'] },
+      { id: 'datenschutz', name: 'Datenschutz', sp: ['AP1-13-3-3'] },
+    ],
+  },
+  {
     id: 'zahlen',
     name: 'Zahlen & IT-Rechnen',
     kurz: 'Zahlen',

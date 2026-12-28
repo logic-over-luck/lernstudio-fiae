@@ -1,0 +1,9 @@
+AP1-7-4-1-K1 -> K2
+AP1-7-4-1-K7 -> K1 + K2
+AP1-7-4-1-K8 -> K4
+AP1-7-4-1-K9 -> K2 + nachschlagen | Was ein Keylogger tut, steht in K2. Zwischenstecker an der Tastatur und der Schutz durch einen zweiten Faktor waren in diesem Zusammenhang nie gefragt.
+AP1-7-4-1-K10 -> K4 + nachschlagen | Anhänge, Links, Downloads und USB-Sticks stehen in K4. Der Drive-by-Download und gezielte Mails an eine Person waren in keiner der elf Prüfungen verlangt.
+AP1-7-4-2-K1 -> K3
+AP1-7-4-2-K2 -> K4
+AP1-7-4-2-K3 -> K3
+AP1-7-4-2-K4 -> K3 + nachschlagen | Worauf es bei einer Adresse ankommt, steht kurz in K3. Alle Tricks mit gefälschten Adressen waren in keiner der elf Prüfungen verlangt.
