@@ -39,5 +39,5 @@ export function wegFeld(vorgaenge, id = 'weg', label = 'Kritischer Weg (z. B. A-
   const wege = berechne(vorgaenge).kritisch;
   if (wege.length !== 1) throw new Error('wegFeld braucht genau einen kritischen Weg');
   const w = wege[0];
-  return { id, label, typ: 'text', erwartet: w.join('-'), erlaubt: ['-', ' - ', '–', ' – ', '', ' ', ', ', ',', ' → ', '→'].map((t) => w.join(t)) };
+  return { id, label, typ: 'text', erwartet: w.join('-'), erlaubt: ['-', ' - ', '–', ' – ', '', ' ', ', ', ',', ' → ', '→', ' -> ', '->'].map((t) => w.join(t)) };
 }

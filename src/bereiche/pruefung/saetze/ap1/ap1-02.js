@@ -152,14 +152,14 @@ export default {
       art: 'projekt',
       titel: 'Die IT-Erneuerung planen',
       punkte: 25,
-      sp: ['AP1-1-2-2'],
+      sp: ['AP1-15-2-1'],
       situation:
         'Für die IT-Erneuerung steht ein Budget von 85.000 € bereit. Alle Arbeiten in den Filialen müssen bis zum 1. März abgeschlossen sein. Beteiligt sind Ihr Systemhaus, ein Elektrobetrieb, der Anbieter der Kassensoftware und die drei Filialleitungen. Das Radwerk hat ein solches Vorhaben noch nie durchgeführt.',
       teile: [
         {
           nr: 'a',
           punkte: 3,
-          sp: ['AP1-1-1-1'],
+          sp: ['AP1-15-1-1'],
           text: 'Frau Sommerfeld fragt, warum Sie die IT-Erneuerung als Projekt planen und nicht „nebenbei“ erledigen. Nennen Sie drei Merkmale eines Projekts und belegen Sie jedes Merkmal mit einem Beispiel aus der Situation.',
           antwort: { art: 'text', zeilen: 5 },
           loesung: [
@@ -170,7 +170,7 @@ export default {
         {
           nr: 'ba',
           punkte: 8,
-          sp: ['AP1-1-2-2'],
+          sp: ['AP1-15-2-1'],
           text: 'Für die Arbeiten in der Hauptfiliale hat Ihr Team die folgende Vorgangsliste erstellt. Die Zeitangaben sind Arbeitstage, das Projekt beginnt zum Zeitpunkt 0.\n\nVervollständigen Sie die Tabelle mit den Werten des Netzplans und geben Sie die Projektdauer an. Die Zeile für Vorgang A ist als Beispiel vorgegeben.',
           vorgaben: [
             {
@@ -233,7 +233,7 @@ export default {
         {
           nr: 'bb',
           punkte: 2,
-          sp: ['AP1-1-2-2'],
+          sp: ['AP1-15-2-1'],
           text: 'Geben Sie den kritischen Weg an und erklären Sie, was er für die Projektleitung bedeutet.',
           antwort: { art: 'text', zeilen: 3 },
           loesung: [
@@ -245,7 +245,7 @@ export default {
         {
           nr: 'bc',
           punkte: 2,
-          sp: ['AP1-1-2-2', 'AP1-1-2-3'],
+          sp: ['AP1-15-2-1', 'AP1-15-2-2'],
           text: 'Der Lieferant hat falsche Kamerahalterungen geschickt. Dadurch dauert Vorgang E (Kameras montieren) 4 Arbeitstage länger als geplant. Alle anderen Vorgänge laufen nach Plan.\n\nErmitteln Sie, um wie viele Tage sich das Projektende verschiebt, und die neue Projektdauer.',
           antwort: {
             art: 'zahlen',
@@ -262,7 +262,7 @@ export default {
         {
           nr: 'c',
           punkte: 4,
-          sp: ['AP1-1-1-2'],
+          sp: ['AP1-15-1-2'],
           text: 'Die Installation in den Filialen plant Ihr Systemhaus nach dem Wasserfallmodell. Den neuen Onlineshop entwickelt dagegen eine Agentur agil mit Scrum in zweiwöchigen Sprints.\n\nBegründen Sie jeweils, warum das gewählte Vorgehensmodell zu diesem Teilprojekt passt.',
           antwort: { art: 'text', zeilen: 6 },
           loesung: [

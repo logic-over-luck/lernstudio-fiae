@@ -19,7 +19,7 @@ export default {
       art: 'projekt',
       titel: 'Vorgehen und Terminplanung',
       punkte: 27,
-      sp: ['AP1-1-2-2'],
+      sp: ['AP1-15-2-1'],
       situation:
         'PfotenPartner hat ein Lastenheft übergeben. Vereinbart sind ein Festpreis und ein Pilotbetrieb in der Praxis Bielefeld-Mitte, ' +
         'bevor VetPlan in allen Praxen eingeführt wird. Die Anbindung an das Labor VetLab muss sich an dessen vorhandene Schnittstelle halten. ' +
@@ -181,7 +181,7 @@ export default {
         {
           nr: 'f',
           punkte: 3,
-          sp: ['AP1-1-2-2', 'PB1-1-2-1'],
+          sp: ['AP1-15-2-1', 'PB1-1-2-1'],
           text:
             'Während der Planung werden zwei Risiken bekannt. Betrachten Sie die Fälle getrennt voneinander, ausgehend vom ursprünglichen Plan.\n\n' +
             '- Fall 1: VetLab teilt mit, dass die Abstimmung der Laborschnittstelle (D) 6 Tage länger dauert.\n' +

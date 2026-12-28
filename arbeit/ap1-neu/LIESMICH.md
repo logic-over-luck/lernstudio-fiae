@@ -8,7 +8,7 @@
 | Rechnen | R1 bis R7 | `AP1-12` | fertig, geprüft (27.12.2026) |
 | Sicherheit und Datenschutz | D1 bis D8 | `AP1-13` | fertig, geprüft (28.12.2026) |
 | Netzwerk | N1 bis N7 | `AP1-14` | fertig, geprüft (28.12.2026) |
-| Projekt und Qualität | P1 bis P6 | `AP1-15` geplant | offen |
+| Projekt und Qualität | P1 bis P6 | `AP1-15` | fertig, geprüft (28.12.2026) |
 | Software und Betriebssystem | S1 bis S5 | `AP1-16` | fertig, geprüft (28.12.2026) |
 | Hardware und Arbeitsplatz | H1 bis H6 | `AP1-17` geplant | offen |
 | Kunde, Betrieb und Verträge | K1 bis K8 | `AP1-18` geplant | offen |
@@ -25,13 +25,12 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 2. **Bauen mit `bau_bereich.py`**, nicht mit `bau.py` (gesperrt, würde „Code und Daten“ überschreiben). In `BEREICHE` einen Eintrag nach dem
    Vorbild „Rechnen“ ergänzen: `basis` = letzter Commit vor dem Bau, Blöcke, alte Themen, `rang` (`'auto'` rechnet die Reihenfolge
    aus Punkten und Voraussetzungen), `merksatz`. An fertigen Themen ändert das Skript nur `rang`. Solange im Bereich nichts von Hand geändert wurde, darf es mehrmals laufen.
-   Für „Rechnen“, „Sicherheit“, „Netzwerk“ und „Software“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
+   Für „Rechnen“, „Sicherheit“, „Netzwerk“, „Software“ und „Projekt“ jetzt nicht mehr laufen lassen; ab hier gilt `inhalt/`. Weitere Schalter: `umbenannt` (alte Blöcke), `ordnerNeu` (alter
    Ordner bekommt einen neuen Namen), `bloeckeUm` (Verweis auf einen ganzen alten Block), `uebernommen` (früher Gestrichenes kommt zurück).
    Danach `python3 test_zahlen.py ALT NEU` für die Anzahlen in den Tests.
-3. **Reste alter Themen.** Diese alten Themen sind nur zum Teil verbraucht und stehen verkleinert weiter im Lernplan:
+3. **Reste alter Themen.** Dieses alte Thema ist nur zum Teil verbraucht und steht verkleinert weiter im Lernplan:
    - `AP1-3-3-1` „Kaufvertrag und Vertragsbestandteile“ → gehört zu **K6**
-   - `AP1-7-2-3` „Risikomatrix“ steht unverändert allein im alten Ordner `AP1-7` (heißt jetzt „Risiken“) → gehört zu **P1**
-   Wer P1 oder K6 baut, nimmt sie dort auf und leitet sie um. So geht es auch mit neuen Fällen dieser Art: `rest` in `BEREICHE`, Text in
+   Wer K6 baut, nimmt es dort auf und leitet es um. So geht es auch mit neuen Fällen dieser Art: `rest` in `BEREICHE`, Text in
    `reste_<Bereich>.json`.
 4. **Gestrichenes, das ein späteres Thema braucht** (steht im Nachschlagewerk): Zahlungsverzug (`AP1-3-1-4-K10`) → K7,
    Lieferfähigkeit (`AP1-3-1-3-K13`) → K2, englischer Angebotstext (`AP1-3-2-2-K6`, `-K7`) → T3.
@@ -104,5 +103,13 @@ Immer nur einen Bereich je Chat bauen, auf dem Branch `ap1-neu`. `main` erst nac
 - exFAT (S1-K4) steht als Ausweg bei großen Dateien im Stoff, hat aber keine Fundstelle in Prüfung oder Katalog
 - Den Trainer „Zahlen“ nutzt S2 weiter für beliebig viele Aufgaben zu chmod (S2-K3)
 - Softwareverteilung als englischer Begriff (2022F-A4-a, alt `AP1-5-2-2-K11`) → T3, Testprotokoll (`AP1-5-2-2-K9`) → P6
+
+**„Projekt“: Abweichungen von der Soll-Liste**
+
+- P1-K7 nennt die vier Wege vermeiden, vermindern, übertragen, akzeptieren als Ideenhilfe. Der Katalog sagt nur „Risikoanalyse“
+- P5 und fast alles in P6 stehen nur im Katalog, in den elf Prüfungen gab es dazu keine eigene Aufgabe
+- Der Trainer „Netzplan“ bleibt für Zufallsaufgaben; feste Aufgaben mit Netzplan und Gantt-Diagramm nutzen dieselben Zeichnungen
+  (`trainer/netzplan/Netzplan.jsx`: `FestesNetz`, `FestesGantt`; Bausteine in `feste/projekt/netz.js`)
+- Fehlersuche durch Tauschen von Speicherriegeln (alt `AP1-1-5-3-K6`, 2026H-A2-bb) → H1
 
 Die Aufträge und Skripte nennen Pfade der Arbeitsumgebung (`/home/claude/arbeit`).

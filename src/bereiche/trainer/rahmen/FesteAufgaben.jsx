@@ -228,8 +228,8 @@ export function Galerie({ aufgaben, notation }) {
           <Rich text={a.text} />
           {a.tabelle && <Tabelle {...a.tabelle} />}
           {a.code && <CodeBlock code={a.code} />}
-          {(a.netzplan || a.gantt || a.buchsen) && <AufgabenAnsicht aufgabe={a} eingaben={{}} setze={() => {}} />}
-          {(a.netzplan || a.gantt || a.buchsen) && a.felder && <AufgabenAnsicht aufgabe={a} eingaben={{}} setze={() => {}} loesung />}
+          {(a.netzplan || a.gantt || a.buchsen) && <AufgabenAnsicht aufgabe={{ ...a, felder: a.felder ?? [] }} eingaben={{}} setze={() => {}} />}
+          {(a.netzplan || a.gantt || a.buchsen) && a.felder && <AufgabenAnsicht aufgabe={{ ...a, felder: a.felder ?? [] }} eingaben={{}} setze={() => {}} loesung />}
           {a.diagramm && <Diagramm d={a.diagramm} />}
           {a.diagramm && a.felder && <Diagramm d={a.diagramm} luecken={lueckenFuer(a, {}, null, true)} marken={false} />}
           {a.vorlage && <Diagramm d={a.vorlage} marken={false} />}

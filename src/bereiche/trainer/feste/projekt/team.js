@@ -1,0 +1,336 @@
+// Feste Aufgaben zu P5 Team & Abschluss (AP1-15-3-1). Format: ../../modellieren/README.md, dazu freie Felder (`typ`) und `art: 'schreiben'`;
+// nur Aufgaben mit `k` kommen in die Wiederholung (../../wiederholung.js).
+import { euro, wahl, zahl } from '../rechnen/hilfen.js';
+
+const SP = 'AP1-15-3-1';
+const RAUM = ['AP1'];
+
+const PHASEN = ['Forming', 'Storming', 'Norming', 'Performing', 'Adjourning'];
+const REGELN = ['konkret', 'zeitnah', 'auf das Verhalten bezogen', 'keine der drei'];
+const NOTIZ = ['Abweichung', 'Ursache', 'Folgerung für das nächste Projekt', 'Nachfolgeauftrag'];
+
+export default [
+  {
+    id: 'p5-1',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K1', 'K2'],
+    titel: 'Projekttagebuch beim Radiosender',
+    text: 'Fünf Beschäftigte eines Radiosenders führen zusammen ein neues Programm für die Sendeplanung ein. Die Projektleiterin schreibt Tagebuch, die Einträge sind durcheinandergeraten. Ordne jedem Eintrag die Teamphase nach Tuckman zu und beantworte die Fragen dazu.',
+    tabelle: {
+      kopf: ['Eintrag', 'Inhalt'],
+      zeilen: [
+        ['A', '„Es wurde laut: Zwei Kollegen haben je einen eigenen Ablaufplan. Keiner will nach dem Plan des anderen arbeiten.“'],
+        ['B', '„Das Programm läuft, die Unterlagen sind übergeben. Ab Montag sind alle zurück in ihren Abteilungen.“'],
+        ['C', '„Erstes Treffen. Alle sind freundlich, kaum jemand sagt seine Meinung. Sie warten ab, was ich vorgebe.“'],
+        ['D', '„Kaum noch Rückfragen an mich. Fehlt jemand, springt ein anderer von selbst ein. Wir liegen gut in der Zeit.“'],
+        ['E', '„Heute hat das Team beschlossen: Bei Streitfragen wird abgestimmt, und wer eine Aufgabe übernimmt, trägt sich in die Liste ein.“'],
+      ],
+    },
+    felder: [
+      { id: 'a', label: 'Eintrag A', optionen: PHASEN, erwartet: 'Storming' },
+      { id: 'b', label: 'Eintrag B', optionen: PHASEN, erwartet: 'Adjourning' },
+      { id: 'c', label: 'Eintrag C', optionen: PHASEN, erwartet: 'Forming' },
+      { id: 'd', label: 'Eintrag D', optionen: PHASEN, erwartet: 'Performing' },
+      { id: 'e', label: 'Eintrag E', optionen: PHASEN, erwartet: 'Norming' },
+      {
+        id: 'f',
+        label: 'Das Team hat die Phasen in der üblichen Reihenfolge durchlaufen. Wie standen die Einträge im Tagebuch?',
+        optionen: ['C – E – A – D – B', 'C – A – D – E – B', 'C – A – E – D – B', 'A – C – E – D – B'],
+        erwartet: 'C – A – E – D – B',
+      },
+      {
+        id: 'g',
+        label: 'Stell dir vor, nach Eintrag D kommt ein neuer Kollege dazu. Plötzlich gibt es wieder offenen Streit über die Rollen. In welcher Phase ist das Team jetzt?',
+        optionen: PHASEN,
+        erwartet: 'Storming',
+      },
+      {
+        id: 'h',
+        label: 'Gleich nach dem Treffen in Eintrag A spricht die Projektleiterin mit einem der beiden Kollegen. Welcher Satz hält sich an die Feedbackregeln?',
+        optionen: [
+          '„Du willst immer recht haben, und das nervt inzwischen das ganze Team.“',
+          '„Ich finde, du bist ein Sturkopf und solltest dringend an dir arbeiten.“',
+          '„Vorhin hast du den anderen Plan abgelehnt, ohne ihn zu lesen. Mir fehlt jetzt der Vergleich.“',
+          '„Mir ist vor ein paar Monaten schon aufgefallen, dass da etwas nicht stimmt.“',
+        ],
+        erwartet: '„Vorhin hast du den anderen Plan abgelehnt, ohne ihn zu lesen. Mir fehlt jetzt der Vergleich.“',
+      },
+    ],
+    loesung: [
+      '**C Forming:** freundlich, abwarten, sich nach der Leitung richten.',
+      '**A Storming:** offener Streit, jeder will seinen Weg durchsetzen.',
+      '**E Norming:** Das Team vereinbart gerade seine Regeln.',
+      '**D Performing:** Die Zusammenarbeit läuft von selbst, die Leitung muss kaum eingreifen.',
+      '**B Adjourning:** Das Projekt ist fertig, das Team geht auseinander.',
+      'Kommt jemand Neues dazu, werden Rollen neu verteilt. Dann kann ein Team ins **Storming** zurückfallen.',
+      'Der richtige Satz nennt eine bestimmte Situation von eben, beschreibt das Verhalten und die Folge für die Projektleiterin. „Immer“ ist nicht konkret, „Sturkopf“ ist ein Urteil über die Person, und „vor ein paar Monaten … etwas“ ist weder zeitnah noch konkret.',
+    ],
+  },
+  {
+    id: 'p5-2',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K2', 'K3'],
+    titel: 'Nach der Premiere im Zirkus',
+    text: 'Ein Zirkus hat seine Karten zum ersten Mal über eine App verkauft. **Zwei Tage nach der Premiere** gibt sich das Projektteam gegenseitig Feedback. Prüfe jede Aussage auf genau drei Regeln: **konkret**, **zeitnah** und **auf das Verhalten bezogen**. Jede Aussage verletzt eine davon oder keine der drei.',
+    tabelle: {
+      kopf: ['Aussage', 'Wortlaut'],
+      zeilen: [
+        ['1', '„Bei der Premiere hast du am Einlass drei Gästen die App erklärt. Dadurch musste ich die Schlange nicht anhalten.“'],
+        ['2', '„Bei der Premiere hast du etwas getan, das mich gestört hat. Du weißt bestimmt, was ich meine.“'],
+        ['3', '„Am ersten Planungstag, vor sieben Monaten, hast du mein Angebot nicht weitergeleitet. Ich musste es noch einmal schicken.“'],
+        ['4', '„Bei der Premiere war um 19 Uhr niemand an deiner Kasse. Du bist eben ein unzuverlässiger Mensch.“'],
+      ],
+    },
+    felder: [
+      { id: 'a', label: 'Welche Regel verletzt Aussage 1?', optionen: REGELN, erwartet: 'keine der drei' },
+      { id: 'b', label: 'Welche Regel verletzt Aussage 2?', optionen: REGELN, erwartet: 'konkret' },
+      { id: 'c', label: 'Welche Regel verletzt Aussage 3?', optionen: REGELN, erwartet: 'zeitnah' },
+      { id: 'd', label: 'Welche Regel verletzt Aussage 4?', optionen: REGELN, erwartet: 'auf das Verhalten bezogen' },
+      {
+        id: 'e',
+        label: 'Danach sammelt das Team, was gut und was schlecht lief, und hält es für spätere Projekte fest. Wie heißt das?',
+        optionen: ['Nachkalkulation', 'Lessons Learned', 'Meilenstein', 'Nachfolgeauftrag'],
+        erwartet: 'Lessons Learned',
+      },
+      {
+        id: 'f',
+        label: 'Das Team notiert: „Der Einlass stockte, weil die Akkus der Scanner leer waren.“ Welche Folgerung hilft beim nächsten Mal?',
+        optionen: [
+          'Wir bereiten uns besser vor.',
+          'Wir verkaufen keine Karten mehr über die App.',
+          'Wir halten im Protokoll fest, wer schuld war.',
+          'Wir laden die Scanner am Vortag und setzen das auf die Checkliste.',
+        ],
+        erwartet: 'Wir laden die Scanner am Vortag und setzen das auf die Checkliste.',
+      },
+      {
+        id: 'g',
+        label: 'Wo gehören die Ergebnisse hin?',
+        optionen: ['ins Wiki, in dem auch andere Teams nachsehen', 'in die Personalakten der Beteiligten', 'in die privaten Notizen der Projektleitung', 'nirgendwohin, alle waren ja dabei'],
+        erwartet: 'ins Wiki, in dem auch andere Teams nachsehen',
+      },
+    ],
+    loesung: [
+      'Aussage 1 nennt Situation, Verhalten und Folge und kommt nach zwei Tagen. Auch **Gutes** ist Feedback.',
+      'Aussage 2 sagt nicht, **was** gestört hat. Damit kann niemand etwas anfangen.',
+      'Aussage 3 ist genau genug, kommt aber sieben Monate zu spät.',
+      'Aussage 4 beginnt mit einer Beobachtung und endet mit einem Urteil über den **Menschen**.',
+      'Erfahrungen für spätere Projekte festhalten heißt **Lessons Learned**.',
+      'Die Folgerung muss zur Ursache passen: Die Akkus waren leer, also werden sie vorher geladen. „Besser vorbereiten“ sagt nicht, was genau anders wird.',
+      'Nur was andere finden, hilft auch anderen Teams.',
+    ],
+  },
+  {
+    id: 'p5-3',
+    art: 'rechnen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K3', 'K4'],
+    titel: 'WLAN für die Jugendherberge',
+    text: 'Ein Betrieb hat in einer Jugendherberge WLAN eingerichtet und wertet den Auftrag aus. In den Notizen steht:\n- „Nach Vertragsabschluss wünschte sich die Herbergsleitung noch WLAN im Fahrradkeller. Die zusätzlichen Stunden gehen ganz darauf zurück.“\n- „Der Großhändler hatte die Access Points im Angebot.“\nRechne immer **Ist minus Soll**. War es weniger als geplant, setz ein **Minus** davor.',
+    tabelle: {
+      kopf: ['Position', 'Soll', 'Ist'],
+      zeilen: [
+        ['Arbeitszeit', '64 h', '72 h'],
+        ['Material', '2.500 €', '2.350 €'],
+      ],
+      rechtsbuendig: [1, 2],
+    },
+    felder: [
+      zahl('a', 'Abweichung der Arbeitszeit in Stunden', 8, 0, 'h'),
+      zahl('b', 'Abweichung der Arbeitszeit in Prozent, eine Nachkommastelle', 12.5, 1, '%'),
+      euro('c', 'Abweichung beim Material in Euro', -150),
+      zahl('d', 'Abweichung beim Material in Prozent', -6, 0, '%'),
+      wahl('e', 'Was ist die Ursache der Mehrstunden?', ['Lieferverzug', 'Ausfall eines Mitarbeiters', 'Zusatzwunsch des Kunden', 'defektes Material'], 'Zusatzwunsch des Kunden'),
+      wahl(
+        'f',
+        'Das Material war billiger als geplant. Was folgt daraus für die Auswertung?',
+        [
+          'Nichts, denn nur Überschreitungen werden untersucht.',
+          'Auch das wird untersucht, damit die nächste Planung genauer wird.',
+          'Das Soll wird nachträglich auf 2.350 € gesenkt.',
+          'Die Ersparnis wird mit den Mehrstunden verrechnet, dann gibt es keine Abweichung.',
+        ],
+        'Auch das wird untersucht, damit die nächste Planung genauer wird.',
+      ),
+      wahl(
+        'g',
+        'Welche Folgerung für Lessons Learned passt zur Ursache der Mehrstunden?',
+        ['Material künftig früher bestellen', 'für jeden Techniker eine Vertretung einplanen', 'Angebote mehrerer Großhändler vergleichen', 'Zusatzwünsche erst schriftlich vereinbaren, dann ausführen'],
+        'Zusatzwünsche erst schriftlich vereinbaren, dann ausführen',
+      ),
+    ],
+    loesung: [
+      'Arbeitszeit: 72 h − 64 h = **8 h** mehr. 8 ÷ 64 × 100 = **12,5 %**.',
+      'Material: 2.350 € − 2.500 € = **−150 €**. −150 ÷ 2.500 × 100 = **−6 %**, also 6 % weniger als geplant.',
+      'Geteilt wird immer durch das **Soll**, denn der Plan ist der Maßstab.',
+      'Die acht Stunden kamen durch den Fahrradkeller dazu, einen **Zusatzwunsch** des Kunden.',
+      'Auch eine günstige Abweichung wird untersucht. Hier war es ein Angebot des Großhändlers, damit kannst du beim nächsten Mal nicht fest rechnen.',
+      'Die Folgerung muss zur Ursache passen. Gegen Zusatzwünsche hilft eine klare Vereinbarung, keine frühere Bestellung.',
+    ],
+    probe: () => {
+      const [zs, zi, ms, mi] = [64, 72, 2500, 2350];
+      return { a: zi - zs, b: ((zi - zs) / zs) * 100, c: mi - ms, d: ((mi - ms) / ms) * 100 };
+    },
+  },
+  {
+    id: 'p5-4',
+    art: 'rechnen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K4'],
+    titel: 'Neue Kasse am Minigolfplatz',
+    text: 'Du hast an einem Minigolfplatz ein Kassensystem eingerichtet. Eine Arbeitsstunde ist mit **68 €** angesetzt, im Plan und in der Auswertung.\nVergleiche Soll und Ist. Rechne immer **Ist minus Soll**.',
+    tabelle: {
+      kopf: ['Position', 'Soll', 'Ist'],
+      zeilen: [
+        ['Arbeitsstunden', '30 h', '33 h'],
+        ['Material', '1.960 €', '2.056 €'],
+      ],
+      rechtsbuendig: [1, 2],
+    },
+    felder: [
+      euro('s', 'Geplante Kosten zusammen', 4000),
+      euro('i', 'Tatsächliche Kosten zusammen', 4300),
+      euro('d', 'Abweichung in Euro', 300),
+      zahl('p', 'Abweichung in Prozent, eine Nachkommastelle', 7.5, 1, '%'),
+      euro('z', 'Wie viel davon kommt durch die zusätzlichen Arbeitsstunden?', 204),
+      wahl(
+        'n',
+        'Bei der Übergabe fallen vier Dinge auf. Woraus kann ein **Nachfolgeauftrag** werden?',
+        [
+          'Ein Kabel ist falsch verlegt und muss neu verlegt werden.',
+          'Die Betreiberin sucht jemanden, der künftig regelmäßig Updates einspielt.',
+          'Die vereinbarte Einweisung fehlt noch.',
+          'Die Rechnung ist noch nicht bezahlt.',
+        ],
+        'Die Betreiberin sucht jemanden, der künftig regelmäßig Updates einspielt.',
+      ),
+      wahl('v', 'Welcher Nachfolgeauftrag passt dazu?', ['Schulung', 'Erweiterung', 'Wartungsvertrag', 'Ersatz alter Geräte'], 'Wartungsvertrag'),
+    ],
+    loesung: [
+      'Soll: 30 × 68 € = 2.040 €, dazu 1.960 € Material = **4.000 €**.',
+      'Ist: 33 × 68 € = 2.244 €, dazu 2.056 € Material = **4.300 €**.',
+      'Abweichung: 4.300 € − 4.000 € = **300 €** mehr. 300 ÷ 4.000 × 100 = **7,5 %**.',
+      'Drei Stunden mehr sind 3 × 68 € = **204 €**. Die übrigen 96 € kommen vom Material.',
+      'Ein Nachfolgeauftrag ist eine **neue** Leistung. Das falsch verlegte Kabel ist ein eigener Fehler, die Einweisung gehört noch zum alten Auftrag, und die offene Rechnung ist gar keine Leistung.',
+      'Regelmäßige Updates regelt man in einem **Wartungsvertrag**.',
+    ],
+    probe: () => {
+      const satz = 68;
+      const s = 30 * satz + 1960;
+      const i = 33 * satz + 2056;
+      return { s, i, d: i - s, p: ((i - s) / s) * 100, z: (33 - 30) * satz };
+    },
+  },
+  {
+    id: 'p5-5',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K1', 'K2'],
+    titel: 'Lauter Ton im botanischen Garten',
+    text: 'Ein neu gebildetes Team führt in einem botanischen Garten digitale Pflanzenschilder ein. In der dritten Woche streiten zwei Mitglieder offen darüber, wer die Aufgaben verteilen darf. Eins von beiden ruft: „Nie hörst du zu, du bist echt unmöglich!“\na) Nennen Sie die Phase der Teamentwicklung nach Tuckman, in der das Team gerade ist. Begründen Sie Ihre Antwort mit dem Text.\nb) Nennen Sie die Phase, die normalerweise als nächste folgt, und beschreiben Sie, was das Team darin tut.\nc) Nennen Sie zwei Feedbackregeln, gegen die der Ausruf verstößt.\nd) Formulieren Sie den Ausruf so um, dass er die Regeln einhält. Eine passende Situation dürfen Sie sich ausdenken.',
+    musterText: 'a) Das Team ist im Storming. Zwei Mitglieder streiten offen darüber, wer die Aufgaben verteilen darf, es geht also um Rollen und Einfluss.\nb) Es folgt das Norming. Das Team einigt sich auf Regeln und Zuständigkeiten, z. B. wer Aufgaben verteilt und wie entschieden wird.\nc) Der Ausruf ist nicht konkret („nie“), und er urteilt über die Person statt über ihr Verhalten („du bist echt unmöglich“).\nd) „In der Besprechung eben hast du mich zweimal unterbrochen. Ich konnte meinen Vorschlag nicht zu Ende erklären.“',
+    pruefliste: [
+      'a) **Storming** (Konfliktphase) genannt',
+      'a) Begründet mit dem **Streit**, wer die Aufgaben verteilt (Rollen, Einfluss)',
+      'b) **Norming** (Regelphase) genannt',
+      'b) Beschrieben: Das Team **vereinbart Regeln** oder Zuständigkeiten',
+      'c) Erste verletzte Regel: **konkret** (nicht „nie“), auf das **Verhalten** bezogen (nicht auf die Person) oder **Ich-Botschaft**',
+      'c) Zweite, **andere** Regel aus dieser Liste',
+      'd) Der neue Satz nennt eine **bestimmte Situation**',
+      'd) Der neue Satz beschreibt **Verhalten** und enthält kein Urteil über die Person',
+    ],
+    hinweise: '„Zeitnah“ passt bei c) nicht: Der Ausruf kommt ja mitten im Streit. Auch „nicht sachlich“, „nicht wertschätzend“ oder „nicht unter vier Augen“ zählt als Regel. Ein Satz wie „Ich finde, du hörst nie zu“ ist bei d) noch kein gutes Feedback, obwohl er mit „ich“ beginnt.',
+  },
+  {
+    id: 'p5-6',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K3', 'K4'],
+    titel: 'Sechs Arbeitsplätze für die Segelschule',
+    text: 'Sie haben in einer Segelschule sechs Arbeitsplätze eingerichtet. Geplant waren **25 Stunden**, gebraucht wurden **28 Stunden**. In Ihren Notizen steht:\n- „Die Monitore kamen vier Tage zu spät. Niemand hatte nach der Lieferzeit gefragt. Wir mussten deshalb ein zweites Mal hinfahren und noch einmal aufbauen.“\n- „Das vorbereitete Installationsabbild (Image) hat an jedem Platz viel Zeit gespart.“\n- „Die Leiterin fragt, ob wir im Frühling auch die drei alten Rechner im Bootshaus ersetzen können.“\na) Berechnen Sie die Abweichung der Arbeitszeit in Stunden und in Prozent.\nb) Nennen Sie die Ursache der Abweichung.\nc) Halten Sie für Lessons Learned zwei Dinge fest: was beibehalten wird und was künftig anders gemacht wird.\nd) Nennen Sie den Nachfolgeauftrag, der sich anbietet, und begründen Sie, warum er ein neuer Auftrag ist.',
+    musterText: 'a) 28 h − 25 h = 3 h mehr als geplant. 3 ÷ 25 × 100 = 12 %.\nb) Die Monitore wurden zu spät geliefert, weil niemand nach der Lieferzeit gefragt hatte. Dadurch war eine zweite Fahrt nötig.\nc) Beibehalten: Für die Installation wird wieder ein Abbild vorbereitet. Künftig anders: Die Lieferzeit wird vor der Terminzusage erfragt, und der Aufbau beginnt erst, wenn alles da ist.\nd) Der Ersatz der drei alten Rechner im Bootshaus. Das ist eine neue Leistung, die im bisherigen Auftrag nicht vereinbart war.',
+    pruefliste: [
+      'a) **3 Stunden** mehr als geplant',
+      'a) **12 %**, geteilt durch die geplanten 25 Stunden',
+      'b) **Verspätete Lieferung** der Monitore oder nicht erfragte Lieferzeit',
+      'c) Beibehalten: das vorbereitete **Installationsabbild**',
+      'c) Künftig anders: eine Folgerung, die zur Ursache passt, z. B. **Lieferzeit erfragen**, früher bestellen, Aufbau erst nach vollständiger Lieferung',
+      'd) **Ersatz der drei Rechner** im Bootshaus',
+      'd) Begründet: eine **neue** oder zusätzliche Leistung, die bisher nicht vereinbart war',
+    ],
+    hinweise: 'Wer durch 28 teilt, kommt auf 10,7 %. Der Maßstab ist aber der Plan. „Besser planen“ reicht bei c) nicht: Schreib, was genau anders wird.',
+  },
+  {
+    id: 'p5-7',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K1', 'K2', 'K3'],
+    titel: 'Abschied vom Hausboot-Projekt',
+    text: 'Ein Team hat für einen Hausbootverleih die Buchung umgestellt. Das Projekt ist abgeschlossen, nächste Woche gehen alle sechs Mitglieder in andere Projekte. Vorher lädt die Leitung zu einer Lessons-Learned-Runde ein. Ein Mitglied fragt: „Wozu denn? Wir sind doch fertig.“\na) Nennen Sie die Phase der Teamentwicklung nach Tuckman, in der das Team jetzt ist.\nb) Erläutern Sie dem Mitglied den Zweck der Runde.\nc) Beschreiben Sie den Ablauf der Runde in vier Schritten.\nd) Nennen Sie zwei Regeln für das Feedback, das sich die Mitglieder in der Runde geben.',
+    musterText: 'a) Adjourning (Auflösung).\nb) In der Runde hält das Team seine Erfahrungen fest. Das nächste Projekt soll wiederholen, was gut war, und dieselben Fehler vermeiden. Davon profitieren auch andere Teams, die nicht dabei waren.\nc) 1. Sammeln, was gut und was schlecht lief. 2. Klären, warum es so war. 3. Festlegen, was man beibehält und was man künftig anders macht. 4. Die Ergebnisse aufschreiben und dort ablegen, wo auch andere Teams sie finden, z. B. im Wiki.\nd) Das Feedback nennt eine bestimmte Situation, und es bezieht sich auf das Verhalten und nicht auf die Person.',
+    pruefliste: [
+      'a) **Adjourning** (Auflösungsphase) genannt',
+      'b) Zweck: Erfahrungen für **spätere Projekte** oder andere Teams nutzen',
+      'c) **Sammeln**, was gut **und** was schlecht lief',
+      'c) Nach den **Ursachen** fragen',
+      'c) **Folgern**, was bleibt und was anders wird',
+      'c) **Aufschreiben** und für andere zugänglich ablegen',
+      'd) Erste Regel, z. B. **konkret**, **zeitnah**, auf das **Verhalten** bezogen, als **Ich-Botschaft**, sachlich, wertschätzend oder auch Gutes nennen',
+      'd) Zweite, **andere** Regel aus dieser Liste',
+    ],
+    hinweise: 'Hast du die Schritte bei c) anders aufgeteilt, zählt der Inhalt: sammeln, Ursachen, Folgerungen, festhalten. Bei d) passt „unter vier Augen“ hier nicht, denn das Feedback wird in der Runde gegeben.',
+  },
+  {
+    id: 'p5-8',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K3', 'K4'],
+    titel: 'Notizen aus dem Skigebiet',
+    text: 'In einem Skigebiet wurden die Kassen an der Talstation erneuert. Nach dem Projekt liegen sechs Notizen vor. Ordne jede Notiz ein und beantworte die Fragen dazu.',
+    tabelle: {
+      kopf: ['Notiz', 'Inhalt'],
+      zeilen: [
+        ['1', '„Der Aufbau hat 9 Tage gedauert, eingeplant waren 7.“'],
+        ['2', '„Zwei Techniker waren krank, deshalb ging es langsamer voran.“'],
+        ['3', '„Ab jetzt planen wir für jeden Techniker eine Vertretung ein.“'],
+        ['4', '„Das Skigebiet möchte zusätzlich eine Kasse für die neue Rodelbahn bestellen.“'],
+        ['5', '„Verlegt wurden 180 m Kabel statt der geplanten 150 m.“'],
+        ['6', '„Der kurze Weg durch den Keller war gesperrt, deshalb mussten wir das Kabel außen herum führen.“'],
+      ],
+    },
+    felder: [
+      { id: 'a', label: 'Notiz 1', optionen: NOTIZ, erwartet: 'Abweichung' },
+      { id: 'b', label: 'Notiz 2', optionen: NOTIZ, erwartet: 'Ursache' },
+      { id: 'c', label: 'Notiz 3', optionen: NOTIZ, erwartet: 'Folgerung für das nächste Projekt' },
+      { id: 'd', label: 'Notiz 4', optionen: NOTIZ, erwartet: 'Nachfolgeauftrag' },
+      { id: 'e', label: 'Notiz 5', optionen: NOTIZ, erwartet: 'Abweichung' },
+      { id: 'f', label: 'Notiz 6', optionen: NOTIZ, erwartet: 'Ursache' },
+      zahl('g', 'Um wie viel Prozent war das Kabel länger als geplant?', 20, 0, '%'),
+      {
+        id: 'h',
+        label: 'Zum Mehrbedarf an Kabel fehlt noch eine Folgerung. Welche passt?',
+        optionen: ['Kabel künftig bei einem anderen Händler kaufen.', 'Den Weg der Kabel vor der Planung vor Ort prüfen.', 'Künftig einen Techniker mehr einplanen.', 'Kabel künftig ohne Plan verlegen.'],
+        erwartet: 'Den Weg der Kabel vor der Planung vor Ort prüfen.',
+      },
+    ],
+    loesung: [
+      '**Abweichung:** Soll und Ist stehen nebeneinander (Notiz 1 und 5).',
+      '**Ursache:** Sie sagt, warum es so kam (Notiz 2 und 6).',
+      '**Folgerung:** Sie sagt, was künftig anders wird (Notiz 3).',
+      '**Nachfolgeauftrag:** eine neue Leistung, die der Kunde zusätzlich haben will (Notiz 4).',
+      '180 m − 150 m = 30 m mehr. 30 ÷ 150 × 100 = **20 %**.',
+      'Der gesperrte Keller wäre bei einer Besichtigung aufgefallen. Deshalb hilft es, den Weg **vorher vor Ort zu prüfen**.',
+    ],
+    probe: () => ({ g: ((180 - 150) / 150) * 100 }),
+  },
+];

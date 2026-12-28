@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: Projektmanagement und Qualität › Leistung erbringen und abschließen › Leistungserbringung vor Ort oder remote und Kundenvorgaben
+Thema: Service und Übergabe › Leistung erbringen und abschließen › Leistungserbringung vor Ort oder remote und Kundenvorgaben
 
 ## So läuft unsere Sitzung
 

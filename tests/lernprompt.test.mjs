@@ -62,7 +62,7 @@ test('Zusatzschritt passt zur Art jedes Stichpunkts', () => {
 });
 
 test('Stichpunkt-Prompt mit eigener Notiz und Wiederholung', () => {
-  const sp = index.sp.get('AP1-1-1-1');
+  const sp = index.sp.get('PB1-1-1-1');
   const text = lernpromptStichpunkt(sp, index, stand([], { [sp.id]: 'Meine Eselsbrücke' }));
   assert.ok(text.includes('Meine eigene Notiz dazu: Meine Eselsbrücke'));
   assert.ok(text.includes('Kannst du abhaken'));

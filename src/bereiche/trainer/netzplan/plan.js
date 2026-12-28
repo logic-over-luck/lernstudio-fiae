@@ -232,51 +232,62 @@ export function liesWeg(text) {
 
 // Pfeile wie in IHK-Prüfungen: gerade und rechtwinklig. Waagerecht aus dem Vorgänger,
 // in der Lücke zwischen zwei Spalten senkrecht, waagerecht in den Nachfolger.
-// Alle Pfeile eines Vorgängers teilen sich eine senkrechte Bahn (Verzweigung wie ein Baum);
-// Vorgänger, deren Bahnen sich sonst überdecken würden, bekommen eine eigene Bahn daneben.
+// Jeder Pfeil muss eindeutig zu lesen sein. Deshalb gilt:
+// – Alle Pfeile eines Vorgängers teilen sich eine senkrechte Bahn (Verzweigung wie ein Baum). Vorgänger mit genau denselben
+//   Nachfolgern teilen sie ebenfalls, alle anderen bekommen eine eigene.
+// – Aus einem Knoten geht es in der Mitte heraus. In einen Knoten geht es in der Mitte hinein, wenn dort keine fremde Linie auf
+//   gleicher Höhe herauskommt, sonst etwas darüber oder darunter.
+// So liegen nie zwei fremde Linien übereinander, sie kreuzen sich höchstens. Geprüft in tests/netzplan.test.mjs.
+const SCHRITT = 13; // Abstand der Eingänge an einem Knoten
+const HILFS_VERSATZ = [7, -7, 21, -21]; // Pfeile, die Spalten überspringen, laufen neben der Knotenmitte
+
 export function pfeile({ pos, kanten, zeilen }, { KB, KH, AX, AY }) {
+  const versatz = new Map(); // Hilfspunkt -> Versatz
+  kanten.filter((k) => k.ueber.length).forEach((k, i) => k.ueber.forEach((h) => versatz.set(h, HILFS_VERSATZ[i % HILFS_VERSATZ.length])));
   const xy = (id) => {
     const p = pos.get(id);
-    return { x: p.x * (KB + AX), y: p.y * (KH + AY) + ((zeilen - p.anzahl) * (KH + AY)) / 2 + KH / 2 };
+    return { x: p.x * (KB + AX), y: p.y * (KH + AY) + ((zeilen - p.anzahl) * (KH + AY)) / 2 + KH / 2 + (versatz.get(id) ?? 0) };
   };
   // Jede Kante in Abschnitte zwischen zwei benachbarten Spalten zerlegen
   const abschnitte = [];
   for (const k of kanten) {
     const kette = [k.von, ...k.ueber, k.nach];
-    for (let i = 0; i < kette.length - 1; i++) abschnitte.push({ kante: k, von: kette[i], nach: kette[i + 1], spalte: pos.get(kette[i]).x, y1: xy(kette[i]).y, y2: xy(kette[i + 1]).y });
+    for (let i = 0; i < kette.length - 1; i++) abschnitte.push({ kante: k, von: kette[i], nach: kette[i + 1], spalte: pos.get(kette[i]).x });
   }
-  const bahn = new Map();
-  const bahnenJeSpalte = new Map();
-  const spalten = [...new Set(abschnitte.map((a) => a.spalte))];
-  for (const s of spalten) {
+  for (const s of new Set(abschnitte.map((a) => a.spalte))) {
     const hier = abschnitte.filter((a) => a.spalte === s);
-    const gruppen = [...new Set(hier.filter((a) => a.y1 !== a.y2).map((a) => a.von))].sort((a, b) => xy(a).y - xy(b).y);
-    const vergeben = new Map(); // von -> Bahnnummer
-    // Vorgänger mit genau denselben Nachfolgern dürfen sich eine Bahn teilen – das liest sich eindeutig
-    const ziele = (g) => hier.filter((a) => a.von === g).map((a) => a.nach).sort().join();
-    const konflikt = (g, n) =>
-      hier.some((e) => {
-        if (e.von !== g) return false;
-        return hier.some((f) => {
-          if (f.von === g || !vergeben.has(f.von) || f.y1 === f.y2) return false;
-          const m = vergeben.get(f.von);
-          const ueberlapp = (a1, a2, b1, b2) => Math.max(Math.min(a1, a2), Math.min(b1, b2)) < Math.min(Math.max(a1, a2), Math.max(b1, b2));
-          // gleiche Bahn, senkrechte Stücke überdecken sich, aber anderes Ziel
-          if (m === n && f.nach !== e.nach && ziele(g) !== ziele(f.von) && e.y1 !== e.y2 && ueberlapp(e.y1, e.y2, f.y1, f.y2)) return true;
-          // waagerechter Ausgang von e liegt auf dem waagerechten Eingang von f (gleiche Höhe)
-          if (e.y1 === f.y2 && m < n) return true;
-          if (f.y1 === e.y2 && n < m) return true;
-          return false;
-        });
-      });
-    for (const g of gruppen) {
-      let n = 0;
-      while (konflikt(g, n) && n < 6) n++;
-      vergeben.set(g, n);
+    const quellen = [...new Set(hier.map((a) => a.von))];
+    const zieleVon = (q) => hier.filter((a) => a.von === q).map((a) => a.nach).sort().join('|');
+    // Gruppe = Vorgänger mit genau denselben Nachfolgern
+    const gruppen = new Map();
+    for (const q of quellen) (gruppen.get(zieleVon(q)) ?? gruppen.set(zieleVon(q), []).get(zieleVon(q))).push(q);
+    const mitte = (g) => g.reduce((a, q) => a + xy(q).y, 0) / g.length;
+    const reihe = [...gruppen.values()].sort((a, b) => mitte(a) - mitte(b));
+    // Höhe, in der eine Gruppe in ein Ziel hineingeht
+    const eingang = new Map();
+    for (const z of new Set(hier.map((a) => a.nach))) {
+      const y = xy(z).y;
+      const an = reihe.filter((g) => hier.some((a) => a.nach === z && g.includes(a.von)));
+      if (versatz.has(z)) {
+        eingang.set(`${reihe.indexOf(an[0])}:${z}`, y);
+        continue;
+      }
+      const gerade = quellen.find((q) => xy(q).y === y);
+      const inMitte = gerade ? an.find((g) => g.includes(gerade)) : (an.find((g) => hier.every((a) => !g.includes(a.von) || a.nach === z)) ?? an[0]);
+      const oben = an.filter((g) => g !== inMitte && mitte(g) < y);
+      const unten = an.filter((g) => g !== inMitte && mitte(g) >= y);
+      if (inMitte) eingang.set(`${reihe.indexOf(inMitte)}:${z}`, y);
+      oben.forEach((g, i) => eingang.set(`${reihe.indexOf(g)}:${z}`, y - SCHRITT * (oben.length - i)));
+      unten.forEach((g, i) => eingang.set(`${reihe.indexOf(g)}:${z}`, y + SCHRITT * (i + 1)));
     }
-    const anzahl = Math.max(0, ...vergeben.values()) + 1;
-    bahnenJeSpalte.set(s, anzahl);
-    for (const [g, n] of vergeben) bahn.set(`${s}:${g}`, n);
+    for (const a of hier) {
+      a.gruppe = reihe.findIndex((g) => g.includes(a.von));
+      a.y1 = xy(a.von).y;
+      a.y2 = eingang.get(`${a.gruppe}:${a.nach}`);
+    }
+    // Eine Bahn braucht nur, wer irgendwo abbiegt
+    const bahnen = reihe.map((_, i) => i).filter((i) => hier.some((a) => a.gruppe === i && a.y1 !== a.y2));
+    for (const a of hier) a.bahn = (bahnen.indexOf(a.gruppe) + 1) / (bahnen.length + 1);
   }
   const lauf = new Map(kanten.map((k) => [k, []]));
   for (const a of abschnitte) {
@@ -285,12 +296,7 @@ export function pfeile({ pos, kanten, zeilen }, { KB, KH, AX, AY }) {
     const ziel = a.nach === a.kante.nach ? x2 - 2 : x2;
     const teile = [];
     if (a.y1 === a.y2) teile.push(`H${ziel}`);
-    else {
-      const anzahl = bahnenJeSpalte.get(a.spalte);
-      const n = bahn.get(`${a.spalte}:${a.von}`);
-      const bx = Math.round(x1 + (AX * (n + 1)) / (anzahl + 1));
-      teile.push(`H${bx}`, `V${a.y2}`, `H${ziel}`);
-    }
+    else teile.push(`H${Math.round(x1 + AX * a.bahn)}`, `V${a.y2}`, `H${ziel}`);
     // Durch einen Hilfspunkt (übersprungene Spalte) geradeaus weiter
     if (a.nach !== a.kante.nach) teile.push(`H${x2 + KB}`);
     lauf.get(a.kante).push({ start: [x1, a.y1], teile });

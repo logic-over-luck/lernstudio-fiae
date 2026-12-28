@@ -61,6 +61,23 @@ export const TRAINER = [
     ],
   },
   {
+    id: 'projekt',
+    name: 'Projekt wie in der Prüfung',
+    kurz: 'Projekt',
+    icon: 'list-checks',
+    text: 'SMART-Ziele, Vorgehensmodelle, Netzplan, Gantt-Diagramm, Team, Qualität',
+    modi: [
+      // Feste Aufgaben zum Bereich „Projekt und Qualität“ (trainer/feste/projekt/); auch die Wiederholung über Aufgaben zieht daraus.
+      // Zufallsaufgaben zu Netzplan und Gantt stehen im Trainer „Netzplan“.
+      { id: 'projektstart', name: 'Projekt, SMART & Risiko', sp: ['AP1-15-1-1'] },
+      { id: 'vorgehen', name: 'Wasserfall & Scrum', sp: ['AP1-15-1-2'] },
+      { id: 'netzplanrechnen', name: 'Netzplan', sp: ['AP1-15-2-1'] },
+      { id: 'zeitplan', name: 'Gantt, PSP & Termine', sp: ['AP1-15-2-2'] },
+      { id: 'team', name: 'Team & Auswertung', sp: ['AP1-15-3-1'] },
+      { id: 'qualitaet', name: 'Qualität & Testprotokoll', sp: ['AP1-15-3-2'] },
+    ],
+  },
+  {
     id: 'software',
     name: 'Software wie in der Prüfung',
     kurz: 'Software',
@@ -151,10 +168,10 @@ export const TRAINER = [
     icon: 'workflow',
     text: 'Vorwärts- und Rückwärtsrechnung, Puffer, kritischer Weg, Gantt',
     modi: [
-      { id: 'berechnen', name: 'Netzplan berechnen', sp: ['AP1-1-2-2'] },
-      { id: 'aufbauen', name: 'Aus Vorgangsliste aufbauen', sp: ['AP1-1-2-2'] },
-      { id: 'gantt', name: 'Gantt-Diagramm', sp: ['AP1-1-2-1'] },
-      { id: 'psp', name: 'Projektstrukturplan', sp: ['AP1-1-2-1'] },
+      { id: 'berechnen', name: 'Netzplan berechnen', sp: ['AP1-15-2-1'] },
+      { id: 'aufbauen', name: 'Aus Vorgangsliste aufbauen', sp: ['AP1-15-2-1'] },
+      { id: 'gantt', name: 'Gantt-Diagramm', sp: ['AP1-15-2-2'] },
+      { id: 'psp', name: 'Projektstrukturplan', sp: ['AP1-15-2-2'] },
     ],
   },
   {

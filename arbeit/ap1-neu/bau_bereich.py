@@ -81,7 +81,7 @@ BEREICHE = {
         merksatz='„Code und Daten“, „Rechnen“, „Sicherheit und Datenschutz“, „Netzwerk“ und „Software und Betriebssystem“ sind neu gebaut und stehen deshalb vorn. Alle anderen Bereiche haben noch den alten Stand und kommen später dran.',
     ),
     'Projekt': dict(
-        id='AP1-15', titel='Projekt und Qualität', basis='5635e45702d601610b70eef856fce1267902b837', nach='AP1-14',
+        id='AP1-15', titel='Projekt und Qualität', basis='2a941d71876bb4c8d998ab68ae049e7bb216933f', nach='AP1-14',
         bloecke=[
             ('AP1-15-1', 'Projekt starten', 'Projekt, Ziele, Beteiligte und Risiken beschreiben, ein Vorgehensmodell wählen.', ['P1', 'P2']),
             ('AP1-15-2', 'Termine planen', 'Netzplan rechnen, Gantt-Diagramm und Projektstrukturplan lesen und ergänzen.', ['P3', 'P4']),

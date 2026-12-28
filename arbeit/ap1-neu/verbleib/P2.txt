@@ -1,0 +1,7 @@
+AP1-1-1-2-K1 -> K2
+AP1-1-1-2-K2 -> K2
+AP1-1-1-2-K3 -> K3
+AP1-1-1-2-K4 -> K3
+AP1-1-1-2-K6 -> K1
+AP1-1-1-2-K7 -> K1 + nachschlagen | K1 nennt diese Einteilung nur in einem Satz. Die Phasen nach DIN 69901 im Einzelnen waren in keiner der elf Prüfungen verlangt, und der AP1-Teil des Katalogs nennt als Beispiele nur Wasserfallmodell und Scrum.
+AP1-1-1-2-K8 -> K4

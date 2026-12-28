@@ -59,7 +59,7 @@ export function berechnen(r, raum = 'AP1') {
   felder.push(wegFeld(plan));
   return {
     titel: 'Netzplan vervollständigen',
-    sp: 'AP1-1-2-2',
+    sp: 'AP1-15-2-1',
     text: 'Vervollständige den Netzplan: Trage für die leeren Knoten FAZ, FEZ, SAZ, SEZ, Gesamtpuffer (GP) und freien Puffer (FP) ein. Gib danach die Projektdauer (in Tagen) und den kritischen Weg an.',
     plan,
     gegeben: [...gegeben],
@@ -113,7 +113,7 @@ export function aufbauen(r, raum = 'AP1') {
   const saetze = beschreibung(plan, r);
   return {
     titel: 'Netzplan aus einer Beschreibung',
-    sp: 'AP1-1-2-2',
+    sp: 'AP1-15-2-1',
     text: `Lies die Beschreibung und bestimme zu jedem Vorgang die direkten Vorgänger. Berechne dann die Projektdauer und gib den kritischen Weg an. (Skizziere den Netzplan dafür am besten auf Papier.)\n${saetze.map((s) => `- ${s}`).join('\n')}`,
     felder: [...plan.vorgaenge.filter((v) => v.vorgaenger.length).map(vorgaengerFeld), { id: 'dauer', label: 'Projektdauer', erwartet: plan.dauer, einheit: 'Tage' }, wegFeld(plan)],
     plan,
@@ -131,7 +131,7 @@ export function gantt(r) {
   if (art === 'eintragen') {
     return {
       titel: 'Balken ins Gantt-Diagramm eintragen',
-      sp: 'AP1-1-2-1',
+      sp: 'AP1-15-2-2',
       text: `Plane die Vorgänge so früh wie möglich ein (Tag 1 ist der erste Projekttag). In welchen Tagen liegt der Balken von **${v.id} „${v.name}"**? Wie lange dauert das Projekt?`,
       tabelle: vorgangsliste(plan),
       plan,
@@ -149,7 +149,7 @@ export function gantt(r) {
   const meilenstein = plan.vorgaenge.at(-1);
   return {
     titel: 'Gantt-Diagramm lesen',
-    sp: 'AP1-1-2-1',
+    sp: 'AP1-15-2-2',
     text: `Lies aus dem Gantt-Diagramm ab (alle Vorgänge frühestmöglich eingeplant): Wie lange dauert das Projekt, welche Vorgänge laufen an **Tag ${tag}**, und an welchem Tag beginnt „${meilenstein.name}"?`,
     plan,
     gantt: {},
@@ -208,7 +208,7 @@ export function psp(r) {
   const pakete = r.mische(teile.flatMap((t) => p.teile[t].map((a) => ({ a, t })))).slice(0, 6);
   return {
     titel: 'Projektstrukturplan',
-    sp: 'AP1-1-2-1',
+    sp: 'AP1-15-2-2',
     text: `Projekt **${p.projekt}**: Ordne jedes Arbeitspaket der passenden Teilaufgabe im Projektstrukturplan zu.`,
     psp: { projekt: p.projekt, teile: p.teile },
     felder: pakete.map(({ a, t }, i) => ({ id: `p${i}`, label: a, typ: 'auswahl', erwartet: t, optionen: teile })),

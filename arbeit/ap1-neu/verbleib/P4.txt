@@ -1,0 +1,15 @@
+AP1-1-2-1-K1 -> K1
+AP1-1-2-1-K2 -> K2
+AP1-1-2-1-K3 -> K3
+AP1-1-2-1-K4 -> K4 + K1
+AP1-1-2-1-K5 -> K4
+AP1-1-2-1-K6 -> K4
+AP1-1-2-1-K7 -> nachschlagen | Die drei Gliederungsarten waren in keiner der elf Prüfungen verlangt. Der Katalog nennt nur den Strukturplan, nicht seine Gliederungsarten.
+AP1-1-2-3-K1 -> K5
+AP1-1-2-3-K2 -> K6
+AP1-1-2-3-K3 -> K6
+AP1-1-2-3-K4 -> K6
+AP1-1-2-3-K5 -> P3-K6
+AP1-1-2-3-K6 -> R1-K3
+AP1-1-2-3-K7 -> K3
+AP1-1-2-3-K8 -> K3 + nachschlagen | Wie du den spätesten Start findest, steht kurz in K3. Der ausführliche Weg über SEZ und SAZ und der negative Puffer waren in keiner der elf Prüfungen verlangt, der Katalog nennt nur „fristgerechte Terminierung“.

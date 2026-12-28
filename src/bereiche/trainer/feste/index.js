@@ -9,5 +9,6 @@ import { RECHNEN } from './rechnen/index.js';
 import { SICHERHEIT } from './sicherheit/index.js';
 import { NETZWERK } from './netzwerk/index.js';
 import { SOFTWARE } from './software/index.js';
+import { PROJEKT } from './projekt/index.js';
 
-export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK, ...SOFTWARE };
+export const FESTE = { pruefungsnah, erklaeren, sprachen, datenbank, ...RECHNEN, ...SICHERHEIT, ...NETZWERK, ...SOFTWARE, ...PROJEKT };

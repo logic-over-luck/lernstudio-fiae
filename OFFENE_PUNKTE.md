@@ -64,7 +64,7 @@ Protokoll lässt sich nichts vergleichen. Modell und Stufe gleich lassen (Opus 5
 
 ## 6. Umbau der AP1: Die fertigen Bereiche werden erprobt (Branch `ap1-neu`)
 
-Die übrigen vier Bereiche (23 Themen, `arbeit/ap1-neu/soll.txt`) gibt Sebastian einzeln in Auftrag, je Chat einen. Ablauf und
+Die übrigen drei Bereiche (17 Themen, `arbeit/ap1-neu/soll.txt`) gibt Sebastian einzeln in Auftrag, je Chat einen. Ablauf und
 Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Lernen beobachten:
 
 - **Umfang:** Fehlt in einer Übung oder KI-Sitzung etwas, das der Stoff nicht erklärt? Dann Thema und Aussage notieren.
@@ -74,5 +74,5 @@ Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Le
   nach Thema zwei Wochen bis viereinhalb Monate („Kosten rechnen“, neun Aussagen). Deshalb liegen höchstens 21 Tage zwischen zwei Aufgaben,
   solange Nachweise fehlen (`STUFE_BIS_NACHWEIS` in `regeln.js`). Wer schneller will, startet in der Übersicht „Aufgaben“ selbst eine.
 - **KI-Zeilen:** Gibt die KI am Ende wirklich je Aussage eine Zeile aus, und wie streng ist sie bei „wackelt“?
-- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 36 neuen Lernprompts.
-- **Buchstellen** der 36 Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.
+- **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 42 neuen Lernprompts.
+- **Buchstellen** der 42 Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.

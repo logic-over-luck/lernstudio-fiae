@@ -26,7 +26,7 @@ const mitFest = ['AP1', 'PB1', 'PB2', 'WISO'].filter((r) => alle.some((s) => s.r
 const ohneFest = ['PB1', 'PB2', 'WISO'].filter((r) => !mitFest.includes(r));
 
 test('Jeder Stichpunkt eines Raums mit festen Prompts hat genau seinen Prompt, Wort für Wort wie die Datei', () => {
-  assert.equal(ap1.length, 86);
+  assert.equal(ap1.length, 80);
   assert.ok(mitFest.includes('AP1'));
   for (const r of mitFest) {
     for (const sp of alle.filter((s) => s.raum === r)) {
@@ -50,7 +50,7 @@ test('Kopf des festen Prompts nennt den richtigen Prüfungsteil', () => {
 });
 
 test('Eigene Notiz wird angehängt, der feste Prompt bleibt davor unverändert', () => {
-  const sp = index.sp.get('AP1-1-1-1');
+  const sp = index.sp.get('PB1-1-1-1');
   const text = promptStichpunkt(sp, index, stand([], { [sp.id]: 'Meine Eselsbrücke' }));
   assert.ok(text.startsWith(festerPrompt(sp, index).trimEnd()));
   assert.ok(text.endsWith('## Meine eigene Notiz dazu\n\nMeine Eselsbrücke\n'));
@@ -68,7 +68,7 @@ test('Abgehakter Stichpunkt mit festem Prompt: Wiederholung mit Stoff und Lehrno
       assert.equal(text.includes('gebunden wie in der Prüfung'), r === 'WISO', sp.id);
     }
   }
-  const sp = index.sp.get('AP1-1-1-1');
+  const sp = index.sp.get('PB1-1-1-1');
   assert.ok(promptStichpunkt(sp, index, stand([sp.id], { [sp.id]: 'Meine Eselsbrücke' })).endsWith('## Meine eigene Notiz dazu\n\nMeine Eselsbrücke\n'));
 });
 
@@ -110,7 +110,7 @@ test('Block in AP1: fester Prompt des nächsten offenen Stichpunkts, alles abgeh
 });
 
 test('Wiederholung: Die Zahl der Aufgaben wächst mit der Zahl der Stichpunkte, Urteil nur nach zwei Aufgaben je Stichpunkt', () => {
-  const einzeln = promptStichpunkt(index.sp.get('AP1-1-1-1'), index, stand(['AP1-1-1-1']));
+  const einzeln = promptStichpunkt(index.sp.get('PB1-1-1-1'), index, stand(['PB1-1-1-1']));
   assert.ok(einzeln.includes('- Nach etwa 5 Aufgaben wertest du aus, was sitzt und was wackelt.'));
   assert.ok(einzeln.includes('- Zum Schluss schreibst du entweder „✅ Sitzt noch:'));
   assert.ok(!einzeln.includes('mindestens zwei Aufgaben'));

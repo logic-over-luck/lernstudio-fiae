@@ -28,15 +28,15 @@ test('Datumsrechnung auf Tagesebene, auch über die Zeitumstellung', () => {
   assert.equal(tagVon(datumAusTag('2026-02-28')), '2026-02-28');
 });
 
-test('Inhalt: 4 Räume, 73 Blöcke, 255 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
+test('Inhalt: 4 Räume, 72 Blöcke, 249 Stichpunkte, jede Karte gehört zu einem Stichpunkt', () => {
   assert.equal(index.raeume.size, 4);
-  assert.equal(index.bloecke.size, 73);
-  assert.equal(index.sp.size, 255);
+  assert.equal(index.bloecke.size, 72);
+  assert.equal(index.sp.size, 249);
   for (const k of index.karten.values()) assert.ok(index.sp.has(k.sp), k.id);
 });
 
 test('Stichpunkt abhaken, Block wird erst mit allen Stichpunkten erledigt', () => {
-  const b = index.bloecke.get('AP1-1-2');
+  const b = index.bloecke.get('AP1-15-2');
   const ev = b.sp.slice(0, -1).map((id, i) => ({ t: T0 + i, e: 'sp', id, an: true }));
   let s = ableiten(ev, index, heute);
   assert.equal(blockZustand(s, b).fertig, false);
@@ -49,7 +49,7 @@ test('Stichpunkt abhaken, Block wird erst mit allen Stichpunkten erledigt', () =
 });
 
 test('Offene Karten: Abhak-Reihenfolge, bewertete fallen heraus, Wieder-Öffnen behält den Stand', () => {
-  const [a, b] = ['AP1-12-1-1', 'AP1-1-1-1'];
+  const [a, b] = ['AP1-12-1-1', 'AP1-15-1-1'];
   const kA = index.kartenJeSp.get(a);
   const kB = index.kartenJeSp.get(b);
   assert.deepEqual(offeneKarten(ableiten([], index, heute), index, 'AP1'), []);
@@ -131,7 +131,7 @@ test('Problemkarten und gleiche Punkte für jede Kartenantwort', () => {
 });
 
 test('XP: Abwählen nimmt die Punkte wieder weg, auch den Block-Bonus', () => {
-  const id = 'AP1-1-1-1';
+  const id = 'AP1-15-1-1';
   let s = ableiten([{ t: T0, e: 'sp', id, an: true }, { t: T0 + 1, e: 'sp', id, an: false }], index, heute);
   assert.equal(s.xp, 0);
   s = ableiten([{ t: T0, e: 'sp', id, an: true }, { t: T0 + 1, e: 'sp', id, an: false }, { t: T0 + 2, e: 'sp', id, an: true }], index, heute);
@@ -254,13 +254,13 @@ test('Heute im Fokus: AP1 folgt genau der Lernreihenfolge, auch wenn Blöcke ang
 test('Tempo bis zur Prüfung', () => {
   const s = ableiten([{ t: T0, e: 'termin', r: 'AP1', d: tagPlus(heute, 70) }], index, heute);
   const t = tempo(s, index, 'AP1');
-  assert.equal(t.offen, 86);
-  assert.equal(t.jeWoche, 9);
+  assert.equal(t.offen, 80);
+  assert.equal(t.jeWoche, 8);
 });
 
 test('Sicherung: erstellen, lesen, Versionsprüfung, Zusammenführen', () => {
   const ev = [
-    { t: T0, e: 'sp', id: 'AP1-1-1-1', an: true },
+    { t: T0, e: 'sp', id: 'AP1-15-1-1', an: true },
     { t: T0 + 1, e: 'karte', id: 'x', n: 2 },
   ];
   const text = JSON.stringify(sicherungErstellen(ev, new Date(T0)));

@@ -1,5 +1,5 @@
 Ich bereite mich auf die IHK-Abschlussprüfung Teil 1 (AP1) „Einrichten eines IT-gestützten Arbeitsplatzes“ vor (Umschulung Fachinformatiker Anwendungsentwicklung).
-Thema: Projektmanagement und Qualität › Serviceanfragen und Störungen › Fehler- und Störungsmanagement, Kundenkommunikation im Service
+Thema: Service und Übergabe › Serviceanfragen und Störungen › Fehler- und Störungsmanagement, Kundenkommunikation im Service
 
 ## So läuft unsere Sitzung
 

@@ -93,7 +93,41 @@ test('Netzplan-Pfeile: rechtwinklig, von Vorgänger rechts zu Nachfolger links, 
         [x, y] = [nx, ny];
       }
       assert.equal(x, xy(p.nach).x - 2, `${s} ${p.von}->${p.nach}: Ende`);
-      assert.equal(y, xy(p.nach).y + G.KH / 2);
+      assert.ok(Math.abs(y - (xy(p.nach).y + G.KH / 2)) <= 39, `${s} ${p.von}->${p.nach}: geht am Knoten vorbei`);
     }
+  }
+});
+
+test('Netzplan-Pfeile sind eindeutig: Fremde Linien kreuzen sich höchstens, sie liegen nie übereinander und stoßen nie aneinander', () => {
+  const G = { KB: 176, KH: 112, AX: 80, AY: 32 };
+  const strecken = (d) => {
+    const s = [];
+    let x, y;
+    for (const t of d.match(/[MHV][^MHV]*/g)) {
+      const w = t.slice(1).trim().split(/\s+/).map(Number);
+      if (t[0] === 'M') [x, y] = w;
+      else {
+        const [nx, ny] = t[0] === 'H' ? [w[0], y] : [x, w[0]];
+        if (nx !== x || ny !== y) s.push({ x1: Math.min(x, nx), x2: Math.max(x, nx), y1: Math.min(y, ny), y2: Math.max(y, ny), waag: ny === y });
+        [x, y] = [nx, ny];
+      }
+    }
+    return s;
+  };
+  const beruehrt = (a, b) => {
+    if (a.x1 > b.x2 + 3 || b.x1 > a.x2 + 3 || a.y1 > b.y2 + 3 || b.y1 > a.y2 + 3) return false;
+    if (a.waag === b.waag) return true;
+    const [h, v] = a.waag ? [a, b] : [b, a];
+    return !(v.x1 > h.x1 + 3 && v.x1 < h.x2 - 3 && h.y1 > v.y1 + 3 && h.y1 < v.y2 - 3); // reine Kreuzung ist erlaubt
+  };
+  for (let s = 1; s <= 600; s++) {
+    const pf = pfeile(anordnen(erzeuge(zufall(s), { min: 6, max: 10 }).vorgaenge), G).map((p) => ({ ...p, s: strecken(p.d) }));
+    const gibtEs = new Set(pf.map((p) => p.von + p.nach));
+    for (const a of pf)
+      for (const b of pf) {
+        if (a.von >= b.von || a.nach === b.nach) continue;
+        if (gibtEs.has(a.von + b.nach) && gibtEs.has(b.von + a.nach)) continue; // beide führen zu beiden: gemeinsame Linie ist richtig
+        assert.ok(!a.s.some((x) => b.s.some((y) => beruehrt(x, y))), `${s}: ${a.von}->${a.nach} und ${b.von}->${b.nach}`);
+      }
   }
 });

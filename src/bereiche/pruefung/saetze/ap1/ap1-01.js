@@ -330,7 +330,7 @@ export default {
         {
           nr: 'db',
           punkte: 2,
-          sp: ['AP1-12-3-1', 'AP1-1-5-3'],
+          sp: ['AP1-12-3-1', 'AP1-15-3-2'],
           text: 'Nach der Einrichtung prüfen Sie einen Arbeitsplatz anhand eines Testprotokolls. Laut Datenblatt stellt das neue NAS für die Mandantendaten eine Freigabe mit einer nutzbaren Kapazität von 8 TB bereit.\n\nBegründen Sie die Abweichung bei Testfall T2.',
           vorgaben: [
             {
@@ -374,7 +374,7 @@ export default {
         {
           nr: 'f',
           punkte: 3,
-          sp: ['AP1-1-5-3'],
+          sp: ['AP1-15-3-2'],
           text: 'Das Testprotokoll aus db) enthält bisher nur die Testfälle T1 bis T3. Nennen Sie drei weitere Testfälle, die bei der Abnahme eines Kanzlei-Arbeitsplatzes geprüft werden sollten.',
           antwort: { art: 'text', zeilen: 4 },
           loesung: [
@@ -591,7 +591,7 @@ export default {
         {
           nr: 'b',
           punkte: 4,
-          sp: ['AP1-1-1-1'],
+          sp: ['AP1-15-1-1'],
           text: 'Im Projektauftrag steht folgendes Ziel:\n\n„Mit der neuen Raumbuchung sollen Doppelbuchungen möglichst bald seltener vorkommen und alle sollen zufriedener sein.“\n\nNennen Sie zwei SMART-Kriterien, die dieses Ziel nicht erfüllt, mit kurzer Begründung. Formulieren Sie das Ziel anschließend so um, dass es die SMART-Kriterien erfüllt.',
           antwort: { art: 'text', zeilen: 6 },
           loesung: [
