@@ -130,4 +130,13 @@ Vorlage für PB1, PB2 und WiSo.
 - Homeoffice, wirtschaftliche Folgen und Imageschaden (`AP1-2-4-1-K6`, `-K7`, `AP1-3-3-3-K7`) sind aus dem Nachschlagewerk zurück (T2)
 - T1 hat keine eigene Prüfungsaufgabe und deshalb keine Punkte
 
+**Nachtrag vom 28.12.2026: gestrichene Aussagen noch einmal geprüft**
+
+- Alle 72 Einträge im Nachschlagewerk, zu denen der Katalog wenigstens ein Stichwort nennt, einzeln mit Katalog, Anhang, elf Prüfungen und
+  Stoff verglichen: 20 stehen im Kern schon im Stoff, 42 bleiben draußen, 10 sind zurück
+- Zurück als eigene Aussage: Rauten, `0..1` und `1..*` (`AP1-11-2-2-K6`), Pflichtangaben einer Rechnung (`AP1-12-2-1-K9`), Image oder Dateien
+  (`AP1-13-2-3-K7`). Zurück in `AP1-11-2-1-K1`: fremdes System als Akteur
+- Zurück als Satz: `switch`, UND vor ODER, maschinelles Lernen, Gliederung des Projektstrukturplans, Auftragsbestätigung
+- Diese Änderungen stehen nur in `inhalt/` und in den Übungen, nicht in den Quelltexten unter `themen/`
+
 Die Aufträge und Skripte nennen Pfade der Arbeitsumgebung (`/home/claude/arbeit`).

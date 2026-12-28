@@ -41,7 +41,7 @@ Du kannst aus einem Text Akteure und Anwendungsfälle ablesen, auf der richtigen
 
 Erklärung:
 Stell dem Text zwei Fragen: **Wer?** und **Was macht er mit dem System?**
-- **Akteur (wer):** Strichmännchen mit Namen, **außerhalb** des Rahmens. Das kann eine Person, eine Rolle oder eine Abteilung sein.
+- **Akteur (wer):** Strichmännchen mit Namen, **außerhalb** des Rahmens. Das kann eine Person, eine Rolle oder eine Abteilung sein, aber auch ein **anderes System**, das von außen mitarbeitet, z. B. das System der Bank, das die Karte prüft.
 - **Anwendungsfall (was):** Ellipse **im** Rahmen, am besten mit Ding und Verb, z. B. „Geld abheben“.
 - **Systemgrenze:** das Rechteck um alle Ellipsen, oft mit dem Namen des Systems.
 - **Verbindung:** durchgezogene Linie ohne Pfeil vom Akteur zu dem, was er tut.
@@ -91,7 +91,7 @@ Du kannst ein begonnenes Diagramm nach dem Text vollständig ergänzen und vor d
 Erklärung:
 1. Im Text markieren: Rollen, Tätigkeiten und Signalwörter (kann alles, immer, falls gewünscht).
 2. Fehlende Akteure neben den Rahmen zeichnen, bei Bedarf mit Generalisierung.
-3. Für jede Tätigkeit eine Ellipse in den Rahmen. Eine Linie zum Akteur bekommt nur, was er selbst startet.
+3. Für jede Tätigkeit eine Ellipse in den Rahmen. Eine Linie zu einem Menschen bekommt nur, was er selbst startet. Ein fremdes System bekommt eine Linie zu dem Fall, bei dem es mitarbeitet.
 4. «include» und «extend» einzeichnen und beschriften.
 5. Jeden Satz im Text abhaken. Prüf auch, was schon dasteht: In 2026H fehlte „Artikel suchen“ noch die Linie zum Benutzer.
 **Sind nur leere Ellipsen zu beschriften** wie in 2023H, lies die Linien: Eine Linie zum Akteur heißt, er tut das selbst. Ein «include»-Pfeil zeigt auf das, was immer dabei ist.
@@ -111,7 +111,7 @@ So wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei 
 **Kerngedanken:**
 - Die beiden gestrichelten Pfeile folgen derselben Regel: Der Pfeil geht von dem Fall aus, der den anderen braucht oder kennt. Bei include kennt der Hauptfall den eingebundenen. Bei extend kennt die Zugabe den Basisfall, der Basisfall kommt ohne sie aus.
 - Merksatz: include zeigt auf das, was immer mitläuft. extend zeigt auf das, was erweitert wird.
-- Das System selbst ist nie ein Akteur, es ist der Rahmen.
+- Das System selbst ist nie ein Akteur, es ist der Rahmen. Ein fremdes System, das mitarbeitet, kann einer sein. Man zeichnet es als Strichmännchen oder als Rechteck mit «actor». In den elf Prüfungen kam das noch nicht vor.
 - Eine Generalisierung gibt es auch zwischen Anwendungsfällen. Sie steht in der Notationshilfe zu 2026H, war aber nie zu zeichnen. Nur auf Nachfrage erwähnen.
 
 **So fragt die IHK:**
@@ -126,7 +126,7 @@ So wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei 
 - Einen Fall, den beide Akteure können, an beide speziellen Akteure hängen statt an den allgemeinen.
 - Jedes „kann“ für ein extend halten.
 - Den eingebundenen Fall mehrmals zeichnen.
-- Den eingebundenen oder den erweiternden Fall mit dem Akteur verbinden.
+- Den eingebundenen oder den erweiternden Fall mit dem Akteur verbinden, der den Hauptfall startet. Ein fremdes System, das dort mitarbeitet, darf eine Linie haben.
 - Einen Pfeil ohne «include» oder «extend» lassen.
 
 **Zeichnung bewerten:**

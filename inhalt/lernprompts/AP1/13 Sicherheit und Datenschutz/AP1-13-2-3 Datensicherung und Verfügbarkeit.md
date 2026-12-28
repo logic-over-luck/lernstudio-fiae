@@ -121,18 +121,33 @@ Ein NAS ist trotzdem nur **ein** Gerät an **einem** Ort. Seine Daten brauchen e
 Ein **SAN** (Storage Area Network) ist ein eigenes schnelles Netz nur für Speicher, typisch für Rechenzentren. Vorteile gegenüber einem NAS: **höhere Geschwindigkeit**, gut für **viele gleichzeitige Zugriffe**, **im laufenden Betrieb erweiterbar**, **zentral verwaltet**.
 Nach drei Vorteilen eines SAN fragte 2022H. Heute steht SAN im Katalog nur noch bei Teil 2, das NAS dagegen auch im Teil zur AP1.
 Typischer Fehler: ein NAS mit einer USB-Festplatte am PC verwechseln. Die ist nur da, solange dieser PC läuft.
+### K7 – Image oder einzelne Dateien sichern (Stufe 2 Verstehen)
+Du kannst eine Image-Sicherung von einer Sicherung einzelner Dateien unterscheiden und für einen Fall die passende wählen.
+
+Erklärung:
+Bei K1 ging es darum, **wie viel Neues** du sicherst. Hier geht es darum, **was** du sicherst:
+- **Dateien und Ordner:** nur ausgewählte Daten, z. B. der Ordner mit den Rechnungen. Das braucht wenig Platz, und eine einzelne Datei ist schnell zurückgeholt. Geht die Festplatte kaputt, musst du aber Betriebssystem und Programme neu installieren und einrichten.
+- **Image** (Abbild): der **ganze Datenträger**, also Betriebssystem, Programme, Einstellungen und Daten. Nach einem Ausfall spielst du das Image zurück, und der PC ist wieder auf dem Stand der Sicherung. Dafür braucht es viel Platz.
+Eine Vollsicherung ist nicht automatisch ein Image. Auch einen einzelnen Ordner kann man voll sichern, dann fehlen Betriebssystem und Programme.
+**Wählen:**
+- Ein PC soll nach einem Defekt schnell wieder laufen, mit allen Programmen → Image
+- Viele gleiche PCs sind einzurichten → ein fertiges Image auf alle übertragen
+- Dokumente, die sich jeden Tag ändern → Dateien
+Oft nimmt man beides: ab und zu ein Image, jeden Tag die Dateien.
+Gefragt war das in den elf Prüfungen noch nicht. Der Katalog nennt nur allgemein „Backup-Verfahren“.
+Typischer Fehler: glauben, mit den Dateien seien auch die Programme gesichert.
 
 ## Lehrnotiz: Datensicherung und Verfügbarkeit
 
 **Hinweis aus dem Lernplan:** RAID gehört seit 2025 nur noch zu Teil 2 der Abschlussprüfung. Für die AP1 genügt der Begriff Redundanz.
 
 **Aufteilung:**
-- Sicherungsarten: K1, mit einem selbst gestellten Wochenplan üben
+- Sicherungsarten: K1, mit einem selbst gestellten Wochenplan üben, dann kurz K7
 - Gute und schlechte Sicherungen: K2, K3, K4 – K4 zuletzt, dort kommt alles zusammen
 - Danach ist eine Pause möglich
 - Verfügbarkeit: K5, K6, beides kurz
 
-**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 12 Punkte: 2021H (K4 mit 4 Punkten), 2024F (K2 mit 3 Punkten) und 2022H (3 Punkte für Vorteile eines SAN, siehe K6, und 2 Punkte für das Zusammenzählen von Festplatten). Dazu 2026H mit 2 Punkten für K5 in einer Englischaufgabe. Noch nie gefragt: die Sicherungsarten (K1) und was ein NAS ist (K6), beides steht aber im Katalog. K3 ist eine Vermutung.
+**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 12 Punkte: 2021H (K4 mit 4 Punkten), 2024F (K2 mit 3 Punkten) und 2022H (3 Punkte für Vorteile eines SAN, siehe K6, und 2 Punkte für das Zusammenzählen von Festplatten). Dazu 2026H mit 2 Punkten für K5 in einer Englischaufgabe. Noch nie gefragt: die Sicherungsarten (K1), Image oder Dateien (K7) und was ein NAS ist (K6). Der Katalog nennt aber Backup-Verfahren und NAS. K3 ist eine Vermutung.
 
 **Kerngedanken:**
 - Eine Sicherung hilft gegen Verlust, weil sie einen älteren Stand hat und getrennt liegt. Redundanz hilft gegen Stillstand, weil sofort etwas anderes übernimmt. Man braucht beides.

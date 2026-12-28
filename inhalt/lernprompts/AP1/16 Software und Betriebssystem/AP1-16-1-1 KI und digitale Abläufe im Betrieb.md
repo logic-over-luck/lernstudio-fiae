@@ -60,7 +60,7 @@ Typischer Fehler: nur „besser“ oder „teuer“ schreiben. Sag, **was** bess
 Du kannst in einem Satz sagen, was KI ausmacht, und für einzelne Schritte eines Ablaufs beschreiben, wie KI dort hilft.
 
 Erklärung:
-**KI** (künstliche Intelligenz) in einem Satz: Gemeint ist heute meist Software, die **aus Daten lernt**, darin **Muster erkennt** und so neue Aufgaben löst.
+**KI** (künstliche Intelligenz) in einem Satz: Gemeint ist heute meist Software, die **aus Daten lernt**, darin **Muster erkennt** und so neue Aufgaben löst. Dieses Lernen aus Daten heißt **maschinelles Lernen**.
 Das kann sie in einem Ablauf tun:
 - **erfassen:** Angaben aus Anrufen oder E-Mails übernehmen, dabei übersetzen
 - **vorab fragen:** im Dialog rund um die Uhr klären, worum es geht

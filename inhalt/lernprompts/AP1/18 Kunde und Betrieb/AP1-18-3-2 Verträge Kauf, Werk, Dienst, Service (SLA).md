@@ -42,7 +42,7 @@ Du kannst erläutern und begründen, zu welchem Zeitpunkt ein Kaufvertrag zustan
 Erklärung:
 Ein Kaufvertrag entsteht, wenn beide dasselbe wollen und es zeigen. Dafür braucht es **zwei übereinstimmende Willenserklärungen**: einen **Antrag** und eine **Annahme**. Mit der Annahme gilt der Vertrag. Unterschreiben muss dafür in der Regel niemand.
 - **Verbindliches Angebot, dann Bestellung:** Das Angebot ist der Antrag, die Bestellung die Annahme.
-- **Bestellung ohne Angebot, dann Bestätigung:** Die Bestellung ist der Antrag, die Bestätigung die Annahme.
+- **Bestellung ohne Angebot, dann Auftragsbestätigung:** Die Bestellung ist der Antrag, die Auftragsbestätigung die Annahme.
 - **Bestellung ohne Angebot, dann gleich Lieferung:** Die Lieferung ist die Annahme, durch **schlüssiges Handeln**.
 Preisliste, Webshop oder „freibleibendes“ Angebot sind noch kein Antrag. Bestellt der Käufer anders als angeboten, ist das ein neuer Antrag.
 Den dritten Fall gab es in 2024F: 1 Punkt für den Tag der Lieferung, 1 für die Begründung mit Antrag und Annahme.

@@ -76,6 +76,7 @@ Schreib unter jeden Teil einzeln wahr oder falsch. Dann verknüpfst du:
 Beispiel mit menge = 5 und stammkunde = wahr:
 - `menge > 9 UND stammkunde` → falsch UND wahr → **falsch**
 - `menge > 9 ODER stammkunde` → falsch ODER wahr → **wahr**
+Stehen UND und ODER ohne Klammern in **einer** Bedingung, verknüpfst du **zuerst UND**, dann ODER, so wie Mal vor Plus. Mit gutschein = falsch: `stammkunde ODER menge > 9 UND gutschein` → wahr ODER (falsch UND falsch) → **wahr**. Gefragt war das noch nicht.
 `stammkunde` steht hier ohne Vergleich, denn die Variable ist selbst schon wahr oder falsch. `Wenn stammkunde` heißt: wenn stammkunde wahr ist.
 Beim UND müssen beide Teile **im selben Durchlauf** stimmen. In 2024H stand die gesuchte Raumnummer zwar in der Tabelle, aber nur bei anderen Mitarbeitern. Also war das UND nie wahr.
 
@@ -140,7 +141,7 @@ Der Ablauf ist überall gleich, nur die Zeichen sind anders. Frag zuerst: Woran 
 `for (int i = 0; i < a.Length; i++)` hat drei Teile: Start bei 0, weiter solange i kleiner als die Anzahl ist, nach jedem Durchlauf i um 1 erhöhen. Bei 5 Werten läuft i von 0 bis 4.
 Steht hinter `if (…)` keine Klammer `{`, gehört nur die **eine** nächste Anweisung dazu. So war es in 2026H.
 In C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und wird nicht ausgeführt. In Python beginnt ein Kommentar mit `#`. Dort ist `//` eine Division ohne Nachkommastellen: `17 // 5` ist 3.
-**Zur Sicherheit** (musstest du bisher in keiner Prüfung auswerten, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2.
+**Zur Sicherheit** (musstest du bisher in keiner Prüfung auswerten, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2. `switch (x)` vergleicht `x` mit mehreren Werten. Weiter geht es bei dem `case`, der passt, bis zum `break`. Passt keiner, läuft `default`.
 
 ## Lehrnotiz: Code lesen: Schreibtischtest
 
@@ -159,7 +160,7 @@ In C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und w
 - Ein zweidimensionales Array liest man in zwei Zügen: erst die Zeile holen, dann darin die Spalte.
 - `p["gewicht"]` und `p.gewicht` sind im Pseudocode gleichwertig. In echtem Python geht bei einem Dictionary nur die Klammer; das ist für die AP1 nicht wichtig.
 - Schleifenarten, Fehlerarten und die Frage, bei welchen Daten ein Code abbricht, gehören zum Thema „Code erklären, Fehler finden, Pseudocode schreiben“.
-- Mussten bisher in keiner der elf Prüfungen ausgewertet werden: Modulo `%`, ungleich, NICHT, Kurzformen wie `+=`. Dazu steht in K8 nur eine Zeile, mehr als eine kurze Aufgabe braucht es nicht. `range` in Python steht nur im Nachschlagewerk.
+- Mussten bisher in keiner der elf Prüfungen ausgewertet werden: Modulo `%`, ungleich, NICHT, Kurzformen wie `+=`, `switch` und UND vor ODER in einer Bedingung. Dazu stehen in K8 und K3 nur ein, zwei Sätze, mehr als eine kurze Aufgabe braucht es nicht. `range` in Python steht nur im Nachschlagewerk.
 
 **So fragt die IHK:**
 - Operatoren: berechnen, angeben, ermitteln und begründen, Schreibtischtest durchführen. Der Code ist immer abgedruckt, die Werte auch. Verlangt ist fast immer nur das Ergebnis.

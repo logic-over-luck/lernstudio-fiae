@@ -456,7 +456,7 @@
               "beleg:2026H-A3-ba"
             ],
             "vorgegeben": null,
-            "erklaerung": "Schreib unter jeden Teil einzeln wahr oder falsch. Dann verknüpfst du:\n- **UND** ist nur wahr, wenn **beide** Teile wahr sind.\n- **ODER** ist wahr, wenn **mindestens ein** Teil wahr ist.\nBeispiel mit menge = 5 und stammkunde = wahr:\n- `menge > 9 UND stammkunde` → falsch UND wahr → **falsch**\n- `menge > 9 ODER stammkunde` → falsch ODER wahr → **wahr**\n`stammkunde` steht hier ohne Vergleich, denn die Variable ist selbst schon wahr oder falsch. `Wenn stammkunde` heißt: wenn stammkunde wahr ist.\nBeim UND müssen beide Teile **im selben Durchlauf** stimmen. In 2024H stand die gesuchte Raumnummer zwar in der Tabelle, aber nur bei anderen Mitarbeitern. Also war das UND nie wahr.",
+            "erklaerung": "Schreib unter jeden Teil einzeln wahr oder falsch. Dann verknüpfst du:\n- **UND** ist nur wahr, wenn **beide** Teile wahr sind.\n- **ODER** ist wahr, wenn **mindestens ein** Teil wahr ist.\nBeispiel mit menge = 5 und stammkunde = wahr:\n- `menge > 9 UND stammkunde` → falsch UND wahr → **falsch**\n- `menge > 9 ODER stammkunde` → falsch ODER wahr → **wahr**\nStehen UND und ODER ohne Klammern in **einer** Bedingung, verknüpfst du **zuerst UND**, dann ODER, so wie Mal vor Plus. Mit gutschein = falsch: `stammkunde ODER menge > 9 UND gutschein` → wahr ODER (falsch UND falsch) → **wahr**. Gefragt war das noch nicht.\n`stammkunde` steht hier ohne Vergleich, denn die Variable ist selbst schon wahr oder falsch. `Wenn stammkunde` heißt: wenn stammkunde wahr ist.\nBeim UND müssen beide Teile **im selben Durchlauf** stimmen. In 2024H stand die gesuchte Raumnummer zwar in der Tabelle, aber nur bei anderen Mitarbeitern. Also war das UND nie wahr.",
             "karten": 1,
             "neu": null
           },
@@ -527,7 +527,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Der Ablauf ist überall gleich, nur die Zeichen sind anders. Frag zuerst: Woran sehe ich, was zusammengehört?\n- **Python:** nur an der **Einrückung**. `def` beginnt eine Funktion.\n- **C-artig** (C#, Java): an `{ }`. Vor den Namen steht der Datentyp: `int` ganze Zahl, `double` Kommazahl, `string` Text, `bool` wahr oder falsch, `int[]` Array. In Java heißt es `String` statt `string` und `boolean` statt `bool`. `==` heißt gleich, `&&` UND, `||` ODER.\n- **Pseudocode** (deutsch oder englisch): an der Einrückung, oft zusätzlich an einem Ende-Wort wie `END IF` oder `Ende Für`. In 2025H gab es kein `END IF`, da zählte nur die Einrückung.\n`for (int i = 0; i < a.Length; i++)` hat drei Teile: Start bei 0, weiter solange i kleiner als die Anzahl ist, nach jedem Durchlauf i um 1 erhöhen. Bei 5 Werten läuft i von 0 bis 4.\nSteht hinter `if (…)` keine Klammer `{`, gehört nur die **eine** nächste Anweisung dazu. So war es in 2026H.\nIn C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und wird nicht ausgeführt. In Python beginnt ein Kommentar mit `#`. Dort ist `//` eine Division ohne Nachkommastellen: `17 // 5` ist 3.\n**Zur Sicherheit** (musstest du bisher in keiner Prüfung auswerten, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2.",
+            "erklaerung": "Der Ablauf ist überall gleich, nur die Zeichen sind anders. Frag zuerst: Woran sehe ich, was zusammengehört?\n- **Python:** nur an der **Einrückung**. `def` beginnt eine Funktion.\n- **C-artig** (C#, Java): an `{ }`. Vor den Namen steht der Datentyp: `int` ganze Zahl, `double` Kommazahl, `string` Text, `bool` wahr oder falsch, `int[]` Array. In Java heißt es `String` statt `string` und `boolean` statt `bool`. `==` heißt gleich, `&&` UND, `||` ODER.\n- **Pseudocode** (deutsch oder englisch): an der Einrückung, oft zusätzlich an einem Ende-Wort wie `END IF` oder `Ende Für`. In 2025H gab es kein `END IF`, da zählte nur die Einrückung.\n`for (int i = 0; i < a.Length; i++)` hat drei Teile: Start bei 0, weiter solange i kleiner als die Anzahl ist, nach jedem Durchlauf i um 1 erhöhen. Bei 5 Werten läuft i von 0 bis 4.\nSteht hinter `if (…)` keine Klammer `{`, gehört nur die **eine** nächste Anweisung dazu. So war es in 2026H.\nIn C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und wird nicht ausgeführt. In Python beginnt ein Kommentar mit `#`. Dort ist `//` eine Division ohne Nachkommastellen: `17 // 5` ist 3.\n**Zur Sicherheit** (musstest du bisher in keiner Prüfung auswerten, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2. `switch (x)` vergleicht `x` mit mehreren Werten. Weiter geht es bei dem `case`, der passt, bis zum `break`. Passt keiner, läuft `default`.",
             "karten": 3,
             "neu": null
           }
@@ -1032,8 +1032,8 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Stell dem Text zwei Fragen: **Wer?** und **Was macht er mit dem System?**\n- **Akteur (wer):** Strichmännchen mit Namen, **außerhalb** des Rahmens. Das kann eine Person, eine Rolle oder eine Abteilung sein.\n- **Anwendungsfall (was):** Ellipse **im** Rahmen, am besten mit Ding und Verb, z. B. „Geld abheben“.\n- **Systemgrenze:** das Rechteck um alle Ellipsen, oft mit dem Namen des Systems.\n- **Verbindung:** durchgezogene Linie ohne Pfeil vom Akteur zu dem, was er tut.\nBeispiel Geldautomat: „Kunden heben Geld ab.“ → Akteur Kunde, Linie, Ellipse „Geld abheben“.\nAuch kurze Namen gelten: Die Lösung zu 2023H schreibt „Priorisierung“ und „Rückmeldung“.\nTypischer Fehler: zwei Ellipsen mit einer einfachen Linie verbinden. Das Diagramm zeigt keine Reihenfolge. Zwischen Ellipsen gibt es nur Pfeile mit eigener Bedeutung, die kommen gleich.",
-            "karten": 1,
+            "erklaerung": "Stell dem Text zwei Fragen: **Wer?** und **Was macht er mit dem System?**\n- **Akteur (wer):** Strichmännchen mit Namen, **außerhalb** des Rahmens. Das kann eine Person, eine Rolle oder eine Abteilung sein, aber auch ein **anderes System**, das von außen mitarbeitet, z. B. das System der Bank, das die Karte prüft.\n- **Anwendungsfall (was):** Ellipse **im** Rahmen, am besten mit Ding und Verb, z. B. „Geld abheben“.\n- **Systemgrenze:** das Rechteck um alle Ellipsen, oft mit dem Namen des Systems.\n- **Verbindung:** durchgezogene Linie ohne Pfeil vom Akteur zu dem, was er tut.\nBeispiel Geldautomat: „Kunden heben Geld ab.“ → Akteur Kunde, Linie, Ellipse „Geld abheben“.\nAuch kurze Namen gelten: Die Lösung zu 2023H schreibt „Priorisierung“ und „Rückmeldung“.\nTypischer Fehler: zwei Ellipsen mit einer einfachen Linie verbinden. Das Diagramm zeigt keine Reihenfolge. Zwischen Ellipsen gibt es nur Pfeile mit eigener Bedeutung, die kommen gleich.",
+            "karten": 2,
             "neu": null
           },
           {
@@ -1088,7 +1088,7 @@
               "beleg:2023H-A1-a"
             ],
             "vorgegeben": null,
-            "erklaerung": "1. Im Text markieren: Rollen, Tätigkeiten und Signalwörter (kann alles, immer, falls gewünscht).\n2. Fehlende Akteure neben den Rahmen zeichnen, bei Bedarf mit Generalisierung.\n3. Für jede Tätigkeit eine Ellipse in den Rahmen. Eine Linie zum Akteur bekommt nur, was er selbst startet.\n4. «include» und «extend» einzeichnen und beschriften.\n5. Jeden Satz im Text abhaken. Prüf auch, was schon dasteht: In 2026H fehlte „Artikel suchen“ noch die Linie zum Benutzer.\n**Sind nur leere Ellipsen zu beschriften** wie in 2023H, lies die Linien: Eine Linie zum Akteur heißt, er tut das selbst. Ein «include»-Pfeil zeigt auf das, was immer dabei ist.\nÜbernimm die Wörter der Vorlage: Der Text in 2026H sagt „Besucher“, das Diagramm „Benutzer“. Gemeint ist dasselbe.\nSo wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei Anwendungsfälle je 0,5, drei «include» je 0,5.",
+            "erklaerung": "1. Im Text markieren: Rollen, Tätigkeiten und Signalwörter (kann alles, immer, falls gewünscht).\n2. Fehlende Akteure neben den Rahmen zeichnen, bei Bedarf mit Generalisierung.\n3. Für jede Tätigkeit eine Ellipse in den Rahmen. Eine Linie zu einem Menschen bekommt nur, was er selbst startet. Ein fremdes System bekommt eine Linie zu dem Fall, bei dem es mitarbeitet.\n4. «include» und «extend» einzeichnen und beschriften.\n5. Jeden Satz im Text abhaken. Prüf auch, was schon dasteht: In 2026H fehlte „Artikel suchen“ noch die Linie zum Benutzer.\n**Sind nur leere Ellipsen zu beschriften** wie in 2023H, lies die Linien: Eine Linie zum Akteur heißt, er tut das selbst. Ein «include»-Pfeil zeigt auf das, was immer dabei ist.\nÜbernimm die Wörter der Vorlage: Der Text in 2026H sagt „Besucher“, das Diagramm „Benutzer“. Gemeint ist dasselbe.\nSo wurde in 2024H gepunktet (5 Punkte): neuer Akteur 1, Generalisierung 1, drei Anwendungsfälle je 0,5, drei «include» je 0,5.",
             "karten": 0,
             "neu": null
           }
@@ -1133,6 +1133,10 @@
         [
           "AP1-11-2-2-K5",
           "Du kannst eine Linie zwischen zwei Klassen mit den Multiplizitäten 1 und * in beide Richtungen lesen."
+        ],
+        [
+          "AP1-11-2-2-K6",
+          "Du kannst im Klassendiagramm 0..1 und 1..* lesen und Aggregation und Komposition an der Raute unterscheiden."
         ]
       ],
       "gewicht": 1.6,
@@ -1230,6 +1234,19 @@
             "vorgegeben": null,
             "erklaerung": "Eine **Assoziation** ist eine durchgezogene Linie zwischen zwei Klassen. Sie sagt: Die beiden haben miteinander zu tun. An den Enden steht die **Multiplizität**, also wie viele es sind:\n- `1` = genau eins\n- `*` = beliebig viele, auch keins\nBeispiel: `Abteilung 1 —— * Mitarbeiter`. Beginne immer mit **einem** Ding und lies die Zahl am **anderen** Ende:\n- **Eine** Abteilung hat beliebig viele Mitarbeiter.\n- **Ein** Mitarbeiter gehört zu genau einer Abteilung.\nDie Zahl steht also bei dem, was gezählt wird. Das kennst du vielleicht vom ER-Modell: Dort heißt es Kardinalität, und statt `*` steht n.\nTypischer Fehler: die Zahl am eigenen Ende lesen. Dann hätte ein Mitarbeiter viele Abteilungen.",
             "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-11-2-2-K6",
+            "kurz": "Rauten, 0..1 und 1..* lesen",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.04.07",
+              "katalog:ANH.notationen"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Neben `1` und `*` gibt es noch zwei Angaben:\n- `0..1` = keins oder eins\n- `1..*` = mindestens eins\nManchmal steht auch `0..*` da. Das heißt dasselbe wie `*`.\nBeispiel: `Kunde 1 —— 1..* Adresse`. Ein Kunde hat mindestens eine Adresse.\nManchmal ist eine Klasse ein **Teil** von einer anderen. Dann sitzt eine **Raute** an der Linie, und zwar immer **am Ganzen**:\n- **Leere Raute = Aggregation:** Das Teil gibt es auch ohne das Ganze. Beispiel: Playlist und Lied. Löschst du die Playlist, ist das Lied noch da.\n- **Volle Raute = Komposition:** Das Teil gibt es nicht ohne das Ganze. Beispiel: Rechnung und Rechnungsposition. Löschst du die Rechnung, sind auch ihre Positionen weg.\n**Prüffrage:** Bleibt das Teil übrig, wenn das Ganze gelöscht wird? Ja → leere Raute. Nein → volle Raute.\nZwei weitere Linien aus dem Anhang des Katalogs musst du nur erkennen:\n- durchgezogen mit **offener Pfeilspitze:** Nur die Klasse am Anfang kennt die Klasse an der Spitze.\n- **gestrichelt** mit hohlem Dreieck: Die Klasse setzt eine **Schnittstelle** um («interface»). Das ist eine Liste von Methoden, die sie anbieten muss.\nGefragt war das alles in den elf Prüfungen noch nicht. In 2023F lag eine Übersicht bei, darin standen die Rauten und die beiden Linien, aber nicht `0..1` und `1..*`.\nTypischer Fehler: die Raute an das Teil setzen statt an das Ganze.",
+            "karten": 2,
             "neu": null
           }
         ],
@@ -2369,6 +2386,10 @@
         [
           "AP1-12-2-1-K8",
           "Du kannst Angaben nennen, die in einem GiroCode stecken, und Erleichterungen, die er beim Bezahlen bringt."
+        ],
+        [
+          "AP1-12-2-1-K9",
+          "Du kannst Pflichtangaben einer Rechnung nennen und prüfen, ob eine fehlt."
         ]
       ],
       "gewicht": 2.4,
@@ -2505,6 +2526,18 @@
             "vorgegeben": null,
             "erklaerung": "Der **GiroCode** ist ein QR-Code auf der Rechnung. Du scannst ihn mit der Banking-App, und die Überweisung ist schon ausgefüllt.\n**Darin steht alles, was zu einer Überweisung gehört:**\n- Empfänger\n- IBAN (und BIC)\n- Betrag\n- Verwendungszweck\n**Das bringt er:**\n- Du musst nichts abtippen.\n- Es gibt keine Tippfehler, z. B. in der IBAN.\n- Der Verkäufer kann die Zahlung leichter zuordnen, weil der Verwendungszweck stimmt.\nIn 2025H gab es für zwei Inhalte 2 Punkte und für zwei Erleichterungen noch einmal 2. Hier reichen Stichworte.\nTypischer Fehler: „Kontodaten“ schreiben. Sag genau, welche: Empfänger, IBAN. Die Kontonummer des Käufers steckt nicht darin.",
             "karten": 2,
+            "neu": null
+          },
+          {
+            "id": "AP1-12-2-1-K9",
+            "kurz": "Pflichtangaben einer Rechnung",
+            "stufe": 1,
+            "herkunft": [
+              "katalog:ANH.rechnung"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Eine Rechnung von Betrieb zu Betrieb muss bestimmte Angaben enthalten. Fehlt eine, kann der Käufer Probleme bekommen, wenn er sich die Umsatzsteuer vom Finanzamt zurückholen will. Merk dir vier Fragen:\n- **Wer?** Name und Anschrift von Verkäufer **und** Käufer, dazu **Steuernummer** oder Umsatzsteuer-ID des Verkäufers\n- **Welche Rechnung?** **Rechnungsdatum** und eine **fortlaufende Rechnungsnummer**\n- **Was und wann?** Menge und Art der Ware oder Leistung, dazu der **Zeitpunkt der Lieferung** oder Leistung\n- **Wie viel?** Nettobetrag, **Steuersatz** und **Steuerbetrag**, bei zwei Steuersätzen getrennt. Auch vereinbarte Abzüge wie Rabatt oder Skonto gehören dazu.\n**Keine** Pflicht sind z. B. IBAN, GiroCode, Telefonnummer und Unterschrift. Auf Rechnungen bis 250 € brutto genügen weniger Angaben.\nGefragt war das in den elf Prüfungen noch nicht. Im Anhang des Katalogs steht aber eine Musterrechnung, und in 2025H ging es fast eine ganze Aufgabe lang um eine Rechnung.\nTypischer Fehler: die Bankverbindung als Pflichtangabe nennen.",
+            "karten": 1,
             "neu": null
           }
         ],
@@ -4160,6 +4193,10 @@
         [
           "AP1-13-2-3-K6",
           "Du kannst erklären, was ein NAS ist und wie es die Verfügbarkeit verbessert, und Vorteile eines SAN gegenüber einem NAS nennen."
+        ],
+        [
+          "AP1-13-2-3-K7",
+          "Du kannst eine Image-Sicherung von einer Sicherung einzelner Dateien unterscheiden und für einen Fall die passende wählen."
         ]
       ],
       "gewicht": 2.2,
@@ -4274,6 +4311,18 @@
             ],
             "vorgegeben": null,
             "erklaerung": "Ein **NAS** (Network Attached Storage) ist ein **eigenes Speichergerät im Netzwerk**. Mehrere Benutzer greifen über das normale Firmennetz auf gemeinsame Ordner zu, jeder mit seinen Rechten.\nSo hilft es bei der Verfügbarkeit:\n- Die Dateien liegen zentral. Fällt ein einzelner PC aus, kommen alle anderen weiter an die Daten.\n- Die Arbeitsplätze können ihre Sicherungen dort ablegen.\n- Viele NAS haben mehrere Festplatten. Steht auf zweien dasselbe, bleiben die Daten beim Ausfall der einen erreichbar.\nEin NAS ist trotzdem nur **ein** Gerät an **einem** Ort. Seine Daten brauchen eine Sicherung woanders.\nEin **SAN** (Storage Area Network) ist ein eigenes schnelles Netz nur für Speicher, typisch für Rechenzentren. Vorteile gegenüber einem NAS: **höhere Geschwindigkeit**, gut für **viele gleichzeitige Zugriffe**, **im laufenden Betrieb erweiterbar**, **zentral verwaltet**.\nNach drei Vorteilen eines SAN fragte 2022H. Heute steht SAN im Katalog nur noch bei Teil 2, das NAS dagegen auch im Teil zur AP1.\nTypischer Fehler: ein NAS mit einer USB-Festplatte am PC verwechseln. Die ist nur da, solange dieser PC läuft.",
+            "karten": 1,
+            "neu": null
+          },
+          {
+            "id": "AP1-13-2-3-K7",
+            "kurz": "Image oder einzelne Dateien sichern",
+            "stufe": 2,
+            "herkunft": [
+              "katalog:AP1.06.04"
+            ],
+            "vorgegeben": null,
+            "erklaerung": "Bei K1 ging es darum, **wie viel Neues** du sicherst. Hier geht es darum, **was** du sicherst:\n- **Dateien und Ordner:** nur ausgewählte Daten, z. B. der Ordner mit den Rechnungen. Das braucht wenig Platz, und eine einzelne Datei ist schnell zurückgeholt. Geht die Festplatte kaputt, musst du aber Betriebssystem und Programme neu installieren und einrichten.\n- **Image** (Abbild): der **ganze Datenträger**, also Betriebssystem, Programme, Einstellungen und Daten. Nach einem Ausfall spielst du das Image zurück, und der PC ist wieder auf dem Stand der Sicherung. Dafür braucht es viel Platz.\nEine Vollsicherung ist nicht automatisch ein Image. Auch einen einzelnen Ordner kann man voll sichern, dann fehlen Betriebssystem und Programme.\n**Wählen:**\n- Ein PC soll nach einem Defekt schnell wieder laufen, mit allen Programmen → Image\n- Viele gleiche PCs sind einzurichten → ein fertiges Image auf alle übertragen\n- Dokumente, die sich jeden Tag ändern → Dateien\nOft nimmt man beides: ab und zu ein Image, jeden Tag die Dateien.\nGefragt war das in den elf Prüfungen noch nicht. Der Katalog nennt nur allgemein „Backup-Verfahren“.\nTypischer Fehler: glauben, mit den Dateien seien auch die Programme gesichert.",
             "karten": 1,
             "neu": null
           }
@@ -6254,7 +6303,7 @@
               "katalog:AP1.03.01"
             ],
             "vorgegeben": "der Ablauf",
-            "erklaerung": "**KI** (künstliche Intelligenz) in einem Satz: Gemeint ist heute meist Software, die **aus Daten lernt**, darin **Muster erkennt** und so neue Aufgaben löst.\nDas kann sie in einem Ablauf tun:\n- **erfassen:** Angaben aus Anrufen oder E-Mails übernehmen, dabei übersetzen\n- **vorab fragen:** im Dialog rund um die Uhr klären, worum es geht\n- **zuordnen:** Nachrichten zum richtigen Vorgang legen, passende freie Termine vorschlagen\n- **suchen und zusammenfassen:** lange Texte, ähnliche Fälle\n- **entwerfen:** Briefe in verständlicher Sprache\nSchreib zu jedem Schritt: **Was bekommt die KI, und was liefert sie?** Beispiel aus einer Kfz-Werkstatt: „Die KI liest aus der E-Mail Kennzeichen und Problem aus und legt damit den Auftrag an.“\nAuch wenn ein Fachmann berät, darf KI vorarbeiten, z. B. ähnliche Fälle suchen. **Entscheiden, freigeben und unterschreiben** bleibt beim Menschen, denn dafür muss jemand geradestehen.\nIn 2025F waren drei von fünf Schritten einer Kanzlei zu wählen, zusammen 6 Punkte.\nTypischer Fehler: nur „hier kann KI helfen“ schreiben, ohne zu sagen, was sie tut.",
+            "erklaerung": "**KI** (künstliche Intelligenz) in einem Satz: Gemeint ist heute meist Software, die **aus Daten lernt**, darin **Muster erkennt** und so neue Aufgaben löst. Dieses Lernen aus Daten heißt **maschinelles Lernen**.\nDas kann sie in einem Ablauf tun:\n- **erfassen:** Angaben aus Anrufen oder E-Mails übernehmen, dabei übersetzen\n- **vorab fragen:** im Dialog rund um die Uhr klären, worum es geht\n- **zuordnen:** Nachrichten zum richtigen Vorgang legen, passende freie Termine vorschlagen\n- **suchen und zusammenfassen:** lange Texte, ähnliche Fälle\n- **entwerfen:** Briefe in verständlicher Sprache\nSchreib zu jedem Schritt: **Was bekommt die KI, und was liefert sie?** Beispiel aus einer Kfz-Werkstatt: „Die KI liest aus der E-Mail Kennzeichen und Problem aus und legt damit den Auftrag an.“\nAuch wenn ein Fachmann berät, darf KI vorarbeiten, z. B. ähnliche Fälle suchen. **Entscheiden, freigeben und unterschreiben** bleibt beim Menschen, denn dafür muss jemand geradestehen.\nIn 2025F waren drei von fünf Schritten einer Kanzlei zu wählen, zusammen 6 Punkte.\nTypischer Fehler: nur „hier kann KI helfen“ schreiben, ohne zu sagen, was sie tut.",
             "karten": 2,
             "neu": null
           },
@@ -7577,7 +7626,7 @@
               "katalog:AP1.01.01"
             ],
             "vorgegeben": null,
-            "erklaerung": "Der **Projektstrukturplan (PSP)** sagt, **was** in einem Projekt zu tun ist. Er zerlegt es von oben nach unten, meist als Baum:\n1. **Projekt**\n2. **Teilaufgaben:** die großen Teile\n3. **Arbeitspakete:** die kleinsten Teile. Ein Arbeitspaket ist eine klar abgegrenzte Arbeit, für die jemand verantwortlich ist und deren Aufwand man schätzen kann.\nBeispiel „WLAN im Vereinsheim“:\n- 1 Planung: 1.1 Räume ausmessen, 1.2 Standorte festlegen\n- 2 Beschaffung: 2.1 Angebote vergleichen, 2.2 Access Points bestellen\n- 3 Einrichtung: 3.1 Access Points montieren, 3.2 Empfang testen\nDie Nummer zeigt, wohin ein Paket gehört: 2.1 gehört zu 2.\n**So ergänzt du:**\n- Fehlt ein Arbeitspaket, frag: Zu welcher Teilaufgabe passt es? Jedes steht genau einmal da.\n- Fehlt eine Teilaufgabe, such den Oberbegriff für die Pakete darunter.\nDer PSP enthält **keine Termine, keine Dauern und keine Reihenfolge**. Die kommen erst danach, im Gantt-Diagramm oder im Netzplan. Aus den Arbeitspaketen werden dort die Vorgänge.\nIn den elf Prüfungen war der PSP noch keine eigene Aufgabe. Im Katalog steht er neben Netzplan und Gantt-Diagramm.\nTypischer Fehler: Arbeitspakete zu grob fassen, z. B. „Technik“. Schreib eine Tätigkeit hin.",
+            "erklaerung": "Der **Projektstrukturplan (PSP)** sagt, **was** in einem Projekt zu tun ist. Er zerlegt es von oben nach unten, meist als Baum:\n1. **Projekt**\n2. **Teilaufgaben:** die großen Teile\n3. **Arbeitspakete:** die kleinsten Teile. Ein Arbeitspaket ist eine klar abgegrenzte Arbeit, für die jemand verantwortlich ist und deren Aufwand man schätzen kann.\nBeispiel „WLAN im Vereinsheim“:\n- 1 Planung: 1.1 Räume ausmessen, 1.2 Standorte festlegen\n- 2 Beschaffung: 2.1 Angebote vergleichen, 2.2 Access Points bestellen\n- 3 Einrichtung: 3.1 Access Points montieren, 3.2 Empfang testen\nDie Nummer zeigt, wohin ein Paket gehört: 2.1 gehört zu 2.\nDas Beispiel ist nach **Phasen** gegliedert, also nach Abschnitten des Projekts. Man kann auch nach **Tätigkeiten** gliedern, oft so, wie die Abteilungen arbeiten (Einkauf, Montage, Schulung), oder nach **Teilen des Ergebnisses** (Netzwerk, Arbeitsplätze, Drucker).\n**So ergänzt du:**\n- Fehlt ein Arbeitspaket, frag: Zu welcher Teilaufgabe passt es? Jedes steht genau einmal da.\n- Fehlt eine Teilaufgabe, such den Oberbegriff für die Pakete darunter.\nDer PSP enthält **keine Termine, keine Dauern und keine Reihenfolge**. Die kommen erst danach, im Gantt-Diagramm oder im Netzplan. Aus den Arbeitspaketen werden dort die Vorgänge.\nIn den elf Prüfungen war der PSP noch keine eigene Aufgabe. Im Katalog steht er neben Netzplan und Gantt-Diagramm.\nTypischer Fehler: Arbeitspakete zu grob fassen, z. B. „Technik“. Schreib eine Tätigkeit hin.",
             "karten": 2,
             "neu": null
           },
@@ -10068,7 +10117,7 @@
               "katalog:AP1.07.01"
             ],
             "vorgegeben": null,
-            "erklaerung": "Ein Kaufvertrag entsteht, wenn beide dasselbe wollen und es zeigen. Dafür braucht es **zwei übereinstimmende Willenserklärungen**: einen **Antrag** und eine **Annahme**. Mit der Annahme gilt der Vertrag. Unterschreiben muss dafür in der Regel niemand.\n- **Verbindliches Angebot, dann Bestellung:** Das Angebot ist der Antrag, die Bestellung die Annahme.\n- **Bestellung ohne Angebot, dann Bestätigung:** Die Bestellung ist der Antrag, die Bestätigung die Annahme.\n- **Bestellung ohne Angebot, dann gleich Lieferung:** Die Lieferung ist die Annahme, durch **schlüssiges Handeln**.\nPreisliste, Webshop oder „freibleibendes“ Angebot sind noch kein Antrag. Bestellt der Käufer anders als angeboten, ist das ein neuer Antrag.\nDen dritten Fall gab es in 2024F: 1 Punkt für den Tag der Lieferung, 1 für die Begründung mit Antrag und Annahme.\nTypischer Fehler: den Tag der Rechnung nehmen.",
+            "erklaerung": "Ein Kaufvertrag entsteht, wenn beide dasselbe wollen und es zeigen. Dafür braucht es **zwei übereinstimmende Willenserklärungen**: einen **Antrag** und eine **Annahme**. Mit der Annahme gilt der Vertrag. Unterschreiben muss dafür in der Regel niemand.\n- **Verbindliches Angebot, dann Bestellung:** Das Angebot ist der Antrag, die Bestellung die Annahme.\n- **Bestellung ohne Angebot, dann Auftragsbestätigung:** Die Bestellung ist der Antrag, die Auftragsbestätigung die Annahme.\n- **Bestellung ohne Angebot, dann gleich Lieferung:** Die Lieferung ist die Annahme, durch **schlüssiges Handeln**.\nPreisliste, Webshop oder „freibleibendes“ Angebot sind noch kein Antrag. Bestellt der Käufer anders als angeboten, ist das ein neuer Antrag.\nDen dritten Fall gab es in 2024F: 1 Punkt für den Tag der Lieferung, 1 für die Begründung mit Antrag und Annahme.\nTypischer Fehler: den Tag der Rechnung nehmen.",
             "karten": 2,
             "neu": null
           },
@@ -10957,6 +11006,13 @@
       "h": "- außerhalb: Akteure, als Strichmännchen\n- innerhalb: Anwendungsfälle, als Ellipsen"
     },
     {
+      "id": "AP1-11-2-1-K1-2",
+      "sp": "AP1-11-2-1",
+      "k": "AP1-11-2-1-K1",
+      "v": "Ein Webshop lässt Zahlungen vom System einer Bank prüfen. Ist dieses System im Anwendungsfalldiagramm des Webshops ein Akteur, und wo steht es?",
+      "h": "Ja. Ein fremdes System, das mitarbeitet, ist ein Akteur. Es steht außerhalb des Rahmens.\n\nNur der Webshop selbst ist kein Akteur, er ist der Rahmen."
+    },
+    {
       "id": "AP1-11-2-1-K2-1",
       "sp": "AP1-11-2-1",
       "k": "AP1-11-2-1-K2",
@@ -11025,6 +11081,20 @@
       "k": "AP1-11-2-2-K5",
       "v": "Im Klassendiagramm steht `Raum 1 —— * Fenster`. Lies die Linie in beide Richtungen.",
       "h": "- Ein Raum hat beliebig viele Fenster, auch keins.\n- Ein Fenster gehört zu genau einem Raum."
+    },
+    {
+      "id": "AP1-11-2-2-K6-1",
+      "sp": "AP1-11-2-2",
+      "k": "AP1-11-2-2-K6",
+      "v": "Was heißen im Klassendiagramm `0..1` und `1..*`?",
+      "h": "- `0..1`: keins oder eins\n- `1..*`: mindestens eins"
+    },
+    {
+      "id": "AP1-11-2-2-K6-2",
+      "sp": "AP1-11-2-2",
+      "k": "AP1-11-2-2-K6",
+      "v": "Im Klassendiagramm sitzt eine Raute an der Linie. Was heißt a) eine leere und b) eine volle Raute, und c) an welcher Klasse sitzt sie?",
+      "h": "- a) Aggregation: Das Teil gibt es auch ohne das Ganze.\n- b) Komposition: Das Teil gibt es nicht ohne das Ganze.\n- c) immer am Ganzen"
     },
     {
       "id": "AP1-11-2-3-K1-1",
@@ -11452,6 +11522,13 @@
       "k": "AP1-12-2-1-K8",
       "v": "Nenne zwei Erleichterungen, die ein GiroCode beim Bezahlen bringt.",
       "h": "Zwei davon:\n- kein Abtippen der Überweisungsdaten\n- keine Tippfehler\n- Der Verkäufer kann die Zahlung leichter zuordnen.\nAuch richtig: Das Bezahlen geht schneller."
+    },
+    {
+      "id": "AP1-12-2-1-K9-1",
+      "sp": "AP1-12-2-1",
+      "k": "AP1-12-2-1-K9",
+      "v": "Nenne fünf Pflichtangaben einer Rechnung.",
+      "h": "Fünf davon:\n- Name und Anschrift von Verkäufer und Käufer\n- Steuernummer oder Umsatzsteuer-ID des Verkäufers\n- Rechnungsdatum\n- fortlaufende Rechnungsnummer\n- Menge und Art der Ware oder Leistung\n- Zeitpunkt der Lieferung oder Leistung\n- Nettobetrag\n- Steuersatz und Steuerbetrag\n\nAuch richtig: vereinbarter Rabatt oder Skonto. Nicht richtig: IBAN, GiroCode, Unterschrift."
     },
     {
       "id": "AP1-12-2-2-K1-1",
@@ -12117,6 +12194,13 @@
       "k": "AP1-13-2-3-K6",
       "v": "Was ist ein NAS, und wofür wird es im Betrieb genutzt?",
       "h": "Network Attached Storage, ein eigenes Speichergerät im Netzwerk. Mehrere Benutzer greifen darüber auf gemeinsame Dateien zu, und Arbeitsplätze können ihre Sicherungen dort ablegen."
+    },
+    {
+      "id": "AP1-13-2-3-K7-1",
+      "sp": "AP1-13-2-3",
+      "k": "AP1-13-2-3-K7",
+      "v": "Was wird a) bei einer Image-Sicherung und b) bei einer Sicherung einzelner Dateien gesichert? Nenne je einen Vorteil.",
+      "h": "- a) der ganze Datenträger mit Betriebssystem, Programmen, Einstellungen und Daten. Vorteil: Nach einem Ausfall läuft der PC schnell wieder, ohne alles neu zu installieren.\n- b) nur ausgewählte Dateien und Ordner. Vorteil: braucht wenig Platz.\n\nAuch richtig bei b): Eine einzelne Datei ist schnell zurückgeholt."
     },
     {
       "id": "AP1-13-3-1-K1-1",
@@ -15087,14 +15171,14 @@
     "AP1-8-3-1-K4": "AP1-11-2-1-K3",
     "AP1-8-3-1-K5": "AP1-11-2-1-K4",
     "AP1-8-3-1-K6": "AP1-11-2-1-K1",
-    "AP1-8-3-1-K7": "AP1-11-2-1",
+    "AP1-8-3-1-K7": "AP1-11-2-1-K1",
     "AP1-8-3-2": "AP1-11-2-2",
     "AP1-8-3-2-K1": "AP1-11-2-2-K1",
     "AP1-8-3-2-K2": "AP1-11-2-2-K2",
     "AP1-8-3-2-K3": "AP1-11-2-2-K2",
-    "AP1-8-3-2-K4": "AP1-11-2-2-K5",
+    "AP1-8-3-2-K4": "AP1-11-2-2-K6",
     "AP1-8-3-2-K5": "AP1-11-2-2-K3",
-    "AP1-8-3-2-K6": "AP1-11-2-2",
+    "AP1-8-3-2-K6": "AP1-11-2-2-K6",
     "AP1-8-3-2-K7": "AP1-11-2-2-K4",
     "AP1-8-3-3": "AP1-11-2-3",
     "AP1-8-3-3-K1": "AP1-11-2-3-K1",
@@ -15192,7 +15276,7 @@
     "AP1-3-1-4-K2": "AP1-12-2-1-K3",
     "AP1-3-1-4-K3": "AP1-12-2-1-K5",
     "AP1-3-1-4-K4": "AP1-12-2-1-K4",
-    "AP1-3-1-4-K5": "AP1-12-2-1",
+    "AP1-3-1-4-K5": "AP1-12-2-1-K9",
     "AP1-3-1-4-K6": "AP1-12-2-1-K6",
     "AP1-3-1-4-K7": "AP1-12-2-1-K5",
     "AP1-3-1-4-K9": "AP1-12-2-1",
@@ -15363,7 +15447,7 @@
     "AP1-7-3-5-K6": "AP1-13-2-3-K4",
     "AP1-7-3-5-K7": "AP1-13-2-3-K2",
     "AP1-7-3-5-K9": "AP1-13-2-3",
-    "AP1-7-3-5-K10": "AP1-13-2-3",
+    "AP1-7-3-5-K10": "AP1-13-2-3-K7",
     "AP1-7-3-5-K11": "AP1-13-2-3-K6",
     "AP1-7-4-1": "AP1-13-3-1",
     "AP1-7-4-1-K1": "AP1-13-3-1-K2",

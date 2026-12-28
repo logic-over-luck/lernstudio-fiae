@@ -15,7 +15,9 @@ export const spickzettelAP1 = `- **Klasse** = Kasten mit drei Bereichen: oben de
 - **Assoziation**: Linie zwischen zwei Klassen; die **Multiplizität** steht am Ende der **gezählten** Klasse: \`1\` = genau eins, \`*\` = beliebig viele (auch keins)
 - **Aus dem Text ableiten**: Substantive mit eigenen Eigenschaften → Klassen, Eigenschaften → Attribute, Tätigkeiten → Methoden
 - **Typen**: ganze Zahl \`int\`, Kommazahl \`double\`, Text \`String\`, ja/nein \`boolean\`, Datum \`Date\`
-- **Vererbung**: durchgezogene Linie, hohles Dreieck **an der Oberklasse**; Gemeinsames steht nur oben, Geerbtes unten nicht wiederholen`;
+- **Vererbung**: durchgezogene Linie, hohles Dreieck **an der Oberklasse**; Gemeinsames steht nur oben, Geerbtes unten nicht wiederholen
+- **Weitere Zahlen**: \`0..1\` = keins oder eins, \`1..*\` = mindestens eins
+- **Raute** sitzt immer **am Ganzen**: leer = **Aggregation** (das Teil bleibt ohne das Ganze), voll = **Komposition** (das Teil ist mit dem Ganzen weg)`;
 
 // Klasse mit etwas mehr Breite als die Automatik, damit lange Signaturen nicht am Rand kleben
 const zeichen = (t) => String(t).replace(/^[*_]/, '').replace(/\{\d+\}/g, '[0]').length;
@@ -87,7 +89,7 @@ export const notation = {
   ],
 };
 
-// Übersicht nur mit AP1-Stoff: Klasse, + und -, Assoziation mit 1 und *
+// Übersicht nur mit AP1-Stoff: Klasse, + und -, Assoziation mit 1 und *, Rauten
 const notizL = (id, y, text) => ({ id, typ: 'text', x: 140, y, anker: 'end', text, klein: true });
 const notationAP1Diagramm = {
   breite: 740,
@@ -120,11 +122,27 @@ const vererbungAP1Diagramm = {
   kanten: [erbt(KONTO.giro, KONTO.ober, 145), erbt(KONTO.spar, KONTO.ober, 145)],
 };
 
+const rautenAP1Diagramm = {
+  breite: 620,
+  hoehe: 215,
+  knoten: [
+    kl('playlist', 40, 20, 'Playlist', ['- name : String'], []),
+    kl('lied', 440, 20, 'Lied', ['- titel : String'], []),
+    kl('rechnung', 40, 130, 'Rechnung', ['- nummer : int'], []),
+    kl('position', 440, 130, 'Position', ['- menge : int'], []),
+  ],
+  kanten: [
+    { von: 'playlist', nach: 'lied', typ: 'aggregation', vonSeite: 'rechts', nachSeite: 'links', text: 'Aggregation', textVon: '*', textNach: '*' },
+    { von: 'rechnung', nach: 'position', typ: 'komposition', vonSeite: 'rechts', nachSeite: 'links', text: 'Komposition', textVon: '1', textNach: '1..*' },
+  ],
+};
+
 export const notationAP1 = {
   text: 'So liest du das Diagramm: Jede Klasse ist ein Kasten mit drei Bereichen – oben der **Name**, in der Mitte die **Attribute**, unten die **Methoden**. Die Attribute sind privat (`-`), von außen kommt man nur über die öffentlichen Methoden (`+`) an sie heran. Die Linie zwischen den Klassen ist eine **Assoziation**: Ein Kunde gibt beliebig viele Bestellungen auf (`*` bei Bestellung), jede Bestellung gehört zu genau einem Kunden (`1` bei Kunde).',
   bilder: [
     { titel: 'Zwei Klassen und eine Assoziation', diagramm: notationAP1Diagramm },
     { titel: 'Oberklasse und Unterklassen', diagramm: vererbungAP1Diagramm },
+    { titel: 'Leere und volle Raute', diagramm: rautenAP1Diagramm },
   ],
   punkte: [
     '**Vererbung**: Das hohle Dreieck sitzt an der **Oberklasse**. Girokonto und Sparkonto erben Kontonummer, Saldo und `einzahlen`; in ihrem Kasten steht nur, was sie zusätzlich haben.',
@@ -132,6 +150,8 @@ export const notationAP1 = {
     '`void` heißt „gibt nichts zurück", leere Klammern heißen „bekommt nichts übergeben".',
     '**Sichtbarkeit**: `-` private = nur die Klasse selbst darf zugreifen (Datenkapselung), `+` public = alle Klassen dürfen zugreifen.',
     '**Multiplizität** lesen: „Ein Kunde gibt `*` Bestellungen auf" – die Angabe steht **bei der Bestellung**, also am anderen Ende der Linie. `*` schließt null ein.',
+    '**Raute**: Sie sitzt immer am **Ganzen**. Leer = Aggregation: Ohne die Playlist gibt es das Lied noch. Voll = Komposition: Ohne die Rechnung gibt es auch ihre Positionen nicht.',
+    '`0..1` heißt keins oder eins, `1..*` mindestens eins: Eine Rechnung hat mindestens eine Position.',
     '**Klassen aus Text ableiten**: Substantive mit eigenen Eigenschaften werden Klassen, ihre Eigenschaften Attribute, Tätigkeiten Methoden.',
   ],
 };
@@ -139,6 +159,7 @@ export const notationAP1 = {
 const OPT_MULT_AP1 = ['1', '*'];
 const OPT_MULT = ['1', '0..1', '1..*', '*'];
 const OPT_SICHT = ['+', '#', '-', '~'];
+const OPT_RAUTE = ['Aggregation, leere Raute', 'Komposition, volle Raute'];
 const OPT_GANZES = ['Aggregation', 'Komposition'];
 
 const LOHN = {
@@ -631,6 +652,106 @@ export const aufgaben = [
       'Die Raute markiert das Ganze – sie sitzt deshalb immer an der Klasse, die die Teile enthält.',
       '`0..1` = keins oder eins, `1..*` = mindestens eins, `*` = beliebig viele (auch keins). Die Angabe gilt für die Klasse, an deren Ende sie steht.',
       '`~` (package) erlaubt den Zugriff nur aus demselben Paket, `#` (protected) für die eigene Klasse und ihre Unterklassen.',
+    ],
+  },
+
+  {
+    id: 'kl-e5',
+    art: 'ergaenzen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-2',
+    k: ['K5', 'K6'],
+    titel: 'Tierpark: Rauten und Zahlen',
+    text: 'Ein Tierpark hat **mindestens ein** Gehege. Die Gehege gibt es nur als Teil des Tierparks: Schließt er, gibt es auch sie nicht mehr. In einem Gehege leben **beliebig viele** Tiere, manche Gehege stehen auch leer. Jedes Tier gehört zu genau einem Gehege. Wird ein Gehege abgerissen, ziehen die Tiere um. Ein Tier hat **keinen oder einen** Paten, ein Pate kann beliebig viele Tiere unterstützen. Ergänze die Lücken [1] bis [3] und bestimme die Beziehungen an den Stellen 4 und 5.',
+    diagramm: {
+      breite: 870,
+      hoehe: 330,
+      knoten: [
+        kl('park', 20, 41, 'Tierpark', ['- name : String'], ['+ oeffnen() : void']),
+        kl('gehege', 330, 41, 'Gehege', ['- nummer : int'], ['+ reinigen() : void']),
+        kl('tier', 640, 41, 'Tier', ['- name : String'], ['+ fuettern() : void']),
+        kl('pate', 643, 230, 'Pate', ['- beitrag : double'], ['+ spenden() : void']),
+        mult('m-pate', 722, 218, '{3}'),
+      ],
+      kanten: [
+        { von: 'park', nach: 'gehege', typ: 'linie', vonSeite: 'rechts', nachSeite: 'links', textVon: '1', textNach: '{1}', marke: 4 },
+        { von: 'gehege', nach: 'tier', typ: 'linie', vonSeite: 'rechts', nachSeite: 'links', textVon: '1', textNach: '{2}', marke: 5 },
+        { von: 'tier', nach: 'pate', typ: 'assoziation', vonSeite: 'unten', nachSeite: 'oben', textVon: '*' },
+      ],
+    },
+    muster: {
+      breite: 870,
+      hoehe: 330,
+      knoten: [
+        kl('park', 20, 41, 'Tierpark', ['- name : String'], ['+ oeffnen() : void']),
+        kl('gehege', 330, 41, 'Gehege', ['- nummer : int'], ['+ reinigen() : void']),
+        kl('tier', 640, 41, 'Tier', ['- name : String'], ['+ fuettern() : void']),
+        kl('pate', 643, 230, 'Pate', ['- beitrag : double'], ['+ spenden() : void']),
+        mult('m-pate', 722, 218, '0..1'),
+      ],
+      kanten: [
+        { von: 'park', nach: 'gehege', typ: 'komposition', vonSeite: 'rechts', nachSeite: 'links', textVon: '1', textNach: '1..*' },
+        { von: 'gehege', nach: 'tier', typ: 'aggregation', vonSeite: 'rechts', nachSeite: 'links', textVon: '1', textNach: '*' },
+        { von: 'tier', nach: 'pate', typ: 'assoziation', vonSeite: 'unten', nachSeite: 'oben', textVon: '*' },
+      ],
+    },
+    felder: [
+      { id: '1', label: 'Zahl am Gehege (Linie Tierpark – Gehege)', optionen: OPT_MULT, erwartet: '1..*' },
+      { id: '2', label: 'Zahl am Tier (Linie Gehege – Tier)', optionen: OPT_MULT, erwartet: '*' },
+      { id: '3', label: 'Zahl am Paten (Linie Tier – Pate)', optionen: OPT_MULT, erwartet: '0..1' },
+      {
+        id: '4',
+        label: 'Beziehung zwischen Tierpark und Gehege',
+        optionen: ['Aggregation, leere Raute am Tierpark', 'Komposition, volle Raute am Tierpark', 'Komposition, volle Raute am Gehege', 'Vererbung, Dreieck am Tierpark'],
+        erwartet: 'Komposition, volle Raute am Tierpark',
+      },
+      {
+        id: '5',
+        label: 'Beziehung zwischen Gehege und Tier',
+        optionen: ['Aggregation, leere Raute am Gehege', 'Aggregation, leere Raute am Tier', 'Komposition, volle Raute am Gehege', 'Vererbung, Dreieck am Gehege'],
+        erwartet: 'Aggregation, leere Raute am Gehege',
+      },
+    ],
+    loesung: [
+      '[1] „Mindestens ein Gehege“ → `1..*`. Ein `*` wäre falsch, denn das erlaubt auch keins.',
+      '[2] „Beliebig viele, manche leer“ → `*`. Der Stern schließt null ein.',
+      '[3] „Keinen oder einen“ → `0..1` am Paten.',
+      '[4] Ohne Tierpark gibt es die Gehege nicht mehr → **Komposition**. Die volle Raute sitzt am Ganzen, also am Tierpark.',
+      '[5] Die Tiere bleiben, auch wenn das Gehege weg ist → **Aggregation**. Die leere Raute sitzt am Ganzen, also am Gehege.',
+    ],
+  },
+  {
+    id: 'kl-q3',
+    art: 'fragen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-2',
+    k: ['K5', 'K6'],
+    titel: 'Leere oder volle Raute?',
+    text: 'Bestimme bei a) bis d) die passende Beziehung. Lies danach die Zahlen an den Linien.',
+    felder: [
+      { id: 'a', label: '**Chor – Sängerin:** Löst sich der Chor auf, singen die Leute woanders weiter.', optionen: OPT_RAUTE, erwartet: 'Aggregation, leere Raute' },
+      { id: 'b', label: '**Hotel – Zimmer:** Wird das Hotel abgerissen, gibt es auch die Zimmer nicht mehr.', optionen: OPT_RAUTE, erwartet: 'Komposition, volle Raute' },
+      { id: 'c', label: '**Formular – Eingabefeld:** Wird das Formular gelöscht, sind auch seine Felder weg.', optionen: OPT_RAUTE, erwartet: 'Komposition, volle Raute' },
+      { id: 'd', label: '**Reitstall – Pferd:** Schließt der Stall, kommen die Pferde woanders unter.', optionen: OPT_RAUTE, erwartet: 'Aggregation, leere Raute' },
+      { id: 'e', label: 'An welcher Klasse sitzt die Raute bei Hotel und Zimmer?', optionen: ['am Hotel', 'am Zimmer', 'an beiden'], erwartet: 'am Hotel' },
+      {
+        id: 'f',
+        label: 'Linie `Mitarbeiter 1 —— 0..1 Spind`. Was heißt das?',
+        optionen: ['Ein Mitarbeiter hat genau einen Spind.', 'Ein Mitarbeiter hat keinen oder einen Spind.', 'Ein Mitarbeiter hat mindestens einen Spind.'],
+        erwartet: 'Ein Mitarbeiter hat keinen oder einen Spind.',
+      },
+      {
+        id: 'g',
+        label: 'Linie `Buslinie * —— 1..* Haltestelle`. Was heißt das?',
+        optionen: ['Eine Buslinie hat höchstens eine Haltestelle.', 'Eine Buslinie hat beliebig viele Haltestellen, auch keine.', 'Eine Buslinie hat mindestens eine Haltestelle.'],
+        erwartet: 'Eine Buslinie hat mindestens eine Haltestelle.',
+      },
+    ],
+    loesung: [
+      'Frag: **Bleibt das Teil übrig, wenn das Ganze weg ist?** Ja → Aggregation, leere Raute. Nein → Komposition, volle Raute.',
+      'Sängerin und Pferd bleiben. Zimmer und Eingabefeld gibt es ohne das Ganze nicht mehr.',
+      'Die Raute sitzt immer am **Ganzen**, hier am Hotel.',
+      '`0..1` heißt keins oder eins, `1..*` mindestens eins. Die Zahl steht bei dem, was gezählt wird.',
     ],
   },
 

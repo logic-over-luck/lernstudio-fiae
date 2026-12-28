@@ -95,6 +95,7 @@ export const notationAP1 = {
 const OPT_BEZ = ['«include»', '«extend»'];
 
 // Auswahl für af-e3: für alle Lücken dieselbe Liste
+const OPT_TEILE = ['Akteur', 'Anwendungsfall', 'Systemgrenze (Rahmen)'];
 const OPT_HALLE = ['Buchungsanfrage stellen', 'Halle', 'Hausmeister', 'Miete berechnen', 'Mietvertrag abschließen', 'Übergabeprotokoll erstellen', 'Verein', 'Verwaltung'];
 const platzSuchen = fallEP('suchen', 300, 36, 180, 'Stellplatz suchen', 'ansehen');
 const paketAbholen = fallEP('abholen', 230, 60, 180, 'Paket abholen', 'Rücksendung');
@@ -316,6 +317,42 @@ export const aufgaben = [
       '[2] Bei «extend» zeigt der Pfeil vom erweiternden Fall („Bonuspunkte einlösen") zum Basis-Fall („Ticket buchen").',
       '[3] Anwendungsfälle benennst du aus Sicht des Akteurs: Was will er erreichen? „Ticket bezahlen" statt „Bezahlung speichern".',
       '[4] Richtig: Ein fremdes System, mit dem dein System zusammenarbeitet, ist ein Akteur außerhalb der Systemgrenze.',
+    ],
+  },
+
+  {
+    id: 'af-q2',
+    art: 'fragen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-1',
+    k: ['K1'],
+    titel: 'Parkhaus: Was wird was im Diagramm?',
+    text: 'Für die Software eines Parkhauses soll ein Anwendungsfalldiagramm entstehen: Autofahrer ziehen ein Ticket und bezahlen es am Automaten. Ob eine Kartenzahlung klappt, prüft das System der Bank. Die Betreiberin legt die Preise fest.\nOrdne zu.',
+    felder: [
+      { id: 'a', label: 'Autofahrer', optionen: OPT_TEILE, erwartet: 'Akteur' },
+      { id: 'b', label: 'System der Bank', optionen: OPT_TEILE, erwartet: 'Akteur' },
+      { id: 'c', label: 'Ticket ziehen', optionen: OPT_TEILE, erwartet: 'Anwendungsfall' },
+      { id: 'd', label: 'Software des Parkhauses', optionen: OPT_TEILE, erwartet: 'Systemgrenze (Rahmen)' },
+      { id: 'e', label: 'Preise festlegen', optionen: OPT_TEILE, erwartet: 'Anwendungsfall' },
+      { id: 'f', label: 'Betreiberin', optionen: OPT_TEILE, erwartet: 'Akteur' },
+      {
+        id: 'g',
+        label: 'Wo steht das System der Bank im Diagramm?',
+        optionen: ['außerhalb des Rahmens, denn es arbeitet nur von außen mit', 'im Rahmen, denn es ist auch Software', 'gar nicht, denn nur Menschen sind Akteure'],
+        erwartet: 'außerhalb des Rahmens, denn es arbeitet nur von außen mit',
+      },
+      {
+        id: 'h',
+        label: 'Wie verbindest du das System der Bank mit „Kartenzahlung prüfen“?',
+        optionen: ['mit einem gestrichelten Pfeil und «include»', 'mit einer durchgezogenen Linie ohne Pfeil', 'mit einer Linie mit hohlem Dreieck'],
+        erwartet: 'mit einer durchgezogenen Linie ohne Pfeil',
+      },
+    ],
+    loesung: [
+      '**Akteur** ist, wer von außen mit dem System arbeitet: Autofahrer, Betreiberin und auch das **System der Bank**. Ein Akteur muss kein Mensch sein.',
+      '**Anwendungsfall** ist, was jemand mit dem System macht: „Ticket ziehen“, „Preise festlegen“.',
+      'Die Software des Parkhauses ist das System selbst. Sie ist der **Rahmen** und nie ein Akteur.',
+      'Akteur und Anwendungsfall verbindest du immer mit einer durchgezogenen Linie ohne Pfeil.',
     ],
   },
 

@@ -6,7 +6,7 @@
     "text": "- **Verzweigung:** führt je nach Bedingung **einen** Zweig **einmal** aus – `if`/`else` bzw. Wenn/Sonst.\n- **Mehrfachauswahl:** wählt aus mehreren Fällen anhand eines Werts – `switch`/`case`. Sie ist keine eigene Grundstruktur, sondern eine Form der Verzweigung.\n- **Schleife:** **wiederholt** einen Block – `for`, `while`, `do … while` bzw. Für, Solange, Wiederhole.\nErkennungsmerkmal: Geht der Ablauf nach dem Block zurück nach oben? Dann ist es eine Schleife.",
     "thema": "AP1-11-1-1",
     "aus": "Bausteine eines Programms: Variablen, Datentypen, Datenstrukturen, Kontrollstrukturen, Prozeduren und Funktionen",
-    "grund": "Die Mehrfachauswahl (switch) kam in keiner der elf Prüfungen vor; der Katalog nennt als Kontrollstrukturen nur Verzweigung und Schleife."
+    "grund": "Verzweigung und Schleife stehen in K1 und K2, die Mehrfachauswahl (switch) in einem Satz in K8. In den elf Prüfungen kam sie nicht vor."
   },
   {
     "id": "AP1-8-2-1-K7",
@@ -141,7 +141,7 @@
     "text": "Ohne Klammern legt die **Rangfolge** fest, was zuerst ausgewertet wird:\n- 1. **Klammern**\n- 2. **Punktrechnung:** `*`, `/`, Modulo `%`, dann **Strichrechnung:** `+`, `-`\n- 3. **Vergleiche:** `<`, `>`, `==`, `!=` …\n- 4. **logisch:** UND vor ODER\nWie stark **NICHT** bindet, hängt von der Sprache ab: In Java oder C bindet `!` stärker als Rechen- und Vergleichszeichen, in Python bindet `not` schwächer als Vergleiche. Darum setzt man bei NICHT Klammern, z. B. `NICHT (a > 5)`.\nBeispiel: `a = 2`, `b = 3`: `a + b * 2 > 7 UND a == 2` → `2 + 6 = 8`, `8 > 7` wahr, `a == 2` wahr → **wahr**.",
     "thema": "AP1-11-1-1",
     "aus": "Variablen, Datentypen und Ausdrücke: Gültigkeit, Konstanten, Zuweisung, Rangfolge",
-    "grund": "Gebraucht wurde bisher nur Punkt vor Strich. Die Rangfolge von UND und ODER war nie gefragt."
+    "grund": "Punkt vor Strich steht in K7, UND vor ODER in K3. Die übrige Rangfolge war nie gefragt."
   },
   {
     "id": "AP1-8-2-6-K10",
@@ -213,7 +213,7 @@
     "text": "Formale Fehler verstoßen gegen die Regeln der Sprache; der Übersetzer meldet sie, das Programm startet nicht. Typische Fälle:\n- **Groß-/Kleinschreibung:** In vielen Sprachen sind `summe` und `Summe` zwei verschiedene Namen; `Print` statt `print` ist unbekannt.\n- **Anweisungsende:** In Sprachen wie Java oder C# endet jede Anweisung mit `;`; in Python endet sie mit der Zeile.\n- **Klammern:** Jede geöffnete Block- oder Ausdrucksklammer braucht ihr Gegenstück.\n- **Ungültige Namen:** Ein Schlüsselwort (`while`, `if`) oder ein Leer- bzw. Sonderzeichen (`netto preis`, `preis-neu`) als Variablenname ist nicht erlaubt; ein Name beginnt nicht mit einer Ziffer.\nBeispiel: `int 2anzahl = 5` → Name darf nicht mit einer Ziffer beginnen, z. B. `anzahl2`.",
     "thema": "AP1-11-1-2",
     "aus": "Fehler im Quellcode finden: Debugging, formale und inhaltliche Fehler",
-    "grund": "Formale Fehler zu berichtigen hat keine der elf Prüfungen verlangt; im Katalog steht nur das Stichwort „formale und inhaltliche Fehler“."
+    "grund": "Was ein formaler Fehler ist, steht in K2. Eine Liste typischer Fälle war in keiner der elf Prüfungen verlangt."
   },
   {
     "id": "AP1-8-2-4-K7",
@@ -349,33 +349,6 @@
     "thema": "AP1-11-2-1",
     "aus": "Anwendungsfalldiagramm",
     "grund": "Die Generalisierung zwischen Anwendungsfällen war in keiner der drei Aufgaben zu zeichnen, nur die zwischen Akteuren."
-  },
-  {
-    "id": "AP1-8-3-1-K7",
-    "raum": "AP1",
-    "titel": "Externes System als Akteur",
-    "text": "Ein **Akteur** ist alles, was von außen mit dem System zusammenarbeitet – nicht nur ein Mensch.\n- **Person oder Rolle:** Strichmännchen, z. B. Kunde, Sachbearbeiter.\n- **Externes System:** Rechteck mit dem Schlüsselwort **«actor»** und dem Namen, z. B. Zahlungsdienst, Bank, Lagerverwaltung.\n- Beide stehen **außerhalb der Systemgrenze** und sind über eine Assoziation mit ihren Anwendungsfällen verbunden.\nBeispiel Webshop: Der Anwendungsfall „Bestellung bezahlen“ ist mit dem Akteur Kunde und mit dem externen System «actor» Zahlungsdienst verbunden.",
-    "thema": "AP1-11-2-1",
-    "aus": "Anwendungsfalldiagramm",
-    "grund": "War in keiner der drei Aufgaben verlangt. Der Katalog zeigt als Akteur nur das Strichmännchen."
-  },
-  {
-    "id": "AP1-8-3-2-K4",
-    "raum": "AP1",
-    "titel": "Assoziation mit Multiplizitäten und Navigierbarkeit",
-    "text": "Eine **Assoziation** ist eine **durchgezogene Linie** zwischen zwei Klassen. Die **Multiplizität** steht am Linienende **bei der Klasse, deren Anzahl sie angibt**:\n- `1` genau eins, `*` beliebig viele, auch keins (gleich `0..*`), `0..1` keins oder eins, `1..*` mindestens eins, `1..20` eins bis zwanzig\nBeispiel: `Kunde 1 —— * Bestellung`: Ein Kunde hat beliebig viele Bestellungen, jede Bestellung gehört zu genau einem Kunden.\n**Einzeichnen:** Frag für jede Seite „Wie viele B gehören zu einem A?“ und schreib die Antwort an das Ende bei B.\n**Gerichtete Assoziation:** Eine offene Pfeilspitze (zwei Striche, kein Dreieck wie bei der Vererbung) zeigt die **Navigierbarkeit** – die Klasse am Anfang kennt die an der Spitze, aber nicht umgekehrt.",
-    "thema": "AP1-11-2-2",
-    "aus": "Klassendiagramm",
-    "grund": "Die gerichtete Assoziation und Angaben wie 0..1 oder 1..* waren in keiner der elf Prüfungen gefragt."
-  },
-  {
-    "id": "AP1-8-3-2-K6",
-    "raum": "AP1",
-    "titel": "Aggregation gegenüber Komposition",
-    "text": "Beide beschreiben eine Teil-Ganzes-Beziehung. Die Raute sitzt immer **am Ganzen**.\n- **Aggregation** – **leere Raute:** Das Teil kann **auch ohne das Ganze** bestehen. Beispiel: Mannschaft – Spieler; löst sich die Mannschaft auf, gibt es die Spieler noch.\n- **Komposition** – **ausgefüllte Raute:** Das Teil kann **nicht ohne das Ganze** bestehen. Beispiel: Gebäude – Raum; wird das Gebäude abgerissen, sind die Räume weg.",
-    "thema": "AP1-11-2-2",
-    "aus": "Klassendiagramm",
-    "grund": "War in keiner der beiden Klassendiagramm-Aufgaben verlangt. Steht nur in der Notationsübersicht im Anhang des Katalogs."
   },
   {
     "id": "AP1-8-4-4-K1",
@@ -700,15 +673,6 @@
     "thema": "AP1-12-1-2",
     "aus": "Kauf-, Miet- und Leasingvertrag; Vertragsbestandteile",
     "grund": "Ein Satz zum Unterschied steht in K1. Risiko und Rolle der Leasinggesellschaft waren in keiner der elf Prüfungen verlangt."
-  },
-  {
-    "id": "AP1-3-1-4-K5",
-    "raum": "AP1",
-    "titel": "Pflichtangaben einer Rechnung",
-    "text": "- Name und Anschrift von Leistendem und Empfänger\n- Steuernummer oder USt-IdNr.\n- Rechnungsdatum\n- fortlaufende Rechnungsnummer\n- Menge und Art der Leistung (Leistungsbeschreibung)\n- Zeitpunkt der Leistung\n- Nettoentgelt\n- Steuersatz und Steuerbetrag\n- vereinbarte Entgeltminderungen, z. B. Skonto",
-    "thema": "AP1-12-2-1",
-    "aus": "Rechnung prüfen: Positionen, Rabatt, Umsatzsteuer, Skonto",
-    "grund": "Die Pflichtangaben waren in keiner der elf Prüfungen verlangt. Im Katalog ist nur eine Musterrechnung abgedruckt."
   },
   {
     "id": "AP1-3-1-4-K9",
@@ -1339,15 +1303,6 @@
     "thema": "AP1-13-2-3",
     "aus": "Datensicherung und Verfügbarkeit: Backup-Verfahren, NAS",
     "grund": "Die Wahl zwischen zweitem Rechenzentrum, Band und Cloud nach Betriebsgröße war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
-  },
-  {
-    "id": "AP1-7-3-5-K10",
-    "raum": "AP1",
-    "titel": "Image-Sicherung gegen dateibasierte Sicherung",
-    "text": "- **Image-Backup:** Der ganze Datenträger wird blockweise kopiert, üblicherweise nur die belegten Blöcke; ein sektorweises Image kopiert alle Blöcke, egal was darin steht. Nach einem Plattendefekt spielt man das Image zurück und hat ein startfähiges System mit allen Programmen und Einstellungen. Nachteil: groß; einzelne Dateien herauszuholen ist umständlicher.\n- **Dateibasierte Sicherung:** Nur ausgewählte Dateien und Ordner, z. B. die Projektdaten. Klein und flexibel, aber nach einem Totalausfall muss das System erst neu installiert werden.\nWeil ein sektorweises Image auch Reste gelöschter Dateien enthält, nutzt man es in der **Forensik**, um Beweise zu sichern.\nIn der Praxis kombiniert man oft: ein Image des Systems und regelmäßige Dateisicherungen der Daten.",
-    "thema": "AP1-13-2-3",
-    "aus": "Datensicherung und Verfügbarkeit: Backup-Verfahren, NAS",
-    "grund": "Der Unterschied zwischen Image und dateibasierter Sicherung war in keiner der elf Prüfungen verlangt. Der Katalog nennt nur allgemein „Backup-Verfahren“."
   },
   {
     "id": "AP1-7-3-5-K11",
@@ -2076,7 +2031,7 @@
     "text": "Stell dir drei Kreise ineinander vor: **Künstliche Intelligenz** ist der Oberbegriff, **maschinelles Lernen** der Teil, der aus Beispieldaten lernt, und **Deep Learning** maschinelles Lernen mit vielschichtigen neuronalen Netzen.\nMerke: Jedes Deep Learning ist maschinelles Lernen, jedes maschinelle Lernen ist KI – aber nicht umgekehrt.",
     "thema": "AP1-16-1-1",
     "aus": "KI-Software auswählen, einrichten und einsetzen",
-    "grund": "War in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur KI-Unterstützung und KI-Software, nicht maschinelles Lernen oder Deep Learning."
+    "grund": "Was KI und maschinelles Lernen heißen, steht in K2. Deep Learning und die Abgrenzung der drei Begriffe waren in keiner der elf Prüfungen verlangt, der AP1-Teil des Katalogs nennt sie nicht."
   },
   {
     "id": "AP1-5-1-4-K9",
@@ -2532,10 +2487,10 @@
     "id": "AP1-1-2-1-K7",
     "raum": "AP1",
     "titel": "Gliederungsarten des PSP",
-    "text": "Unterhalb des Projekts kann man den Projektstrukturplan (PSP) unterschiedlich gliedern. Beispiel: IT-Ausstattung einer neuen Filiale.\n- **funktionsorientiert** (nach Tätigkeiten bzw. Abteilungen): Planung – Beschaffung – Installation – Schulung.\n- **objektorientiert** (nach Bestandteilen des Ergebnisses): Arbeitsplätze – Netzwerk – Drucker – Server.\n- **phasenorientiert** (nach Projektphasen): Analyse – Entwurf – Umsetzung – Test – Einführung.\nIn der Praxis werden die Arten auch gemischt, z. B. oben nach Phasen, darunter nach Objekten. Welche Vorteile die einzelnen Arten haben, steht in der Kür.",
+    "text": "Unterhalb des Projekts kann man den Projektstrukturplan (PSP) unterschiedlich gliedern. Beispiel: IT-Ausstattung einer neuen Filiale.\n- **funktionsorientiert** (nach Tätigkeiten bzw. Abteilungen): Einkauf – Montage – Softwareinstallation – Schulung.\n- **objektorientiert** (nach Bestandteilen des Ergebnisses): Arbeitsplätze – Netzwerk – Drucker – Server.\n- **phasenorientiert** (nach Projektphasen): Analyse – Entwurf – Umsetzung – Test – Einführung.\nIn der Praxis werden die Arten auch gemischt, z. B. oben nach Phasen, darunter nach Objekten. Welche Vorteile die einzelnen Arten haben, steht in der Kür.",
     "thema": "AP1-15-2-2",
     "aus": "Projektstrukturplan und Gantt-Diagramm",
-    "grund": "Die drei Gliederungsarten waren in keiner der elf Prüfungen verlangt. Der Katalog nennt nur den Strukturplan, nicht seine Gliederungsarten."
+    "grund": "Die drei Gliederungsarten stehen in einem Satz in K1. Ihre Fachnamen waren in keiner der elf Prüfungen verlangt, der Katalog nennt nur den Strukturplan."
   },
   {
     "id": "AP1-1-2-1-Z1",

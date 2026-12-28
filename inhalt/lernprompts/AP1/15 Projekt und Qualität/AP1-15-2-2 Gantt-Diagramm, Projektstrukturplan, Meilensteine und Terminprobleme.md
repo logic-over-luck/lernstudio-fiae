@@ -49,6 +49,7 @@ Beispiel „WLAN im Vereinsheim“:
 - 2 Beschaffung: 2.1 Angebote vergleichen, 2.2 Access Points bestellen
 - 3 Einrichtung: 3.1 Access Points montieren, 3.2 Empfang testen
 Die Nummer zeigt, wohin ein Paket gehört: 2.1 gehört zu 2.
+Das Beispiel ist nach **Phasen** gegliedert, also nach Abschnitten des Projekts. Man kann auch nach **Tätigkeiten** gliedern, oft so, wie die Abteilungen arbeiten (Einkauf, Montage, Schulung), oder nach **Teilen des Ergebnisses** (Netzwerk, Arbeitsplätze, Drucker).
 **So ergänzt du:**
 - Fehlt ein Arbeitspaket, frag: Zu welcher Teilaufgabe passt es? Jedes steht genau einmal da.
 - Fehlt eine Teilaufgabe, such den Oberbegriff für die Pakete darunter.

@@ -7,6 +7,7 @@ const SP = 'AP1-13-2-3';
 const RAUM = ['AP1'];
 
 const OPT_321 = ['erfüllt', 'nicht erfüllt: zu wenige Kopien', 'nicht erfüllt: nur eine Art von Medium', 'nicht erfüllt: keine Kopie außer Haus'];
+const OPT_WAS = ['Image', 'einzelne Dateien'];
 const OPT_HILFE = ['das zweite Laufwerk mit demselben Inhalt (Redundanz)', 'die Sicherung aus der Zweigstelle', 'keines von beiden'];
 
 export default [
@@ -399,5 +400,59 @@ export default [
       const inkr = voll + ['Mo', 'Di', 'Mi'].length * datei;
       return { a: diffMi, b: diff, c: (diff / rate) * 60, d: inkr, e: (inkr / rate) * 60 };
     },
+  },
+  {
+    id: 'd6-12',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K1', 'K7'],
+    titel: 'Image oder einzelne Dateien?',
+    text: 'Ein Kino überlegt für jeden Fall, was am besten passt: ein **Image** des ganzen Datenträgers oder eine Sicherung **einzelner Dateien**.',
+    felder: [
+      wahl('a', 'Geht die Festplatte des Kassen-PCs kaputt, soll er schnell wieder laufen, mit allen Programmen und Einstellungen.', OPT_WAS, 'Image'),
+      wahl('b', 'Der Ordner mit den Dienstplänen ändert sich jeden Tag. Er soll jeden Abend gesichert werden, auf wenig Platz.', OPT_WAS, 'einzelne Dateien'),
+      wahl('c', 'Acht gleiche PCs für die Büros sollen mit denselben Programmen eingerichtet werden.', OPT_WAS, 'Image'),
+      wahl('d', 'Die Leiterin löscht oft aus Versehen eine Tabelle und will genau diese schnell zurück.', OPT_WAS, 'einzelne Dateien'),
+      wahl(
+        'e',
+        'Der Büro-PC hat nur eine Sicherung des Ordners „Dokumente“. Die Festplatte wird ersetzt. Was fehlt nach dem Zurückspielen?',
+        ['nichts, der PC läuft wie vorher', 'Betriebssystem und Programme', 'die Dokumente', 'nur das Hintergrundbild'],
+        'Betriebssystem und Programme',
+      ),
+      wahl(
+        'f',
+        'Montags wird der ganze Ordner „Dokumente“ gesichert, an den anderen Tagen nur, was sich seit dem Vortag geändert hat. Wie heißt die Sicherung am Mittwoch?',
+        ['Image', 'Vollsicherung', 'inkrementelle Sicherung', 'differenzielle Sicherung'],
+        'inkrementelle Sicherung',
+      ),
+    ],
+    loesung: [
+      'Ein **Image** enthält alles: Betriebssystem, Programme, Einstellungen und Daten. Deshalb ist der Kassen-PC schnell wieder da.',
+      'Für Dokumente, die sich täglich ändern, reichen die **Dateien**. Das spart Platz und Zeit.',
+      'Ein fertiges Image lässt sich auf viele gleiche PCs übertragen. So richtet man nicht jeden einzeln ein.',
+      'Eine einzelne Tabelle holt man am schnellsten aus einer Sicherung der Dateien zurück.',
+      'Sind nur die Dokumente gesichert, muss man **Betriebssystem und Programme** neu installieren.',
+      'Nur die Änderungen seit der letzten Sicherung: **inkrementell**. Das ist eine andere Frage als Image oder Dateien.',
+    ],
+  },
+  {
+    id: 'd6-13',
+    art: 'schreiben',
+    raum: RAUM,
+    sp: SP,
+    k: ['K4', 'K7'],
+    titel: 'Der Werkstatt-PC',
+    text: 'Eine Autolackiererei mischt ihre Farben mit einem PC. Darauf laufen ein altes Mischprogramm mit vielen Einstellungen und eine Kundendatei. Bisher wird nur die Kundendatei gesichert, einmal im Monat auf einen USB-Stick, der im PC steckt.\na) Die Festplatte fällt aus. Erläutern Sie, warum die Lackiererei trotz der Sicherung erst einmal keine Farben mischen kann.\nb) Schlagen Sie eine Sicherung vor, mit der der PC schnell wieder läuft, und begründen Sie Ihren Vorschlag.\nc) Beschreiben Sie eine weitere Schwäche der bisherigen Sicherung.',
+    musterText: 'a) Gesichert ist nur die Kundendatei. Betriebssystem und Mischprogramm fehlen und müssen neu installiert und eingestellt werden.\nb) Einmal im Monat und nach jeder Änderung am Mischprogramm wird ein Image des ganzen Datenträgers auf eine externe Festplatte gesichert. Danach wird sie abgezogen und an einem anderen Ort gelagert. Das Image enthält auch Betriebssystem, Programm und Einstellungen. Man spielt es auf die neue Festplatte zurück und kann weiterarbeiten.\nc) Der USB-Stick steckt immer im PC. Wird der PC gestohlen, ist die Sicherung auch weg.',
+    pruefliste: [
+      'a) Gesichert sind nur **Daten**, nicht das **Programm** oder das Betriebssystem',
+      'a) Folge: Es muss erst **neu installiert** oder eingestellt werden',
+      'b) Vorschlag: ein **Image**, also ein Abbild des **ganzen Datenträgers**',
+      'b) Begründet: Betriebssystem, Programm und Einstellungen sind enthalten, man muss sie **nicht neu einrichten**',
+      'c) Eine Schwäche, z. B. nur **einmal im Monat**, der Stick **steckt immer im PC**, nur **eine** Sicherung, oder die Frage, ob das Zurückspielen je getestet wurde',
+      'c) Die **Folge** steht dabei, z. B. wochenlange Änderungen fehlen, oder Diebstahl und Schadsoftware treffen beides',
+    ],
+    hinweise: 'Bei b) darf zusätzlich eine tägliche Sicherung der Kundendatei dastehen. „Alles sichern“ ist zu ungenau. Sag, dass der ganze Datenträger mit Betriebssystem und Programmen gemeint ist. Schreib in der Prüfung auch dazu, wie oft und worauf gesichert wird.',
   },
 ];

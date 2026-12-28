@@ -103,6 +103,24 @@ Beispiel: `Abteilung 1 —— * Mitarbeiter`. Beginne immer mit **einem** Ding u
 - **Ein** Mitarbeiter gehört zu genau einer Abteilung.
 Die Zahl steht also bei dem, was gezählt wird. Das kennst du vielleicht vom ER-Modell: Dort heißt es Kardinalität, und statt `*` steht n.
 Typischer Fehler: die Zahl am eigenen Ende lesen. Dann hätte ein Mitarbeiter viele Abteilungen.
+### K6 – Rauten, 0..1 und 1..* lesen (Stufe 2 Verstehen)
+Du kannst im Klassendiagramm 0..1 und 1..* lesen und Aggregation und Komposition an der Raute unterscheiden.
+
+Erklärung:
+Neben `1` und `*` gibt es noch zwei Angaben:
+- `0..1` = keins oder eins
+- `1..*` = mindestens eins
+Manchmal steht auch `0..*` da. Das heißt dasselbe wie `*`.
+Beispiel: `Kunde 1 —— 1..* Adresse`. Ein Kunde hat mindestens eine Adresse.
+Manchmal ist eine Klasse ein **Teil** von einer anderen. Dann sitzt eine **Raute** an der Linie, und zwar immer **am Ganzen**:
+- **Leere Raute = Aggregation:** Das Teil gibt es auch ohne das Ganze. Beispiel: Playlist und Lied. Löschst du die Playlist, ist das Lied noch da.
+- **Volle Raute = Komposition:** Das Teil gibt es nicht ohne das Ganze. Beispiel: Rechnung und Rechnungsposition. Löschst du die Rechnung, sind auch ihre Positionen weg.
+**Prüffrage:** Bleibt das Teil übrig, wenn das Ganze gelöscht wird? Ja → leere Raute. Nein → volle Raute.
+Zwei weitere Linien aus dem Anhang des Katalogs musst du nur erkennen:
+- durchgezogen mit **offener Pfeilspitze:** Nur die Klasse am Anfang kennt die Klasse an der Spitze.
+- **gestrichelt** mit hohlem Dreieck: Die Klasse setzt eine **Schnittstelle** um («interface»). Das ist eine Liste von Methoden, die sie anbieten muss.
+Gefragt war das alles in den elf Prüfungen noch nicht. In 2023F lag eine Übersicht bei, darin standen die Rauten und die beiden Linien, aber nicht `0..1` und `1..*`.
+Typischer Fehler: die Raute an das Teil setzen statt an das Ganze.
 
 ## Lehrnotiz: Klassendiagramm
 
@@ -110,15 +128,15 @@ Typischer Fehler: die Zahl am eigenen Ende lesen. Dann hätte ein Mitarbeiter vi
 - Der Kasten und die Schreibweise: K1, K2
 - Aus einer Beschreibung ableiten: K3 – danach ist eine Pause möglich
 - Oberklasse und Vererbung: K4 – hier zeichne ich eine ganze Hierarchie
-- Eine Linie mit Multiplizität lesen: K5, kurz
+- Linien lesen: K5, K6, beides kurz
 
-**Schon geprüft:** In 2 von 11 Prüfungen: 2026F 5 Punkte (K1, K2), 2023F 8 Punkte (K1, K3, K4). K5 war noch nie dran, steht aber in der Notationsübersicht im Anhang des Katalogs.
+**Schon geprüft:** In 2 von 11 Prüfungen: 2026F 5 Punkte (K1, K2), 2023F 8 Punkte (K1, K3, K4). K5 und K6 waren noch nie dran. In der Notationsübersicht im Anhang des Katalogs stehen `1`, `*` und die Rauten, aber nicht `0..1` und `1..*`.
 
 **Kerngedanken:**
 - Was Klasse, Objekt, Attribut, Methode und Sichtbarkeit bedeuten, ist Stoff eines anderen Themas. Hier kurz abfragen, dann zeichnen.
 - Private in der Oberklasse und Vererbung vertragen sich: Das Objekt der Unterklasse hat das Attribut, nur dürfen die Methoden der Unterklasse nicht direkt darauf zugreifen. Im Diagramm ändert das nichts.
 - Steht eine Methode in der Oberklasse und wird unten neu geschrieben, heißt das Überschreiben. Die Folge ist Polymorphismus: Derselbe Aufruf wirkt je nach Objekt anders. Die Lösung zu 2023F nennt es „Polymorphie“, verlangt war das Wort nicht.
-- Aggregation, Komposition, Schnittstelle und gerichtete Assoziation stehen in der Notationsübersicht, waren aber nie gefragt. Nur auf Nachfrage erklären.
+- Bei K6 genügt Lesen und Unterscheiden. Schnittstelle und gerichtete Assoziation nur am Bild erkennen lassen, nicht vertiefen.
 
 **So fragt die IHK:**
 - 2026F, 5 Punkte, „ergänzen“: Ein Kasten mit drei Abschnitten ist vorgedruckt, nur die öffentliche Methode mit Parameter und Rückgabetyp steht schon drin. Der Text nennt den Klassennamen, vier Attribute mit englischem Namen und deutscher Beschreibung, den Datentyp double für alle und die Sichtbarkeit private für alle. Bewertung: Klassenname 1, je Attribut mit Minus und Datentyp 1.

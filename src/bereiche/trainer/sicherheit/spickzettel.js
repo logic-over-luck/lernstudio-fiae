@@ -10,7 +10,7 @@ export const SPICKZETTEL = {
   krypto:
     '- **Verschlüsseln:** Schlüsselpaar des **Empfängers**, öffentlich zu, privat auf\n- **Signieren:** Schlüsselpaar des **Absenders**, privat erstellen, öffentlich prüfen\n- **Hybrid:** Daten symmetrisch, nur der Sitzungsschlüssel asymmetrisch\n- **Hashwert:** neu berechnen und vergleichen, zeigt Veränderungen\n- **Zertifikat:** sagt, wem ein öffentlicher Schlüssel gehört',
   sicherung:
-    '- **Voll:** alles\n- **Differenziell:** alles, was sich seit der letzten **Vollsicherung** geändert hat\n- **Inkrementell:** alles, was sich seit der letzten **Sicherung** (egal welcher) geändert hat\n- **Wiederherstellen:** differenziell braucht Vollsicherung + letzte, inkrementell braucht Vollsicherung + alle seitdem\n- **3-2-1:** drei Kopien, zwei verschiedene Medien, eine außer Haus',
+    '- **Voll:** alles\n- **Differenziell:** alles, was sich seit der letzten **Vollsicherung** geändert hat\n- **Inkrementell:** alles, was sich seit der letzten **Sicherung** (egal welcher) geändert hat\n- **Wiederherstellen:** differenziell braucht Vollsicherung + letzte, inkrementell braucht Vollsicherung + alle seitdem\n- **3-2-1:** drei Kopien, zwei verschiedene Medien, eine außer Haus\n- **Image:** ganzer Datenträger mit Betriebssystem und Programmen. **Dateien:** nur ausgewählte Daten',
   angriffe:
     '- **Virus:** hängt an einer Datei. **Wurm:** verbreitet sich allein übers Netz. **Trojaner:** tarnt sich als nützliches Programm\n- **Ransomware:** sperrt und fordert Lösegeld. **Spyware:** späht aus. **Scareware:** macht Angst, damit du etwas kaufst oder lädst\n- **Phishing:** Absender, Link, Anrede, Zeitdruck und verlangte Daten prüfen\n- Genau lesen: Soll der **Betrieb** etwas tun oder der **Mitarbeiter**?',
   unterwegs:

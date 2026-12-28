@@ -173,6 +173,18 @@ Der **GiroCode** ist ein QR-Code auf der Rechnung. Du scannst ihn mit der Bankin
 - Der Verkäufer kann die Zahlung leichter zuordnen, weil der Verwendungszweck stimmt.
 In 2025H gab es für zwei Inhalte 2 Punkte und für zwei Erleichterungen noch einmal 2. Hier reichen Stichworte.
 Typischer Fehler: „Kontodaten“ schreiben. Sag genau, welche: Empfänger, IBAN. Die Kontonummer des Käufers steckt nicht darin.
+### K9 – Pflichtangaben einer Rechnung (Stufe 1 Wiedergeben)
+Du kannst Pflichtangaben einer Rechnung nennen und prüfen, ob eine fehlt.
+
+Erklärung:
+Eine Rechnung von Betrieb zu Betrieb muss bestimmte Angaben enthalten. Fehlt eine, kann der Käufer Probleme bekommen, wenn er sich die Umsatzsteuer vom Finanzamt zurückholen will. Merk dir vier Fragen:
+- **Wer?** Name und Anschrift von Verkäufer **und** Käufer, dazu **Steuernummer** oder Umsatzsteuer-ID des Verkäufers
+- **Welche Rechnung?** **Rechnungsdatum** und eine **fortlaufende Rechnungsnummer**
+- **Was und wann?** Menge und Art der Ware oder Leistung, dazu der **Zeitpunkt der Lieferung** oder Leistung
+- **Wie viel?** Nettobetrag, **Steuersatz** und **Steuerbetrag**, bei zwei Steuersätzen getrennt. Auch vereinbarte Abzüge wie Rabatt oder Skonto gehören dazu.
+**Keine** Pflicht sind z. B. IBAN, GiroCode, Telefonnummer und Unterschrift. Auf Rechnungen bis 250 € brutto genügen weniger Angaben.
+Gefragt war das in den elf Prüfungen noch nicht. Im Anhang des Katalogs steht aber eine Musterrechnung, und in 2025H ging es fast eine ganze Aufgabe lang um eine Rechnung.
+Typischer Fehler: die Bankverbindung als Pflichtangabe nennen.
 
 ## Lehrnotiz: Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto
 
@@ -180,10 +192,10 @@ Typischer Fehler: „Kontodaten“ schreiben. Sag genau, welche: Empfänger, IBA
 - Angebot: K1, K2 – danach ist eine Pause möglich
 - Rechnung rechnen: K3, K4
 - Rechnung lesen und prüfen: K5, K6
-- Kurzes Wissen: K7, K8
+- Kurzes Wissen: K7, K8, K9
 - Zum Schluss eine selbst gestellte Rechnung mit drei Positionen und zwei Steuersätzen, an der ich alles übe
 
-**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 10 Punkte für den Bezugspreis, 2025H 19 Punkte für sechs Teilaufgaben zu einer Rechnung. Den Bezugspreis braucht man auch in 2022H beim Angebotsvergleich mit Punkten, brutto mit 19 % in 2024H bei einer Kostenrechnung. Alle Aussagen kamen vor.
+**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 10 Punkte für den Bezugspreis, 2025H 19 Punkte für sechs Teilaufgaben zu einer Rechnung. Den Bezugspreis braucht man auch in 2022H beim Angebotsvergleich mit Punkten, brutto mit 19 % in 2024H bei einer Kostenrechnung. Alle Aussagen außer K9 kamen vor.
 
 **Kerngedanken:**
 - Es gibt zwei verschiedene Rechenwege, die leicht verwechselt werden: Im Angebotsvergleich zieht man Skonto vom Zieleinkaufspreis ab und zählt den Transport dazu. Auf der Rechnung kommt erst die Steuer dazu, dann wird Skonto vom Bruttobetrag abgezogen.
