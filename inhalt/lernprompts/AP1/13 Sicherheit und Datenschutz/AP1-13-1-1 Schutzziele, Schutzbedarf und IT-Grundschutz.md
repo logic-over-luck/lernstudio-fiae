@@ -100,7 +100,7 @@ Du kannst den Schutzbedarf für Anwendungen, IT-Systeme, Räume und Kommunikatio
 Erklärung:
 Der Schaden entsteht bei den Daten und Anwendungen. Server, Räume und Leitungen tragen sie nur. Deshalb fängst du bei der Anwendung an:
 1. **Anwendung:** für **jedes Schutzziel einzeln** einstufen.
-2. **IT-System**, z. B. ein Server: übernimmt je Schutzziel in der Regel den **höchsten** Wert der Anwendungen, die darauf laufen. Das heißt **Maximumprinzip**.
+2. **IT-System**, z. B. ein Server: übernimmt je Schutzziel in der Regel den **höchsten** Wert der Anwendungen, die darauf laufen. Das heißt **Maximumprinzip**. Laufen sehr viele Anwendungen darauf, kann der Bedarf noch höher sein, weil bei einem Ausfall alles zusammen steht (**Kumulationseffekt**).
 3. **Raum:** übernimmt ebenso den höchsten Wert der Systeme, die darin stehen.
 4. **Kommunikationsverbindung:** richtet sich nach den Daten, die darüber laufen.
 Beispiel: Auf einem Server laufen zwei Programme.
@@ -150,6 +150,7 @@ Prüffrage:
 - Ist das System **sicher** genug, was tun bei einem Angriff? → IT-Sicherheitsbeauftragter
 Werden bei einem Angriff Kundendaten gestohlen, sind beide gefragt: der eine wegen des Systems, der andere wegen der Betroffenen.
 Beide beraten und überwachen. **Entscheiden und verantworten muss die Geschäftsleitung.**
+Die IT-Leitung soll nicht zugleich Datenschutzbeauftragte sein: Sie müsste sonst ihre eigene Arbeit kontrollieren (**Interessenkonflikt**).
 Typischer Fehler: „Beide kümmern sich um Sicherheit.“ Nenn den Unterschied: alle Informationen und Systeme gegen Daten über Personen.
 
 ## Lehrnotiz: Schutzziele, Schutzbedarf und IT-Grundschutz

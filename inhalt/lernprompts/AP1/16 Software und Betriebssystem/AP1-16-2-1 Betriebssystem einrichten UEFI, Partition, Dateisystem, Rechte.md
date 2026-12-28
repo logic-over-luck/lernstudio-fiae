@@ -72,7 +72,7 @@ Denk an eine leere Halle:
 - **Partitionieren** heißt Wände einziehen: Der Datenträger wird in **Bereiche** aufgeteilt, z. B. einen für das Betriebssystem und einen für Daten. Windows zeigt sie als Laufwerke, z. B. C: und D:.
 - **Formatieren** heißt Regale aufstellen: In einer Partition wird ein **Dateisystem** angelegt, z. B. NTFS. Erst dann kann das Betriebssystem dort Dateien speichern.
 Also **erst partitionieren, dann formatieren**.
-**Vorsicht, Datenverlust:** Wer eine Partition löscht oder formatiert, verliert den Zugriff auf die Daten darin. Deshalb vorher sichern.
+**Vorsicht, Datenverlust:** Wer eine Partition löscht oder formatiert, verliert im Alltag den Zugriff auf die Daten darin. Deshalb vorher sichern. **Sicher gelöscht** sind sie damit aber nicht: Mit Spezialprogrammen kann man sie nach einer Schnellformatierung oft noch lesen.
 Vorteil von zwei Partitionen: Du kannst das Betriebssystem neu installieren und lässt die Partition mit den Daten unberührt.
 Es bleibt aber **ein** Gerät. Geht es kaputt, sind beide Partitionen weg.
 Typischer Fehler: beide Wörter gleich erklären. Sag dazu, was entsteht: Bereiche oder ein Dateisystem.
@@ -108,7 +108,7 @@ Bis Schritt 4 braucht jeder Schritt das Ergebnis des vorigen. Danach ist die Rei
 6. **Einrichten:** Benutzerkonten und Einstellungen. Für die tägliche Arbeit bekommt jeder ein Konto ohne Adminrechte.
 7. **Anwendungen** installieren und alles testen
 Schritt 2 und 3 erledigst du meist im Installationsprogramm.
-Typischer Fehler: die Datensicherung vergessen oder zu spät einordnen. Nach dem Partitionieren und Formatieren kommst du an die alten Dateien nicht mehr heran.
+Typischer Fehler: die Datensicherung vergessen oder zu spät einordnen. Nach dem Partitionieren und Formatieren kommst du an die alten Dateien normal nicht mehr heran.
 
 ### K6 – Freigabe einrichten, Zugriffsrechte vergeben (Stufe 3 Anwenden)
 Du kannst einen Ordner freigeben, passende Rechte an Gruppen vergeben und bestimmen, was ein Benutzer über das Netz darf.

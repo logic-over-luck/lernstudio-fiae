@@ -67,7 +67,7 @@ Du kannst begründen, ob Standard- oder Individualsoftware passt, und Software n
 
 Erklärung:
 - **Standardsoftware** gibt es fertig für viele Betriebe. Sie ist sofort da, erprobt und meist günstiger. Nachteil: Sie passt oft nicht ganz zu den eigenen Abläufen.
-- **Individualsoftware** wird nur für **einen** Betrieb entwickelt. Sie passt genau. Nachteile: Sie ist meist teuer, und der Betrieb wartet, bis sie fertig ist.
+- **Individualsoftware** wird nur für **einen** Betrieb entwickelt. Sie passt genau, enthält nichts Überflüssiges und lässt sich nach euren Wünschen erweitern. Nachteile: Sie ist meist teuer, und der Betrieb wartet, bis sie fertig ist.
 Fertig gekaufte Branchensoftware zählt hier zur Standardsoftware, denn viele Betriebe nutzen sie.
 **So wählst du:** Haben viele Betriebe denselben Bedarf, nimm Standardsoftware. Kann kein Programm auf dem Markt euren Ablauf, auch nicht angepasst, kommt Individualsoftware infrage.
 **Drei Kriterien** nennt der Katalog:
