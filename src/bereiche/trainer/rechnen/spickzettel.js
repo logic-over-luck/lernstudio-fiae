@@ -6,7 +6,7 @@ export const SPICKZETTEL = {
   leasing:
     '- **Leasing gesamt** = Rate × Zahl der Monate + Sonderzahlung + Kaufoption (falls übernommen)\n- **Darlehen gesamt** = Rate × Zahl der Raten, Kosten der Finanzierung = gesamt − Kaufpreis\n- Eigentümer beim Leasing: Leasinggeber. Besitzer: Leasingnehmer',
   belege:
-    '- Listenpreis − Rabatt = Zieleinkaufspreis\n- − Skonto = Bareinkaufspreis\n- + Lieferkosten = **Bezugspreis**\n- **Verkaufspreis:** Bezugspreis + Handlungskosten = Selbstkosten, + Gewinn = Barverkaufspreis, Kundenskonto 2 %: ÷ 0,98\n- Umsatzsteuer: netto × 0,19 oder × 0,07\n- Zahlbetrag mit Skonto: brutto × (100 % − Skonto)\n- **Pflichtangaben:** Name und Anschrift von beiden, Steuernummer, Datum, Rechnungsnummer, Ware und Menge, Zeitpunkt der Lieferung, netto, Steuersatz, Steuerbetrag',
+    '- Listenpreis − Rabatt = Zieleinkaufspreis\n- − Skonto = Bareinkaufspreis\n- + Lieferkosten = **Bezugspreis**\n- Umsatzsteuer: netto × 0,19 oder × 0,07\n- Zahlbetrag mit Skonto: brutto × (100 % − Skonto)\n- **Pflichtangaben:** Name und Anschrift von beiden, Steuernummer, Datum, Rechnungsnummer, Ware und Menge, Zeitpunkt der Lieferung, netto, Steuersatz, Steuerbetrag',
   nutzwertanalyse:
     '- Gewichtete Punkte = Punkte × Gewichtung\n- Alle Gewichtungen zusammen ergeben 100 %\n- Preis, Gewicht, Lieferzeit: **wenig** ist gut\n- Rückwärts: gewichtete Punkte ÷ Gewichtung = Punkte\n- K.-o.-Kriterium nicht erfüllt: raus, egal wie viele Punkte',
   einheiten:

@@ -471,7 +471,7 @@
               "beleg:2026F-A4-bb"
             ],
             "vorgegeben": null,
-            "erklaerung": "Der Aufruf übergibt seine Werte **der Reihe nach**: der erste Wert geht in den ersten Parameter, der zweite in den zweiten. Schreib sie zuerst an den Kopf der Funktion.\n`def kasse(anzahl, preis):`\n`    summe = anzahl * preis`\n`    return (summe, summe + 5)`\n`kasse(4, 3)` → anzahl = 4, preis = 3. Zurück kommen zwei Werte in dieser Reihenfolge: 12 und 17.\n- `return` (Rückgabe) **beendet die Funktion sofort**, auch mitten in einer Schleife. Ein `Rückgabe False` am Ende zählt nur, wenn vorher nichts zurückkam.\n- `PRINT` zeigt nur etwas an, die Funktion läuft weiter.\n- Gibt eine Funktion gar nichts zurück, heißt sie **Prozedur**. In C# und Java steht dann `void` davor.\n- Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert.\n**Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. in 2024H: „In der Zeile von Mitarbeiter 3 steht Raum 236 nicht, also kommt False zurück.“ Nenne die Werte aus dem Aufruf, nicht nur „kein Treffer“.",
+            "erklaerung": "Der Aufruf übergibt seine Werte **der Reihe nach**: der erste Wert geht in den ersten Parameter, der zweite in den zweiten. Schreib sie zuerst an den Kopf der Funktion.\n`def kasse(anzahl, preis):`\n`    summe = anzahl * preis`\n`    return (summe, summe + 5)`\n`kasse(4, 3)` → anzahl = 4, preis = 3. Zurück kommen zwei Werte in dieser Reihenfolge: 12 und 17.\n- `return` (Rückgabe) **beendet die Funktion sofort**, auch mitten in einer Schleife. Ein `Rückgabe False` am Ende zählt nur, wenn vorher nichts zurückkam.\n- `PRINT` zeigt nur etwas an, die Funktion läuft weiter.\n- Gibt eine Funktion gar nichts zurück, heißt sie **Prozedur**. In C# und Java steht dann `void` davor.\n- Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert. „Im Konstruktor **initialisiert**“ heißt: Dort bekommt er seinen ersten Wert.\n**Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. in 2024H: „In der Zeile von Mitarbeiter 3 steht Raum 236 nicht, also kommt False zurück.“ Nenne die Werte aus dem Aufruf, nicht nur „kein Treffer“.",
             "karten": 1,
             "neu": null
           },
@@ -497,7 +497,7 @@
               "beleg:2025H-A4-cb"
             ],
             "vorgegeben": null,
-            "erklaerung": "Ein **Datensatz** enthält mehrere Werte mit Namen, z. B. `{\"name\": \"Ada\", \"punkte\": 30}`.\n- `spieler[\"punkte\"]` und `spieler.punkte` meinen dasselbe: den Wert mit dem Namen „punkte“, hier 30.\n- `FOR EACH spieler IN liste` heißt: ein Durchlauf je Datensatz. `spieler` ist zuerst der erste Datensatz, dann der zweite und so weiter.\nSchreib für jeden Datensatz eine Zeile: gelesene Werte, Einzelergebnis, neue Summe.\nBei `PRINT spieler.name, \" gewinnt.\"` gibst du Name und Text zusammen an: `Ada gewinnt.` Für jeden Treffer gibt es eine eigene Zeile, sonst nichts.\nWas hinter `END FOR` steht, passiert **einmal** mit der fertigen Summe. In 2026F war das der Rabatt. Typischer Fehler: ihn schon bei jedem einzelnen Preis abziehen.",
+            "erklaerung": "Ein **Datensatz** enthält mehrere Werte mit Namen, z. B. `{\"name\": \"Ada\", \"punkte\": 30}`. In der Prüfung steht dafür auch **assoziatives Array** oder **Dictionary**.\n- `spieler[\"punkte\"]` und `spieler.punkte` meinen dasselbe: den Wert mit dem Namen „punkte“, hier 30.\n- `FOR EACH spieler IN liste` heißt: ein Durchlauf je Datensatz. `spieler` ist zuerst der erste Datensatz, dann der zweite und so weiter.\nSchreib für jeden Datensatz eine Zeile: gelesene Werte, Einzelergebnis, neue Summe.\nBei `PRINT spieler.name, \" gewinnt.\"` gibst du Name und Text zusammen an: `Ada gewinnt.` Für jeden Treffer gibt es eine eigene Zeile, sonst nichts.\nWas hinter `END FOR` steht, passiert **einmal** mit der fertigen Summe. In 2026F war das der Rabatt. Typischer Fehler: ihn schon bei jedem einzelnen Preis abziehen.",
             "karten": 1,
             "neu": null
           },
@@ -597,10 +597,6 @@
         [
           "AP1-11-1-2-K7",
           "Du kannst vorgegebene Anweisungen in die richtige Reihenfolge und Verschachtelung bringen."
-        ],
-        [
-          "AP1-11-1-2-K8",
-          "Du kannst in Pseudocode den größten oder kleinsten Wert eines Arrays und seine Position suchen."
         ]
       ],
       "gewicht": 1.7,
@@ -652,7 +648,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Sag, **was die Zeile für den Fall bewirkt**. Schreib je Zeile einen ganzen Satz mit den Dingen aus der Aufgabe. Beispiel aus einer Bücherei:\n- `FOR EACH book IN loans` → „Geht jedes ausgeliehene Buch einzeln durch.“\n- `IF book.days > 28` → „Prüft, ob das Buch länger als 28 Tage ausgeliehen ist.“\n- `PRINT book.title, \" is overdue.\"` → „Gibt eine Mahnung mit dem Titel des Buchs aus, wenn es länger als 28 Tage ausgeliehen ist.“\nZur Ausgabe gehört also auch, **wann** sie kommt. So stand es auch in der Lösung zu 2025H.\nTypischer Fehler: nur übersetzen. „Für jedes book in loans“ oder „Gibt etwas aus“ erklärt nichts.\nAchte auf den Vergleich: `<` heißt „unter“, `<=` „höchstens“, `>` „über“, `>=` „mindestens“.",
+            "erklaerung": "Ein **Algorithmus** ist eine genaue Folge von Schritten, die eine Aufgabe löst. Code oder Pseudocode schreibt ihn auf.\nSag, **was die Zeile für den Fall bewirkt**. Schreib je Zeile einen ganzen Satz mit den Dingen aus der Aufgabe. Beispiel aus einer Bücherei:\n- `FOR EACH book IN loans` → „Geht jedes ausgeliehene Buch einzeln durch.“\n- `IF book.days > 28` → „Prüft, ob das Buch länger als 28 Tage ausgeliehen ist.“\n- `PRINT book.title, \" is overdue.\"` → „Gibt eine Mahnung mit dem Titel des Buchs aus, wenn es länger als 28 Tage ausgeliehen ist.“\nZur Ausgabe gehört also auch, **wann** sie kommt. So stand es auch in der Lösung zu 2025H.\nTypischer Fehler: nur übersetzen. „Für jedes book in loans“ oder „Gibt etwas aus“ erklärt nichts.\nAchte auf den Vergleich: `<` heißt „unter“, `<=` „höchstens“, `>` „über“, `>=` „mindestens“.",
             "karten": 1,
             "neu": null
           },
@@ -732,19 +728,6 @@
             "vorgegeben": null,
             "erklaerung": "Such zuerst die Schleifen. **Außen** steht das Ding, zu dem die anderen gehören: „für jede Klasse jeden Schüler“ → außen die Klassen, innen die Schüler.\n`klassen = holeKlassen()`\n`k = 0`\n`Solange k < Anzahl der Klassen`\n`    schueler = holeSchueler(klassen[k])`\n`    s = 0`\n`    Solange s < Anzahl der Schüler`\n`        drucke(schueler[s])`\n`        s = s + 1`\n`    k = k + 1`\nDaran siehst du die Regeln:\n- Erst die Liste holen, dann über sie laufen.\n- Der Startwert steht vor der Schleife, die ihn braucht. `s = 0` steht deshalb **in** der äußeren Schleife. Sonst fängt s bei der zweiten Klasse nicht wieder vorn an.\n- Erhöht wird ganz am Ende der eigenen Schleife, `k` also erst nach der inneren.\nPrüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?",
             "karten": 0,
-            "neu": null
-          },
-          {
-            "id": "AP1-11-1-2-K8",
-            "kurz": "Größten Wert im Array suchen",
-            "stufe": 3,
-            "herkunft": [
-              "katalog:AP1.04.07",
-              "vermutung"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "Denk an einen Stapel Zettel mit Zahlen. Du merkst dir die erste. Kommt eine größere, merkst du dir ab jetzt diese. Genauso geht der Pseudocode, `n` ist die Zahl der Werte:\n`max = werte[0]`\n`pos = 0`\n`Für i von 1 bis n - 1`\n`    Wenn werte[i] > max dann`\n`        max = werte[i]`\n`        pos = i`\n`    Ende Wenn`\n`Ende Für`\n`Ausgabe max, pos`\nDie Schleife beginnt bei 1, denn der Wert mit Index 0 ist schon gemerkt. Suchst du den **kleinsten** Wert, wird aus `>` ein `<`.\nBeispiel `[12, 31, 9]`: Gemerkt ist 12, bei Index 1 wird daraus 31, die 9 ändert nichts. Ausgabe: 31 und 1.\nPseudocode nennt der Katalog, diese Suche kam noch nie dran.\nTypische Fehler: mit `max = 0` beginnen. Sind alle Werte negativ, kommt 0 heraus, obwohl sie gar nicht vorkommt. Oder `pos = i` vergessen, dann stimmt die Position nicht.",
-            "karten": 1,
             "neu": null
           }
         ],
@@ -924,7 +907,7 @@
               "katalog:AP1.04.06"
             ],
             "vorgegeben": null,
-            "erklaerung": "Beispiel: ein Programm für eine Bücherei.\n- **Klasse:** der Bauplan, z. B. `Buch`. Er legt fest, welche Attribute und Methoden es gibt.\n- **Objekt:** ein konkretes Exemplar nach diesem Bauplan, z. B. das Buch „Faust“. Aus einer Klasse entstehen beliebig viele Objekte. Im Pseudocode erzeugt man eines mit `NEU`, z. B. `b = NEU Buch()`.\n- **Attribut:** eine Eigenschaft, z. B. `titel`. Jedes Objekt hat dafür seinen eigenen Wert.\n- **Methode:** was ein Objekt tun kann, z. B. `ausleihen()`.\n- **Sichtbarkeit:** von wo aus der Zugriff erlaubt ist. `public` heißt: von überall. `private` heißt: nur innerhalb der eigenen Klasse.\nAttribute sind meist `private`. Von außen liest und ändert man sie über Methoden, z. B. `getTitel()` und `setTitel()`.\nTypischer Fehler: „Faust“ als Attribut nennen. Das Attribut ist `titel`, „Faust“ ist nur sein Wert.",
+            "erklaerung": "Beispiel: ein Programm für eine Bücherei.\n- **Klasse:** der Bauplan, z. B. `Buch`. Er legt fest, welche Attribute und Methoden es gibt.\n- **Objekt:** ein konkretes Exemplar nach diesem Bauplan, z. B. das Buch „Faust“. Aus einer Klasse entstehen beliebig viele Objekte. Im Pseudocode erzeugt man eines mit `NEU`, z. B. `b = NEU Buch()`.\n- **Konstruktor:** die Methode, die beim Erzeugen eines Objekts automatisch läuft. Sie **initialisiert** die Attribute, gibt ihnen also ihre ersten Werte.\n- **Attribut:** eine Eigenschaft, z. B. `titel`. Jedes Objekt hat dafür seinen eigenen Wert.\n- **Methode:** was ein Objekt tun kann, z. B. `ausleihen()`.\n- **Sichtbarkeit:** von wo aus der Zugriff erlaubt ist. `public` heißt: von überall. `private` heißt: nur innerhalb der eigenen Klasse.\nAttribute sind meist `private`. Von außen liest und ändert man sie über Methoden, z. B. `getTitel()` und `setTitel()`.\nTypischer Fehler: „Faust“ als Attribut nennen. Das Attribut ist `titel`, „Faust“ ist nur sein Wert.",
             "karten": 3,
             "neu": null
           },
@@ -1049,7 +1032,7 @@
               "katalog:AP1.04.07"
             ],
             "vorgegeben": null,
-            "erklaerung": "Stell dem Text zwei Fragen: **Wer?** und **Was macht er mit dem System?**\n- **Akteur (wer):** Strichmännchen mit Namen, **außerhalb** des Rahmens. Das kann eine Person, eine Rolle oder eine Abteilung sein, aber auch ein **anderes System**, das von außen mitarbeitet, z. B. das System der Bank, das die Karte prüft.\n- **Anwendungsfall (was):** Ellipse **im** Rahmen, am besten mit Ding und Verb, z. B. „Geld abheben“.\n- **Systemgrenze:** das Rechteck um alle Ellipsen, oft mit dem Namen des Systems.\n- **Verbindung:** durchgezogene Linie ohne Pfeil vom Akteur zu dem, was er tut.\nBeispiel Geldautomat: „Kunden heben Geld ab.“ → Akteur Kunde, Linie, Ellipse „Geld abheben“.\nAuch kurze Namen gelten: Die Lösung zu 2023H schreibt „Priorisierung“ und „Rückmeldung“.\nTypischer Fehler: zwei Ellipsen mit einer einfachen Linie verbinden. Das Diagramm zeigt keine Reihenfolge. Zwischen Ellipsen gibt es nur Pfeile mit eigener Bedeutung, die kommen gleich.",
+            "erklaerung": "In Aufgaben heißt das Diagramm auch **Use-Case-Diagramm**. Use Case ist das englische Wort für Anwendungsfall.\nStell dem Text zwei Fragen: **Wer?** und **Was macht er mit dem System?**\n- **Akteur (wer):** Strichmännchen mit Namen, **außerhalb** des Rahmens. Das kann eine Person, eine Rolle oder eine Abteilung sein, aber auch ein **anderes System**, das von außen mitarbeitet, z. B. das System der Bank, das die Karte prüft.\n- **Anwendungsfall (was):** Ellipse **im** Rahmen, am besten mit Ding und Verb, z. B. „Geld abheben“.\n- **Systemgrenze:** das Rechteck um alle Ellipsen, oft mit dem Namen des Systems.\n- **Verbindung:** durchgezogene Linie ohne Pfeil vom Akteur zu dem, was er tut.\nBeispiel Geldautomat: „Kunden heben Geld ab.“ → Akteur Kunde, Linie, Ellipse „Geld abheben“.\nAuch kurze Namen gelten: Die Lösung zu 2023H schreibt „Priorisierung“ und „Rückmeldung“.\nTypischer Fehler: zwei Ellipsen mit einer einfachen Linie verbinden. Das Diagramm zeigt keine Reihenfolge. Zwischen Ellipsen gibt es nur Pfeile mit eigener Bedeutung, die kommen gleich.",
             "karten": 2,
             "neu": null
           },
@@ -2424,10 +2407,6 @@
         [
           "AP1-12-2-1-K9",
           "Du kannst Pflichtangaben einer Rechnung nennen und prüfen, ob eine fehlt."
-        ],
-        [
-          "AP1-12-2-1-K10",
-          "Du kannst aus dem Bezugspreis oder den Einzelkosten die Selbstkosten, den Nettoverkaufspreis und den Bruttoverkaufspreis berechnen."
         ]
       ],
       "gewicht": 2.4,
@@ -2458,7 +2437,7 @@
       "gegen": [],
       "aufgabenWdh": true,
       "neu": {
-        "ziel": "Den Bezugspreis eines Angebots und einen Verkaufspreis berechnen, eine Rechnung lesen, prüfen und nachrechnen und den Skontobetrag bestimmen.",
+        "ziel": "Den Bezugspreis eines Angebots berechnen, eine Rechnung lesen, prüfen und nachrechnen und den Skontobetrag bestimmen.",
         "hinweis": null,
         "kurz": "**Was kostet ein Stück wirklich, und stimmt die Rechnung?** In 2025H drehte sich fast eine ganze Aufgabe um eine einzige Rechnung, das waren 19 Punkte. Hier lernst du, Angebote nach dem festen Schema zu rechnen und auf einer Rechnung die wichtigen Angaben zu deuten.",
         "bautAuf": [],
@@ -2576,19 +2555,6 @@
             "vorgegeben": null,
             "erklaerung": "Eine Rechnung von Betrieb zu Betrieb muss bestimmte Angaben enthalten. Fehlt eine, kann der Käufer Probleme bekommen, wenn er sich die Umsatzsteuer vom Finanzamt zurückholen will. Merk dir vier Fragen:\n- **Wer?** Name und Anschrift von Verkäufer **und** Käufer, dazu **Steuernummer** oder Umsatzsteuer-ID des Verkäufers\n- **Welche Rechnung?** **Rechnungsdatum** und eine **fortlaufende Rechnungsnummer**\n- **Was und wann?** Menge und Art der Ware oder Leistung, dazu der **Zeitpunkt der Lieferung** oder Leistung\n- **Wie viel?** Nettobetrag, **Steuersatz** und **Steuerbetrag**, bei zwei Steuersätzen getrennt. Auch vereinbarte Abzüge wie Rabatt oder Skonto gehören dazu.\n**Keine** Pflicht sind z. B. IBAN, GiroCode, Telefonnummer und Unterschrift. Auf Rechnungen bis 250 € brutto genügen weniger Angaben.\nGefragt war das in den elf Prüfungen noch nicht. Im Anhang des Katalogs steht aber eine Musterrechnung, und in 2025H ging es fast eine ganze Aufgabe lang um eine Rechnung.\nTypischer Fehler: die Bankverbindung als Pflichtangabe nennen.",
             "karten": 1,
-            "neu": null
-          },
-          {
-            "id": "AP1-12-2-1-K10",
-            "kurz": "Verkaufspreis mit Zuschlägen berechnen",
-            "stufe": 3,
-            "herkunft": [
-              "katalog:AP1.01.02",
-              "vermutung"
-            ],
-            "vorgegeben": null,
-            "erklaerung": "Du rechnest von oben nach unten. Die Prozentsätze stehen in der Aufgabe.\n- Bezugspreis: 400 €\n- + 40 % Handlungskosten (Miete, Löhne): 400 € × 1,40 = 560 € **Selbstkosten**\n- + 5 % Gewinn: 560 € × 1,05 = 588 € **Barverkaufspreis**\n- + 2 % Kundenskonto: 588 € ÷ 0,98 = 600 € **Nettoverkaufspreis**\n- + 19 % Umsatzsteuer: 600 € × 1,19 = 714 € **Bruttoverkaufspreis**\n**Warum teilen?** Der Kunde zieht seine 2 % von den 600 € ab. Also sind 600 € die 100 %, und 588 € sind nur 98 % davon. Mit 588 € × 1,02 = 599,76 € bliebe nach dem Abzug zu wenig übrig.\nOhne Skonto lässt du die Zeile weg. Bei einer eigenen Leistung beginnst du mit den **Einzelkosten**, z. B. Material und Arbeitszeit. Der erste Zuschlag heißt dann oft Gemeinkosten.\nDer Katalog nennt nur die Vorkalkulation, gefragt war dieses Schema noch nie.\nTypischer Fehler: den Gewinn vom Bezugspreis rechnen. Er kommt auf die Selbstkosten.",
-            "karten": 2,
             "neu": null
           }
         ],
@@ -3503,7 +3469,7 @@
               "katalog:AP1.06.03"
             ],
             "vorgegeben": null,
-            "erklaerung": "Die Frage ist: **Wie schlimm wäre es, wenn genau dieses Schutzziel verletzt wird?**\n- **normal:** Der Schaden ist begrenzt und überschaubar.\n- **hoch:** Der Schaden kann beträchtlich sein.\n- **sehr hoch:** Der Schaden kann die Existenz bedrohen oder katastrophal sein.\nDie Begründung sagt, **was passiert und wem es schadet**. Das kann sein: Arbeit bleibt liegen, Geld geht verloren, der Ruf leidet, ein Gesetz oder Vertrag wird verletzt, persönliche Daten werden bekannt, die Gesundheit ist in Gefahr.\nAus der Lösung zu 2021H (unterste Stufe dort „niedrig bis mittel“):\n- Textverarbeitung, Verfügbarkeit mittel: Briefe und Rechnungen kommen nur später.\n- Videosprechstunde, Vertraulichkeit hoch: Wird etwas bekannt, kann das die Betroffenen erheblich beeinträchtigen.\n- Patientendaten, Integrität sehr hoch: Falsche Einträge können zu falschen Behandlungen führen.\nBei der Verfügbarkeit hilft: **Wie lange geht es ohne?**\nTypischer Fehler: Die Begründung passt nicht zum Schutzziel, z. B. „Daten könnten gestohlen werden“ bei der Integrität.",
+            "erklaerung": "Eine **Schutzbedarfsanalyse** (auch Schutzbedarfsfeststellung) klärt, wie stark eine Anwendung und ihre Daten geschützt werden müssen.\nDie Frage ist: **Wie schlimm wäre es, wenn genau dieses Schutzziel verletzt wird?**\n- **normal:** Der Schaden ist begrenzt und überschaubar.\n- **hoch:** Der Schaden kann beträchtlich sein.\n- **sehr hoch:** Der Schaden kann die Existenz bedrohen oder katastrophal sein.\nDie Begründung sagt, **was passiert und wem es schadet**. Das kann sein: Arbeit bleibt liegen, Geld geht verloren, der Ruf leidet, ein Gesetz oder Vertrag wird verletzt, persönliche Daten werden bekannt, die Gesundheit ist in Gefahr.\nAus der Lösung zu 2021H (unterste Stufe dort „niedrig bis mittel“):\n- Textverarbeitung, Verfügbarkeit mittel: Briefe und Rechnungen kommen nur später.\n- Videosprechstunde, Vertraulichkeit hoch: Wird etwas bekannt, kann das die Betroffenen erheblich beeinträchtigen.\n- Patientendaten, Integrität sehr hoch: Falsche Einträge können zu falschen Behandlungen führen.\nBei der Verfügbarkeit hilft: **Wie lange geht es ohne?**\nTypischer Fehler: Die Begründung passt nicht zum Schutzziel, z. B. „Daten könnten gestohlen werden“ bei der Integrität.",
             "karten": 2,
             "neu": null
           },
@@ -4243,7 +4209,7 @@
         ],
         [
           "AP1-13-2-3-K6",
-          "Du kannst erklären, was ein NAS ist und wie es die Verfügbarkeit verbessert, und Vorteile eines SAN gegenüber einem NAS nennen."
+          "Du kannst erklären, was ein NAS ist und wie es die Verfügbarkeit verbessert."
         ],
         [
           "AP1-13-2-3-K7",
@@ -4252,9 +4218,9 @@
       ],
       "gewicht": 2.2,
       "klasse": "B",
-      "punkte": 12,
+      "punkte": 9,
       "punkteNeu": 0,
-      "rang": 48,
+      "rang": 49,
       "pruef": [
         [
           "2021H",
@@ -4273,7 +4239,6 @@
         "2021H-A4-fa",
         "2021H-A4-fb",
         "2022H-A2-cb",
-        "2022H-A2-d",
         "2024F-A4-c"
       ],
       "quer": null,
@@ -4357,11 +4322,10 @@
             "kurz": "NAS als Speicher im Netzwerk",
             "stufe": 2,
             "herkunft": [
-              "katalog:AP1.06.04",
-              "beleg:2022H-A2-d"
+              "katalog:AP1.06.04"
             ],
             "vorgegeben": null,
-            "erklaerung": "Ein **NAS** (Network Attached Storage) ist ein **eigenes Speichergerät im Netzwerk**. Mehrere Benutzer greifen über das normale Firmennetz auf gemeinsame Ordner zu, jeder mit seinen Rechten.\nSo hilft es bei der Verfügbarkeit:\n- Die Dateien liegen zentral. Fällt ein einzelner PC aus, kommen alle anderen weiter an die Daten.\n- Die Arbeitsplätze können ihre Sicherungen dort ablegen.\n- Viele NAS haben mehrere Festplatten. Steht auf zweien dasselbe, bleiben die Daten beim Ausfall der einen erreichbar.\nEin NAS ist trotzdem nur **ein** Gerät an **einem** Ort. Seine Daten brauchen eine Sicherung woanders.\nEin **SAN** (Storage Area Network) ist ein eigenes schnelles Netz nur für Speicher, typisch für Rechenzentren. Vorteile gegenüber einem NAS: **höhere Geschwindigkeit**, gut für **viele gleichzeitige Zugriffe**, **im laufenden Betrieb erweiterbar**, **zentral verwaltet**.\nNach drei Vorteilen eines SAN fragte 2022H. Heute steht SAN im Katalog nur noch bei Teil 2, das NAS dagegen auch im Teil zur AP1.\nTypischer Fehler: ein NAS mit einer USB-Festplatte am PC verwechseln. Die ist nur da, solange dieser PC läuft.",
+            "erklaerung": "Ein **NAS** (Network Attached Storage) ist ein **eigenes Speichergerät im Netzwerk**. Mehrere Benutzer greifen über das normale Firmennetz auf gemeinsame Ordner zu, jeder mit seinen Rechten.\nSo hilft es bei der Verfügbarkeit:\n- Die Dateien liegen zentral. Fällt ein einzelner PC aus, kommen alle anderen weiter an die Daten.\n- Die Arbeitsplätze können ihre Sicherungen dort ablegen.\n- Viele NAS haben mehrere Festplatten. Steht auf zweien dasselbe, bleiben die Daten beim Ausfall der einen erreichbar.\nEin NAS ist trotzdem nur **ein** Gerät an **einem** Ort. Seine Daten brauchen eine Sicherung woanders.\nDer Katalog nennt das NAS als Beispiel für die Sicherung der Verfügbarkeit, gefragt war es noch nicht.\nTypischer Fehler: ein NAS mit einer USB-Festplatte am PC verwechseln. Die ist nur da, solange dieser PC läuft.",
             "karten": 1,
             "neu": null
           },
@@ -9490,7 +9454,7 @@
       "klasse": "B",
       "punkte": 10,
       "punkteNeu": 0,
-      "rang": 49,
+      "rang": 48,
       "pruef": [
         [
           "2021H",
@@ -10996,13 +10960,6 @@
       "h": "- Startwert vor der Schleife\n- Bedingung im Schleifenkopf\n- Zähler in der Schleife erhöhen"
     },
     {
-      "id": "AP1-11-1-2-K8-1",
-      "sp": "AP1-11-1-2",
-      "k": "AP1-11-1-2-K8",
-      "v": "Du suchst mit einer Schleife den größten Wert in einem Array. Welchen Startwert bekommt `max`, und warum nicht einfach 0?",
-      "h": "Den ersten Wert des Arrays. Mit 0 käme 0 heraus, wenn alle Werte negativ sind.\nAuch richtig: ein Startwert, der sicher kleiner ist als jeder Wert im Array."
-    },
-    {
       "id": "AP1-11-1-3-K1-1",
       "sp": "AP1-11-1-3",
       "k": "AP1-11-1-3-K1",
@@ -11645,20 +11602,6 @@
       "k": "AP1-12-2-1-K9",
       "v": "Nenne fünf Pflichtangaben einer Rechnung.",
       "h": "Fünf davon:\n- Name und Anschrift von Verkäufer und Käufer\n- Steuernummer oder Umsatzsteuer-ID des Verkäufers\n- Rechnungsdatum\n- fortlaufende Rechnungsnummer\n- Menge und Art der Ware oder Leistung\n- Zeitpunkt der Lieferung oder Leistung\n- Nettobetrag\n- Steuersatz und Steuerbetrag\n\nAuch richtig: vereinbarter Rabatt oder Skonto. Nicht richtig: IBAN, GiroCode, Unterschrift."
-    },
-    {
-      "id": "AP1-12-2-1-K10-1",
-      "sp": "AP1-12-2-1",
-      "k": "AP1-12-2-1-K10",
-      "v": "Wie kommst du vom Bezugspreis zum Barverkaufspreis? Nenne die zwei Zuschläge in der richtigen Reihenfolge und das Zwischenergebnis.",
-      "h": "- Bezugspreis plus Handlungskosten in % = Selbstkosten\n- Selbstkosten plus Gewinn in % = Barverkaufspreis\nAuch richtig: Gemeinkosten statt Handlungskosten."
-    },
-    {
-      "id": "AP1-12-2-1-K10-2",
-      "sp": "AP1-12-2-1",
-      "k": "AP1-12-2-1-K10",
-      "v": "Der Barverkaufspreis steht fest. Der Kunde darf später 3 % Skonto abziehen. Wie rechnest du weiter, und warum nicht × 1,03?",
-      "h": "Barverkaufspreis ÷ 0,97. Der Kunde zieht die 3 % vom höheren Preis ab. Der ist also 100 %, der Barverkaufspreis nur 97 %."
     },
     {
       "id": "AP1-12-2-2-K1-1",
@@ -15414,7 +15357,7 @@
     "AP1-3-1-3-K8": "AP1-12-1-1",
     "AP1-3-1-3-K12": "AP1-12-1-1",
     "AP1-3-1-3-K13": "AP1-12-1-1",
-    "AP1-3-1-3-K14": "AP1-12-2-1-K10",
+    "AP1-3-1-3-K14": "AP1-12-1-1",
     "AP1-3-1-3-K15": "AP1-12-1-1-K8",
     "AP1-3-1-3-K16": "AP1-12-1-1-K8",
     "AP1-3-2-4": "AP1-12-1-1",
@@ -16282,12 +16225,14 @@
     "AP1-20-1-2-K2": "AP1-18-3-1-K5",
     "AP1-20-1-2-K3": "AP1-18-3-1-K6",
     "AP1-20-1-3-K5": "AP1-16-2-1-K9",
-    "AP1-20-1-1-K1": "AP1-11-1-2-K8",
+    "AP1-20-1-1-K1": "AP1-11-1-2-K6",
     "AP1-20-1-1-K2": "AP1-11-3-2-K6",
-    "AP1-20-1-1-K3": "AP1-12-2-1-K10",
+    "AP1-20-1-1-K3": "AP1-12-2-1-K1",
     "AP1-20-1-1-K4": "AP1-18-3-1-K5",
     "AP1-20-1-1-K5": "AP1-18-3-1-K6",
     "AP1-20-1-1-K6": "AP1-16-2-1-K9",
-    "AP1-20-1-1": "AP1-18-3-1"
+    "AP1-20-1-1": "AP1-18-3-1",
+    "AP1-11-1-2-K8": "AP1-11-1-2-K6",
+    "AP1-12-2-1-K10": "AP1-12-2-1-K1"
   }
 }

@@ -109,7 +109,7 @@ In einer Datenbank ist Redundanz unerwünscht, weil sich doppelte Daten widerspr
 Typischer Fehler: die englischen Wörter abschreiben, statt sie zu übersetzen.
 
 ### K6 – NAS als Speicher im Netzwerk (Stufe 2 Verstehen)
-Du kannst erklären, was ein NAS ist und wie es die Verfügbarkeit verbessert, und Vorteile eines SAN gegenüber einem NAS nennen.
+Du kannst erklären, was ein NAS ist und wie es die Verfügbarkeit verbessert.
 
 Erklärung:
 Ein **NAS** (Network Attached Storage) ist ein **eigenes Speichergerät im Netzwerk**. Mehrere Benutzer greifen über das normale Firmennetz auf gemeinsame Ordner zu, jeder mit seinen Rechten.
@@ -118,8 +118,7 @@ So hilft es bei der Verfügbarkeit:
 - Die Arbeitsplätze können ihre Sicherungen dort ablegen.
 - Viele NAS haben mehrere Festplatten. Steht auf zweien dasselbe, bleiben die Daten beim Ausfall der einen erreichbar.
 Ein NAS ist trotzdem nur **ein** Gerät an **einem** Ort. Seine Daten brauchen eine Sicherung woanders.
-Ein **SAN** (Storage Area Network) ist ein eigenes schnelles Netz nur für Speicher, typisch für Rechenzentren. Vorteile gegenüber einem NAS: **höhere Geschwindigkeit**, gut für **viele gleichzeitige Zugriffe**, **im laufenden Betrieb erweiterbar**, **zentral verwaltet**.
-Nach drei Vorteilen eines SAN fragte 2022H. Heute steht SAN im Katalog nur noch bei Teil 2, das NAS dagegen auch im Teil zur AP1.
+Der Katalog nennt das NAS als Beispiel für die Sicherung der Verfügbarkeit, gefragt war es noch nicht.
 Typischer Fehler: ein NAS mit einer USB-Festplatte am PC verwechseln. Die ist nur da, solange dieser PC läuft.
 ### K7 – Image oder einzelne Dateien sichern (Stufe 2 Verstehen)
 Du kannst eine Image-Sicherung von einer Sicherung einzelner Dateien unterscheiden und für einen Fall die passende wählen.
@@ -147,7 +146,7 @@ Typischer Fehler: glauben, mit den Dateien seien auch die Programme gesichert.
 - Danach ist eine Pause möglich
 - Verfügbarkeit: K5, K6, beides kurz
 
-**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 12 Punkte: 2021H (K4 mit 4 Punkten), 2024F (K2 mit 3 Punkten) und 2022H (3 Punkte für Vorteile eines SAN, siehe K6, und 2 Punkte für das Zusammenzählen von Festplatten). Dazu 2026H mit 2 Punkten für K5 in einer Englischaufgabe. Noch nie gefragt: die Sicherungsarten (K1), Image oder Dateien (K7) und was ein NAS ist (K6). Der Katalog nennt aber Backup-Verfahren und NAS. K3 ist eine Vermutung.
+**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 9 Punkte: 2021H (K4 mit 4 Punkten), 2024F (K2 mit 3 Punkten) und 2022H (2 Punkte für das Zusammenzählen von Festplatten). Die Frage nach Vorteilen eines SAN aus 2022H zählt nicht mehr, SAN steht im Katalog nur noch bei Teil 2. Dazu 2026H mit 2 Punkten für K5 in einer Englischaufgabe. Noch nie gefragt: die Sicherungsarten (K1), Image oder Dateien (K7) und was ein NAS ist (K6). Der Katalog nennt aber Backup-Verfahren und NAS. K3 ist eine Vermutung.
 
 **Kerngedanken:**
 - Eine Sicherung hilft gegen Verlust, weil sie einen älteren Stand hat und getrennt liegt. Redundanz hilft gegen Stillstand, weil sofort etwas anderes übernimmt. Man braucht beides.
@@ -155,14 +154,13 @@ Typischer Fehler: glauben, mit den Dateien seien auch die Programme gesichert.
 - Was nach der letzten Sicherung entstanden ist, steckt in keiner Sicherung. Daraus folgt, wie oft man sichern muss.
 - Differenziell bezieht sich auf die Vollsicherung, inkrementell auf die letzte Sicherung. Kommen jeden Tag neue Daten dazu, wächst die differenzielle Sicherung von Tag zu Tag. Wird nur dieselbe Datei überschrieben, bleibt sie gleich groß.
 - Zum Zurückholen einer gelöschten Datei nimmt man die jüngste Sicherung von **vor** dem Fehler, nicht die allerletzte.
-- RAID ist nur noch Stoff für Teil 2, darum hier nicht erklären. Der Begriff Redundanz genügt.
+- RAID und SAN sind nur noch Stoff für Teil 2, darum hier nicht erklären. Der Begriff Redundanz genügt.
 - Härten, Updates und Zugriffsrechte sind andere Themen, auch wenn sie als Maßnahme genannt werden könnten.
 
 **So fragt die IHK:**
 - 2021H, zweimal 2 Punkte: Eine Software sichert jeden Freitag beim Herunterfahren auf eine eigene Partition derselben Festplatte. Erst zwei Risiken beschreiben (vier Zeilen), dann einen konkreten Verbesserungsvorschlag machen (drei Zeilen). Als Risiko zählen die fehlende zeitliche und räumliche Trennung und der zu lange wöchentliche Abstand. Als Verbesserung nennt die Lösung eine externe Sicherung, die geänderten Daten mindestens täglich, das Medium abmelden und an einem anderen Ort sicher verwahren.
 - 2024F, 3 Punkte, „nennen“, drei Zeilen: Laptop im Außendienst ohne verlässliches Internet, laut Richtlinie tägliche Vollsicherungen auf mehrere nummerierte externe Festplatten. Drei Punkte sind zu nennen, Datensicherheit ist zu berücksichtigen. In der Lösung stehen Verschlüsselung, feste Reihenfolge, danach wieder die erste Platte und das Generationenprinzip. Anderes war zulässig.
 - 2026H, 2 Punkte, „nennen“: Zwei englische Sätze über Data Resilience nennen zwei Mittel gegen Ausfallzeiten, verlangt sind sie auf Deutsch. Eine amtliche Lösung gibt es nicht.
-- 2022H, 3 Punkte, „nennen“: NAS-Systeme sollen durch ein SAN ersetzt werden, drei Vorteile sind verlangt. Die Lösung nennt unter anderem Geschwindigkeit, gleichzeitige Zugriffe, Erweiterung ohne Unterbrechung und zentrale Verwaltung. SAN steht heute nur noch im Katalog für Teil 2.
 - 2022H, 2 Punkte: Die Kapazität mehrerer Festplatten war einfach zu addieren, die Aufgabe erklärte selbst, dass sie zu einem Laufwerk zusammengefasst werden (JBOD). Die Aufgabe mischt dabei TB und TiB. Besonderes Wissen braucht man dafür nicht.
 
 **Fallen:**

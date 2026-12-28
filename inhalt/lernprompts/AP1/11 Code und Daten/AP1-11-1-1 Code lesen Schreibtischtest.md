@@ -92,7 +92,7 @@ Der Aufruf übergibt seine Werte **der Reihe nach**: der erste Wert geht in den 
 - `return` (Rückgabe) **beendet die Funktion sofort**, auch mitten in einer Schleife. Ein `Rückgabe False` am Ende zählt nur, wenn vorher nichts zurückkam.
 - `PRINT` zeigt nur etwas an, die Funktion läuft weiter.
 - Gibt eine Funktion gar nichts zurück, heißt sie **Prozedur**. In C# und Java steht dann `void` davor.
-- Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert.
+- Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert. „Im Konstruktor **initialisiert**“ heißt: Dort bekommt er seinen ersten Wert.
 **Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. in 2024H: „In der Zeile von Mitarbeiter 3 steht Raum 236 nicht, also kommt False zurück.“ Nenne die Werte aus dem Aufruf, nicht nur „kein Treffer“.
 
 ### K5 – Array und Tabelle mit Index ab 0 (Stufe 3 Anwenden)
@@ -111,7 +111,7 @@ Typischer Fehler: den ersten Wert mit Index 1 lesen.
 Du kannst eine Liste von Datensätzen mit FOR EACH durchgehen und ihre Werte über den Namen lesen.
 
 Erklärung:
-Ein **Datensatz** enthält mehrere Werte mit Namen, z. B. `{"name": "Ada", "punkte": 30}`.
+Ein **Datensatz** enthält mehrere Werte mit Namen, z. B. `{"name": "Ada", "punkte": 30}`. In der Prüfung steht dafür auch **assoziatives Array** oder **Dictionary**.
 - `spieler["punkte"]` und `spieler.punkte` meinen dasselbe: den Wert mit dem Namen „punkte“, hier 30.
 - `FOR EACH spieler IN liste` heißt: ein Durchlauf je Datensatz. `spieler` ist zuerst der erste Datensatz, dann der zweite und so weiter.
 Schreib für jeden Datensatz eine Zeile: gelesene Werte, Einzelergebnis, neue Summe.

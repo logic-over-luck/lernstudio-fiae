@@ -267,6 +267,14 @@
     "sp": []
   },
   {
+    "b": "Algorithmus",
+    "l": null,
+    "e": "Eindeutige, endliche Folge von Schritten, die eine Aufgabe löst; aufgeschrieben z. B. als Pseudocode oder Programmcode.",
+    "sp": [
+      "AP1-11-1-2"
+    ]
+  },
+  {
     "b": "alias (Linux)",
     "l": null,
     "e": "Befehl, mit dem man einen eigenen Kurznamen für einen Befehl festlegt, z. B. `alias ll='ls -l'`.",
@@ -2089,6 +2097,14 @@
       "AP1-6-1-1",
       "AP1-6-2-1",
       "AP1-6-2-4"
+    ]
+  },
+  {
+    "b": "Dictionary",
+    "l": null,
+    "e": "Datenstruktur, die Werte unter einem Namen (Schlüssel) statt unter einer Nummer speichert, z. B. {\"name\": \"Ada\"}; auch assoziatives Array genannt.",
+    "sp": [
+      "AP1-11-1-1"
     ]
   },
   {

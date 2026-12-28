@@ -76,7 +76,7 @@ Stand: `arbeit/ap1-neu/LIESMICH.md`. `main` erst nach seinem Ja ändern. Beim Le
 - **KI-Zeilen:** Gibt die KI am Ende wirklich je Aussage eine Zeile aus, und wie streng ist sie bei „wackelt“?
 - **Noch nicht erprobt:** eine echte KI-Sitzung mit einem der 59 neuen Lernprompts.
 - **Buchstellen** der 59 Themen sind aus dem alten Stoff übernommen und nicht neu gegen das Buch geprüft.
-- **Probeprüfung 3** („Freilichtbühne Krähenholz“, `ap1-03`): Gut ein Viertel der Punkte sind neue Fragen. Reichen 90 Minuten?
+- **Probeprüfung 3** („Freilichtbühne Krähenholz“, `ap1-03`): Knapp ein Fünftel der Punkte sind neue Fragen. Reichen 90 Minuten?
 - **Folgefehler in Probeprüfung 1 und 2:** Reine Zahlenfelder prüft die App selbst, ein falsches Zwischenergebnis kostet dort auch die Punkte
   danach, obwohl die Bewertung „ohne Abzug“ sagt. In Probeprüfung 3 bewertet deshalb die KI den Rechenweg.
 - **Herbst 2026** hat keine amtliche Lösung. Was darauf beruht, nach Erscheinen der Lösung vergleichen (vor allem Netzwerk AP1-14-3-1).

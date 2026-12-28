@@ -66,6 +66,7 @@ Typischer Fehler: „Damit ist es sicherer.“ Das passt auf jede Maßnahme. Sch
 Du kannst die drei Schutzbedarfskategorien unterscheiden und eine Einstufung mit dem möglichen Schaden begründen.
 
 Erklärung:
+Eine **Schutzbedarfsanalyse** (auch Schutzbedarfsfeststellung) klärt, wie stark eine Anwendung und ihre Daten geschützt werden müssen.
 Die Frage ist: **Wie schlimm wäre es, wenn genau dieses Schutzziel verletzt wird?**
 - **normal:** Der Schaden ist begrenzt und überschaubar.
 - **hoch:** Der Schaden kann beträchtlich sein.

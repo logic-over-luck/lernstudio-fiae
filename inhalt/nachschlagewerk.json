@@ -576,6 +576,15 @@
     "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
   },
   {
+    "id": "AP1-3-1-3-K14",
+    "raum": "AP1",
+    "titel": "Vorwärtskalkulation bis zum Barverkaufspreis",
+    "text": "Angebotspreis vom Bezugspreis aus (Vorwärtskalkulation im Handel): Bezugspreis (Einkaufspreis nach Nachlässen plus Bezugskosten) plus Zuschlag für Handlungskosten ergibt die Selbstkosten, plus Gewinnzuschlag den Barverkaufspreis (netto); ohne Kundenskonto und -rabatt kommt darauf die Umsatzsteuer, sonst erst auf den Listenverkaufspreis netto.",
+    "thema": "AP1-12-1-1",
+    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
+    "grund": "Die Handelskalkulation war in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur allgemein Vor- und Nachkalkulation."
+  },
+  {
     "id": "AP1-3-1-3-K15",
     "raum": "AP1",
     "titel": "Stundenverrechnungssatz netto und brutto berechnen",
@@ -3985,5 +3994,23 @@
     "thema": "AP1-19-1-3",
     "aus": "Englische Fachtexte verstehen",
     "grund": "Wie du eine Angabe mit dem Fall vergleichst, steht in K3. Schutzart (IP65) und Betriebstemperatur waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
+  },
+  {
+    "id": "AP1-11-1-2-K8",
+    "raum": "AP1",
+    "titel": "Größten Wert im Array suchen",
+    "text": "Denk an einen Stapel Zettel mit Zahlen. Du merkst dir die erste. Kommt eine größere, merkst du dir ab jetzt diese. Genauso geht der Pseudocode, `n` ist die Zahl der Werte:\n`max = werte[0]`\n`pos = 0`\n`Für i von 1 bis n - 1`\n`    Wenn werte[i] > max dann`\n`        max = werte[i]`\n`        pos = i`\n`    Ende Wenn`\n`Ende Für`\n`Ausgabe max, pos`\nDie Schleife beginnt bei 1, denn der Wert mit Index 0 ist schon gemerkt. Suchst du den **kleinsten** Wert, wird aus `>` ein `<`.\nBeispiel `[12, 31, 9]`: Gemerkt ist 12, bei Index 1 wird daraus 31, die 9 ändert nichts. Ausgabe: 31 und 1.\nTypische Fehler: mit `max = 0` beginnen. Sind alle Werte negativ, kommt 0 heraus, obwohl sie gar nicht vorkommt. Oder `pos = i` vergessen, dann stimmt die Position nicht.",
+    "thema": "AP1-11-1-2",
+    "aus": "Code erklären, Fehler finden, Pseudocode schreiben",
+    "grund": "War in keiner der elf Prüfungen verlangt. Einfache Suchverfahren nennt der Katalog erst bei Teil 2."
+  },
+  {
+    "id": "AP1-13-2-3-Z1",
+    "raum": "AP1",
+    "titel": "Vorteile eines SAN gegenüber einem NAS",
+    "text": "Ein **SAN** (Storage Area Network) ist ein eigenes schnelles Netz nur für Speicher, typisch für Rechenzentren. Vorteile gegenüber einem NAS: **höhere Geschwindigkeit**, gut für **viele gleichzeitige Zugriffe**, **im laufenden Betrieb erweiterbar**, **zentral verwaltet**.",
+    "thema": "AP1-13-2-3",
+    "aus": "Datensicherung und Verfügbarkeit",
+    "grund": "Gefragt nur in 2022H. Seit der 2. Auflage steht SAN im Katalog nur noch bei Teil 2."
   }
 ]

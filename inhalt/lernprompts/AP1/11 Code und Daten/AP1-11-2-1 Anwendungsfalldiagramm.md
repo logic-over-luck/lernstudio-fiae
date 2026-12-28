@@ -40,6 +40,7 @@ Das muss ich können:
 Du kannst aus einem Text Akteure und Anwendungsfälle ablesen, auf der richtigen Seite der Systemgrenze einzeichnen und mit einer Linie verbinden.
 
 Erklärung:
+In Aufgaben heißt das Diagramm auch **Use-Case-Diagramm**. Use Case ist das englische Wort für Anwendungsfall.
 Stell dem Text zwei Fragen: **Wer?** und **Was macht er mit dem System?**
 - **Akteur (wer):** Strichmännchen mit Namen, **außerhalb** des Rahmens. Das kann eine Person, eine Rolle oder eine Abteilung sein, aber auch ein **anderes System**, das von außen mitarbeitet, z. B. das System der Bank, das die Karte prüft.
 - **Anwendungsfall (was):** Ellipse **im** Rahmen, am besten mit Ding und Verb, z. B. „Geld abheben“.

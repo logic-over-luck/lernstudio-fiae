@@ -99,6 +99,7 @@ Erklärung:
 Beispiel: ein Programm für eine Bücherei.
 - **Klasse:** der Bauplan, z. B. `Buch`. Er legt fest, welche Attribute und Methoden es gibt.
 - **Objekt:** ein konkretes Exemplar nach diesem Bauplan, z. B. das Buch „Faust“. Aus einer Klasse entstehen beliebig viele Objekte. Im Pseudocode erzeugt man eines mit `NEU`, z. B. `b = NEU Buch()`.
+- **Konstruktor:** die Methode, die beim Erzeugen eines Objekts automatisch läuft. Sie **initialisiert** die Attribute, gibt ihnen also ihre ersten Werte.
 - **Attribut:** eine Eigenschaft, z. B. `titel`. Jedes Objekt hat dafür seinen eigenen Wert.
 - **Methode:** was ein Objekt tun kann, z. B. `ausleihen()`.
 - **Sichtbarkeit:** von wo aus der Zugriff erlaubt ist. `public` heißt: von überall. `private` heißt: nur innerhalb der eigenen Klasse.

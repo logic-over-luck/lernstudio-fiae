@@ -329,19 +329,12 @@ export default [
         optionen: ['eine dritte Festplatte im NAS', 'eine Datensicherung an einem anderen Ort', 'ein schnelleres Netzwerkkabel', 'ein längeres Passwort für das NAS'],
         erwartet: 'eine Datensicherung an einem anderen Ort',
       },
-      {
-        id: 'f',
-        label: 'Ein Rechenzentrum mit hunderten Servern nutzt statt eines NAS ein SAN. Welcher Grund passt?',
-        optionen: ['Ein SAN braucht kein Netzwerk.', 'Ein SAN macht Datensicherungen überflüssig.', 'Ein SAN ist schneller, auch wenn viele zugleich zugreifen.', 'Ein SAN ist die günstigste Lösung für kleine Büros.'],
-        erwartet: 'Ein SAN ist schneller, auch wenn viele zugleich zugreifen.',
-      },
     ],
     loesung: [
       'Ein **NAS** hängt selbst im Netzwerk. Alle Lehrkräfte erreichen es, jeder mit den passenden Rechten.',
       'Die USB-Festplatte hängt am PC. Ist der aus, kommt niemand an die Dateien.',
       'Zwei Festplatten mit gleichem Inhalt sind **Redundanz**. Das hilft beim Ausfall einer Festplatte, aber nicht gegen versehentliches Löschen.',
       'Ein NAS ist ein Gerät an einem Ort. Gegen Brand hilft nur eine **Datensicherung an einem anderen Ort**.',
-      'Ein **SAN** ist ein eigenes schnelles Speichernetz. Es ist für viele gleichzeitige Zugriffe gemacht und lohnt sich eher in Rechenzentren.',
     ],
   },
   {

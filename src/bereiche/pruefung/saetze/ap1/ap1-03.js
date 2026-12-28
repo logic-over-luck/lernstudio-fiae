@@ -1,5 +1,5 @@
 // Probeprüfung AP1 – eigene Aufgaben, fiktiver Betrieb (Format: ../../README.md)
-// Gut ein Viertel der Punkte sind Fragen, die in den elf echten Prüfungen so nicht vorkamen. Ihr Oberthema steht im AP1-Teil des Katalogs.
+// Knapp ein Fünftel der Punkte sind Fragen, die in den elf echten Prüfungen so nicht vorkamen. Ihr Oberthema steht im AP1-Teil des Katalogs.
 
 // ---------- ER-Modell Ticketshop: vorgegebener Anfang und Musterlösung ----------
 const breiteAttr = (t) => Math.max(84, Math.ceil(String(t).length * 7.9 + 22));
@@ -166,21 +166,21 @@ export default {
           nr: 'c',
           punkte: 5,
           sp: ['AP1-12-2-1'],
-          text: 'Blinkwerk verkauft der Freilichtbühne auch die Kassen-PCs. Der Bezugspreis für einen PC beträgt 640,00 €. Darauf rechnet Blinkwerk 25 % Handlungskosten. Auf die Selbstkosten kommen 12 % Gewinn. Der Umsatzsteuersatz beträgt 19 %.\n\nBerechnen Sie den Verkaufspreis für einen PC mit allen Zwischenergebnissen.',
+          text: 'Blinkwerk bestellt die fünf Kassen-PCs bei einem Großhändler. Der Listenpreis für einen PC beträgt 720,00 € netto. Der Großhändler gibt 10 % Rabatt und bei schneller Zahlung 2 % Skonto, das Blinkwerk nutzt. Die Lieferung aller fünf PCs kostet zusammen 74,80 € netto.\n\nBerechnen Sie den Bezugspreis (Einstandspreis) für einen PC mit allen Zwischenergebnissen.',
           antwort: {
             art: 'tabelle',
             kopf: ['Gesucht', 'Rechenweg und Ergebnis'],
             zeilen: [
-              ['Handlungskosten', null],
-              ['Selbstkosten', null],
-              ['Gewinn', null],
-              ['Verkaufspreis netto', null],
-              ['Verkaufspreis brutto', null],
+              ['Rabatt', null],
+              ['Zieleinkaufspreis', null],
+              ['Skonto', null],
+              ['Bareinkaufspreis', null],
+              ['Bezugspreis für einen PC', null],
             ],
           },
           loesung: [
-            '- Handlungskosten: 640,00 € × 0,25 = **160,00 €**\n- Selbstkosten: 640,00 € + 160,00 € = **800,00 €**\n- Gewinn: 800,00 € × 0,12 = **96,00 €**\n- Verkaufspreis netto: 800,00 € + 96,00 € = **896,00 €**\n- Umsatzsteuer: 896,00 € × 0,19 = 170,24 €\n- Verkaufspreis brutto: 896,00 € + 170,24 € = **1.066,24 €**',
-            'Typischer Fehler: den Gewinn vom Bezugspreis statt von den Selbstkosten berechnen oder alle Prozentsätze addieren.',
+            '- Rabatt: 720,00 € × 0,10 = **72,00 €**\n- Zieleinkaufspreis: 720,00 € − 72,00 € = **648,00 €**\n- Skonto: 648,00 € × 0,02 = **12,96 €**\n- Bareinkaufspreis: 648,00 € − 12,96 € = **635,04 €**\n- Lieferkosten für einen PC: 74,80 € ÷ 5 = 14,96 €\n- Bezugspreis: 635,04 € + 14,96 € = **650,00 €**',
+            'Typische Fehler: Skonto vom Listenpreis rechnen, die Lieferkosten für alle fünf PCs auf einen PC schlagen oder sie abziehen.',
           ],
           bewertung: ['je richtigem Wert 1 P', 'Folgefehler ohne Abzug: Wer mit einem falschen Zwischenergebnis richtig weiterrechnet, bekommt die Punkte'],
         },
@@ -676,36 +676,32 @@ export default {
           nr: 'd',
           punkte: 6,
           sp: ['AP1-11-1-2'],
-          text: 'Nach der Saison soll das Programm das Stück nennen, für das am meisten Karten verkauft wurden.\n\nSchreiben Sie dafür die Funktion `beliebtestesStueck` in Pseudocode. Sie bekommt zwei gleich lange Arrays. In `titel` stehen die Titel der Stücke, in `verkauft` die Zahl der verkauften Karten. Werte mit demselben Index gehören zusammen. Jedes Array hat mindestens ein Element, `länge(verkauft)` liefert die Anzahl. Die Funktion gibt den Titel des Stücks mit den meisten verkauften Karten zurück. Haben mehrere Stücke gleich viele, genügt eines davon.',
+          text: 'Nach der Saison will Frau Tannhof wissen, an wie vielen Abenden weniger als die Hälfte der Plätze verkauft war.\n\nSchreiben Sie dafür die Funktion `schwacheAbende` in Pseudocode. Sie bekommt das Array `verkauft` und die Zahl `plaetze`. In `verkauft` steht für jeden Abend die Zahl der verkauften Karten, `länge(verkauft)` liefert die Anzahl der Abende. Die Funktion gibt zurück, an wie vielen Abenden weniger als die Hälfte der Plätze verkauft war.',
           vorgaben: [
             {
               tabelle: {
-                titel: 'Beispiel: Die Funktion gibt „Sommernacht“ zurück.',
-                kopf: ['Index', '0', '1', '2', '3'],
-                zeilen: [
-                  ['titel', 'Räuberball', 'Sommernacht', 'Moorgeister', 'Chorabend'],
-                  ['verkauft', '512', '804', '760', '391'],
-                ],
+                titel: 'Beispiel mit 840 Plätzen: Die Funktion gibt 2 zurück.',
+                kopf: ['Index', '0', '1', '2', '3', '4'],
+                zeilen: [['verkauft', '512', '391', '804', '418', '420']],
               },
             },
           ],
-          antwort: { art: 'code', zeilen: 12, rahmen: 'funktion beliebtestesStueck(titel: Text[], verkauft: Ganzzahl[]): Text\n…\nende funktion' },
+          antwort: { art: 'code', zeilen: 10, rahmen: 'funktion schwacheAbende(verkauft: Ganzzahl[], plaetze: Ganzzahl): Ganzzahl\n…\nende funktion' },
           loesung: [
             {
-              code: 'funktion beliebtestesStueck(titel: Text[], verkauft: Ganzzahl[]): Text\n  max = verkauft[0]\n  position = 0\n  für i = 1 bis länge(verkauft) - 1\n    wenn verkauft[i] > max dann\n      max = verkauft[i]\n      position = i\n    ende wenn\n  ende für\n  rückgabe titel[position]\nende funktion',
+              code: 'funktion schwacheAbende(verkauft: Ganzzahl[], plaetze: Ganzzahl): Ganzzahl\n  anzahl = 0\n  für i = 0 bis länge(verkauft) - 1\n    wenn verkauft[i] < plaetze / 2 dann\n      anzahl = anzahl + 1\n    ende wenn\n  ende für\n  rückgabe anzahl\nende funktion',
               titel: 'Mögliche Lösung',
             },
-            'So geht die Funktion vor: Sie merkt sich den ersten Wert als bisher größten. Dann vergleicht sie jeden weiteren Wert damit. Ist er größer, ersetzt sie den gemerkten Wert und die Position. Am Ende liefert die Position den passenden Titel.',
-            'Auch richtig: `max = 0` als Startwert, denn Verkaufszahlen sind nie negativ, die Schleife bei i = 0 beginnen, `>=` statt `>`, den Titel statt der Position merken oder nur die Position merken und mit `verkauft[position]` vergleichen.',
+            'So geht die Funktion vor: Der Zähler beginnt bei 0. Die Schleife geht jeden Abend durch. Waren es weniger Karten als die Hälfte der Plätze, wird der Zähler um 1 erhöht. Am Ende wird er zurückgegeben. 420 von 840 ist genau die Hälfte und zählt nicht mit.',
+            'Auch richtig: eine Schleife „für jede Zahl in verkauft“, eine Solange-Schleife mit eigenem Zähler oder der Vergleich `verkauft[i] * 2 < plaetze`.',
           ],
           bewertung: [
-            'Startwerte vor der Schleife: 1 P',
-            'Schleife über alle Elemente, ohne über das Ende hinauszulaufen: 1 P',
-            'Vergleich des aktuellen Werts mit dem bisher größten: 1 P',
-            'neuen größten Wert merken: 1 P',
-            'Position oder Titel dazu merken: 1 P',
-            'Rückgabe des Titels nach der Schleife: 1 P',
-            'wer nur die Position merkt und damit richtig vergleicht, bekommt beide Punkte fürs Merken',
+            'Zähler vor der Schleife auf 0 gesetzt: 1 P',
+            'Schleife über alle Abende, ohne über das Ende hinauszulaufen: 1 P',
+            'Zugriff auf den Wert des aktuellen Abends: 1 P',
+            'Vergleich mit der Hälfte der Plätze, „weniger als“ richtig umgesetzt: 1 P',
+            'Zähler nur in diesem Fall um 1 erhöht: 1 P',
+            'Rückgabe des Zählers nach der Schleife: 1 P',
             'die Schreibweise des Pseudocodes ist frei, Lösungen in einer Programmiersprache sind richtig',
           ],
         },

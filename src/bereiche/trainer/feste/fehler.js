@@ -1,7 +1,6 @@
 // Feste Aufgaben zu C2 Code erklären, Fehler finden, Pseudocode schreiben (AP1-11-1-2). Format: ../modellieren/README.md, dazu `code`, freie Felder (`typ`),
 // `art: 'schreiben'` und `probe`; nur Aufgaben mit `k` kommen in die Wiederholung (../wiederholung.js).
 // `probe` baut den gezeigten Code nach und rechnet wirklich; der Test vergleicht mit `erwartet`.
-import { wahl, zahl } from './rechnen/hilfen.js';
 
 const zeilen = (...z) => z.join('\n');
 const SP = 'AP1-11-1-2';
@@ -532,93 +531,5 @@ export default [
       'Leere Liste: `len(noten)` ist 0, in Zeile 5 wird 0 / 0 gerechnet. Text in der Liste: Eine Zahl und ein Text lassen sich nicht addieren. Beide Male startet das Programm und bricht dann ab: **Laufzeitfehler**.',
       'Mit dem Startwert 1 ist die Summe immer um 1 zu groß. Das Teilen durch 2 passt nur bei zwei Noten. Beide Male läuft das Programm durch und liefert einen falschen Wert: **logischer Fehler**.',
     ],
-  },
-  {
-    id: 'c2-16',
-    art: 'schreiben',
-    raum: ['AP1'],
-    sp: SP,
-    k: ['K8'],
-    titel: 'Die flachste Stelle im Fahrwasser',
-    text: 'Ein Vermessungsschiff misst, wie tief der Grund unter dem Wasserspiegel liegt. Das Array `hoehe` enthält n Messwerte in Metern (Index 0 bis n − 1). Alle sind negativ, z. B. −38 oder −12. Die flachste Stelle hat den **größten** Wert.\na) Schreiben Sie in Pseudocode einen Ablauf, der den größten Wert und seine Position im Array ermittelt und am Ende beides ausgibt.\nb) Eine Kollegin setzt die Variable für den größten Wert am Anfang auf 0. Erklären Sie, was ihr Programm dann als größten Wert ausgibt und warum.',
-    musterText:
-      'a)\n`max = hoehe[0]`\n`pos = 0`\n`Für i von 1 bis n - 1`\n`    Wenn hoehe[i] > max dann`\n`        max = hoehe[i]`\n`        pos = i`\n`    Ende Wenn`\n`Ende Für`\n`Ausgabe max, pos`\nb) Es gibt 0 aus. Kein Messwert ist größer als 0, deshalb wird die 0 nie ersetzt. Eine Stelle mit 0 m gibt es aber gar nicht.',
-    pruefliste: [
-      'a) Vor der Schleife wird der **erste Messwert** gemerkt, z. B. `max = hoehe[0]`',
-      'a) Vor der Schleife bekommt auch die **Position** einen Startwert, hier 0',
-      'a) Die Schleife geht bis zum **letzten Index n − 1**, nicht weiter',
-      'a) In der Schleife wird jeder Wert mit dem gemerkten Wert **verglichen** (`>`)',
-      'a) Ist er größer, werden **Wert und Position** ersetzt',
-      'a) Die Ausgabe steht **hinter** der Schleife und nennt Wert und Position',
-      'b) Es steht da, dass **0** herauskommt',
-      'b) Begründet: Kein Messwert ist **größer als 0**, also wird die 0 nie ersetzt',
-    ],
-    hinweise:
-      'Es zählt die Logik, nicht die Schreibweise. Auch richtig: Die Schleife beginnt bei 0, eine Solange-Schleife mit Zähler oder `>=` statt `>`. Statt des ersten Messwerts darf auch ein Startwert stehen, der sicher kleiner ist als jeder Messwert.',
-  },
-  {
-    id: 'c2-17',
-    art: 'fragen',
-    raum: ['AP1'],
-    sp: SP,
-    k: ['K8'],
-    titel: 'Der schnellste Lauf im Seifenkistenrennen',
-    text: 'Ein Verein stoppt beim Seifenkistenrennen sechs Läufe in Sekunden. Der Pseudocode sucht den schnellsten Lauf. Spiel ihn Zeile für Zeile durch.',
-    code: zeilen(
-      'zeiten = [48, 52, 45, 51, 43, 43]',
-      'min = zeiten[0]',
-      'pos = 0',
-      'Für i von 1 bis 5',
-      '    Wenn zeiten[i] < min dann',
-      '        min = zeiten[i]',
-      '        pos = i',
-      '    Ende Wenn',
-      'Ende Für',
-      'Ausgabe min, pos',
-    ),
-    felder: [
-      zahl('a', 'Welcher Wert wird für `min` ausgegeben?', 43),
-      zahl('b', 'Welcher Wert wird für `pos` ausgegeben?', 4),
-      zahl('c', 'Wie oft wird Zeile 6 ausgeführt?', 2),
-      wahl(
-        'd',
-        'Warum beginnt die Schleife in Zeile 4 bei 1 und nicht bei 0?',
-        ['Weil ein Array immer mit Index 1 beginnt.', 'Weil sonst der letzte Lauf fehlen würde.', 'Weil der Lauf mit Index 0 schon in Zeile 2 gemerkt ist.', 'Weil 0 Sekunden keine gültige Zeit ist.'],
-        'Weil der Lauf mit Index 0 schon in Zeile 2 gemerkt ist.',
-      ),
-      wahl(
-        'e',
-        'Jetzt ist der **langsamste** Lauf gesucht. Welche eine Änderung genügt?',
-        ['In Zeile 5 aus `<` ein `>` machen', 'In Zeile 2 mit `zeiten[5]` beginnen', 'In Zeile 4 rückwärts von 5 bis 1 zählen', 'In Zeile 10 zuerst `pos` ausgeben'],
-        'In Zeile 5 aus `<` ein `>` machen',
-      ),
-      wahl(
-        'f',
-        'Was passiert, wenn man Zeile 7 löscht?',
-        ['Der Wert und die Position stimmen beide nicht mehr.', 'Der Wert stimmt, als Position kommt immer 0 heraus.', 'Der Wert ist falsch, die Position stimmt.', 'Es ändert sich nichts.'],
-        'Der Wert stimmt, als Position kommt immer 0 heraus.',
-      ),
-    ],
-    loesung: [
-      'Gemerkt ist zuerst **48** an Position 0.',
-      '52 ist nicht kleiner. 45 ist kleiner, also `min = 45` und `pos = 2`. 51 ist nicht kleiner.',
-      '43 ist kleiner, also `min = 43` und `pos = 4`. Die zweite 43 ist **nicht kleiner**, sondern gleich. Es bleibt bei Position **4**.',
-      'Ersetzt wurde bei 45 und bei 43, Zeile 6 läuft also **zweimal**.',
-      'Für den langsamsten Lauf muss ein **größerer** Wert den gemerkten ersetzen. Nur der Vergleich ändert sich. Der Name `min` passt dann nicht mehr gut, am Ergebnis ändert das nichts.',
-      'Ohne Zeile 7 behält `pos` den Startwert 0. Wert und Position muss man **immer zusammen** ersetzen.',
-    ],
-    probe: () => {
-      const zeiten = [48, 52, 45, 51, 43, 43];
-      let min = zeiten[0];
-      let pos = 0;
-      let c = 0;
-      for (let i = 1; i <= 5; i++)
-        if (zeiten[i] < min) {
-          min = zeiten[i];
-          pos = i;
-          c++;
-        }
-      return { a: min, b: pos, c };
-    },
   },
 ];
