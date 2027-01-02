@@ -81,6 +81,7 @@ Barrierefrei heißt: Auch Menschen mit einer Einschränkung können die Maske be
 - **Beschriftung an jedem Feld:** Ein Screenreader liest sie blinden Menschen vor.
 - **Tastatur:** Jedes Feld und jede Schaltfläche ist ohne Maus erreichbar, z. B. mit der Tab-Taste. Das hilft, wenn jemand keine Maus bedienen kann.
 - **Nicht nur Farbe:** Ein rotes Feld bekommt zusätzlich ein Zeichen oder einen Text. Manche Menschen unterscheiden Rot und Grün nicht. Blinde Menschen sehen die Farbe gar nicht, und der Screenreader sagt sie meist nicht an.
+Regeln zur Barrierefreiheit: **WCAG** (internationale Richtlinien für Webinhalte mit vier Grundsätzen: wahrnehmbar, bedienbar, verständlich, robust), **BITV 2.0** (für öffentliche Stellen in Deutschland) und das **Barrierefreiheitsstärkungsgesetz** (seit 28.06.2025 auch für viele Angebote an Verbraucher, z. B. Onlineshops).
 Typischer Fehler: „keine Farben benutzen“. Farbe ist erlaubt, sie darf nur nicht der einzige Hinweis sein.
 
 ## Lehrnotiz: Bildschirmmaske entwerfen

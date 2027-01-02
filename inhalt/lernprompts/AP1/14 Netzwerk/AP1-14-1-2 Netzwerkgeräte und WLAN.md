@@ -48,6 +48,8 @@ Frag zuerst: **Was fehlt?** Anschlüsse, Funk, ein Weg in ein anderes Netz oder 
 - **WLAN-Router:** ein Kombigerät für kleine Büros, mit Router, Switch und Access Point in einem Gehäuse, meist auch mit Firewall.
 - **Firewall:** lässt Verbindungen nach festen Regeln durch oder sperrt sie.
 Begründe deine Wahl mit der Aufgabe des Geräts: „Ein Switch, denn die vier neuen PCs sollen per Kabel ins vorhandene Netz.“
+Ein **Hub** arbeitet auf Schicht 1 und schickt alles an alle Anschlüsse. Ein Switch schickt nur an den richtigen. Hubs sind veraltet. Ein **Repeater** frischt nur das Signal auf.
+**LAN** ist das lokale Netz in einem Gebäude oder Betrieb. **WAN** ist ein Netz über große Entfernungen, z. B. das Internet. Am Router heißt der Anschluss nach außen deshalb WAN-Port. Hängen alle Geräte an einem Switch, ist das eine **Sterntopologie**: Fällt ein Kabel aus, trifft es ein Gerät. Fällt der Switch aus, steht alles.
 Typischer Fehler: einen Router vorschlagen, obwohl nur Anschlüsse fehlen. Und ein Access Point allein bringt kein Internet. Er funkt nur das Netz weiter, an dem er hängt.
 
 ### K2 – Symbole im Netzwerkplan (Stufe 1 Wiedergeben)
@@ -81,6 +83,7 @@ Vergleich, sinngemäß wie in 2022F:
 - **Enterprise:** sehr viel sicherer, weil jeder eigene Zugangsdaten hat / komplizierter umzusetzen, ein RADIUS-Server ist nötig / mittlere und große Unternehmen
 Beispiel: Jemand kündigt. Bei Enterprise sperrst du nur sein Konto. Bei PSK musst du das Passwort ändern und auf allen Geräten neu eintragen.
 Beide Verfahren gibt es mit WPA2 und dem neueren WPA3.
+Veraltet und unsicher sind **WEP** und das erste WPA. Eingestellt wird WPA3 oder, für ältere Geräte, WPA2.
 Typischer Fehler: „Personal“ mit „persönlich“ verwechseln. Gemeint ist der private Gebrauch: ein Passwort für alle.
 
 ### K4 – WLAN-Standards und Frequenzbänder (Stufe 2 Verstehen)

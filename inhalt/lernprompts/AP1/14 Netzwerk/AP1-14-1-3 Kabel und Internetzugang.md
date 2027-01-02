@@ -107,6 +107,7 @@ Auf einer Baustelle oder einem Festplatz gibt es oft keinen Telefon- oder Glasfa
 - **Smartphone als Hotspot (Tethering):** Das Smartphone teilt seine mobile Verbindung mit anderen Geräten, meist per WLAN. Schnell eingeschaltet, aber es kostet Akku und Datenvolumen.
 Diese beiden nennt die Lösung zu 2026H. Sie ist nicht amtlich. Sinnvoll sind auch ein Notebook oder Tablet **mit eigener SIM-Karte** und ein Zugang über **Satellit**.
 Bei „Nennen Sie“ genügen Stichworte. Schreib aber dazu, woher das Internet kommt: „Router **mit SIM-Karte (LTE/5G)**“.
+Feste Anschlüsse ans Internet: **DSL/VDSL** über die Telefonleitung (Download schneller als Upload), **Kabel** über das Fernsehkabel, **Glasfaser** bis ins Haus (am schnellsten). **Powerline** verteilt das Netz im Haus über die Stromleitung: zwei Adapter in Steckdosen, kein neues Kabel, aber langsamer und störanfälliger.
 Typischer Fehler: nur „WLAN“ schreiben. WLAN verteilt einen Zugang bloß an die Geräte. Ohne Mobilfunk oder Leitung dahinter gibt es kein Internet.
 
 ## Lehrnotiz: Kabel und Internetzugang

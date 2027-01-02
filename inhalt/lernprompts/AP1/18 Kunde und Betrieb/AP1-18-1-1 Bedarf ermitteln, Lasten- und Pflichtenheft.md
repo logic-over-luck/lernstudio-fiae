@@ -66,6 +66,7 @@ Oder nach Art:
 Beispiel: „Die Kasse muss Belege drucken. Ein großes Display wäre schön. Höchstens 900 €.“ Belege drucken ist Muss und funktional, das Display Kann. Die 900 € sind eine Rahmenbedingung und auch ein Muss, denn der Kunde gibt sie fest vor.
 Zum Schluss stimmst du die Liste mit dem Kunden ab.
 Eine eigene Aufgabe dazu gab es noch nicht.
+Neben funktionalen Anforderungen gibt es **nicht-funktionale**: Sie sagen, wie gut das System etwas tun soll (Tempo, Sicherheit, Bedienbarkeit). Zwischen Muss und Kann steht manchmal noch **Soll**: wichtig, aber nicht zwingend.
 Typischer Fehler: „VPN einrichten“ schreiben. Die Anforderung heißt: „von zu Hause auf Kundendaten zugreifen“.
 
 ### K3 – Lastenheft: Urheber, Zweck, Inhalte (Stufe 2 Verstehen)
@@ -121,6 +122,7 @@ Eine **Zielgruppe** sind Kunden mit gemeinsamen Merkmalen, für die ein Angebot 
 Beispiel Fernwartung: „Gemeint sind Arztpraxen mit 3 bis 10 PCs ohne eigene IT. Nicht gemeint sind Privatkunden und große Kliniken.“
 **Passt das Angebot?** Vergleiche Leistung und Preis mit Bedarf und Budget. Eine Hotline rund um die Uhr für 300 € im Monat lohnt sich, wo jeder Ausfall viel Geld kostet. Für eine Privatperson ist sie zu teuer und mehr, als sie braucht.
 Der Katalog nennt Definition und Abgrenzung der Zielgruppe, eine Aufgabe dazu gab es noch nicht.
+**B2B** ist das Geschäft zwischen Unternehmen, **B2C** das Geschäft mit Verbrauchern.
 Typischer Fehler: „alle, die einen PC haben“. Das schließt fast niemanden aus.
 
 ## Lehrnotiz: Bedarf ermitteln, Lasten- und Pflichtenheft

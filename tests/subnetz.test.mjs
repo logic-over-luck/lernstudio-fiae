@@ -181,8 +181,10 @@ test('Lernweg: braucht zeigt nur auf frühere Lektionen', () => {
 test('Lernweg: jede Kompetenz von AP1-14-2-1 bis AP1-14-2-3 ist abgedeckt', () => {
   assert.ok(KOMPETENZEN.length >= 20);
   const abgedeckt = new Set(LEKTIONEN.flatMap((l) => l.kompetenzen));
-  // Offen: Aussagen, die der Lernplan hat, der Lernweg aber nicht behandelt (IPv6: Teilnetze zählen, Adressen vergeben, Dual Stack; Befehle)
-  const ohneLektion = new Set(['AP1-14-2-2-K4', 'AP1-14-2-2-K5', 'AP1-14-2-2-K8', 'AP1-14-2-3-K6']);
+  // Offen: Aussagen, die der Lernplan hat, der Lernweg aber nicht behandelt (IPv6: Teilnetze zählen, Adressen vergeben, Dual Stack; Befehle).
+  // Seit 01.01.2027 dazu: Netz in gleich große Teilnetze teilen, Unique Local und Multicast, die vier DHCP-Nachrichten.
+  // Geübt werden sie mit festen Aufgaben (feste/netzwerk/), das Aufteilen außerdem mit der Zusatzaufgabe „aufteilen“.
+  const ohneLektion = new Set(['AP1-14-2-2-K4', 'AP1-14-2-2-K5', 'AP1-14-2-2-K8', 'AP1-14-2-3-K6', 'AP1-14-2-1-K8', 'AP1-14-2-2-K9', 'AP1-14-2-3-K7']);
   for (const k of KOMPETENZEN) if (!ohneLektion.has(k)) assert.ok(abgedeckt.has(k), `${k} gehört zu keiner Lektion`);
   for (const k of abgedeckt) assert.ok(KOMPETENZEN.includes(k), `${k} gibt es im Lernplan nicht`);
 });

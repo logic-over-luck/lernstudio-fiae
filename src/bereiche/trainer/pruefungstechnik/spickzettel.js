@@ -6,5 +6,5 @@ export const SPICKZETTEL = {
   argumente:
     '- **Sechs Blickwinkel:** Zeit, Geld, Qualität, Sicherheit, Mitarbeiter, Kunde und Image\n- **Für wen** ist der Vorteil gefragt? Betrieb, Kunde oder Beschäftigte\n- **Zum Fall:** Sache aus dem Text, was ändert sich, welche Folge?\n- **Imageschaden:** Kunden springen ab, neue Kunden oder Mitarbeiter sind schwerer zu finden',
   englisch:
-    '- **Zuerst die deutsche Frage lesen**, dann die Stelle suchen, auf Deutsch antworten\n- **such as** = zum Beispiel, **must not** = darf nicht, **up to** = höchstens, **at least** = mindestens\n- Nur das Gefragte: Voraussetzungen und Gründe zählen nicht als Maßnahme\n- **Datenblatt:** Angabe nennen und sagen, was sie für den Fall heißt\n- **default** = Einstellung ab Werk, nicht „defekt“',
+    '- **Zuerst die deutsche Frage lesen**, dann die Stelle suchen, auf Deutsch antworten\n- **such as** = zum Beispiel, **must not** = darf nicht, **up to** = höchstens, **at least** = mindestens\n- Nur das Gefragte: Voraussetzungen und Gründe zählen nicht als Maßnahme\n- **Datenblatt:** Angabe nennen und sagen, was sie für den Fall heißt\n- **default** = Einstellung ab Werk, nicht „defekt“\n- **memory** = Arbeitsspeicher, **storage** = Speicherplatz, **power supply** = Netzteil, **deprecated** = veraltet',
 };

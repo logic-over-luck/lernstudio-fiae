@@ -8,7 +8,7 @@ export const SPICKZETTEL = {
   anschluesse:
     '- **HDMI:** zwei schräge Ecken. **DisplayPort:** eine\n- **USB-A:** Rechteck. **USB-C:** klein, Enden rund, beidseitig steckbar\n- **RJ45:** fast quadratisch, acht Kontakte. **DVI:** breit, außen zwei Schraubbuchsen\n- **Symbole:** Bögen = WLAN, kantiges B = Bluetooth, Dreizack = USB, Blitz an USB-C = Thunderbolt\n- **Daisy Chaining:** PC → Monitor 1 → Monitor 2, über DisplayPort oder Thunderbolt mit MST',
   geraetewahl:
-    '- Wahl **und** Grund aus dem Fall: Wer arbeitet wo und womit?\n- **Thin Client:** Programme laufen auf dem Server, ohne Netz geht nichts\n- **QR-Code:** billig, braucht freie Sicht. **RFID:** ohne Sicht, mehrere auf einmal, teurer\n- **Tablet:** kleiner Bildschirm, keine getrennte Tastatur, wenige Anschlüsse\n- **Werte vergleichen:** Ein Wert, der überall gleich ist, entscheidet nichts',
+    '- Wahl **und** Grund aus dem Fall: Wer arbeitet wo und womit?\n- **Thin Client:** Programme laufen auf dem Server, ohne Netz geht nichts\n- **QR-Code:** billig, braucht freie Sicht. **RFID:** ohne Sicht, mehrere auf einmal, teurer\n- **Tablet:** kleiner Bildschirm, keine getrennte Tastatur, wenige Anschlüsse\n- **Werte vergleichen:** Ein Wert, der überall gleich ist, entscheidet nichts\n- **CE:** Erklärung des Herstellers, Pflicht. **GS:** unabhängig geprüft, freiwillig. **IP54:** erste Ziffer Staub, zweite Wasser',
   ergonomie:
     '- Zu jeder Maßnahme sagen, **was sie bringt**\n- **Bildschirm:** Oberkante höchstens auf Augenhöhe, Fenster seitlich\n- **Notebook:** eigener Bildschirm, getrennte Tastatur und Maus, Dockingstation\n- **Beurteilen:** Mangel, Folge, Abhilfe\n- **Barrierefrei:** Was kann die Person gut? Sehen, hören, tasten, sprechen?',
   umwelt:

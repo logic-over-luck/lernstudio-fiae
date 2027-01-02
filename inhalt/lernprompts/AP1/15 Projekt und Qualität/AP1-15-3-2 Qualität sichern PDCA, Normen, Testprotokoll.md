@@ -93,6 +93,7 @@ Beispiel: Bei jedem fünften neuen Notebook fehlt ein Programm.
 - Check: Bei wie vielen seiner Notebooks fehlte etwas? Ist das Ziel erreicht?
 - Act: Ja, also nutzen sie jetzt alle.
 PDCA steht im Katalog, gefragt war es noch nie.
+Ständiges Verbessern in kleinen Schritten heißt **KVP** (kontinuierlicher Verbesserungsprozess), japanisch **Kaizen**. Der PDCA-Kreis ist das Werkzeug dafür.
 Typischer Fehler: Check und Act verwechseln. Check **vergleicht** nur, Act **zieht die Folge**.
 
 ### K5 – Testprotokoll für einen Arbeitsplatz (Stufe 3 Anwenden)

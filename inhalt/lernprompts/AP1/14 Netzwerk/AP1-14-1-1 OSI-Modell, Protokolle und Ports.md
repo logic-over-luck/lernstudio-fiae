@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: OSI-Modell, Protokolle und Ports
 
-Ziel: Die Schichten des OSI-Modells benennen, Protokolle, Adressen, Fehler und Tests der richtigen Schicht zuordnen und für Mail und Fernzugriff das passende Protokoll begründen.
+Ziel: Die Schichten des OSI-Modells benennen, Protokolle, Adressen, Fehler und Tests der richtigen Schicht zuordnen, für Mail und Fernzugriff das passende Protokoll begründen, TCP und UDP unterscheiden und die wichtigsten Ports nennen.
 
 Das muss ich können:
 
@@ -66,6 +66,8 @@ Ein **Protokoll** ist eine feste Vereinbarung, wie Geräte Daten austauschen.
 - **FTP:** überträgt Dateien unverschlüsselt. Verschlüsselt geht es z. B. mit SFTP.
 Beispiel: Du tippst eine Webadresse ein. Zuerst liefert DNS die IP-Adresse dazu, dann lädt HTTPS die Seite.
 In 2026H musste man wissen, dass bei `nslookup` am Ende eine IP-Adresse herauskommt. Sonst brauchst du die Protokolle vor allem, um sie den Schichten zuzuordnen.
+**NTP** gleicht die Uhrzeit ab. **LDAP** fragt ein Verzeichnis mit Benutzern ab, z. B. bei der Anmeldung in der Domäne. **ICMP** ist das Protokoll hinter `ping`.
+Im DNS stehen verschiedene Einträge: **A** führt vom Namen zur IPv4-Adresse, **AAAA** zur IPv6-Adresse. **MX** nennt den Mailserver einer Domain, **CNAME** ist ein zweiter Name für denselben Rechner.
 Typischer Fehler: DHCP und DNS verwechseln. DHCP **verteilt** Adressen, DNS **übersetzt** Namen.
 
 ### K3 – Protokoll und Adresse der Schicht zuordnen (Stufe 2 Verstehen)
@@ -133,6 +135,41 @@ So füllst du das Formular aus:
 Warum nicht die anderen beiden? Die Lösung zu 2025F sagt nur: Serial und Telnet sind **unverschlüsselt**. Das gab 2 Punkte.
 Typischer Fehler: „SSH ist besser“ schreiben, ohne das Wort **verschlüsselt**.
 
+### K7 – Wichtige Ports (Stufe 1 Wiedergeben)
+Du kannst die Standardports von HTTP, HTTPS, DNS, SMTP, IMAP, POP3, FTP, SSH, Telnet, DHCP und RDP nennen.
+
+Erklärung:
+Ein **Port** ist die Nummer, unter der ein Dienst auf einem Rechner erreichbar ist. Die IP-Adresse führt zum Gerät, der Port zum Programm darauf. Die wichtigsten:
+- **20 und 21** FTP
+- **22** SSH
+- **23** Telnet
+- **25** SMTP
+- **53** DNS
+- **67 und 68** DHCP
+- **80** HTTP
+- **110** POP3
+- **143** IMAP
+- **443** HTTPS
+- **3389** RDP
+Mit Verschlüsselung haben die Maildienste eigene Ports: **993** für IMAP, **995** für POP3, **587** zum Einliefern von Mail.
+In 2025F lag eine Porttabelle bei. Darauf ist kein Verlass: Wer eine Regel der Firewall lesen oder schreiben soll, braucht die Nummern.
+Beispiel: Ein PC soll nur im Web surfen dürfen. Dann gibst du nach außen **80 und 443** frei, dazu **53**, denn ohne DNS findet er keine Adresse.
+Typischer Fehler: nur 80 und 443 freigeben und sich wundern, dass keine Seite lädt.
+
+### K8 – TCP und UDP unterscheiden (Stufe 2 Verstehen)
+Du kannst TCP und UDP unterscheiden und zu einer Anwendung das passende der beiden begründen.
+
+Erklärung:
+Beide arbeiten auf **Schicht 4** und bringen Daten zum richtigen Port. Sie gehen dabei verschieden vor.
+- **TCP:** baut zuerst eine **Verbindung** auf. Der Empfänger **bestätigt** jedes Paket. Fehlt eins, wird es noch einmal geschickt, und alles kommt in der richtigen Reihenfolge an. Das ist **zuverlässig**, kostet aber Zeit.
+- **UDP:** schickt einfach los, **ohne Verbindung und ohne Bestätigung**. Das ist **schnell**. Geht ein Paket verloren, fehlt es eben.
+Welches passt?
+- Es darf nichts fehlen → **TCP**: Webseite, E-Mail, Dateiübertragung.
+- Es muss flüssig laufen, ein kurzer Aussetzer stört wenig → **UDP**: Telefonie, Videokonferenz, Livestream. Auch eine DNS-Anfrage läuft meist über UDP, weil sie kurz ist.
+Merkhilfe: TCP ist ein Einschreiben mit Rückschein, UDP eine Postkarte.
+In den Prüfungen standen beide bisher nur als fertiger Eintrag bei Schicht 4, in 2022F und 2024F. Der Katalog nennt sie ausdrücklich erst für Teil 2.
+Typischer Fehler: „UDP ist unsicher“ schreiben. Gemeint ist: Es sichert die **Zustellung** nicht. Mit Verschlüsselung hat das nichts zu tun.
+
 ## Lehrnotiz: OSI-Modell, Protokolle und Ports
 
 **Hinweis aus dem Lernplan:** Das Lehrbuch ordnet DNS und DHCP der Schicht 3 zu. In den Prüfungen zählt Schicht 7, denn beides sind Anwendungsprotokolle.
@@ -144,8 +181,9 @@ Typischer Fehler: „SSH ist besser“ schreiben, ohne das Wort **verschlüsselt
 - Danach ist eine Pause möglich
 - Tabelle zur Fehlersuche: K4, hier kommt alles zusammen
 - Zwei kurze Begründungen: K5 und K6
+- Ports und Transport: K7 als Liste zum Auswendiglernen, K8 an zwei Beispielen
 
-**Schon geprüft:** In 4 von 11 Prüfungen, zusammen 21 Punkte: 2022F (K1, K3 und K4 mit 6 Punkten), 2024F (K1 und K3 mit 4 Punkten), 2025F (K5 mit 2, K6 mit 5 Punkten), 2026H (K1 bis K4 mit 4 Punkten). Schicht 4 war zweimal fertig vorgegeben, die Schichten 5 und 6 standen in keiner Tabelle. Aus K2 war bisher nur DNS nötig, der Katalog nennt Ethernet, IP und DNS als Beispiele.
+**Schon geprüft:** In 4 von 11 Prüfungen, zusammen 21 Punkte: 2022F (K1, K3 und K4 mit 6 Punkten), 2024F (K1 und K3 mit 4 Punkten), 2025F (K5 mit 2, K6 mit 5 Punkten), 2026H (K1 bis K4 mit 4 Punkten). Schicht 4 war zweimal fertig vorgegeben, die Schichten 5 und 6 standen in keiner Tabelle. Aus K2 war bisher nur DNS nötig, der Katalog nennt Ethernet, IP und DNS als Beispiele. K7 und K8 kamen noch nicht vor: In 2025F lag eine Porttabelle bei, und TCP und UDP standen nur als fertiger Eintrag da.
 
 **Kerngedanken:**
 - Beim Senden laufen die Daten von Schicht 7 hinunter zu Schicht 1, beim Empfänger von 1 hinauf zu 7. Gezählt wird immer von unten.
@@ -154,6 +192,7 @@ Typischer Fehler: „SSH ist besser“ schreiben, ohne das Wort **verschlüsselt
 - Begründen heißt hier: sagen, wie es funktioniert, und kein Werturteil. „Die Mails bleiben auf dem Server“ und „überträgt unverschlüsselt“ bringen Punkte, „moderner“ und „besser“ nicht.
 - Eine serielle Verbindung ist ein Kabel direkt am Gerät und gar kein Netzwerkprotokoll. Die Lösung zu 2025F zählt trotzdem „unverschlüsselt“ als Grund.
 - Was zu anderen Themen gehört: Aufgaben von Switch, Router und Access Point stehen bei den Netzwerkgeräten, DHCP und ARP im Einzelnen beim Lesen von ipconfig und arp, alle Testbefehle bei der Fehlersuche.
+- K7: Die Portnummern sind reines Merkwissen. K8: TCP sichert die Zustellung, UDP nicht. Mit Verschlüsselung hat das nichts zu tun.
 
 **So fragt die IHK:**
 - 2022F, 6 Punkte, „ergänzen“: Ein Rechner kommt nicht ins WLAN, geplant ist eine Fehlersuche nach OSI. Tabelle mit den Zeilen 7, 4, 3, 2, 1 und den Spalten Nummer, Name, Protokolle, Adressen, möglicher Fehler. Zeile 4 ist fertig, bei Zeile 1 steht der Fehler schon da. 12 Felder sind leer, je Feld genügt ein Beispiel. Lösung: Anwendung mit DNS oder DHCP und falscher Serverkonfiguration; Vermittlung mit IPv4 oder IPv6, IP-Adressen und falscher IP-Adresse; Sicherung mit Ethernet, MAC-Adressen und defekter Netzwerkkarte; Bitübertragung.
@@ -161,6 +200,7 @@ Typischer Fehler: „SSH ist besser“ schreiben, ohne das Wort **verschlüsselt
 - 2026H, 4 Punkte, „vervollständigen“: Tabelle mit englischen Schichtnamen und den Spalten Protokoll, Test, erwartetes Ergebnis. Vier Felder sind leer: der Test für HTTPS, das erwartete Ergebnis von nslookup, der Name der Schicht zu IP und ping, das Protokoll des Data Link Layer. Eine amtliche Lösung gibt es nicht. Vorgeschlagen sind: Seite im Browser aufrufen, Name wird in eine IP-Adresse aufgelöst, Network Layer, Ethernet oder ARP.
 - 2025F, 2 Punkte, „Begründung angeben“, vier Zeilen: Ein Mailprogramm wird eingerichtet und bietet IMAP und POP3 an, die Entscheidung für IMAP ist zu begründen. Lösung: Eine Kopie bleibt auf dem Server, dadurch ist das Postfach von mehreren Clients aus nutzbar.
 - 2025F, 3 Punkte: Serverdaten mit Prozessor, RAM, IPv4-Adresse und SSD, dazu eine Porttabelle und ein englisches Formular mit Host Name, Port und den drei Verbindungsarten SSH, Serial, Telnet. Richtig sind die IPv4-Adresse, 22 und SSH. Danach 2 Punkte für die Begründung, warum die anderen beiden nicht passen: Sie sind unverschlüsselt.
+- K7 und K8 haben keine echte Aufgabe. Denkbar: Regeln einer Firewall mit Portnummern lesen oder ergänzen, und zu zwei Anwendungen TCP oder UDP begründen.
 
 **Fallen:**
 - Die „Physische Adresse“ wegen ihres Namens zu Schicht 1 (Physical) stecken.
@@ -171,6 +211,8 @@ Typischer Fehler: „SSH ist besser“ schreiben, ohne das Wort **verschlüsselt
 - Im Formular die Adresse des Servers vergessen oder den Port von Telnet (23) ablesen.
 - Aus „wir nutzen IMAP“ schließen, dass auch über IMAP gesendet wird. Zum Senden dient SMTP.
 - SFTP für FTP mit Passwort halten. SFTP läuft über SSH und nutzt dessen Port 22.
+- Bei den Freigaben für das Surfen DNS mit Port 53 vergessen.
+- „UDP ist unsicher“ geschrieben statt „UDP sichert die Zustellung nicht“.
 
 **Antwort bewerten:**
 - Beim Schichtnamen zählt Deutsch oder Englisch, mit oder ohne „schicht“ oder „Layer“. „Netzwerkschicht“ ist für Schicht 3 richtig.

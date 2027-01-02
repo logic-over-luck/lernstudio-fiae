@@ -88,6 +88,7 @@ Ein **Organigramm** zeigt mit Kästen und Linien, wer wem Anweisungen gibt. Nimm
 - **Mehrliniensystem:** mehrere, jeder Vorgesetzte ist für sein Fachgebiet zuständig. Vorteil: Anweisungen vom Fachmann. Nachteil: Sie können sich widersprechen.
 - **Matrixorganisation:** zwei, denn zwei Gliederungen kreuzen sich, z. B. Abteilungen und Projekte. Das Bild ist ein Gitter. Vorteil: Fachwissen und Projekt kommen zusammen. Nachteil: viel Abstimmung.
 **Wen fragst du?** Im Einliniensystem deinen direkten Vorgesetzten. In der Matrix klärst du Termin und Budget eines Projekts mit der Projektleitung, Urlaub und Technik meist mit der Abteilungsleitung.
+Zwischen Einlinien- und Mehrliniensystem steht das **Stabliniensystem**: ein Einliniensystem mit Stabsstellen, die beraten, aber keine Anweisungen geben.
 Typischer Fehler: Mehrlinien und Matrix verwechseln. Nur in der Matrix ist der Betrieb nach zwei Merkmalen zugleich gegliedert.
 
 ### K5 – Eigene Grenzen, Handlungsvollmacht, Prokura (Stufe 2 Verstehen)
@@ -101,6 +102,7 @@ Dein **Handlungsspielraum** sagt, was du allein entscheiden darfst, z. B. Bestel
 1. Liegt sie in deinem Spielraum? Dann sag zu.
 2. Wenn nicht: nichts versprechen, sondern die zuständige Person fragen.
 3. Dem Kunden sagen, bis wann er Bescheid bekommt.
+Am Zusatz vor der Unterschrift erkennst du die Vollmacht: **ppa.** = Prokura, **i. V.** = in Vollmacht (Handlungsvollmacht), **i. A.** = im Auftrag.
 Typischer Fehler: „Das kriegen wir schon hin.“ Der Kunde verlässt sich darauf.
 
 ### K6 – Wertschöpfung (Stufe 3 Anwenden)

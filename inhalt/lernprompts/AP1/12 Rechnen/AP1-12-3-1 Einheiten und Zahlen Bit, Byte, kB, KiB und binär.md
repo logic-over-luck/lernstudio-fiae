@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Einheiten und Zahlen: Bit, Byte, kB, KiB und binär
 
-Ziel: Bit, Byte und Präfixe sicher umrechnen, Zweierpotenzen kennen, kleine Zahlen binär schreiben und Text- von Binärdateien unterscheiden.
+Ziel: Bit, Byte und Präfixe sicher umrechnen, Zweierpotenzen kennen, kleine Zahlen binär schreiben, Text- von Binärdateien unterscheiden und CSV, XML und JSON erkennen.
 
 Das muss ich können:
 
@@ -101,6 +101,7 @@ Bei **Farben** hat jeder Kanal (Rot, Grün, Blau) eigene Bit. Die Kanäle werden
 Beispiel mit 5 Bit je Kanal: 32 × 32 × 32 = **32.768 Farben**. Kürzer: 3 × 5 = 15 Bit, das ist die **Farbtiefe**, und 2¹⁵ = 32.768.
 In 2024F waren es 8 Bit je Kanal, also 256 × 256 × 256. In 2022H war die Zahl der möglichen Teilnetze gefragt, dort reichte 2 mit der richtigen Hochzahl als Antwort.
 Zählt man ab 0, ist der größte Wert eins weniger als die Anzahl. Mit 8 Bit gehen die Werte also von 0 bis 255.
+Zahl der möglichen Passwörter = Zeichenvorrat hoch Länge. Vier Ziffern: 10⁴ = 10.000. Acht Zeichen aus 62 (große und kleine Buchstaben, Ziffern): 62⁸, das sind rund 218 Billionen.
 Typischer Fehler: die Kanäle addiert, also 32 + 32 + 32 = 96.
 
 ### K5 – Dezimal und binär bis 255 umrechnen (Stufe 3 Anwenden)
@@ -119,6 +120,7 @@ Ein Byte hat acht Stellen. Jede Stelle hat einen festen Wert:
 - Ergebnis: `1100 1000`
 **Subnetzmaske:** Von links stehen erst nur Einsen, danach nur noch Nullen. Nach einer 0 kommt nie wieder eine 1. Deshalb kommen dort nur diese Zahlen vor: 0, 128, 192, 224, 240, 248, 252, 254, 255.
 Als eigene Aufgabe kam das Umrechnen in keiner der elf Prüfungen vor. In 2026F musstest du aber zu /25 die Maske 255.255.255.128 angeben, und dahinter steckt genau das.
+Hexadezimal in binär: Jede Ziffer wird zu 4 Bit. `C5` = `1100 0101` = 197.
 Typischer Fehler: bei dezimal → binär mit dem kleinsten Wert angefangen oder führende Nullen weggelassen. Schreib immer acht Stellen.
 
 ### K6 – Textdatei und Binärdatei, ASCII und Unicode (Stufe 2 Verstehen)
@@ -135,6 +137,19 @@ Beispiel: Die Zahl 1234 braucht als Text vier Zeichen, also 4 Byte. Binär passt
 Jede Datei im ASCII-Format ist also eine Textdatei. Textdateien mit Umlauten sind meist UTF-8. Auch sie öffnest du mit jedem Texteditor.
 Typischer Fehler: nur schreiben „Die eine ist lesbar, die andere nicht“. Es fehlt, womit man sie öffnet.
 
+### K7 – CSV, XML und JSON erkennen (Stufe 2 Verstehen)
+Du kannst CSV, XML und JSON an ihrem Aufbau erkennen und sagen, wofür man sie nimmt.
+
+Erklärung:
+Programme tauschen Daten oft als **Textdatei** in einem festen Format aus. Drei solltest du erkennen. Derselbe Artikel sieht so aus:
+- **CSV:** `Nr;Name;Preis` und darunter `17;Maus;12.90`. Jede Zeile ist ein Datensatz, die Werte trennt ein Komma oder Semikolon. Die erste Zeile nennt oft die Spalten. Gut für **Tabellen**, z. B. den Export aus einer Tabellenkalkulation.
+- **XML:** `<artikel><nr>17</nr><name>Maus</name></artikel>`. Jeder Wert steht zwischen einem öffnenden und einem schließenden **Tag**. Tags darf man ineinander schachteln.
+- **JSON:** `{"nr": 17, "name": "Maus"}`. In geschweiften Klammern stehen Paare aus **Name und Wert**. Eine Liste steht in eckigen Klammern: `[1, 2, 3]`.
+XML und JSON können **verschachtelte** Daten abbilden, z. B. eine Bestellung mit mehreren Positionen. CSV kann nur eine flache Tabelle. JSON ist kürzer als XML und bei Web-Anwendungen üblich.
+Alle drei öffnest du mit jedem Texteditor. Es sind Textdateien, keine Binärdateien.
+Gefragt waren sie in den elf Prüfungen noch nicht. Der Katalog nennt sie erst für Teil 2, der Rahmenlehrplan nennt Datenformate schon in Lernfeld 5.
+Typischer Fehler: XML und HTML gleichsetzen. HTML beschreibt eine Webseite mit festen Tags, in XML legst du die Tags selbst fest.
+
 ## Lehrnotiz: Einheiten und Zahlen: Bit, Byte, kB, KiB und binär
 
 **Hinweis aus dem Lernplan:** Hexadezimalzahlen lernst du bei IPv6, mehr als das Lesen war in keiner der elf Prüfungen nötig. Das Umrechnen steht im Nachschlagewerk.
@@ -142,9 +157,9 @@ Typischer Fehler: nur schreiben „Die eine ist lesbar, die andere nicht“. Es 
 **Aufteilung:**
 - Einheiten: K1, K2 – danach ist eine Pause möglich
 - Zweierpotenzen und binär: K3, K4, K5
-- Dateien: K6
+- Dateien: K6, K7
 
-**Schon geprüft:** In 3 von 11 Prüfungen direkt, zusammen 10 Punkte: 2022F 1, 2024F 6 (zwei Aufgaben), 2026H 3. Dazu als Teil anderer Aufgaben: Bit und Byte in fast jeder Rechnung mit Speicher, Zweierpotenzen bei Netzen (2025F, 2026F) und Teilnetzen (2022H). K5 war nie direkt gefragt.
+**Schon geprüft:** In 3 von 11 Prüfungen direkt, zusammen 10 Punkte: 2022F 1, 2024F 6 (zwei Aufgaben), 2026H 3. Dazu als Teil anderer Aufgaben: Bit und Byte in fast jeder Rechnung mit Speicher, Zweierpotenzen bei Netzen (2025F, 2026F) und Teilnetzen (2022H). K5 und K7 waren nie direkt gefragt.
 
 **Kerngedanken:**
 - Dieses Thema ist die Grundlage für „Datenmengen und Übertragungszeit“ und für IPv4. Lieber kurz und sicher als ausführlich.
@@ -152,6 +167,7 @@ Typischer Fehler: nur schreiben „Die eine ist lesbar, die andere nicht“. Es 
 - 1.000 und 1.024 unterscheiden sich je Stufe nur um 2,4 %. Über drei Stufen werden daraus rund 7 %, deshalb 931 statt 1.000. Der Kataloganhang zeigt diese Tabelle bis weit über TB hinaus.
 - 2 hoch n ist Verdoppeln, nicht Malnehmen mit n. Das ist der häufigste Denkfehler.
 - Hexadezimal, Oktal sowie negative Zahlen und Kommazahlen in Binärschreibweise gehören nicht hierher. Werte wie 2,8 GHz schon.
+- K7: CSV, XML und JSON sind Textdateien mit festem Aufbau. Erkennen genügt, schreiben muss man sie in der AP1 nicht.
 
 **So fragt die IHK:**
 - 2022F, 1 Punkt: eine Taktfrequenz in GHz aus einem Bildschirmfoto in Hertz angeben.
@@ -159,6 +175,7 @@ Typischer Fehler: nur schreiben „Die eine ist lesbar, die andere nicht“. Es 
 - 2024F, 2 Punkte: Zahl der darstellbaren Farben bei 8 Bit je Farbkanal.
 - 2026H, 3 Punkte: Ein Testprotokoll zeigt für eine SSD eine kleinere Zahl als das Datenblatt. Begründen und umrechnen. Dafür gibt es keine amtliche Lösung.
 - 2022H, 2 Punkte: Zahl der möglichen Teilnetze bei IPv6 angeben, als Lösung steht dort nur 2^16 (Thema IPv6).
+- K7 hat keine echte Aufgabe. Verwandt ist 2024F (Textdatei gegen Binärdatei). Denkbar: drei kurze Ausschnitte zuordnen und sagen, welches Format zu einer Tabelle oder zu verschachtelten Daten passt.
 
 **Fallen:**
 - Mal 8 und durch 8 vertauscht. Probe: Die Zahl in Bit ist immer die größere.
@@ -166,6 +183,7 @@ Typischer Fehler: nur schreiben „Die eine ist lesbar, die andere nicht“. Es 
 - Von GB zu GiB nur einmal geteilt.
 - 256 + 256 + 256 statt 256 × 256 × 256.
 - Bei der Begründung nur gerechnet, ohne zu sagen, wer mit 1.000 und wer mit 1.024 rechnet.
+- XML mit HTML gleichgesetzt, oder CSV für verschachtelte Daten vorgeschlagen.
 
 **Antwort bewerten:**
 - Bei „begründen und umrechnen“ braucht es beides. Nur die Rechnung ist zu wenig.

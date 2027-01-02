@@ -472,4 +472,38 @@ export default [
     ],
     hinweise: '`ipconfig` und `ipconfig /all` passen bei a) nicht: Sie zeigen die Einstellungen nur an und fordern nichts an. Bei c) zählen alle drei Teile.',
   },
+  {
+    id: 'n5-12',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K3', 'K7'],
+    titel: 'Ein neuer PC meldet sich im Netz',
+    text: 'In einer Spedition wird ein neuer Windows-PC eingeschaltet. Er soll seine Adresse vom DHCP-Server bekommen. Bring die vier Nachrichten in die richtige Reihenfolge und beantworte die Fragen.',
+    felder: [
+      { id: 'a', label: '1. Nachricht', optionen: ['Acknowledge', 'Discover', 'Offer', 'Request'], erwartet: 'Discover' },
+      { id: 'b', label: '2. Nachricht', optionen: ['Acknowledge', 'Discover', 'Offer', 'Request'], erwartet: 'Offer' },
+      { id: 'c', label: '3. Nachricht', optionen: ['Acknowledge', 'Discover', 'Offer', 'Request'], erwartet: 'Request' },
+      { id: 'd', label: '4. Nachricht', optionen: ['Acknowledge', 'Discover', 'Offer', 'Request'], erwartet: 'Acknowledge' },
+      { id: 'e', label: 'Wer schickt die 2. Nachricht?', optionen: ['der PC', 'der DHCP-Server', 'der DNS-Server', 'der Switch'], erwartet: 'der DHCP-Server' },
+      {
+        id: 'f',
+        label: 'Die 1. Nachricht geht als Broadcast an alle. Warum?',
+        optionen: ['Weil der PC die Adresse des DHCP-Servers noch nicht kennt.', 'Weil ein Broadcast schneller ist.', 'Weil der Server nur Broadcasts versteht.', 'Weil der PC noch keine MAC-Adresse hat.'],
+        erwartet: 'Weil der PC die Adresse des DHCP-Servers noch nicht kennt.',
+      },
+      {
+        id: 'g',
+        label: 'Der DHCP-Server ist ausgefallen, auf die 1. Nachricht kommt keine Antwort. Welche Adresse hat der PC danach?',
+        optionen: ['192.168.0.1', 'eine aus 169.254.x.x', '127.0.0.1', 'gar keine'],
+        erwartet: 'eine aus 169.254.x.x',
+      },
+    ],
+    loesung: [
+      'Die Reihenfolge ist **Discover, Offer, Request, Acknowledge**. Merkwort: DORA.',
+      'Discover und Request schickt der PC, Offer und Acknowledge der **DHCP-Server**.',
+      'Der PC kennt am Anfang weder seine eigene Adresse noch die des Servers. Deshalb ruft er mit einem **Broadcast** ins ganze Netz.',
+      'Bleibt die Antwort aus, gibt sich der Windows-PC selbst eine Adresse aus **169.254.x.x**. Damit erreicht er weder das Gateway noch das Internet.',
+    ],
+  },
 ];

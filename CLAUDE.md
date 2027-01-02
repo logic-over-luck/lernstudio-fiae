@@ -79,6 +79,11 @@ Datenschutz“ (`AP1-13`, acht Themen), „Netzwerk“ (`AP1-14`, sieben Themen)
 - **Entweder oder** (Vorgabe von Sebastian, 28.12.2026): Was im Lernplan steht, wird gelernt. Kein freiwilliger Zusatzteil, kein „wenn du
   fertig bist“, keine geratenen Themen. Rein kommt nur, was in den Prüfungen oder dem AP1-Teil des Katalogs steht oder zu einem Punkt dort
   gehört. Die IDs `AP1-20-…` gab es nur kurz auf dem Branch, sie stehen in `umleitung` und werden nicht wieder vergeben.
+- **Ergänzungen vom 01.01.2027:** Eine unabhängige Prüfung gegen Katalog, elf Prüfungen und Rahmenlehrplan (Lernfelder 1 bis 6) hat Lücken
+  gezeigt. Dazugekommen sind 19 Aussagen mit 39 Karten, 89 einzelne Sätze und 25 Übungen, darunter „größter Wert im Array“ und „Verkaufspreis
+  mit Zuschlägen“ mit neuen Nummern. Als Fundstelle zählt seither auch der Rahmenlehrplan (`lehrplan:LFn`). „Entweder oder“ gilt weiter, alles
+  davon ist Lernstoff. Diese Ergänzungen nicht ohne Rückfrage bei Sebastian wieder streichen. Liste und Gründe: Nachtrag vom 01.01.2027 in
+  `arbeit/ap1-neu/LIESMICH.md`.
 - **Umleitung:** PB1, PB2, WiSo und Glossar nennen weiter die alten IDs. `src/daten/umleitung.js`
   schreibt sie beim Laden um, auch in Texten und Lernprompts (Thema, Aussage oder ganzer Block wie `AP1-7-3`). Diese Dateien deshalb nicht von Hand anpassen.
 - **Nachschlagewerk:** Gestrichenes wird nicht gelöscht, sondern steht mit Grund in `inhalt/nachschlagewerk.json`

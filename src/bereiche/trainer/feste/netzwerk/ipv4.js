@@ -460,4 +460,78 @@ export default [
       return { e: ['192.168.44.255', '192.168.44.95', '192.168.45.20', '192.168.44.200'].filter(geht).join() };
     },
   },
+  {
+    id: 'n3-12',
+    art: 'rechnen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K1', 'K2', 'K8'],
+    titel: 'Acht Fachräume, ein Netz',
+    text: 'Eine Berufsschule hat das Netz **10.20.30.0/24**. Es soll in **8 gleich große Teilnetze** geteilt werden, eines je Fachraum. Die Teilnetze werden der Reihe nach gezählt, das erste beginnt bei 10.20.30.0.',
+    felder: [
+      zahl('b', 'Wie viele Bit kommen zum Präfix dazu?', 3),
+      zahl('p', 'Neues Präfix, nur die Zahl', 27),
+      adr('m', 'Subnetzmaske der Teilnetze', '255.255.255.224'),
+      zahl('g', 'Adressen je Teilnetz', 32),
+      zahl('n', 'Nutzbare Adressen je Teilnetz', 30),
+      adr('c', 'Netzadresse des dritten Teilnetzes', '10.20.30.64', 27),
+      adr('d', 'Broadcastadresse des dritten Teilnetzes', '10.20.30.95', 27),
+      adr('e', 'Letzte nutzbare Adresse im achten Teilnetz', '10.20.30.254', 27),
+    ],
+    loesung: [
+      '8 = 2³, also kommen **3 Bit** dazu: Aus /24 wird **/27**.',
+      'Drei Bit im letzten Teil ergeben 128 + 64 + 32 = 224, die Maske ist **255.255.255.224**.',
+      'Blockgröße: 256 ÷ 8 = **32** Adressen. Nutzbar sind 32 − 2 = **30**.',
+      'Die Teilnetze beginnen bei 0, 32, 64, 96, 128, 160, 192 und 224. Das dritte ist **10.20.30.64**.',
+      'Es endet eins vor dem vierten: 96 − 1 = 95, Broadcast ist **10.20.30.95**.',
+      'Das achte Teilnetz reicht von 224 bis 255. Die 255 ist der Broadcast, die letzte nutzbare Adresse ist **10.20.30.254**.',
+    ],
+    probe: () => {
+      const bit = Math.log2(8);
+      const p = 24 + bit;
+      const groesse = 2 ** (32 - p);
+      const start = zuZahl('10.20.30.0');
+      const drei = rechne(zuIp(start + 2 * groesse), p);
+      const acht = rechne(zuIp(start + 7 * groesse), p);
+      return { b: bit, p, m: drei.maske, g: groesse, n: drei.hosts, c: drei.netz, d: drei.bc, e: acht.letzte };
+    },
+  },
+
+  {
+    id: 'n3-13',
+    art: 'rechnen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K2', 'K8'],
+    titel: 'Fünf Bereiche im Autohaus',
+    text: 'Ein Autohaus hat das Netz **172.20.5.0/24**. Verkauf, Werkstatt, Lager, Verwaltung und Gäste sollen je ein eigenes Teilnetz bekommen. Alle Teilnetze sollen gleich groß sein. Sie werden der Reihe nach gezählt, das erste beginnt bei 172.20.5.0.',
+    felder: [
+      zahl('b', 'Wie viele Bit kommen zum Präfix dazu?', 3),
+      zahl('t', 'Wie viele Teilnetze entstehen dabei?', 8),
+      zahl('p', 'Neues Präfix, nur die Zahl', 27),
+      zahl('n', 'Nutzbare Adressen je Teilnetz', 30),
+      adr('c', 'Netzadresse des fünften Teilnetzes', '172.20.5.128', 27),
+      adr('f', 'Erste nutzbare Adresse im fünften Teilnetz', '172.20.5.129', 27),
+      adr('d', 'Broadcastadresse des fünften Teilnetzes', '172.20.5.159', 27),
+      wahl('w', 'In der Werkstatt stehen 40 Geräte. Passen sie in eines dieser Teilnetze?', ['Ja', 'Nein'], 'Nein'),
+      zahl('v', 'Andersherum: Jedes Teilnetz soll 40 Geräte fassen. Wie viele gleich große Teilnetze passen dann höchstens in das /24?', 4),
+    ],
+    loesung: [
+      'Für 5 Teilnetze reichen 2 Bit nicht, das wären nur 4. Mit **3 Bit** entstehen **8** Teilnetze, drei bleiben frei.',
+      'Aus /24 wird **/27**. Blockgröße: 256 ÷ 8 = 32 Adressen, nutzbar sind 32 − 2 = **30**.',
+      'Die Teilnetze beginnen bei 0, 32, 64, 96, 128, … Das fünfte ist **172.20.5.128**.',
+      'Erste nutzbare Adresse: **172.20.5.129**. Das nächste Netz beginnt bei 160, der Broadcast ist **172.20.5.159**.',
+      '40 Geräte passen **nicht** in 30 nutzbare Adressen.',
+      'Andersherum: 40 + 2 = 42, die nächste Zweierpotenz ist 64. Das ist /26, und davon passen 256 ÷ 64 = **4** in das /24. Für fünf Bereiche mit je 40 Geräten reicht ein /24 also nicht.',
+    ],
+    probe: () => {
+      const bit = Math.ceil(Math.log2(5));
+      const p = 24 + bit;
+      const groesse = 2 ** (32 - p);
+      const fuenf = rechne(zuIp(zuZahl('172.20.5.0') + 4 * groesse), p);
+      let block = 1;
+      while (block < 40 + 2) block *= 2;
+      return { b: bit, t: 2 ** bit, p, n: fuenf.hosts, c: fuenf.netz, f: fuenf.erste, d: fuenf.bc, w: fuenf.hosts >= 40 ? 'Ja' : 'Nein', v: 256 / block };
+    },
+  },
 ];

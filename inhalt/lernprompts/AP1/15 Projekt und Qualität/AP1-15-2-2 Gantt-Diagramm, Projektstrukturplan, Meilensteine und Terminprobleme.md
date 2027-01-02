@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Gantt-Diagramm, Projektstrukturplan, Meilensteine und Terminprobleme
 
-Ziel: Ein Projekt im Strukturplan gliedern, Vorgänge als Balken in ein Gantt-Diagramm eintragen, Projektende und Puffer ablesen und auf verfehlte Termine sinnvoll reagieren.
+Ziel: Ein Projekt im Strukturplan gliedern, Vorgänge als Balken in ein Gantt-Diagramm eintragen, Projektende und Puffer ablesen, vom Endtermin rückwärts den spätesten Start bestimmen und auf verfehlte Termine sinnvoll reagieren.
 
 Das muss ich können:
 
@@ -55,6 +55,7 @@ Das Beispiel ist nach **Phasen** gegliedert, also nach Abschnitten des Projekts.
 - Fehlt eine Teilaufgabe, such den Oberbegriff für die Pakete darunter.
 Der PSP enthält **keine Termine, keine Dauern und keine Reihenfolge**. Die kommen erst danach, im Gantt-Diagramm oder im Netzplan. Aus den Arbeitspaketen werden dort die Vorgänge.
 In den elf Prüfungen war der PSP noch keine eigene Aufgabe. Im Katalog steht er neben Netzplan und Gantt-Diagramm.
+Ein Projektstrukturplan kann **objektorientiert** (nach Teilen des Ergebnisses), **funktionsorientiert** (nach Tätigkeiten) oder **phasenorientiert** (nach dem zeitlichen Ablauf) gegliedert sein.
 Typischer Fehler: Arbeitspakete zu grob fassen, z. B. „Technik“. Schreib eine Tätigkeit hin.
 
 ### K2 – Balken ins Gantt-Diagramm eintragen (Stufe 3 Anwenden · in der Prüfung vorgegeben: Vorgänge mit Dauer (im Text) und leeres Tagesraster)
@@ -145,16 +146,35 @@ Schreib je Reaktion, **was** die Projektleitung tut und **was es bringt**: „Si
 Für den Endtermin hilft nur, was den **kritischen Weg** verkürzt: einen Vorgang darauf schneller machen, seinen Umfang kürzen oder zwei Arbeiten gleichzeitig erledigen. Andere Vorgänge schneller zu machen bringt keinen Tag.
 Typischer Fehler: „einfach weitermachen“ oder nur Stichworte wie „mehr Leute“.
 
+### K7 – Vom Endtermin rückwärts planen (Stufe 3 Anwenden)
+Du kannst vom Endtermin aus rückwärts den spätesten Starttermin mit Datum bestimmen und dabei Wochenenden und Feiertage überspringen.
+
+Erklärung:
+Steht der **Endtermin** fest, rechnest du **rückwärts**: Wann musst du spätestens anfangen?
+- Gezählt werden nur **Arbeitstage**, meist Montag bis Freitag. Samstag, Sonntag und Feiertage überspringst du.
+- Der Endtag ist der letzte Arbeitstag und **zählt mit**.
+- Eine Woche hat 5 Arbeitstage. Rechne erst in ganzen Wochen, dann die restlichen Tage einzeln.
+Beispiel: Fertig sein muss alles am **Freitag, 18. Juni**. Die Arbeit dauert **12 Arbeitstage**.
+1. 10 Arbeitstage sind zwei volle Wochen: von Montag, 7. Juni bis Freitag, 18. Juni.
+2. Es fehlen noch 2 Tage. Davor liegen Freitag, 4. Juni und Donnerstag, 3. Juni.
+3. Spätester Start: **Donnerstag, 3. Juni**.
+Probe: 3. und 4. Juni sind 2 Tage, dann zwei Wochen mit je 5. Zusammen 12.
+Liegt ein Feiertag in dieser Zeit, rückt der Start einen Arbeitstag weiter nach vorn.
+**Vorwärts** geht es genauso: Start am Montag, 12 Arbeitstage, dann ist am Dienstag der dritten Woche Schluss.
+Der Katalog nennt die „fristgerechte Terminierung“. Mit Datum war sie in den elf Prüfungen noch nicht verlangt.
+Typischer Fehler: Kalendertage abziehen, 18 − 12 = 6. Der 6. Juni ist ein Sonntag und liegt drei Tage zu spät.
+
 ## Lehrnotiz: Gantt-Diagramm, Projektstrukturplan, Meilensteine und Terminprobleme
 
 **Aufteilung:**
 - Was ist zu tun: K1
 - Wann läuft es: K2, K3 – das bringt die meisten Punkte, danach ist eine Pause möglich
+- Rückwärts mit Datum: K7, passt direkt hinter K3
 - Darstellungen vergleichen: K4
 - Termine überwachen und retten: K5, K6
 - Zum Schluss ein kleines Projekt als Text mit sechs oder sieben Vorgängen: Ich zeichne das Gantt-Diagramm, lese Ende und Puffer ab und reagiere auf einen Verzug
 
-**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 16 Punkte: 2023H 12 (Merkmale 4, Gantt-Diagramm 6, Projektende 1, größter Puffer 1), 2026H 4 (Reaktionen auf einen verfehlten Meilenstein). Der Projektstrukturplan (K1) kam noch nicht vor, der Meilenstein (K5) nur als Teil der Aufgabe von 2026H. Beide stehen im Katalog.
+**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 16 Punkte: 2023H 12 (Merkmale 4, Gantt-Diagramm 6, Projektende 1, größter Puffer 1), 2026H 4 (Reaktionen auf einen verfehlten Meilenstein). Der Projektstrukturplan (K1) kam noch nicht vor, der Meilenstein (K5) nur als Teil der Aufgabe von 2026H. Beide stehen im Katalog. K7 (rückwärts planen mit Datum) kam noch nicht vor, der Katalog nennt die fristgerechte Terminierung.
 
 **Kerngedanken:**
 - Reihenfolge beim Planen: erst sammeln, was zu tun ist (Projektstrukturplan), dann Dauer und Abhängigkeiten bestimmen, dann zeichnen.
@@ -163,6 +183,7 @@ Typischer Fehler: „einfach weitermachen“ oder nur Stichworte wie „mehr Leu
 - Einen Vorgang zu beschleunigen, der nicht auf dem kritischen Weg liegt, rettet keinen Termin. Und auch auf dem kritischen Weg hilft es nur so weit, bis ein anderer Weg der längste ist.
 - Wie sich eine Verzögerung genau auf das Projektende auswirkt, gehört zum Netzplan. Risiken vor dem Start einschätzen gehört zum Projektstart, der Rückblick nach dem Ende zu Team und Abschluss.
 - Die Dauer aus Arbeitsstunden und Personen zu berechnen, steht beim Thema Kosten rechnen.
+- K7: Nur Arbeitstage zählen, der Endtag zählt mit. Erst ganze Wochen zu fünf Tagen abziehen, dann die restlichen Tage einzeln.
 
 **So fragt die IHK:**
 - 2023H, 4 Punkte, „nennen“: je zwei wesentliche Merkmale von Gantt-Diagramm und Netzplan, sechs Zeilen Platz, kein Material. Stichpunkte reichen, andere passende Merkmale gelten.
@@ -170,6 +191,7 @@ Typischer Fehler: „einfach weitermachen“ oder nur Stichworte wie „mehr Leu
 - 2023H, je 1 Punkt, „ermitteln“: nach wie vielen Tagen das Projekt frühestens beendet ist und welcher Vorgang den größten Puffer hat. Es genügen die Zahl und der Buchstabe.
 - 2026H, 4 Punkte, „beschreiben“, etwa acht Zeilen: Für ein Webprojekt sind Meilensteine festgelegt, einer wird nicht erreicht. Verlangt sind zwei sinnvolle Reaktionen des Projektleiters. Die Lösung ist nicht amtlich, eine Punkteverteilung steht nicht dabei.
 - Zum Projektstrukturplan gibt es keine echte Aufgabe. Denkbar ist ein angefangener Baum, in dem Teilaufgaben oder Arbeitspakete fehlen.
+- K7 hat keine echte Aufgabe. Denkbar: Endtermin mit Wochentag und Datum, Dauer in Arbeitstagen, gesucht ist der späteste Beginn. Nenn immer den Wochentag dazu, ein Kalender liegt nicht bei.
 
 **Fallen:**
 - Den Nachfolger am letzten Tag des Vorgängers beginnen lassen.
@@ -182,6 +204,7 @@ Typischer Fehler: „einfach weitermachen“ oder nur Stichworte wie „mehr Leu
 - In den Projektstrukturplan Termine oder eine Reihenfolge schreiben.
 - Einen Meilenstein als Tätigkeit formulieren.
 - Beim Verzug eine Maßnahme nennen, ohne die Ursache zu kennen, oder den Umfang kürzen, ohne den Kunden zu fragen.
+- Kalendertage statt Arbeitstage abgezogen, oder den Endtag nicht mitgezählt.
 
 **Zeichnung bewerten:**
 - Gantt-Diagramm: je Balken Start und Ende prüfen. Ist nur ein Balken falsch und verschiebt die folgenden, ist das ein Fehler. Zeig mir, wo er entstanden ist.

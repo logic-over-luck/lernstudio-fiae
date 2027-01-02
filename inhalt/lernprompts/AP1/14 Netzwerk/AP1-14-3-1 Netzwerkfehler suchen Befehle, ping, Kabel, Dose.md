@@ -48,6 +48,7 @@ Frag dich: **Was will ich wissen?**
 Beispiel: Ist das Gateway erreichbar? `ping 192.168.7.1`. Auch `tracert 192.168.7.1` zählt, so die Lösung zu 2024F.
 **Loopback** heißt die Adresse, mit der ein Gerät sich selbst anspricht: `ping 127.0.0.1`, bei IPv6 `ping ::1`. Eine Antwort zeigt, dass IP auf dem Gerät arbeitet. Das Kabel ist damit nicht geprüft.
 In 2022H waren die Befehle für Loopback und Gateway in einem IPv6-Netz gefragt. Das Gateway schreibst du ohne `/64`, z. B. `ping 2001:db8:7::1`.
+Die Linux-Befehle `ip addr`, `ip route`, `ip link` und `ip neigh` gehören zum Paket **iproute2**. Der Katalog nennt diesen Namen.
 Typischer Fehler: nur „ping“ schreiben oder die eigene Adresse nehmen. Zum Befehl gehört das Ziel.
 
 ### K2 – Vom Kabel zur Anwendung prüfen (Stufe 3 Anwenden)
@@ -117,6 +118,7 @@ Eine Dose geht nur, wenn der ganze Weg stimmt: Dose, festes Kabel in der Wand, P
 5. Antwort: rechte Buchse beschriften
 So lief es in 2024H, für 5 Punkte.
 Bekommt der PC seine Adresse automatisch, verrät `ipconfig` nach dem Einstecken das Netz.
+**Strukturierte Verkabelung** hat drei Bereiche: Primär (zwischen Gebäuden, Glasfaser), Sekundär (zwischen den Etagen), Tertiär (vom Etagenverteiler zur Dose, Kupfer, höchstens 90 m fest verlegt plus Patchkabel).
 Typischer Fehler: nur den Fall beschreiben, dass es beim ersten Mal klappt.
 
 ### K6 – ping-Ausgabe deuten (Stufe 4 Beurteilen · in der Prüfung vorgegeben: Ausgabe von ping)
@@ -133,6 +135,7 @@ Kommt keine:
 - „Zeitüberschreitung der Anforderung“: keine Antwort in der Wartezeit. Das Ziel kann trotzdem laufen, denn manche Firewall blockiert ping.
 - „Zielhost nicht erreichbar“: kein Weg zum Ziel. Das meldet oft der eigene PC, achte auf die Adresse hinter „Antwort von“. Deshalb stehen darunter 0 % Verlust.
 Umgekehrt beweist eine Antwort nicht, dass die Webseite auf dem Server läuft.
+**TTL** in der ping-Ausgabe ist ein Zähler im Paket. Jeder Router zieht 1 ab, bei 0 wird das Paket verworfen. So kreist kein Paket endlos. Übliche Startwerte sind 64 (Linux) und 128 (Windows).
 Typischer Fehler: nur den Wert nennen. Schreib auch, was der Benutzer davon merkt.
 
 ### K7 – Zu jedem Fehler Prüfung und Behebung (Stufe 3 Anwenden · in der Prüfung vorgegeben: Tabelle mit den möglichen Fehlern)

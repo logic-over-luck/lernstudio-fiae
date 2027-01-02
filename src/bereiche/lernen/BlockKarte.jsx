@@ -330,8 +330,10 @@ function buchText(wert) {
   return m ? `Buch ${BUCH_NR[m[1]]}, ${m[2]}${m[3] ? `, ${seitenText(m[3], m[4])}` : ''}` : wert;
 }
 
+// lehrplan:LF2 → „Rahmenlehrplan, Lernfeld 2“ (seit 01.01.2027: Stoff, den der Rahmenlehrplan für das 1. Jahr nennt, der Katalog aber nicht)
 function herkunftText(h) {
   const [art, wert] = h.split(':');
+  if (art === 'lehrplan') return `Rahmenlehrplan, Lernfeld ${wert.replace(/^LF/, '')}`;
   return art === 'vermutung' ? 'ohne Fundstelle, Vermutung' : art === 'katalog' ? `Katalog ${wert}` : art === 'beleg' ? `Prüfung ${wert}` : art === 'regel' ? `Puffer-Regel ${wert}` : art === 'buch' ? buchText(wert) : h;
 }
 

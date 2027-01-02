@@ -119,6 +119,7 @@ Der Katalog nennt zwei Arten zu vergleichen. Gemeint ist:
 - **quantitativ:** mit Zahlen, vor allem dem Preis. Das günstigste Angebot gewinnt.
 - **qualitativ:** auch mit Eigenschaften wie Service oder Qualität, z. B. mit der Nutzwertanalyse.
 **Preis-Leistungs-Verhältnis:** Wie viel bekommst du für dein Geld? Rechne den Preis je Einheit aus: 2 TB für 140 € sind 70 € je TB, 1 TB für 80 € sind 80 € je TB. Bezahle aber nur Leistung, die du auch brauchst.
+Schwäche der Nutzwertanalyse: Gewichte und Punkte legt jemand fest. Sie sind **subjektiv**, und kleine Änderungen können den Sieger wechseln.
 Typischer Fehler: ein Kriterium vorschlagen, das schon in der Tabelle steht.
 
 ## Lehrnotiz: Nutzwertanalyse: Angebote nach Punkten vergleichen

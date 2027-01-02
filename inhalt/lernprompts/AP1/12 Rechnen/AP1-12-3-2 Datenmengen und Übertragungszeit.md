@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Datenmengen und Übertragungszeit
 
-Ziel: Datenmengen von Messwerten, Bildern und Videos berechnen, hochrechnen und die Übertragungszeit bestimmen, mit den richtigen Einheiten.
+Ziel: Datenmengen von Messwerten, Bildern, Videos und Tonaufnahmen berechnen, hochrechnen und die Übertragungszeit bestimmen, mit den richtigen Einheiten.
 
 Das muss ich können:
 
@@ -99,6 +99,7 @@ Beispiel mit 50 GiB:
 Beides kam dran: In 2025H stand „um 30 % verringern“, in 2026F „Komprimierung auf 30 %“.
 Probe: Lies den Satz noch einmal und frag dich, wie viel **übrig bleibt**. Mit dieser Zahl nimmst du mal.
 An welcher Stelle der Kette du das machst, ist egal. Es ist nur ein weiteres Malnehmen.
+**Verlustfrei** komprimiert (ZIP, PNG) lässt sich alles wiederherstellen. **Verlustbehaftet** (JPEG, MP3) wird es kleiner, aber ein Teil der Daten ist weg. **OCR** macht aus einem gescannten Bild durchsuchbaren Text.
 
 ### K5 – Auf Tag, Jahr und mehrere Geräte hochrechnen (Stufe 3 Anwenden)
 Du kannst eine Datenmenge oder Stückzahl auf Stunden, Tage, Jahre und mehrere Geräte hochrechnen und wie verlangt runden.
@@ -149,6 +150,7 @@ Beispiel: 600 MiB in die Cloud. Die Leitung hat 100 Mbit/s Download und 20 Mbit/
 - 600 × 1.024 × 1.024 × 8 = 5.033.164.800 Bit
 - ÷ 20.000.000 = 251,66 s, aufgerundet 252 s
 - 252 s = 4 × 60 s + 12 s = **4 min 12 s**
+Die Formel lässt sich umstellen: nötige Datenrate = Datenmenge in Bit ÷ Zeit in Sekunden. Ist nur ein Teil der Leitung nutzbar (z. B. 70 %), rechnest du mit Rate × 0,7.
 Typische Fehler: mit dem Download gerechnet, das × 8 vergessen, oder 4,2 min als „4 min 20 s“ gelesen. In 2024F gab es je einen Punkt für: GiB in Byte, × 8, Mbps in Bit je Sekunde, Teilen, Ergebnis in Sekunden, Minuten und Sekunden.
 
 ### K8 – Mehrbedarf in Prozent (Stufe 3 Anwenden)
@@ -164,15 +166,33 @@ Kennst du nur alt und neu, rechnest du den Zusatz zuerst aus: 23 − 20 = 3.
 Typischer Fehler: durch den neuen Wert geteilt. 3 ÷ 23 wären 13 %, das ist falsch.
 In 2024F musstest du den alten Wert aus einer früheren Teilaufgabe holen: drei Koordinaten zu je 32 Bit. Neu waren drei Farbwerte zu je 8 Bit.
 
+### K9 – Speicherbedarf einer Tonaufnahme (Stufe 3 Anwenden)
+Du kannst den Speicherbedarf einer unkomprimierten Tonaufnahme aus Abtastrate, Bit je Messwert, Kanälen und Dauer berechnen.
+
+Erklärung:
+Ton wird gemessen wie ein Video in Einzelbildern: viele tausend Mal in der Sekunde ein Wert.
+`Datenmenge = Abtastrate × Bit je Messwert × Kanäle × Sekunden`
+- **Abtastrate:** Messwerte je Sekunde, in Hz. Bei einer CD sind es 44.100, geschrieben 44,1 kHz.
+- **Bit je Messwert** (Auflösung): meist 16.
+- **Kanäle:** Mono 1, Stereo 2.
+Beispiel: 2 Minuten in Stereo mit 44,1 kHz und 16 Bit.
+1. Sekunden: 2 × 60 = 120
+2. Bit: 44.100 × 16 × 2 × 120 = 169.344.000 Bit
+3. Byte: ÷ 8 = 21.168.000 Byte
+4. MiB: ÷ 1.024 ÷ 1.024 = **20,19 MiB**
+Das Ergebnis ist die Größe **ohne Komprimierung**. Als MP3 wäre die Datei viel kleiner.
+Gefragt waren bisher nur Bild und Video. Der Katalog nennt nach seinen Beispielen ein „usw.“, und gerechnet wird auf dieselbe Art.
+Typische Fehler: die Kanäle vergessen, kHz nicht in Hz umrechnen oder Minuten nicht in Sekunden.
+
 ## Lehrnotiz: Datenmengen und Übertragungszeit
 
 **Aufteilung:**
-- Mengen ausrechnen: K1, K2, K3, K4 – danach ist eine Pause möglich
+- Mengen ausrechnen: K1, K2, K3, K4, K9 – danach ist eine Pause möglich
 - Hochrechnen und Einheiten wechseln: K5, K6
 - Zeit und Prozent: K7, K8
 - Zum Schluss eine Kette wie 2026F: erst Datenrate mit Komprimierung, dann Speicher für mehrere Geräte
 
-**Schon geprüft:** In 5 von 11 Prüfungen, zusammen 39 Punkte: 2022F 4, 2022H 8 (drei Aufgaben), 2024F 12 (drei Aufgaben), 2025H 6 (zwei Aufgaben), 2026F 9 (zwei Aufgaben). Alle Aussagen kamen vor.
+**Schon geprüft:** In 5 von 11 Prüfungen, zusammen 39 Punkte: 2022F 4, 2022H 8 (drei Aufgaben), 2024F 12 (drei Aufgaben), 2025H 6 (zwei Aufgaben), 2026F 9 (zwei Aufgaben). Alle Aussagen außer K9 (Tonaufnahme) kamen vor.
 
 **Kerngedanken:**
 - Alles ist eine einzige Kette aus Malnehmen und Teilen. Wer sie zuerst ohne Zahlen aufschreibt (Anzahl × Werte × Bit ÷ 8 ÷ 1.024 …), macht kaum Fehler.
@@ -180,6 +200,7 @@ In 2024F musstest du den alten Wert aus einer früheren Teilaufgabe holen: drei 
 - Bit und Byte sauber trennen: Raten in Bit, Speicher in Byte. Zwischen beiden steht genau einmal die 8.
 - Präfixe, Zweierpotenzen und die Zahl der Farben gehören zum Thema „Einheiten und Zahlen“.
 - Kosten für Speicherpakete (2025H) gehören zum Thema „Kosten rechnen“.
+- K9: Ton rechnet man wie ein Video ohne Bildgröße: Abtastrate × Bit × Kanäle × Sekunden.
 
 **So fragt die IHK:**
 - 2022F, 4 Punkte: eine Datei in MiByte, eine VDSL-Leitung mit Download- und Uploadrate, Sicherung in die Cloud. Die Aufgabe verlangt die Zeit in Minuten und zugleich volle Sekunden; die Lösung nennt nur Sekunden.
@@ -190,6 +211,7 @@ In 2024F musstest du den alten Wert aus einer früheren Teilaufgabe holen: drei 
 - 2024F, 6 Punkte: 1 GiB nach einem Speedtest-Bild mit Download und Upload in Mbps. Im Text steht nur, dass die Daten „abgespeichert“ werden; gemeint ist der Upload. Auf volle Sekunden aufrunden und in Minuten und Sekunden angeben. Ein Punkt je Schritt.
 - 2025H, 3 und 3 Punkte: Belege je Stunde rund um die Uhr zu je 124 kB, Tagesbedarf in KiB; danach Jahresbedarf in GiB mit einer Komprimierung um 30 %, zwei Nachkommastellen, mit Ersatzwert.
 - 2026F, 4 und 5 Punkte: Videostrom aus Auflösung, Farbtiefe, Bildrate und Komprimierung auf 30 % in Mbit/s, auf ganze Zahlen gerundet; danach Speicher für vier Kameras und 72 Stunden in TiB, aufgerundet, mit Ersatzwert.
+- K9 hat keine echte Aufgabe. Denkbar wie die Videoaufgabe aus 2026F: Abtastrate in kHz, Bit je Messwert, Mono oder Stereo und eine Dauer in Minuten, Ergebnis in MiB.
 
 **Fallen:**
 - „Auf 30 %“ und „um 30 %“ verwechselt.
@@ -199,6 +221,7 @@ In 2024F musstest du den alten Wert aus einer früheren Teilaufgabe holen: drei 
 - cm, mm und m gemischt.
 - Kaufmännisch gerundet, obwohl aufgerundet werden soll, oder umgekehrt.
 - Beim Mehrbedarf durch den neuen Wert geteilt.
+- Bei der Tonaufnahme die Kanäle vergessen oder kHz nicht in Hz umgerechnet.
 
 **Antwort bewerten:**
 - Punkte je Schritt vergeben. Wer die Kette richtig hat und sich nur vertippt, verliert nur den Punkt für das Ergebnis.

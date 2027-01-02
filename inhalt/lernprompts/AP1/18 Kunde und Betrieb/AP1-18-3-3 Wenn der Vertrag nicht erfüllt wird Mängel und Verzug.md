@@ -76,6 +76,7 @@ Der Verkäufer bekommt zuerst eine zweite Chance:
 Beispiel: Ein Beamer flackert. Die Reparatur scheitert. Der Käufer gibt ihn zurück und bekommt sein Geld.
 Diese Rechte heißen **Gewährleistung**. Sie stehen im Gesetz, gelten gegenüber dem **Verkäufer** und beim Kauf in der Regel zwei Jahre.
 Der Katalog nennt Vertragsstörungen und Mängelarten. Eine eigene Aufgabe zu diesen Rechten gab es noch nicht.
+**Garantie** ist etwas anderes als Gewährleistung: eine freiwillige Zusage, meist des Herstellers, mit eigenen Bedingungen.
 Typischer Fehler: sofort das Geld zurückverlangen.
 
 ### K4 – Vorbeugen und reagieren (Stufe 1 Wiedergeben)
@@ -90,6 +91,7 @@ Findet der Kunde einen Mangel, meldet er ihn sofort. Zwischen zwei Unternehmen v
 Für den Verkäufer, bisher nie gefragt:
 - **Zahlungsverzug:** vorher prüfen, ob der Kunde zahlen kann, oder eine Anzahlung verlangen; danach mahnen
 - **Annahmeverzug:** den Liefertermin absprechen
+Ein **offener Mangel** ist bei der Prüfung sofort zu sehen, ein **versteckter** zeigt sich erst später. Auch den versteckten meldest du sofort (**unverzüglich**), sobald du ihn entdeckst.
 Typischer Fehler: ein Recht nennen, z. B. Rücktritt. Das verhindert die Störung nicht.
 
 ### K5 – Zahlungsverzug: ab wann und was dann (Stufe 2 Verstehen)

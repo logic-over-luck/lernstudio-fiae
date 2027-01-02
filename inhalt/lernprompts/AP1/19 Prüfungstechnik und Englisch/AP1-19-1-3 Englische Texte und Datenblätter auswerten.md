@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Englische Texte und Datenblätter auswerten
 
-Ziel: In einem kurzen englischen Text oder Datenblatt die gefragte Stelle finden, sie auf Deutsch wiedergeben und auf den Fall anwenden, dazu die Fachwörter kennen, die in den Prüfungen vorkamen.
+Ziel: In einem kurzen englischen Text oder Datenblatt die gefragte Stelle finden, sie auf Deutsch wiedergeben und auf den Fall anwenden, dazu die Fachwörter kennen, die in den Prüfungen vorkamen oder in Handbüchern und Datenblättern häufig sind.
 
 Das muss ich können:
 
@@ -97,6 +97,20 @@ Alle Wörter auf den Karten standen in einer der elf AP1-Prüfungen. Lern sie na
 Manche Wörter sind im Deutschen gleich: Backup, Firewall, Patch, Update. Die darfst du stehen lassen.
 Typischer Fehler: `default` mit „defekt“ verwechseln. Es ist die Einstellung ab Werk, und sie lässt sich ändern.
 
+### K5 – Englische Fachwörter aus Handbuch und Datenblatt (Stufe 1 Wiedergeben)
+Du kannst häufige englische Wörter aus Handbüchern und Datenblättern übersetzen, auch wenn sie in den elf Prüfungen noch nicht vorkamen.
+
+Erklärung:
+Jede der letzten vier Prüfungen hatte einen englischen Text, jedes Mal mit anderen Wörtern. Diese stehen in fast jedem Handbuch und Datenblatt:
+- **Gerät:** power supply = Netzteil · rated voltage = Nennspannung · battery life = Akkulaufzeit · operating temperature = Betriebstemperatur · dimensions = Maße · weight = Gewicht · enclosure = Gehäuse · bracket = Halterung
+- **Speicher:** storage = Speicherplatz auf Datenträgern · memory = Arbeitsspeicher · hard drive = Festplatte · capacity = Kapazität · to restore = wiederherstellen · file system = Dateisystem
+- **Netz:** bandwidth = Bandbreite · wireless = drahtlos · wired = per Kabel · range = Reichweite · to forward = weiterleiten
+- **Sicherheit:** encryption = Verschlüsselung · threat = Bedrohung · two-step verification = Anmeldung in zwei Schritten · to disable = ausschalten
+- **Einrichten:** to configure = einrichten · settings = Einstellungen · required = erforderlich · supported = unterstützt · release = Version · deprecated = veraltet
+- **Geschäft:** subscription = Abo · license fee = Lizenzgebühr · invoice = Rechnung · quote = Angebot · delivery = Lieferung · warranty = Garantie
+**Fallen:** `memory` ist der Arbeitsspeicher, `storage` der Speicherplatz auf Festplatte oder SSD. „either … or“ heißt entweder … oder, „unless“ heißt außer wenn.
+Typischer Fehler: ein unbekanntes Wort raten. Lies den Satz davor und danach, oft erklärt er es.
+
 ## Lehrnotiz: Englische Texte und Datenblätter auswerten
 
 **Hinweis aus dem Lernplan:** Hier geht es ums Lesen. Was ein Primärschlüssel ist, warum es kein Standardpasswort geben soll oder wozu eine Kamera eine Heizung hat, lernst du bei „Datenbank-Grundlagen“, „Anmeldung, Passwort und Rechte“ und „Geräte für einen Arbeitsplatz auswählen“. Englischen Code liest du bei „Code lesen: Schreibtischtest“.
@@ -104,9 +118,9 @@ Typischer Fehler: `default` mit „defekt“ verwechseln. Es ist die Einstellung
 **Aufteilung:**
 - Lesen und wiedergeben: K1, K2. Zwei kurze Texte, bei denen der Lernende zuerst nur die Stelle zeigt und dann auf Deutsch antwortet.
 - Datenblatt: K3 mit einer Tabelle aus fünf bis sieben Zeilen und einem Fall dazu.
-- Fachwörter: K4 nebenbei. Frag ein Wort immer im Satz ab, nie allein.
+- Fachwörter: K4 und K5 nebenbei. Frag ein Wort immer im Satz ab, nie allein.
 
-**Schon geprüft:** In 5 von 11 Prüfungen, zusammen 19 Punkte, davon 9 seit 2025: 2022F (4), 2023H (6), 2025F (4), 2026F (3), 2026H (2). Alle fünf sind K1 und K2. Zu anderen Themen gezählt, aber auch mit englischem Material: 2021H (Wirkungsgrad, Vergleichsoperatoren), 2022F (Einbau einer CPU), 2025F (zwei Sätze über KI, 6 Punkte), 2025H (Datenbankschlüssel, 6 Punkte), 2026F (Datenblatt der Kamera, 4 und 2 Punkte; Monitore in Reihe, 6 Punkte). In 2022H, 2023F, 2024F und 2024H gab es keinen englischen Fachtext.
+**Schon geprüft:** In 5 von 11 Prüfungen, zusammen 19 Punkte, davon 9 seit 2025: 2022F (4), 2023H (6), 2025F (4), 2026F (3), 2026H (2). Alle fünf sind K1 und K2. Zu anderen Themen gezählt, aber auch mit englischem Material: 2021H (Wirkungsgrad, Vergleichsoperatoren), 2022F (Einbau einer CPU), 2025F (zwei Sätze über KI, 6 Punkte), 2025H (Datenbankschlüssel, 6 Punkte), 2026F (Datenblatt der Kamera, 4 und 2 Punkte; Monitore in Reihe, 6 Punkte). In 2022H, 2023F, 2024F und 2024H gab es keinen englischen Fachtext. K5 sammelt häufige Wörter, die in diesen Texten noch nicht vorkamen.
 
 **Kerngedanken:**
 - Geprüft wird das Finden, nicht das Übersetzen. Wer die Frage zuerst liest, muss den Text nur einmal gezielt durchgehen.
@@ -115,6 +129,7 @@ Typischer Fehler: `default` mit „defekt“ verwechseln. Es ist die Einstellung
 - Beim Datenblatt reicht die Übersetzung nicht. Verlangt ist, was die Angabe für den Einsatz bedeutet.
 - „may“ hat zwei Bedeutungen: In 2023H heißt „may be rejected“ so viel wie „kann passieren“. In Regeln heißt „may“ meist „darf“.
 - Die Karten enthalten nur Wörter, die in den elf Prüfungen standen. Allgemeine Fachwörter wie „bandwidth“ oder „encryption“ kamen dort nicht auf Englisch vor.
+- K5: Diese Wörter sind eine Auswahl nach Häufigkeit in Handbüchern und Datenblättern, keine Vorgabe der IHK.
 
 **So fragt die IHK:**
 - 2022F, 4 Punkte, „nennen“, etwa fünf Zeilen: Ein englischer Text aus neun Sätzen beschreibt Software, die PCs automatisch einrichtet und verwaltet. Verlangt sind vier Leistungsmerkmale. Lösung: Softwareverteilung, Konfiguration, Updatemanagement, Patchmanagement, Lizenzmanagement, Inventur. Update und Patch zählen einzeln. Nicht gefragt sind die Voraussetzungen: fertige Pakete und ein Agent auf jedem PC.
@@ -125,6 +140,7 @@ Typischer Fehler: `default` mit „defekt“ verwechseln. Es ist die Einstellung
 - 2025H, dreimal 2 Punkte, „beschreiben“: Ein Absatz über Schlüssel in Datenbanken, Antworten auf Deutsch mit Bezug zum Text. Der Inhalt gehört zum Thema Datenbank-Grundlagen.
 - 2026F, 4 Punkte, „beschreiben“, vier Zeilen: zwei Konsequenzen der Angabe „no default passwords“ aus dem Datenblatt einer Kamera.
 - 2026F, 2 Punkte, „nennen“, fünf Zeilen: Zweck der Varianten mit „IR“ und mit „heater“ bei der Leistungsaufnahme.
+- Zu K5: Bau die Wörter in ein kurzes Datenblatt oder einen Absatz aus einem Handbuch ein und frag nach der Bedeutung für den Fall.
 
 **Fallen:**
 - Aufschreiben, was das Problem ist, obwohl nach der Lösung gefragt ist, und umgekehrt.
@@ -133,6 +149,7 @@ Typischer Fehler: `default` mit „defekt“ verwechseln. Es ist die Einstellung
 - Voraussetzungen, Gründe oder Vorteile als eigene Maßnahme zählen.
 - Beim Datenblatt den üblichen Wert (typical) statt des Höchstwerts nehmen.
 - An einem unbekannten Wort hängen bleiben, obwohl der Rest des Satzes genügt.
+- `memory` und `storage` verwechselt.
 
 **Antwort bewerten:**
 - Sinngemäß genügt. Zähle eine Angabe, wenn der Schlüsselbegriff auf Deutsch dasteht, auch bei holprigem Satz.

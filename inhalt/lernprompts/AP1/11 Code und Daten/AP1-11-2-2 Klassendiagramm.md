@@ -103,6 +103,7 @@ Beispiel: `Abteilung 1 —— * Mitarbeiter`. Beginne immer mit **einem** Ding u
 - **Ein** Mitarbeiter gehört zu genau einer Abteilung.
 Die Zahl steht also bei dem, was gezählt wird. Das kennst du vielleicht vom ER-Modell: Dort heißt es Kardinalität, und statt `*` steht n.
 Typischer Fehler: die Zahl am eigenen Ende lesen. Dann hätte ein Mitarbeiter viele Abteilungen.
+
 ### K6 – Rauten, 0..1 und 1..* lesen (Stufe 2 Verstehen)
 Du kannst im Klassendiagramm 0..1 und 1..* lesen und Aggregation und Komposition an der Raute unterscheiden.
 
@@ -120,6 +121,7 @@ Zwei weitere Linien aus dem Anhang des Katalogs musst du nur erkennen:
 - durchgezogen mit **offener Pfeilspitze:** Nur die Klasse am Anfang kennt die Klasse an der Spitze.
 - **gestrichelt** mit hohlem Dreieck: Die Klasse setzt eine **Schnittstelle** um («interface»). Das ist eine Liste von Methoden, die sie anbieten muss.
 Gefragt war das alles in den elf Prüfungen noch nicht. In 2023F lag eine Übersicht bei, darin standen die Rauten und die beiden Linien, aber nicht `0..1` und `1..*`.
+Eine **abstrakte Klasse** (Name kursiv oder mit `{abstract}`) ist nur eine Vorlage, von ihr gibt es keine Objekte. Ein unterstrichenes oder mit `{static}` markiertes Attribut gehört zur Klasse, nicht zum einzelnen Objekt.
 Typischer Fehler: die Raute an das Teil setzen statt an das Ganze.
 
 ## Lehrnotiz: Klassendiagramm

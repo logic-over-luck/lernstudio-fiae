@@ -50,6 +50,7 @@ Schau zuerst auf den Umriss:
 - **Kaltgerätebuchse:** groß, drei Stifte, zwei Ecken schräg. Für das Stromkabel.
 **HDMI oder DisplayPort?** Zähl die schrägen Ecken: zwei sind HDMI, eine ist DisplayPort. Auf Bildern sind Buchsen oft gedreht, die Schräge kann auch oben liegen.
 **Besondere USB-Buchse:** Am Mainboard ist manchmal eine mit „BIOS“ gekennzeichnet. Über sie spielst du ein **Update für BIOS/UEFI** von einem USB-Stick ein. Das war in 2022F zu beschreiben (2 Punkte).
+**VGA** ist ein alter analoger Bildanschluss: 15 Stifte in drei Reihen, meist blau, mit zwei Schrauben. Er überträgt keinen Ton.
 Typischer Fehler: nur „USB“ schreiben. Der Typ gehört dazu, also USB-A oder USB-C.
 
 ### K2 – Symbole für WLAN, Bluetooth, USB, Thunderbolt (Stufe 1 Wiedergeben)
@@ -75,6 +76,7 @@ Diese drei nennt die Lösung zu 2022F, zwei waren verlangt (2 Punkte):
 Stichworte genügen bei „Nennen Sie“.
 Dazu kommt: USB-C kann je nach Gerät auch das **Bild** übertragen. Dann reicht am Notebook ein einziges Kabel zur **Dockingstation**, und Monitor, Tastatur, Netzwerk und Strom sind da.
 **Genau genommen** ist USB-C nur die **Form** der Buchse. Sie macht mehr Tempo und mehr Strom möglich, garantiert ist beides nicht. Wie schnell ein Anschluss wirklich ist, sagt die USB-Version. Manche USB-C-Buchse schafft nur das langsame USB 2.0. Sicher ist immer: beidseitig steckbar.
+USB-Versionen: USB 2.0 bis 480 Mbit/s, USB 3.x 5, 10 oder 20 Gbit/s (Aufdruck „SS“, die Zahl daneben nennt die Gbit/s), USB4 und Thunderbolt 4 bis 40 Gbit/s, Thunderbolt 5 bis 80 Gbit/s.
 Typischer Fehler: „USB-C ist neuer“. Das ist kein Vorteil. Schreib, was man davon hat.
 
 ### K4 – Daisy Chaining: Monitore in einer Kette (Stufe 3 Anwenden)

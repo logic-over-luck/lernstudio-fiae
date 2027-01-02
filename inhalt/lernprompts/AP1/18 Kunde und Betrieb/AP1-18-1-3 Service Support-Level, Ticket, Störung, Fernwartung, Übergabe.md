@@ -46,6 +46,7 @@ Support hat drei Stufen, damit nicht jede einfache Frage beim Spezialisten lande
 - **Third Level:** Spezialisten, z. B. die Entwickler oder der Hersteller. Sie lösen, was im Second Level offen bleibt, z. B. einen Fehler im Programm selbst.
 Frag also: **Wer kann den Fall lösen?** Weitergegeben wird er erst, wenn die Stufe davor nicht weiterkommt.
 In 2023H standen die drei Stufen nur in einer Rechenaufgabe.
+Der First Level ist der **Single Point of Contact**: eine einzige Anlaufstelle für alle Anfragen. Eine **Wissensdatenbank** (FAQ) mit bekannten Lösungen entlastet ihn. Nutzer können dort auch selbst nachsehen (Self Service).
 Typischer Fehler: „Third Level, weil es eilig ist.“ Wie eilig ein Fall ist, entscheidet mit, **wann** er drankommt, nicht **wer** ihn löst.
 
 ### K2 – Ticketsystem: Zweck, Angaben, Status (Stufe 2 Verstehen)
@@ -62,6 +63,7 @@ Ein **Ticket** ist ein Eintrag mit eigener Nummer, meist für eine **Störung** 
 Später kommen Bearbeiter und Lösung dazu. In einer Datenbankaufgabe in 2023H gehörten zum Ticket: Kunde, wer es angelegt hat, Zeitpunkt, Beschreibung, Priorität und Zustand.
 **Status**, die Namen sind je nach Programm etwas anders: **offen**, **in Bearbeitung**, **wartet** (z. B. auf ein Ersatzteil), **gelöst**, **geschlossen**. Bei „gelöst“ hat der Melder noch nicht bestätigt, dass es wieder geht.
 In 2023H zählte „Einführung eines Ticketsystems“ als Maßnahme für besseren Service.
+Ticketarten: **Störung** (Incident: etwas geht nicht mehr), **Serviceanfrage** (Service Request: jemand braucht etwas), **Problem** (Ursache hinter mehreren Störungen), **Änderung** (Change).
 Typischer Fehler: „Drucker kaputt“ als Beschreibung. Das hilft niemandem beim Suchen.
 
 ### K3 – Störung geordnet bearbeiten, Priorität begründen (Stufe 3 Anwenden)
@@ -79,6 +81,7 @@ Kommt dieselbe Störung immer wieder, sucht man die gemeinsame **Ursache** und b
 - **Auswirkung:** Wie viele sind betroffen, wie wichtig ist die Arbeit?
 - **Dringlichkeit:** Wie schnell muss es wieder gehen? Gibt es Ersatz?
 Beispiel: Die einzige Kasse im Laden fällt aus, niemand kann bezahlen: hohe Priorität. Eine Maus ist defekt, Ersatz liegt im Schrank: niedrige.
+**Störungsmanagement** (Incident Management) stellt den Betrieb so schnell wie möglich wieder her, notfalls mit einer Übergangslösung. **Problemmanagement** sucht danach die Ursache und beseitigt sie dauerhaft. **Fehlermanagement** meint beides zusammen: Fehler erfassen, einordnen, beheben, auswerten. Ursachen findet man z. B. mit der **5-Why-Methode** (fünfmal „Warum?“ fragen) oder dem **Ishikawa-Diagramm** (Fischgräte: mögliche Ursachen nach Gruppen).
 Typischer Fehler: nach dem Eingang sortieren oder danach, wer am lautesten drängt.
 
 ### K4 – Schwachstellen im Ablauf und Verbesserungen (Stufe 2 Verstehen · in der Prüfung vorgegeben: der bisherige Ablauf)

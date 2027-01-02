@@ -326,4 +326,97 @@ export default [
       return { a, k, v: a < k ? `das Abo, um ${k - a} €` : `der Kauf, um ${a - k} €`, m };
     },
   },
+  {
+    id: 'r2-13',
+    art: 'rechnen',
+    raum: ['AP1'],
+    sp: SP,
+    k: ['K8'],
+    titel: 'Annuitätendarlehen für die Schreinerei',
+    text: 'Eine Schreinerei nimmt für eine neue Maschine ein **Annuitätendarlehen** auf: 24.000 €, 5 % Zinsen im Jahr, Laufzeit 4 Jahre. Die Bank nennt die Annuität: **6.768,28 €** im Jahr, fällig jeweils am Jahresende.\nZum Vergleich bietet die Bank ein **Fälligkeitsdarlehen** über dieselbe Summe zu denselben Zinsen an.',
+    felder: [
+      euro('z1', 'Annuitätendarlehen: Zinsen im 1. Jahr', 1200),
+      euro('t1', 'Annuitätendarlehen: Tilgung im 1. Jahr', 5568.28),
+      euro('r1', 'Annuitätendarlehen: Restschuld nach dem 1. Jahr', 18431.72),
+      euro('z2', 'Annuitätendarlehen: Zinsen im 2. Jahr', 921.59),
+      euro('t2', 'Annuitätendarlehen: Tilgung im 2. Jahr', 5846.69),
+      euro('fz', 'Fälligkeitsdarlehen: Zinsen in allen 4 Jahren zusammen', 4800),
+      euro('fl', 'Fälligkeitsdarlehen: Zahlung im letzten Jahr', 25200),
+      wahl('w', 'Bei welchem der beiden Darlehen zahlt die Schreinerei insgesamt mehr Zinsen?', ['beim Annuitätendarlehen', 'beim Fälligkeitsdarlehen', 'bei beiden gleich viel'], 'beim Fälligkeitsdarlehen'),
+    ],
+    loesung: [
+      'Jahr 1: Zinsen 24.000 € × 5 % = **1.200,00 €**. Tilgung = Annuität − Zinsen = 6.768,28 € − 1.200,00 € = **5.568,28 €**.',
+      'Restschuld: 24.000,00 € − 5.568,28 € = **18.431,72 €**.',
+      'Jahr 2: Zinsen 18.431,72 € × 5 % = **921,59 €**. Tilgung: 6.768,28 € − 921,59 € = **5.846,69 €**. Die Zahlung bleibt gleich, die Tilgung steigt.',
+      'Fälligkeitsdarlehen: jedes Jahr 1.200 € Zinsen, zusammen 4 × 1.200 € = **4.800 €**. Im letzten Jahr kommen die ganzen 24.000 € dazu: **25.200 €**.',
+      'Beim Annuitätendarlehen sind es zusammen rund 3.073 €: 4 × 6.768,28 € − 24.000 €. Das **Fälligkeitsdarlehen** ist teurer, weil die ganze Summe vier Jahre lang verzinst wird.',
+    ],
+    probe: () => {
+      const cent = (x) => Math.round(x * 100) / 100;
+      const a = 6768.28;
+      const z1 = 24000 * 0.05;
+      const t1 = cent(a - z1);
+      const r1 = cent(24000 - t1);
+      const z2 = cent(r1 * 0.05);
+      const fz = 4 * 24000 * 0.05;
+      return { z1, t1, r1, z2, t2: cent(a - z2), fz, fl: 24000 + 24000 * 0.05, w: 4 * a - 24000 < fz ? 'beim Fälligkeitsdarlehen' : 'beim Annuitätendarlehen' };
+    },
+  },
+  {
+    id: 'r2-14',
+    art: 'rechnen',
+    raum: ['AP1'],
+    sp: SP,
+    k: ['K9'],
+    titel: 'Konto überziehen, bis der Kunde zahlt',
+    text: 'Ein Systemhaus muss eine Lieferantenrechnung über 18.000 € bezahlen. Das Geld eines Kunden kommt erst in 40 Tagen. So lange überzieht es sein Konto zu 9 % Zinsen im Jahr. Die Bank rechnet das Jahr mit 360 Tagen.\nFür eine andere Anschaffung liegt ein zweites Angebot vor: ein Kredit über 12.500 € für 5 Monate zu 6 % im Jahr.',
+    felder: [
+      euro('j', 'Was würden die 18.000 € für ein ganzes Jahr an Zinsen kosten?', 1620),
+      euro('a', 'Zinsen für die 40 Tage', 180),
+      euro('b', 'Zinsen für den Kredit über 5 Monate', 312.5),
+      wahl(
+        'w',
+        'Der Lieferant gibt 2 % Skonto, wenn sofort gezahlt wird. Lohnt es sich, dafür das Konto 40 Tage zu überziehen?',
+        ['Ja, das Skonto ist höher als die Zinsen.', 'Nein, die Zinsen sind höher als das Skonto.', 'Beides ist gleich hoch.'],
+        'Ja, das Skonto ist höher als die Zinsen.',
+      ),
+    ],
+    loesung: [
+      'Ein ganzes Jahr: 18.000 € × 9 % = **1.620 €**.',
+      '40 Tage: 18.000 × 9 × 40 ÷ 36.000 = **180 €**. Das ist ein Neuntel des Jahres.',
+      '5 Monate: 12.500 × 6 × 5 ÷ 1.200 = **312,50 €**.',
+      'Skonto: 2 % von 18.000 € = 360 €. Das ist doppelt so viel wie die 180 € Zinsen. Sofort zahlen **lohnt sich**.',
+      'Genau genommen fehlen mit Skonto nur 17.640 €. Die Zinsen wären dann sogar etwas niedriger als 180 €.',
+    ],
+    probe: () => ({ j: 18000 * 0.09, a: (18000 * 9 * 40) / 36000, b: (12500 * 6 * 5) / 1200, w: 18000 * 0.02 > (18000 * 9 * 40) / 36000 ? 'Ja, das Skonto ist höher als die Zinsen.' : 'Nein, die Zinsen sind höher als das Skonto.' }),
+  },
+  {
+    id: 'r2-15',
+    art: 'rechnen',
+    raum: ['AP1'],
+    sp: SP,
+    k: ['K5', 'K8', 'K9'],
+    titel: 'Drei Wege für 30.000 €',
+    text: 'Eine Druckerei braucht 30.000 € für 3 Jahre. Die Bank verlangt 6 % Zinsen im Jahr, gezahlt wird jeweils am Jahresende. Zur Wahl stehen ein **Ratendarlehen** und ein **Fälligkeitsdarlehen**.\nDas Geld der Bank kommt erst in 50 Tagen. So lange leiht sich die Druckerei die 30.000 € woanders zu 7,2 % im Jahr (360 Tage).',
+    felder: [
+      euro('e', 'Ratendarlehen: Zahlung im 1. Jahr (Tilgung und Zinsen)', 11800),
+      euro('rz', 'Ratendarlehen: Zinsen in allen 3 Jahren zusammen', 3600),
+      euro('fz', 'Fälligkeitsdarlehen: Zinsen in allen 3 Jahren zusammen', 5400),
+      euro('d', 'Um so viel ist das Fälligkeitsdarlehen teurer', 1800),
+      euro('t', 'Zinsen für die 50 Tage davor', 300),
+      wahl('w', 'Die Bank bietet auch ein Annuitätendarlehen an. Was bleibt dabei von Jahr zu Jahr gleich?', ['die Tilgung', 'die Zinsen', 'die Zahlung', 'die Restschuld'], 'die Zahlung'),
+    ],
+    loesung: [
+      'Ratendarlehen: Tilgung 30.000 € ÷ 3 = 10.000 € im Jahr. Zinsen im 1. Jahr: 30.000 € × 6 % = 1.800 €. Zahlung: **11.800 €**.',
+      'Zinsen danach: 20.000 € × 6 % = 1.200 € und 10.000 € × 6 % = 600 €. Zusammen 1.800 + 1.200 + 600 = **3.600 €**.',
+      'Fälligkeitsdarlehen: Die ganze Summe bleibt drei Jahre stehen. 3 × 1.800 € = **5.400 €**.',
+      'Unterschied: 5.400 € − 3.600 € = **1.800 €**.',
+      '50 Tage: 30.000 × 7,2 × 50 ÷ 36.000 = **300 €**.',
+      'Beim Annuitätendarlehen ist die **Zahlung** jedes Jahr gleich. Der Anteil der Zinsen sinkt, der Anteil der Tilgung steigt.',
+    ],
+    probe: () => {
+      const p = plan(30000, 3, 6);
+      return { e: p.zeilen[0].zahlung, rz: p.zinsen, fz: 3 * 30000 * 0.06, d: 3 * 30000 * 0.06 - p.zinsen, t: (30000 * 7.2 * 50) / 36000 };
+    },
+  },
 ];

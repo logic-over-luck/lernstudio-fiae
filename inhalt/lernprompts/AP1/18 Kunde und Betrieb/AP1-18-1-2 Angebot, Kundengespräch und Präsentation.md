@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Angebot, Kundengespräch und Präsentation
 
-Ziel: Leistungen nach ihrem Nutzen für den Kunden beschreiben, Stichpunkte für eine Folie schreiben, formale Angaben und Bindung eines Angebots kennen, Kundenaussagen mit Kommunikationsmodellen deuten, Unangenehmes begründen und Quellen beurteilen.
+Ziel: Leistungen nach ihrem Nutzen für den Kunden beschreiben, Stichpunkte für eine Folie schreiben, formale Angaben und Bindung eines Angebots kennen, Kundenaussagen mit Kommunikationsmodellen deuten, einen verärgerten Kunden beruhigen, gezielt fragen, Unangenehmes begründen und Quellen beurteilen.
 
 Das muss ich können:
 
@@ -131,6 +131,7 @@ In 2023H sollte die Hotline zu einer Software künftig Geld kosten. Verlangt war
 - **Gerecht:** Es zahlt nur, wer die Hotline nutzt.
 - **Qualität:** Das Geld bezahlt gut ausgebildete Mitarbeiter.
 **Ton:** höflich und ohne Vorwürfe, mit einem Ansprechpartner für Fragen. Pass dich dem Kunden an: Ein Laie braucht einfache Worte. Ist jemand verärgert, hör erst zu und erkläre dann.
+Ein Service- oder Beratungsgespräch hat fünf Schritte: begrüßen, Anliegen erfragen, mit eigenen Worten zusammenfassen, Lösung anbieten, nächsten Schritt vereinbaren.
 Typischer Fehler: nur „Unsere Kosten sind gestiegen“ schreiben. Das sagt nicht, was der Kunde für sein Geld bekommt.
 
 ### K7 – Quellen finden und beurteilen (Stufe 4 Beurteilen)
@@ -151,6 +152,34 @@ Für technische Daten eines Produkts ist sein Hersteller am verlässlichsten. Be
 Für den Kunden fasst du das Wichtige zusammen, ordnest es und erklärst Fachwörter.
 Typischer Fehler: zwei Suchmaschinen nennen. Das zählt als eine Quelle.
 
+### K8 – Verärgerten Kunden beruhigen (Stufe 3 Anwenden)
+Du kannst im Gespräch mit einem verärgerten Kunden deeskalieren: aktiv zuhören, Verständnis zeigen und eine Lösung mit Termin anbieten.
+
+Erklärung:
+Ein Kunde ruft wütend an, weil etwas nicht läuft. Dein Ziel heißt **Deeskalation**: erst die Aufregung senken, dann das Problem lösen. Vier Schritte:
+1. **Ausreden lassen.** Nicht unterbrechen, nichts rechtfertigen.
+2. **Aktiv zuhören:** mit eigenen Worten wiederholen, was du verstanden hast. „Seit heute Morgen kommt also niemand mehr an die Auftragsdaten.“ So merkt der Kunde, dass er gehört wird, und Missverständnisse fallen sofort auf.
+3. **Verständnis zeigen**, ohne Schuld zuzuweisen: „Ich verstehe, dass Sie das ärgert.“ Das ist kein Schuldeingeständnis.
+4. **Lösung anbieten:** sagen, was du **jetzt** tust und **bis wann** du dich wieder meldest. Das Versprechen dann halten und am Ende zusammenfassen, was vereinbart ist.
+Was den Streit anheizt: „Beruhigen Sie sich erst einmal“, Belehren, Fachwörter, die Schuld beim Kunden oder bei Kollegen suchen.
+Hilfreich sind **Ich-Botschaften** statt Vorwürfen: „Ich brauche noch die Fehlermeldung“ statt „Sie haben mir die Fehlermeldung nicht genannt“.
+Trenn Person und Sache: Der Ärger gilt dem Problem, nicht dir.
+Gefragt war das in den elf Prüfungen noch nicht. Der Katalog nennt die situationsgerechte Kundenkommunikation, der Rahmenlehrplan Deeskalationsstrategien.
+Typischer Fehler: sofort mit der Technik anfangen. Wer sich nicht gehört fühlt, hört auch keiner Lösung zu.
+
+### K9 – Offene und geschlossene Fragen (Stufe 2 Verstehen)
+Du kannst offene, geschlossene und Alternativfragen unterscheiden und gezielt einsetzen.
+
+Erklärung:
+Mit der Art der Frage steuerst du, was du erfährst.
+- **Offene Frage (W-Frage):** beginnt mit wer, was, wann, wie oder wozu. Der Kunde muss **erzählen**. „Was genau passiert, wenn Sie drucken?“ Du bekommst viele Informationen. Gut am **Anfang**, um den Bedarf oder den Fehler zu verstehen.
+- **Geschlossene Frage:** Die Antwort ist **Ja, Nein** oder eine einzelne Angabe. „Leuchtet die grüne Lampe?“ Gut, um etwas zu **prüfen** oder am **Ende** etwas festzuhalten: „Soll ich den Termin für Dienstag eintragen?“
+- **Alternativfrage:** gibt **zwei Möglichkeiten** vor. „Passt Ihnen Dienstag oder Donnerstag besser?“ Gut, um zu einer **Entscheidung** zu kommen.
+Eine bewährte Reihenfolge im Gespräch: erst offen fragen, dann mit geschlossenen Fragen einkreisen, am Schluss zusammenfassen und bestätigen lassen.
+Vermeide **Suggestivfragen**. Sie geben die Antwort schon vor: „Sie haben doch sicher neu gestartet?“ Der Kunde sagt dann leicht Ja, obwohl es nicht stimmt.
+Gefragt war das in den elf Prüfungen noch nicht. Der Rahmenlehrplan nennt das systematische Fragen beim Bearbeiten von Serviceanfragen.
+Typischer Fehler: einen aufgeregten Kunden mit einer Kette geschlossener Fragen verhören. Lass ihn zuerst erzählen.
+
 ## Lehrnotiz: Angebot, Kundengespräch und Präsentation
 
 **Hinweis aus dem Lernplan:** Wie aus Antrag und Annahme ein Vertrag wird, steht bei „Verträge: Kauf, Werk, Dienst, Service (SLA)“. Angebote rechnest und vergleichst du bei „Angebot und Rechnung“ und „Nutzwertanalyse“. Das Lehrbuch nennt feste Prozentwerte dafür, wie viel Zuhörer behalten. Sie sind nicht belegt und stehen nur im Nachschlagewerk.
@@ -160,9 +189,10 @@ Typischer Fehler: zwei Suchmaschinen nennen. Das zählt als eine Quelle.
 - Das Angebot als Dokument: K3, danach ist eine Pause möglich
 - Gespräche verstehen: K4, K5
 - Unangenehmes begründen: K6 – baut auf K1 auf
+- Schwierige Gespräche: K8, K9 – als kurzes Rollenspiel am Telefon
 - Quellen: K7
 
-**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 30 Punkte, keiner davon seit 2025: 2022F (K1 und K2 mit 9 Punkten für die Folie, K1 mit 9 für die Leistungen, K3 mit 1 Punkt), 2023H (K4 mit 4 und K6 mit 4 Punkten), 2024F (K7, 3 Punkte). K5 nennt der Katalog, eine eigene Aufgabe gab es dazu noch nicht.
+**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 30 Punkte, keiner davon seit 2025: 2022F (K1 und K2 mit 9 Punkten für die Folie, K1 mit 9 für die Leistungen, K3 mit 1 Punkt), 2023H (K4 mit 4 und K6 mit 4 Punkten), 2024F (K7, 3 Punkte). K5 nennt der Katalog, eine eigene Aufgabe gab es dazu noch nicht. K8 und K9 kamen noch nicht vor. Der Katalog nennt die situationsgerechte Kundenkommunikation, der Rahmenlehrplan Deeskalationsstrategien und systematisches Fragen.
 
 **Kerngedanken:**
 - K1, K2 und K6 beruhen auf derselben Frage: Was hat der Kunde davon? Eine Tatsache allein ist nur eine Information, erst mit dem Nutzen wird sie zur Botschaft.
@@ -172,6 +202,8 @@ Typischer Fehler: zwei Suchmaschinen nennen. Das zählt als eine Quelle.
 - Selbstaussage sagt etwas über den Sprecher, Beziehungsaspekt etwas über das Gegenüber. An dieser Frage lässt sich jeder Zweifelsfall klären.
 - Eine Rechtfertigung („Wir können nichts dafür“) ist etwas anderes als ein sachlicher Grund. Sachliche Gründe des Anbieters zählen in der Prüfung, z. B. dass die Leistung bisher nicht einkalkuliert war.
 - Ein Urteil über eine Quelle hat zwei Teile: die Einschätzung und die Folge, also nutzen, abgleichen oder verwerfen.
+- K8: Erst zuhören und Verständnis zeigen, dann lösen. Verständnis ist kein Schuldeingeständnis.
+- K9: Offen fragen, um viel zu erfahren. Geschlossen fragen, um zu prüfen und festzuhalten.
 
 **So fragt die IHK:**
 - 2022F, 9 Punkte, „vermerken“ und „ergänzen“: Ein IT-Systemhaus will einen großen Kunden mit Standorten in vielen Ländern gewinnen. Aus einer kurzen Beschreibung der eigenen Firma sind drei Informationen zu wählen. Das Formular hat einen Folienbereich und einen Notizbereich, in jedem steht ein Beispiel. Im Notizbereich drei Botschaften in Satzform (je 2 Punkte), im Folienbereich drei passende Stichpunkte (je 1 Punkt). In der Beschreibung stecken zwei ungeeignete Angaben: eine überstandene Krise und eine neue Geschäftsführung.
@@ -180,6 +212,7 @@ Typischer Fehler: zwei Suchmaschinen nennen. Das zählt als eine Quelle.
 - 2023H, 4 Punkte, „beurteilen“: Nach einer Preiserhöhung beschwert sich ein Kunde am Telefon mit einem Satz. Vier beschriftete Felder (Sachaspekt, Selbstaussage, Beziehungsaspekt, Appell) mit je zwei Zeilen. Die Lösung schreibt zu jedem Feld einen Satz in wörtlicher Rede.
 - 2023H, 4 Punkte, „formulieren“, sieben Zeilen: Eine Hotline ist kostenpflichtig, das soll den Kunden per E-Mail erklärt werden. Zwei überzeugende Argumente in ganzen Sätzen, je 2 Punkte. Die vier Argumente der Lösung stehen in K6, andere sinnvolle zählen auch.
 - 2024F, 3 Punkte, „nennen“, vier Zeilen: Ein Kunde schickt eine Datei in einem unbekannten Format. Drei Möglichkeiten, sich darüber zu informieren. Die Lösung nennt auch einen Chatbot.
+- K8 und K9 haben keine echte Aufgabe. Denkbar wie 2023H: eine Lage mit einem verärgerten Kunden, verlangt sind zwei oder drei Sätze, die man sagen würde, oder je eine offene und eine geschlossene Frage zu einer Störung.
 
 **Fallen:**
 - Eine Leistung technisch erklären und den Nutzen vergessen.
@@ -191,6 +224,8 @@ Typischer Fehler: zwei Suchmaschinen nennen. Das zählt als eine Quelle.
 - Ein am Telefon genanntes Angebot ohne Frist Tage später noch für bindend halten.
 - Zweimal dasselbe Argument bringen, z. B. „immer erreichbar“ und „rund um die Uhr Hilfe“.
 - Eine Antwort des Chatbots schon für belegt halten, weil ein Link dabeisteht.
+- Sofort mit der Technik begonnen, ohne das Anliegen zu wiederholen.
+- Eine geschlossene Frage als offene ausgegeben.
 
 **Antwort bewerten:**
 - Bei Leistungen verlange beides: was getan wird und was der Kunde davon hat, in ganzen Sätzen. Für die Sprache zählt, ob der Kunde direkt angesprochen wird und der Satz überzeugt.

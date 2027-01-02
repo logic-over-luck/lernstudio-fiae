@@ -447,4 +447,38 @@ export default [
     ],
     hinweise: 'Bei c) gilt auch: die Einweisung schon während des Gesamttests beginnen, wenn das fachlich möglich ist. Das spart aber nur einen der drei fehlenden Tage. „Puffer nutzen“ zählt nur für die 2 Tage zwischen Projektende und vereinbartem Termin, und die sind in a) schon verbraucht.',
   },
+  {
+    id: 'p4-12',
+    art: 'rechnen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K7'],
+    titel: 'Messestand rechtzeitig fertig',
+    text: 'Ein Messestand muss am **Donnerstag, 14. Oktober** abends fertig aufgebaut sein. Der Aufbau dauert **9 Arbeitstage**. Gearbeitet wird von Montag bis Freitag, einen Feiertag gibt es in dieser Zeit nicht.\na) An welchem Tag muss der Aufbau spätestens beginnen?\nb) Der Lieferant meldet: Das Material kommt erst am Dienstag, 5. Oktober morgens. Reicht die Zeit dann noch?',
+    felder: [
+      wahl('w', 'a) Spätester Beginn: Wochentag', ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag'], 'Montag'),
+      zahl('t', 'a) Spätester Beginn: Tag im Oktober', 4),
+      zahl('v', 'b) Arbeitstage vom 5. bis zum 14. Oktober, beide Tage mitgezählt', 8),
+      wahl('r', 'b) Reicht die Zeit?', ['Ja, es bleibt ein Tag übrig.', 'Ja, genau.', 'Nein, es fehlt ein Arbeitstag.', 'Nein, es fehlen drei Arbeitstage.'], 'Nein, es fehlt ein Arbeitstag.'),
+    ],
+    loesung: [
+      'Rückwärts zählen, der 14. zählt mit: Donnerstag 14., Mittwoch 13., Dienstag 12., Montag 11. Das sind 4 Arbeitstage.',
+      'Das Wochenende 9. und 10. Oktober zählt nicht. In der Woche davor liegen 5 Arbeitstage: Freitag 8. bis Montag 4. Zusammen 9.',
+      'Spätester Beginn ist **Montag, 4. Oktober**.',
+      'Ab Dienstag, 5. Oktober bleiben 4 Tage in der ersten Woche und 4 in der zweiten: **8 Arbeitstage**. Es **fehlt einer**.',
+    ],
+    probe: () => {
+      // 14. Oktober in einem Jahr, in dem er auf einen Donnerstag fällt
+      const tag = (d) => new Date(2027, 9, d).getDay();
+      const arbeit = (d) => tag(d) >= 1 && tag(d) <= 5;
+      let d = 14;
+      for (let n = arbeit(d) ? 1 : 0; n < 9; ) {
+        d--;
+        if (arbeit(d)) n++;
+      }
+      let v = 0;
+      for (let x = 5; x <= 14; x++) if (arbeit(x)) v++;
+      return { t: d, v, w: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'][tag(d)] };
+    },
+  },
 ];

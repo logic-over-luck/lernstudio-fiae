@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto
 
-Ziel: Den Bezugspreis eines Angebots berechnen, eine Rechnung lesen, prüfen und nachrechnen und den Skontobetrag bestimmen.
+Ziel: Den Bezugspreis eines Angebots und einen Verkaufspreis berechnen, eine Rechnung lesen, prüfen und nachrechnen und den Skontobetrag bestimmen.
 
 Das muss ich können:
 
@@ -111,6 +111,7 @@ Beispiel: Kabel für 240 € und Kaffee für 60 €.
 - brutto: 300 € + 49,80 € = **349,80 €**
 Gilt nur ein Satz, geht es kürzer: `Brutto = Netto × 1,19` und zurück `Netto = Brutto ÷ 1,19`.
 Einen **Rabatt** ziehst du vor der Steuer ab, so steht es auf der Musterrechnung im Katalog. Skonto kommt erst beim Bezahlen.
+Betriebe vergleichen Angebote mit **Nettopreisen**, denn die gezahlte Umsatzsteuer bekommen sie vom Finanzamt zurück (Vorsteuer).
 Typischer Fehler: 19 % auf alles gerechnet. Oder brutto × 0,81, um netto zu bekommen. Die 19 % beziehen sich aber auf netto.
 
 ### K5 – Rechnungspositionen abgleichen (Stufe 2 Verstehen)
@@ -125,6 +126,7 @@ Leg **Bestellung, Lieferschein und Rechnung** nebeneinander und geh Zeile für Z
 - Auch richtig: nachrechnen, ob Menge × Einzelpreis den **Gesamtpreis** der Zeile ergibt.
 In 2025H waren drei Kontrollen zu **beschreiben**, zusammen für 6 Punkte. Dann musst du sagen, **was** du **womit** vergleichst: „Ich vergleiche die berechnete Menge mit der bestellten und der gelieferten Menge.“ Das Wort „Menge“ allein reicht nicht.
 **Achtung:** Gefragt sind nur die **Positionen**, also die Zeilen der Tabelle. Anschrift, Rechnungsnummer, Zahlungsziel oder Bankverbindung gehören nicht dazu. Die Lösung zu 2025H weist ausdrücklich darauf hin.
+Die Belege eines Einkaufs der Reihe nach: Anfrage → Angebot → Bestellung → Auftragsbestätigung → Lieferschein → Rechnung → Zahlung.
 
 ### K6 – Zeitpunkte auf dem Beleg: geschehen oder Frist? (Stufe 1 Wiedergeben · in der Prüfung vorgegeben: Rechnung)
 Du kannst auf einer Rechnung die Vorgänge mit Datum nennen, die schon stattgefunden haben, und sie von Fristen unterscheiden.
@@ -173,6 +175,7 @@ Der **GiroCode** ist ein QR-Code auf der Rechnung. Du scannst ihn mit der Bankin
 - Der Verkäufer kann die Zahlung leichter zuordnen, weil der Verwendungszweck stimmt.
 In 2025H gab es für zwei Inhalte 2 Punkte und für zwei Erleichterungen noch einmal 2. Hier reichen Stichworte.
 Typischer Fehler: „Kontodaten“ schreiben. Sag genau, welche: Empfänger, IBAN. Die Kontonummer des Käufers steckt nicht darin.
+
 ### K9 – Pflichtangaben einer Rechnung (Stufe 1 Wiedergeben)
 Du kannst Pflichtangaben einer Rechnung nennen und prüfen, ob eine fehlt.
 
@@ -184,7 +187,23 @@ Eine Rechnung von Betrieb zu Betrieb muss bestimmte Angaben enthalten. Fehlt ein
 - **Wie viel?** Nettobetrag, **Steuersatz** und **Steuerbetrag**, bei zwei Steuersätzen getrennt. Auch vereinbarte Abzüge wie Rabatt oder Skonto gehören dazu.
 **Keine** Pflicht sind z. B. IBAN, GiroCode, Telefonnummer und Unterschrift. Auf Rechnungen bis 250 € brutto genügen weniger Angaben.
 Gefragt war das in den elf Prüfungen noch nicht. Im Anhang des Katalogs steht aber eine Musterrechnung, und in 2025H ging es fast eine ganze Aufgabe lang um eine Rechnung.
+Eine **E-Rechnung** ist ein strukturierter Datensatz (Formate XRechnung, ZUGFeRD), den Programme automatisch lesen. Ein PDF allein ist keine E-Rechnung. Seit 2025 müssen Betriebe in Deutschland E-Rechnungen anderer Betriebe empfangen können.
 Typischer Fehler: die Bankverbindung als Pflichtangabe nennen.
+
+### K11 – Verkaufspreis mit Zuschlägen berechnen (Stufe 3 Anwenden)
+Du kannst aus dem Bezugspreis oder den Einzelkosten die Selbstkosten, den Nettoverkaufspreis und den Bruttoverkaufspreis berechnen.
+
+Erklärung:
+Du rechnest von oben nach unten. Die Prozentsätze stehen in der Aufgabe.
+- Bezugspreis: 400 €
+- + 40 % Handlungskosten (Miete, Löhne): 400 € × 1,40 = 560 € **Selbstkosten**
+- + 5 % Gewinn: 560 € × 1,05 = 588 € **Barverkaufspreis**
+- + 2 % Kundenskonto: 588 € ÷ 0,98 = 600 € **Nettoverkaufspreis**
+- + 19 % Umsatzsteuer: 600 € × 1,19 = 714 € **Bruttoverkaufspreis**
+**Warum teilen?** Der Kunde zieht seine 2 % von den 600 € ab. Also sind 600 € die 100 %, und 588 € sind nur 98 % davon. Mit 588 € × 1,02 = 599,76 € bliebe nach dem Abzug zu wenig übrig.
+Ohne Skonto lässt du die Zeile weg. Bekommt der Kunde außerdem **Rabatt**, teilst du genauso noch einmal, bei 10 % Rabatt durch 0,90. Bei einer eigenen Leistung beginnst du mit den **Einzelkosten**, z. B. Material und Arbeitszeit. Der erste Zuschlag heißt dann oft Gemeinkosten.
+Gefragt war dieses Schema in den elf Prüfungen noch nie. Der Katalog nennt die Vorkalkulation, der Rahmenlehrplan das Angebot mit vorgegebenen Zuschlagssätzen.
+Typischer Fehler: den Gewinn vom Bezugspreis rechnen. Er kommt auf die Selbstkosten.
 
 ## Lehrnotiz: Angebot und Rechnung: Bezugspreis, Rabatt, Umsatzsteuer, Skonto
 
@@ -193,20 +212,23 @@ Typischer Fehler: die Bankverbindung als Pflichtangabe nennen.
 - Rechnung rechnen: K3, K4
 - Rechnung lesen und prüfen: K5, K6
 - Kurzes Wissen: K7, K8, K9
+- Verkaufspreis rechnen: K11, mit dem Bezugspreis aus K1 als Start
 - Zum Schluss eine selbst gestellte Rechnung mit drei Positionen und zwei Steuersätzen, an der ich alles übe
 
-**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 10 Punkte für den Bezugspreis, 2025H 19 Punkte für sechs Teilaufgaben zu einer Rechnung. Den Bezugspreis braucht man auch in 2022H beim Angebotsvergleich mit Punkten, brutto mit 19 % in 2024H bei einer Kostenrechnung. Alle Aussagen außer K9 kamen vor.
+**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 10 Punkte für den Bezugspreis, 2025H 19 Punkte für sechs Teilaufgaben zu einer Rechnung. Den Bezugspreis braucht man auch in 2022H beim Angebotsvergleich mit Punkten, brutto mit 19 % in 2024H bei einer Kostenrechnung. Alle Aussagen außer K9 und K11 kamen vor. Zu K11 nennt der Katalog die Vorkalkulation, der Rahmenlehrplan das Angebot mit vorgegebenen Zuschlagssätzen.
 
 **Kerngedanken:**
 - Es gibt zwei verschiedene Rechenwege, die leicht verwechselt werden: Im Angebotsvergleich zieht man Skonto vom Zieleinkaufspreis ab und zählt den Transport dazu. Auf der Rechnung kommt erst die Steuer dazu, dann wird Skonto vom Bruttobetrag abgezogen.
 - Ob es einen Rabatt gibt, steht schon beim Kauf fest, egal wann man zahlt. Skonto gibt es nur, wenn man schnell zahlt. Daraus folgt die Reihenfolge Rabatt, dann Skonto.
 - Bei den Lieferbedingungen hilft ein Strich mit vier Punkten: Verkäufer, Verladestation, Entladestation, Käufer. Dann markieren, bis wohin der Verkäufer zahlt.
 - Zahlungsverzug, Mahnung und Mängel gehören nicht hierher, sondern zu den Vertragsstörungen. Digitale Rechnungen und ihre Vor- und Nachteile sind ein eigenes Thema.
+- K11: Zuschläge nacheinander rechnen, jeder auf das Ergebnis davor. Beim Kundenskonto wird geteilt, nicht malgenommen.
 
 **So fragt die IHK:**
 - 2023F, 10 Punkte: drei Angebote für Notebooks mit Listenpreis, Rabatt, Skonto und Lieferbedingung, dazu eine Tabelle mit den drei Teilkosten je 100 Stück und ein Schema, wer was trägt. Die Bezugspreis-Tabelle ist zum Teil ausgefüllt, zehn Felder sind leer, je Feld ein Punkt. Nur ein Anbieter gibt Rabatt und Skonto.
 - 2025H, sechs Teilaufgaben an einer abgedruckten Rechnung mit drei Positionen, davon eine mit 7 %: bereits geschehene Vorgänge mit Datum nennen (3), drei Kontrollen der Positionen beschreiben (6), Skontobetrag berechnen und kaufmännisch runden (2), zwei Gründe für Rabatt beschreiben (4), zwei Inhalte des GiroCodes nennen (2), zwei Erleichterungen nennen (2).
 - 2022H: Bareinkaufspreis und Lieferkosten je Stück stehen da, der Bezugspreis ist die erste Zeile eines gewichteten Vergleichs. Die Lösung druckt die Bezugspreise nicht ab.
+- K11 hat keine echte Aufgabe. Denkbar: ein Kalkulationsschema zum Ausfüllen mit Bezugspreis und vorgegebenen Zuschlagssätzen, oder ein Angebot für eine Dienstleistung aus Material, Stunden, Gemeinkosten und Gewinn.
 
 **Fallen:**
 - Skonto vom Listenpreis statt vom Zieleinkaufspreis gerechnet.
@@ -216,6 +238,7 @@ Typischer Fehler: die Bankverbindung als Pflichtangabe nennen.
 - Bei der Rechnungsprüfung den Rechnungskopf geprüft, obwohl nach den Positionen gefragt ist.
 - Zahlungsfristen als geschehene Vorgänge genannt.
 - Beim Skonto den Zahlbetrag angegeben, obwohl der Skontobetrag verlangt ist.
+- Gewinn vom Bezugspreis statt von den Selbstkosten gerechnet, oder das Kundenskonto mit × 1,02 aufgeschlagen.
 
 **Antwort bewerten:**
 - Beim Bezugspreis jedes Feld einzeln werten. Eine Abweichung um einen Cent kommt vom Runden; verlange dann, dass jede Zeile auf Cent gerundet wird.

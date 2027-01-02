@@ -57,6 +57,7 @@ Frag dich: **Was richtet das Programm an?**
 - **Scareware:** **macht Angst** mit einer erfundenen Gefahr. Der Benutzer soll ein nutzloses Programm bezahlen oder Schadsoftware installieren.
 In 2026H war einer der drei Begriffe zu beschreiben (2 Punkte). Schreib ganze Sätze: Was tut das Programm, und was will der Angreifer?
 Ein Schadprogramm kann zu mehreren Arten gehören: Ransomware kommt oft als Trojaner.
+Weitere Arten: **Adware** blendet Werbung ein. Ein **Rootkit** versteckt Schadsoftware tief im System. Ein **Bot** macht den Rechner zum ferngesteuerten Teil eines **Botnetzes**, z. B. für **DDoS-Angriffe** (viele Rechner überlasten einen Dienst). Eine **Backdoor** ist eine Hintertür für späteren Zugriff. Beim **Man-in-the-Middle-Angriff** liest jemand zwischen zwei Partnern mit.
 Typischer Fehler: Ransomware und Scareware verwechseln. Bei Ransomware sind Daten **wirklich** gesperrt, bei Scareware ist die Gefahr nur behauptet.
 
 ### K3 – Phishing-Mail erkennen und Gefahr beschreiben (Stufe 2 Verstehen)
@@ -72,6 +73,7 @@ Erklärung:
 - Aufforderung, Zugangsdaten oder persönliche Daten einzugeben
 - Absender oder Link passt nicht zur Firma
 Der sichtbare Text eines Links kann täuschen. Fahr mit der Maus darüber, ohne zu klicken, dann siehst du das echte Ziel. Dort zählt der Teil bis zum ersten einzelnen `/`, und davon der Name direkt vor der Endung: `login.nordbank.example` gehört zu `nordbank.example`. `nordbank-login.example` ist eine ganz andere Adresse (.example steht hier für .de). Achte auf vertauschte Zeichen.
+**Social Engineering** heißt: Angreifer täuschen Menschen, statt Technik zu knacken. Phishing ist eine Form davon. **Spear-Phishing** zielt auf eine bestimmte Person. Beim **CEO-Betrug** gibt sich jemand als Chef aus und verlangt eine eilige Überweisung, auch mit gefälschter Stimme (Deepfake).
 Typischer Fehler: eine Mail ohne Schreibfehler oder mit deinem Namen für echt halten. Betrüger schreiben heute mit KI fehlerfrei und kennen oft Namen.
 
 ### K4 – Schutz: Was Betrieb und Mitarbeiter tun (Stufe 2 Verstehen)

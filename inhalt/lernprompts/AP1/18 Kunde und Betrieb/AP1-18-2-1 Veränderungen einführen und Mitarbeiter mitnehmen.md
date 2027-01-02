@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Veränderungen einführen und Mitarbeiter mitnehmen
 
-Ziel: Ursachen von Ablehnung nennen, passende Maßnahmen beschreiben, Promoter, Skeptiker, Bremser und Widerständler erkennen, Schulungsformen vergleichen, Sofortumstellung und Parallelbetrieb abwägen und eine Veränderung in Schritten planen.
+Ziel: Ursachen von Ablehnung nennen, passende Maßnahmen beschreiben, Promoter, Skeptiker, Bremser und Widerständler erkennen, Schulungsformen vergleichen, die vier Einführungsarten von der Sofortumstellung bis zum Pilotbetrieb abwägen und eine Veränderung in Schritten planen.
 
 Das muss ich können:
 
@@ -119,7 +119,22 @@ Eine sinnvolle Reihenfolge:
 6. **Rückmeldung** einholen, prüfen, ob das **Ziel** erreicht ist, und nachbessern
 Informieren und schulen kommen vor dem Umstellen. Sonst sitzen die Mitarbeiter am ersten Tag vor einem System, das sie nicht kennen.
 Der Katalog verlangt, Veränderungsschritte darzustellen, gibt aber keine feste Liste vor. Auch eine andere logische Einteilung ist richtig. Eine Aufgabe genau dazu gab es noch nicht. Verwandt sind die Projektschritte aus 2022H (6 Punkte), du lernst sie bei „Vorgehensmodelle“.
+**Lewin** beschreibt Veränderung in drei Schritten: **Auftauen** (erklären, warum es nötig ist), **Verändern** (das Neue einführen und üben), **Einfrieren** (das Neue zur Gewohnheit machen).
 Typischer Fehler: mit dem Umstellen aufhören und die Rückmeldung vergessen.
+
+### K7 – Stufenweise Einführung und Pilotbetrieb (Stufe 2 Verstehen)
+Du kannst die stufenweise Einführung und den Pilotbetrieb beschreiben und für einen Fall eine der vier Einführungsarten begründen.
+
+Erklärung:
+Außer Sofortumstellung und Parallelbetrieb gibt es zwei weitere Wege, ein neues System einzuführen:
+- **Stufenweise Einführung:** Das System kommt **Teil für Teil**, z. B. erst die Zeiterfassung, drei Monate später die Lohnabrechnung. Oder Abteilung für Abteilung. Vorteil: Jeder Schritt bleibt überschaubar, und aus den ersten Schritten lernt man für die nächsten. Nachteil: Es dauert lange, und altes und neues System müssen in dieser Zeit **Daten austauschen**.
+- **Pilotbetrieb:** Zuerst arbeitet nur **eine kleine Gruppe** oder ein Standort mit dem neuen System. Läuft es dort, folgen alle anderen. Vorteil: Fehler treffen nur wenige, und die Pilotgruppe kann später den Kollegen helfen. Nachteil: Die übrigen warten, und was im Kleinen klappt, klappt nicht immer im Großen.
+So wählst du aus:
+- Ein Ausfall wäre sehr teuer → **Parallelbetrieb** oder **Pilotbetrieb**
+- Das System ist groß und hat trennbare Teile → **stufenweise**
+- Das System ist klein, und doppelte Arbeit wäre zu teuer → **sofort**
+In 2026F waren nur Sofortumstellung und Parallelbetrieb gefragt. Wörter, die dir begegnen können: Big Bang für die Sofortumstellung, Rollout für das Ausbringen an alle.
+Typischer Fehler: Pilotbetrieb und Parallelbetrieb verwechseln. Beim Pilotbetrieb arbeiten wenige **nur neu**, beim Parallelbetrieb alle **doppelt**.
 
 ## Lehrnotiz: Veränderungen einführen und Mitarbeiter mitnehmen
 
@@ -129,9 +144,9 @@ Typischer Fehler: mit dem Umstellen aufhören und die Rückmeldung vergessen.
 - Ursache und Maßnahme gehören zusammen: K1, K2 – 2025H gab es dafür 6 Punkte. Danach ist eine Pause möglich
 - Wer steht wie dazu: K3
 - Schulen: K4
-- Umstellen und der ganze Ablauf: K5, K6
+- Umstellen und der ganze Ablauf: K5, K7, K6
 
-**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 14 Punkte: 2021H (K4, 6 Punkte), 2025H (K1 mit 2 und K2 mit 4 Punkten), 2026F (K5, 2 Punkte). K3 und K6 nennt der Katalog. Zu K3 gab es noch keine Aufgabe, mit K6 verwandt ist 2022H (6 Punkte, Projektschritte bei geänderten Abläufen, gehört zu den Vorgehensmodellen).
+**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 14 Punkte: 2021H (K4, 6 Punkte), 2025H (K1 mit 2 und K2 mit 4 Punkten), 2026F (K5, 2 Punkte). K3 und K6 nennt der Katalog. Zu K3 gab es noch keine Aufgabe, mit K6 verwandt ist 2022H (6 Punkte, Projektschritte bei geänderten Abläufen, gehört zu den Vorgehensmodellen). K7 (stufenweise Einführung, Pilotbetrieb) kam noch nicht vor, 2026F fragte nur die beiden anderen Arten.
 
 **Kerngedanken:**
 - Ablehnung hat einen Grund. Wer ihn kennt, findet die Maßnahme fast von allein. Übe deshalb immer als Paar: Ursache, dann die Maßnahme als ganzer Satz.
@@ -140,6 +155,7 @@ Typischer Fehler: mit dem Umstellen aufhören und die Rückmeldung vergessen.
 - Bremser und Skeptiker brauchen Verschiedenes: Der Skeptiker will Fakten zur Sache, beim Bremser liegt die Sorge im Persönlichen. Noch mehr Fakten helfen ihm nicht.
 - Die Beschreibung der vier Rollen stammt aus der üblichen Akzeptanzmatrix (sachliche und persönliche Haltung). Der Katalog nennt nur die Namen.
 - Beim Parallelbetrieb arbeiten alle eine Zeit lang mit beiden Systemen. Nutzt zuerst nur eine Gruppe das neue System, ist das eine Piloteinführung. Sie steht im Nachschlagewerk.
+- K7: Beim Pilotbetrieb arbeiten wenige nur mit dem neuen System, beim Parallelbetrieb alle mit beiden.
 
 **So fragt die IHK:**
 - 2021H, 6 Punkte, „beschreiben“: In einer Arztpraxis wird ein neues Office-Paket eingeführt, das Systemhaus soll die Mitarbeiter einweisen. Vier Schulungsformen stehen als Überschriften da (Schulung am Arbeitsplatz, Webinare, Video-Tutorien, Multiplikatoren-Schulung), drei sind auf je etwa drei Zeilen zu beschreiben. Lösung in Stichworten: während der Arbeitszeit vor Ort; feste Zeit, online, interaktiv; zeitlich flexibel, unabhängig von den anderen, keine Interaktion; ausgewählte Mitarbeiter geben ihr Wissen weiter.
@@ -147,6 +163,7 @@ Typischer Fehler: mit dem Umstellen aufhören und die Rückmeldung vergessen.
 - 2025H, 4 Punkte, „beschreiben“, sechs Zeilen, gleicher Fall: zwei Maßnahmen gegen die Bedenken. Die Lösung zählt sieben auf: frühe Kommunikation, motivieren (z. B. den eigenen Arbeitsplatz aufwerten), Qualifizierung, klare Anleitungen, Spezialisten als Multiplikatoren, Beteiligung (z. B. Wünsche abfragen), Verbesserungen sichtbar machen.
 - 2026F, 2 Punkte, „beschreiben“, vier Zeilen: Ein Zulieferer will auf ein leistungsfähigeres Warenerfassungssystem umsteigen, als Alternative zur Sofortumstellung wird ein befristeter Parallelbetrieb diskutiert. Verlangt ist ein genereller Nachteil der Sofortumstellung. Lösung: Störungen wirken stärker auf die Abläufe, oder höherer Erfolgsdruck auf die Mitarbeiter.
 - Direkt davor stand in 2026F ein englischer Text über Change Management, aus dem drei Beispiele zu benennen waren (3 Punkte). Das ist eine Leseaufgabe und gehört zum Englischen.
+- K7 hat keine echte Aufgabe. Denkbar wie 2026F: zu einem Fall eine Einführungsart wählen und begründen, oder je einen Vor- und Nachteil nennen.
 
 **Fallen:**
 - Bei den Ursachen nur „Angst“ oder „keine Lust“ schreiben.
@@ -157,6 +174,7 @@ Typischer Fehler: mit dem Umstellen aufhören und die Rückmeldung vergessen.
 - Blended Learning als „online lernen“ beschreiben. Der Teil vor Ort gehört dazu.
 - Die Nachteile vertauschen: Doppelter Aufwand gehört zum Parallelbetrieb, die stärkere Wirkung von Störungen zur Sofortumstellung.
 - Beim Parallelbetrieb vergessen, dass er befristet ist.
+- Pilotbetrieb und Parallelbetrieb verwechselt.
 
 **Antwort bewerten:**
 - Bei „nennen“ genügt ein klares Stichwort, bei „beschreiben“ verlange einen ganzen Satz mit Wirkung („dadurch“, „deshalb“).

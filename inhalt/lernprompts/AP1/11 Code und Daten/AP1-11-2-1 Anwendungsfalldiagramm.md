@@ -58,6 +58,7 @@ Signal im Text: **„kann alles, was … kann“**. Dann zeichnest du eine durch
 - Der Teamleiter erbt alles, was der Mitarbeiter kann. Eine eigene Linie bekommt er nur zu dem, was er zusätzlich kann, z. B. „Urlaub genehmigen“.
 - **Gemeinsamer Oberbegriff:** Können zwei Akteure etwas gemeinsam, zeigen beide auf einen allgemeinen Akteur. Teamleiter und Azubi sind beide Mitarbeiter, also hängt „Urlaub beantragen“ nur am Mitarbeiter. So war es in 2026H beim „Benutzer“.
 In 2024H galten statt der Generalisierung auch einzelne Linien zu den Fällen des anderen Akteurs.
+Auch Anwendungsfälle können verallgemeinert werden: Der Pfeil mit leerem Dreieck zeigt vom speziellen Fall („Mit Karte zahlen“) auf den allgemeinen („Zahlen“).
 Typischer Fehler: Das Dreieck sitzt an dem, der mehr kann. Es gehört an den, der weniger kann.
 
 ### K3 – include: läuft immer mit (Stufe 3 Anwenden)

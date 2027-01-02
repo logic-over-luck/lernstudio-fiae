@@ -45,6 +45,7 @@ Der Prozessor versteht nur **Maschinencode**. Die Frage ist, **wann** dein Quell
 - **Interpreter:** liest den Quelltext erst **zur Laufzeit** und führt ihn Zeile für Zeile aus. Das ist meist langsamer, dafür kannst du jede Änderung sofort testen. Beispiele: Python, PHP.
 - **Linker:** verbindet die übersetzten Programmteile und die benötigten Bibliotheken zu **einem ausführbaren Programm**. Er kommt nach dem Compiler.
 Java geht einen Mittelweg: Der Compiler erzeugt Zwischencode, und eine **virtuelle Maschine** führt ihn aus. Deshalb läuft dasselbe Programm unter Windows und Linux.
+Ein kompiliertes Programm passt nur zu dem System, für das es übersetzt wurde. Dafür muss man den Quelltext nicht mitgeben. Ein interpretiertes Programm läuft überall, wo der Interpreter installiert ist (**plattformunabhängig**), der Quelltext liegt dabei offen.
 Typischer Fehler: nur „der Compiler ist schneller“ schreiben. Schreib zu **beiden** Seiten, wann übersetzt wird. Genau das nennt die Lösung zu 2024H, dazu die schnelle Ausführung beim Compiler.
 
 ### K2 – Skriptsprache, Bibliothek, Framework, IDE, Debugger (Stufe 2 Verstehen)
@@ -56,6 +57,7 @@ Erklärung:
 - **Framework:** fertiges Programmgerüst. Es gibt Aufbau und Ablauf vor und **ruft deinen Code auf**.
 - **IDE** (integrierte Entwicklungsumgebung): Editor, Compiler oder Interpreter und Debugger **in einer Oberfläche**. Viele Tippfehler zeigt sie sofort an. Du wählst sie danach aus, ob sie deine Sprache und dein Betriebssystem unterstützt, was sie kostet und ob sie sich mit Plug-ins erweitern lässt.
 - **Debugger:** Werkzeug für die Fehlersuche (Debugging). Du setzt einen **Haltepunkt**, lässt das Programm ab dort Schritt für Schritt laufen und siehst die Werte der Variablen.
+Eine **API** (Programmierschnittstelle) legt fest, mit welchen Funktionen ein Programm ein anderes benutzen kann, ohne dessen Code zu kennen. Die **Benutzerdokumentation** erklärt die Bedienung, die **Entwicklerdokumentation** Aufbau und Code.
 Typischer Fehler: „Der Debugger behebt Fehler.“ Er macht nur sichtbar, was passiert. Den Fehler findest du selbst.
 Gefragt war das bisher nie, die Begriffe stehen aber im Prüfungskatalog.
 
@@ -90,6 +92,7 @@ Merk dir drei: **JavaScript, PHP und Python**. In 2025F gab jede richtige Sprach
 - **HTML** beschreibt, was auf der Seite steht: Überschrift, Absatz, Bild.
 - **CSS** beschreibt, wie es aussieht: Farbe, Schrift, Abstand.
 Mit beiden schreibst du kein Programm mit Verzweigungen und Schleifen.
+**Clientseitig** läuft ein Skript im Browser des Besuchers (JavaScript). **Serverseitig** läuft es auf dem Webserver (z. B. PHP, Python), bevor die Seite verschickt wird.
 Typischer Fehler: SQL nennen. Mit SQL fragst du nur die Datenbank ab. Die Seite daraus erzeugt ein Programm, z. B. in PHP.
 
 ### K6 – Klasse, Objekt, Attribut, Methode, Sichtbarkeit (Stufe 2 Verstehen)

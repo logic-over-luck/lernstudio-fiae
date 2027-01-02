@@ -108,6 +108,7 @@ Bis Schritt 4 braucht jeder Schritt das Ergebnis des vorigen. Danach ist die Rei
 6. **Einrichten:** Benutzerkonten und Einstellungen. Für die tägliche Arbeit bekommt jeder ein Konto ohne Adminrechte.
 7. **Anwendungen** installieren und alles testen
 Schritt 2 und 3 erledigst du meist im Installationsprogramm.
+Arten der Installation: **Neuinstallation** (leerer Datenträger, alles neu), **Upgrade** (über das alte System, Programme und Daten bleiben), **Abbild verteilen** (ein fertig eingerichtetes System wird auf viele PCs kopiert).
 Typischer Fehler: die Datensicherung vergessen oder zu spät einordnen. Nach dem Partitionieren und Formatieren kommst du an die alten Dateien normal nicht mehr heran.
 
 ### K6 – Freigabe einrichten, Zugriffsrechte vergeben (Stufe 3 Anwenden)
@@ -150,6 +151,7 @@ Geh vom Fall aus und stell diese Fragen:
 5. **Hardware:** Erfüllt der PC die Anforderungen? Windows 11 verlangt z. B. UEFI mit Secure Boot.
 Deine Antwort besteht aus Wahl **und** Grund aus dem Fall: „Linux, weil alle Programme im Browser laufen und so keine Lizenzkosten entstehen.“
 Typischer Fehler: „ist am besten“ oder „kennt jeder“. Das ist kein Grund aus dem Fall.
+
 ### K9 – GPT statt MBR (Stufe 2 Verstehen)
 Du kannst begründen, warum ein großes Laufwerk mit GPT und nicht mit MBR eingerichtet wird.
 
@@ -160,6 +162,7 @@ Auf jedem Laufwerk steht am Anfang eine **Partitionstabelle**. Sie sagt, wo welc
 Beispiel: Ein PC mit UEFI bekommt eine Festplatte mit 8 TB. Mit MBR könntest du nur gut ein Viertel davon nutzen, also nimmst du **GPT**.
 Merk dir die Grenze: über 2 TiB immer GPT. Bei neuen PCs nimmst du es auch für kleinere Laufwerke.
 Partitionieren nennt der Katalog, MBR und GPT waren noch nie dran.
+MBR kennt höchstens **vier** primäre Partitionen.
 Typischer Fehler: GPT für ein Dateisystem halten. Das Dateisystem, z. B. NTFS, kommt erst beim Formatieren in die Partition. Mit ChatGPT hat GPT hier auch nichts zu tun.
 
 ## Lehrnotiz: Betriebssystem einrichten: UEFI, Partition, Dateisystem, Rechte

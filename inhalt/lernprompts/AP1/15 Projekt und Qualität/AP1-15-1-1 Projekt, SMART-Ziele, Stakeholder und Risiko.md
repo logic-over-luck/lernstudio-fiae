@@ -50,6 +50,7 @@ Die Lösung zu 2021H nennt sechs Merkmale, vier waren verlangt:
 - **Projektspezifische Organisationsform:** eine eigene Leitung und ein eigenes Team nur für dieses Vorhaben.
 Bei „nennen“ genügt das Stichwort. Sollst du ein Vorhaben beurteilen, nenn das Merkmal **und** die Stelle im Text, an der man es sieht.
 Beispiel: Eine Spedition rüstet bis zum 30. Juni ihre 25 Lkw mit Ortungsgeräten aus. Das ist ein Projekt, denn es passiert einmal und hat ein festes Ende. Danach defekte Geräte zu tauschen ist eine Daueraufgabe.
+Das **magische Dreieck**: Zeit, Kosten und Leistung (Qualität) hängen zusammen. Wer an einer Ecke zieht, verändert die anderen.
 Typischer Fehler: glauben, ein fester Termin reicht als Beweis. Auch die jährliche Inventur hat einen Termin und bleibt eine Daueraufgabe.
 
 ### K2 – SMART auf Deutsch und Englisch ausschreiben (Stufe 1 Wiedergeben)
@@ -122,6 +123,7 @@ Andere passende Gruppen zählen auch, z. B.:
 - **Betriebsrat:** muss zustimmen, wenn Technik das Verhalten der Beschäftigten überwachen kann
 Verlangt waren drei Gruppen in etwa drei Zeilen, 3 Punkte. Ein Satz je Gruppe genügt: „Lehnen die Mitarbeiter das neue System ab, wird es kaum genutzt, und das Ziel ist verfehlt.“
 Einfluss hat also nicht nur, wer entscheidet oder bezahlt.
+**Stakeholder-Matrix:** Ordne jeden nach Einfluss und Interesse ein. Viel Einfluss und viel Interesse: eng einbinden. Viel Einfluss, wenig Interesse: zufriedenstellen. Wenig Einfluss, viel Interesse: informieren. Beides gering: beobachten.
 Typischer Fehler: nur Gruppen aufzählen und den Einfluss vergessen.
 
 ### K6 – Risiken einstufen, auch mit der Risikomatrix (Stufe 3 Anwenden)

@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: IPv4 rechnen und eintragen: Maske, Netz, freie Adresse
 
-Ziel: Zu einer IPv4-Adresse Maske, Netz, Broadcast und nutzbare Adressen berechnen, einem Gerät eine passende Adresse eintragen und private Adressen beurteilen.
+Ziel: Zu einer IPv4-Adresse Maske, Netz, Broadcast und nutzbare Adressen berechnen, einem Gerät eine passende Adresse eintragen, private Adressen beurteilen und ein Netz in gleich große Teilnetze teilen.
 
 Das muss ich können:
 
@@ -114,6 +114,7 @@ Frei ist eine Adresse, wenn sie
 - **außerhalb des DHCP-Bereichs** liegt. Aus diesem Bereich verteilt der DHCP-Server Adressen. Er könnte dieselbe noch einmal vergeben, dann gibt es einen **Adresskonflikt**.
 Hier gehen also .2 bis .49 und .201 bis .254. Jede davon zählt.
 Echte Formulare haben oft noch ein Feld **DNS-Server** (er macht aus Namen Adressen). In den Prüfungen fehlte es. Danach trägst du Adresse, Maske, Gateway, DNS-Server und Netzwerkdose in die Netzwerkdokumentation ein, damit niemand die Adresse noch einmal vergibt.
+In eine **Netzwerkdokumentation** gehören: Netzplan, Liste der IP-Adressen und Gerätenamen, Belegung von Dosen und Patchfeld, Ansprechpartner. Der **physische Plan** zeigt Geräte, Kabel und Räume. Der **logische Plan** zeigt Netze, Adressen und Verbindungen.
 Typischer Fehler: beim Gateway die eigene Adresse eintragen oder den Router selbst als „freie“ Adresse nehmen.
 
 ### K6 – Feste Adresse oder DHCP? (Stufe 4 Beurteilen)
@@ -144,15 +145,38 @@ Typische Fehler:
 - 172.40.1.1 für privat halten. Beim mittleren Bereich zählt auch die zweite Zahl, sie liegt zwischen 16 und 31.
 - „Statisch“ mit „öffentlich“ verwechseln. In 2026F stand „statisch“ in der Tabelle, privat waren die Adressen trotzdem.
 
+### K8 – Netz in gleich große Teilnetze teilen (Stufe 3 Anwenden)
+Du kannst ein IPv4-Netz in gleich große Teilnetze teilen und für jedes Netzadresse, Broadcastadresse und nutzbare Adressen angeben.
+
+Erklärung:
+Ein großes Netz wird oft aufgeteilt, z. B. eines je Abteilung. Dafür **leihst** du Bit vom Geräteteil:
+- 1 Bit mehr im Präfix → 2 Teilnetze
+- 2 Bit mehr → 4 Teilnetze
+- 3 Bit mehr → 8 Teilnetze
+Jedes Bit verdoppelt die Zahl der Netze und halbiert ihre Größe.
+Beispiel: 192.168.10.0/24 soll **4** Teilnetze bekommen.
+1. 4 = 2², also 2 Bit mehr: Aus /24 wird **/26**, Maske 255.255.255.192.
+2. Blockgröße: 256 ÷ 4 = **64** Adressen je Teilnetz.
+3. Die Netze beginnen bei 0, 64, 128 und 192.
+- Netz 1: 192.168.10.0, Broadcast .63, nutzbar .1 bis .62
+- Netz 2: 192.168.10.64, Broadcast .127, nutzbar .65 bis .126
+- Netz 3: 192.168.10.128, Broadcast .191, nutzbar .129 bis .190
+- Netz 4: 192.168.10.192, Broadcast .255, nutzbar .193 bis .254
+Je Teilnetz sind 64 − 2 = **62** Geräte möglich.
+**Andersherum:** Jedes Teilnetz soll 50 Geräte fassen. 50 + 2 = 52, die nächste Zweierpotenz ist 64. Also /26.
+Für IPv4 war das Aufteilen in den elf Prüfungen noch nie verlangt. Für IPv6 fragte 2022H die Zahl der Teilnetze.
+Typischer Fehler: die Zahl der Teilnetze nicht auf eine Zweierpotenz aufrunden. Für 5 Teilnetze brauchst du 3 Bit, also 8 Teilnetze.
+
 ## Lehrnotiz: IPv4 rechnen und eintragen: Maske, Netz, freie Adresse
 
 **Aufteilung:**
 - Rechnen: K1, K2, K3 – erst mit /24, dann mit /25 und /26, zuletzt mit /27 und /28; danach ist eine Pause möglich
+- Aufteilen: K8, erst in 2 und 4, dann in 8 Teilnetze
 - Prüfen und eintragen: K4, K5
 - Kurzes Wissen: K6, K7
 - Zum Schluss ein kleiner Netzplan mit Router, zwei Geräten und DHCP-Bereich: Ich berechne das Netz, trage ein neues Gerät ein und begründe
 
-**Schon geprüft:** In 5 von 11 Prüfungen, zusammen 18 Punkte: 2022F 3 (K2), 2024H 4 (K5, K1), 2025F 2 (K3), 2025H 3 (K3, K5, K1), 2026F 6 (K1 und K2 mit 4, K7 mit 2 Punkten). Dazu gehört in 2026F eine Zeile einer Fehlertabelle zu K4. K6 war noch nie eine eigene Aufgabe, steht aber mit „IP-Adressen, DHCP“ im Katalog.
+**Schon geprüft:** In 5 von 11 Prüfungen, zusammen 18 Punkte: 2022F 3 (K2), 2024H 4 (K5, K1), 2025F 2 (K3), 2025H 3 (K3, K5, K1), 2026F 6 (K1 und K2 mit 4, K7 mit 2 Punkten). Dazu gehört in 2026F eine Zeile einer Fehlertabelle zu K4. K6 war noch nie eine eigene Aufgabe, steht aber mit „IP-Adressen, DHCP“ im Katalog. K8 (ein Netz aufteilen) war für IPv4 noch nie verlangt.
 
 **Kerngedanken:**
 - Es gibt nur einen Rechenweg: Maske, Blockgröße, Blockanfang, Blockende. Bleib dabei und mische nicht mit dem Weg über Binärzahlen und bitweises UND. Wenn ich frage, warum er stimmt: Die Blockgröße ist der Stellenwert des letzten Netz-Bits.
@@ -161,6 +185,7 @@ Typische Fehler:
 - Ein /24-Netz hat 254 nutzbare Adressen, auch der Router braucht eine davon.
 - Der Weg wird hier nur für die letzte Zahl geübt. Kürzere Präfixe wie /16 oder /20 braucht man für die Maske und für private Bereiche, nicht für Blockgrenzen.
 - Was DHCP genau vergibt und was 169.254.x.x bedeutet, gehört zum Thema DHCP und ARP, Testbefehle zum Thema Netzwerkfehler. Ein Netz in Teilnetze aufteilen wurde nie verlangt und steht im Nachschlagewerk.
+- K8: Jedes geliehene Bit verdoppelt die Zahl der Teilnetze und halbiert ihre Größe. Danach gilt für jedes Teilnetz derselbe Weg wie in K2.
 
 **So fragt die IHK:**
 - 2022F, 3 Punkte, „angeben“: Konsolenausgabe mit IPv4-Adresse, Maske 255.255.255.0 und Gateway. Drei vorgedruckte Zeilen: Netzadresse, Hostadresse, Broadcastadresse, je 1 Punkt. Als Hostadresse zählte die ganze Adresse oder nur der Geräteteil mit Nullen davor.
@@ -170,6 +195,7 @@ Typische Fehler:
 - 2026F, 4 Punkte, „errechnen“: eine Adresse mit /25, dazu vier Linien: Subnetzmaske, Anzahl nutzbarer IP-Adressen, Netzadresse, Broadcast-Adresse. Sonst kein Material.
 - 2026F, 2 Punkte, „beschreiben“, vier Zeilen: Tabelle mit drei Geräten und ihren statischen Adressen aus einem privaten /24-Netz. Gefragt ist, wie sich die Adressen zur öffentlichen Erreichbarkeit im Internet verhalten.
 - 2026F, Teil einer Tabelle mit fünf Fehlern: Zu „Netzwerkadresse nicht in der richtigen Range“ sind eine Überprüfung und eine Behebung anzugeben (Thema Netzwerkfehler).
+- K8 hat keine echte Aufgabe. Denkbar: ein /24-Netz in 2, 4 oder 8 Teilnetze teilen, neues Präfix und Maske nennen und für ein Teilnetz Netzadresse, Broadcast und nutzbare Adressen angeben.
 
 **Fallen:**
 - Bei /25 und /26 wie bei /24 antworten: 255.255.255.0, 254 Geräte, Broadcast .255.
@@ -180,6 +206,7 @@ Typische Fehler:
 - Eine Adresse wählen, die im DHCP-Bereich liegt oder schon dem Router gehört.
 - Bei „selbes Netz?“ nur Ja oder Nein sagen, ohne die beiden Netzadressen.
 - Bei privaten Adressen schreiben, die Geräte hätten kein Internet. Sie sind nur von außen nicht direkt erreichbar.
+- Beim Aufteilen die Zahl der Teilnetze nicht auf eine Zweierpotenz aufgerundet.
 
 **Antwort bewerten:**
 - Beim Rechnen zählt jedes Feld für sich. Ein Folgefehler aus einer falschen Maske ist ein Fehler, nicht vier: Zeig mir, wo er entstanden ist.

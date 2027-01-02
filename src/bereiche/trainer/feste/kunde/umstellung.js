@@ -396,4 +396,38 @@ export default [
       'Beim Bremser zählt, was er **tut**, nicht, was er sagt.',
     ],
   },
+  {
+    id: 'k5-10',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K5', 'K7'],
+    titel: 'Vier Betriebe, vier Wege',
+    text: 'Vier Betriebe führen neue Software ein. Ordne jedem Fall die Einführungsart zu und beantworte die Fragen.',
+    felder: [
+      { id: 'a', label: 'Eine Bäckereikette mit 40 Filialen bekommt ein neues Kassensystem. Zuerst arbeiten nur zwei Filialen damit. Läuft es dort, folgen die anderen.', optionen: ['Sofortumstellung', 'Parallelbetrieb', 'stufenweise Einführung', 'Pilotbetrieb'], erwartet: 'Pilotbetrieb' },
+      { id: 'b', label: 'Ein Handwerksbetrieb ersetzt sein Programm für Stundenzettel. Am 1. des Monats wechseln alle, das alte Programm wird abgeschaltet.', optionen: ['Sofortumstellung', 'Parallelbetrieb', 'stufenweise Einführung', 'Pilotbetrieb'], erwartet: 'Sofortumstellung' },
+      { id: 'c', label: 'Ein Großhändler führt eine Warenwirtschaft ein: erst im Lager, ein Vierteljahr später im Einkauf, danach in der Buchhaltung.', optionen: ['Sofortumstellung', 'Parallelbetrieb', 'stufenweise Einführung', 'Pilotbetrieb'], erwartet: 'stufenweise Einführung' },
+      { id: 'd', label: 'Eine Steuerkanzlei rechnet die Löhne zwei Monate lang im alten und im neuen Programm und vergleicht die Ergebnisse.', optionen: ['Sofortumstellung', 'Parallelbetrieb', 'stufenweise Einführung', 'Pilotbetrieb'], erwartet: 'Parallelbetrieb' },
+      {
+        id: 'e',
+        label: 'Welcher Nachteil gehört zur stufenweisen Einführung?',
+        optionen: ['Alle arbeiten doppelt.', 'Altes und neues System müssen eine Zeit lang Daten austauschen.', 'Eine Störung trifft sofort den ganzen Betrieb.', 'Nur eine kleine Gruppe sammelt Erfahrung.'],
+        erwartet: 'Altes und neues System müssen eine Zeit lang Daten austauschen.',
+      },
+      {
+        id: 'f',
+        label: 'Worin unterscheidet sich der Pilotbetrieb vom Parallelbetrieb?',
+        optionen: ['Beim Pilotbetrieb arbeiten wenige nur mit dem neuen System, beim Parallelbetrieb alle mit beiden.', 'Beim Pilotbetrieb arbeiten alle mit beiden Systemen.', 'Der Pilotbetrieb dauert immer nur einen Tag.', 'Es gibt keinen Unterschied.'],
+        erwartet: 'Beim Pilotbetrieb arbeiten wenige nur mit dem neuen System, beim Parallelbetrieb alle mit beiden.',
+      },
+    ],
+    loesung: [
+      'Zwei Filialen zuerst, dann alle: **Pilotbetrieb**. Fehler treffen nur wenige.',
+      'Stichtag und Abschalten des alten Programms: **Sofortumstellung**.',
+      'Ein Teil nach dem anderen: **stufenweise Einführung**. In der Zwischenzeit müssen das alte und das neue System Daten austauschen.',
+      'Zwei Monate doppelt rechnen und vergleichen: **Parallelbetrieb**.',
+      'Beim Pilotbetrieb arbeiten wenige **nur neu**, beim Parallelbetrieb alle **doppelt**.',
+    ],
+  },
 ];

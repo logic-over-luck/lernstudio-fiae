@@ -119,7 +119,9 @@ So hilft es bei der Verfügbarkeit:
 - Viele NAS haben mehrere Festplatten. Steht auf zweien dasselbe, bleiben die Daten beim Ausfall der einen erreichbar.
 Ein NAS ist trotzdem nur **ein** Gerät an **einem** Ort. Seine Daten brauchen eine Sicherung woanders.
 Der Katalog nennt das NAS als Beispiel für die Sicherung der Verfügbarkeit, gefragt war es noch nicht.
+Ein **SAN** ist ein eigenes schnelles Netz nur für Speicher im Rechenzentrum. Server sehen den Speicher dort wie eine eigene Festplatte. Gefragt in 2022H, laut Katalog heute AP2.
 Typischer Fehler: ein NAS mit einer USB-Festplatte am PC verwechseln. Die ist nur da, solange dieser PC läuft.
+
 ### K7 – Image oder einzelne Dateien sichern (Stufe 2 Verstehen)
 Du kannst eine Image-Sicherung von einer Sicherung einzelner Dateien unterscheiden und für einen Fall die passende wählen.
 

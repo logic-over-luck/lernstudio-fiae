@@ -73,6 +73,7 @@ Frag dich: Wofür wird bezahlt?
 **Prüffrage:** Kann man am Ende feststellen, ob das Vereinbarte fertig ist und funktioniert? Dann passt ein Werkvertrag.
 In 2022H war für einen Projektberater eine **begründete Empfehlung** verlangt (2 Punkte). Die Lösung: Werkvertrag, denn er hängt vom Ergebnis ab. Beim Dienstvertrag genügt die Arbeitsleistung. Das Wort „Berater“ entscheidet also nicht. Nennt die Aufgabe kein Ergebnis, schreib selbst dazu, welches der Kunde am Ende haben soll, z. B. ein fertiges Konzept.
 Nenne deshalb immer beides: deine Wahl und den Unterschied Erfolg gegen Tätigkeit.
+Folgen der **Abnahme** beim Werkvertrag: Die Vergütung wird fällig, die Gewährleistungsfrist beginnt, das Risiko geht auf den Kunden über, und ab jetzt muss der Kunde einen Mangel beweisen.
 Typischer Fehler: „nach Stunden bezahlt, also Dienstvertrag“. Die Art der Bezahlung ist nur ein Hinweis.
 
 ### K4 – Servicevertrag und SLA mit typischen Werten (Stufe 2 Verstehen)

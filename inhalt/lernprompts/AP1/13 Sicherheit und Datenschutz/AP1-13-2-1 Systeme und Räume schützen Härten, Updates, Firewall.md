@@ -61,6 +61,7 @@ Fast jede Software enthält Fehler, und manche sind Sicherheitslücken. Ein Upda
 - Es **passt das System an aktuelle Anforderungen an**.
 **Vorher:** Neue Geräte liegen oft monatelang im Lager. Inzwischen können Lücken bekannt geworden sein, auch den Angreifern. Deshalb kommt das Update, bevor das Gerät im Einsatz und angreifbar ist.
 **Danach:** Es werden weiter Lücken bekannt. Deshalb schaltest du **automatische Updates** ein, für das Betriebssystem und für die **Virensignaturen**. Das sind die Merkmale, an denen der Virenschutz Schadsoftware erkennt.
+Ein Virenscanner erkennt bekannte Schadsoftware an ihrer **Signatur**. Unbekannte findet er mit **Heuristik**: Er achtet auf verdächtiges Verhalten.
 Typischer Fehler: nur „Updates sind wichtig“ schreiben. Nenn Grund und Folge: „Bekannte Lücken werden geschlossen, Angreifer können sie nicht mehr ausnutzen.“
 
 ### K3 – Manipulierte Geräte und sichere Lieferkette (Stufe 2 Verstehen)
@@ -145,6 +146,7 @@ Frag dich: **Geht es um die Entwicklung oder um die Einstellung bei der Ausliefe
 Merkhilfe: Design = Entwurf, Default = Voreinstellung.
 Beides lohnt sich: Nachträglich eingebaute Sicherheit ist oft teuer und lückenhaft, und viele Benutzer ändern Voreinstellungen nicht.
 Die Begriffe stehen im Prüfungskatalog, gefragt waren sie in den elf Prüfungen noch nicht.
+Für den Datenschutz heißt dasselbe **Privacy by Design** und **Privacy by Default**: Datenschutz schon beim Entwurf einplanen und die sparsamste Einstellung als Voreinstellung wählen (Art. 25 DSGVO).
 Typischer Fehler: beides mit „Das System ist sicher“ erklären. Sag, **wann** oder **wodurch** es sicher wird.
 
 ## Lehrnotiz: Systeme und Räume schützen: Härten, Updates, Firewall

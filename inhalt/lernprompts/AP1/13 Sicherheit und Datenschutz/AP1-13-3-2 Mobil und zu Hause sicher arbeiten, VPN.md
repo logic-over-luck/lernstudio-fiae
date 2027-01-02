@@ -75,6 +75,8 @@ Unterwegs kann jemand **zuschauen**, das **Netz abhören** oder das **Gerät ste
 - **Blickschutzfolie:** Von der Seite ist nichts zu erkennen. **Sonst** liest der Sitznachbar mit.
 - **Lokale Daten sichern**, z. B. auf dem Firmenserver: Es gibt eine Kopie. **Sonst** sind die Daten weg, wenn das Gerät weg ist.
 In 2024F waren drei Maßnahmen mit Folge verlangt, in 2026H zwei mit Grund und Folge, jeweils 6 Punkte.
+Mit **MDM** (Mobile Device Management) verwaltet der Betrieb Smartphones und Tablets zentral: Vorgaben durchsetzen, Apps verteilen, ein verlorenes Gerät sperren und **aus der Ferne löschen**.
+Gehen personenbezogene Daten verloren oder gelangen an Unbefugte (**Datenpanne**), muss der Betrieb das in der Regel **binnen 72 Stunden** der Aufsichtsbehörde melden (Art. 33 DSGVO).
 Typischer Fehler: als Folge nur „unsicher“ schreiben. Sag, **was** dann passiert.
 
 ### K4 – Telearbeit: zu jedem Bereich eine Maßnahme (Stufe 2 Verstehen)

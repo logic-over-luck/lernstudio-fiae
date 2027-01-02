@@ -139,4 +139,33 @@ Vorlage für PB1, PB2 und WiSo.
 - Zurück als Satz: `switch`, UND vor ODER, maschinelles Lernen, Gliederung des Projektstrukturplans, Auftragsbestätigung
 - Diese Änderungen stehen nur in `inhalt/` und in den Übungen, nicht in den Quelltexten unter `themen/`
 
+**Nachtrag vom 01.01.2027: Lücken aus einer unabhängigen Prüfung geschlossen**
+
+- Geprüft wurde der Stoff Punkt für Punkt gegen den Katalog, gegen alle elf Prüfungen, gegen den Rahmenlehrplan (Lernfelder 1 bis 6) und
+  gegen alle 446 Einträge im Nachschlagewerk. Die alten Prüfungen deckt der Stoff ab. In den sechs Prüfungen 2024F bis 2026H waren aber
+  je 8 bis 19 Punkte neu: vorher nie gefragt und im Katalog nicht ausdrücklich genannt. Darauf bereitet nur Stoff vor, der zu einem Punkt
+  in Katalog oder Rahmenlehrplan gehört und bisher noch nicht dran war
+- Neu als eigene Aussage (19, mit 39 Karten): Python-Schleifen (`AP1-11-1-1-K9`), größten Wert suchen (`AP1-11-1-2-K9`), EPK und BPMN
+  lesen (`AP1-11-2-3-K6`), Fälligkeits- und Annuitätendarlehen (`AP1-12-1-2-K8`), Zinsen für Tage und Monate (`AP1-12-1-2-K9`),
+  Verkaufspreis mit Zuschlägen (`AP1-12-2-1-K11`), CSV, XML und JSON (`AP1-12-3-1-K7`), Tonaufnahme (`AP1-12-3-2-K9`), Ports
+  (`AP1-14-1-1-K7`), TCP und UDP (`AP1-14-1-1-K8`), gleich große Teilnetze (`AP1-14-2-1-K8`), Unique Local und Multicast
+  (`AP1-14-2-2-K9`), DHCP-Ablauf (`AP1-14-2-3-K7`), rückwärts planen (`AP1-15-2-2-K7`), CE, GS und IP-Schutzart (`AP1-17-2-2-K10`),
+  verärgerten Kunden beruhigen (`AP1-18-1-2-K8`), Fragearten (`AP1-18-1-2-K9`), stufenweise Einführung und Pilotbetrieb
+  (`AP1-18-2-1-K7`), englische Fachwörter aus Handbuch und Datenblatt (`AP1-19-1-3-K5`)
+- „Größter Wert“ und „Verkaufspreis mit Zuschlägen“ waren am 28.12.2026 gestrichen worden. Sie sind mit neuen Nummern zurück (K9 und K11),
+  die alten Nummern stehen in `umleitung`. Ihre Übungen c2-16, c2-17, r3-15, r3-16 und r3-17 sind wieder da, ebenso die Aufgaben 1c und 4d
+  der Probeprüfung `ap1-03` in der Fassung davor
+- Neu als Satz: 89 Sätze in 85 Aussagen, jeder zu einem Punkt, den Katalog oder Rahmenlehrplan nennen. Bei zwölf Themen nennt das Ziel
+  jetzt auch das neue Können
+- Berichtigt: `AP1-11-2-3-K5` (EPK und BPMN: „erkennen reicht“ gestrichen), `AP1-17-3-2-K3` (TCO), `AP1-13-3-3-K7` (72 Stunden), die
+  Herkunft von `AP1-13-2-2-K3` und `AP1-14-2-1-K7`
+- Neue Herkunft `lehrplan:LFn`: Der Rahmenlehrplan nennt den Punkt für das erste Ausbildungsjahr. Die App zeigt „Rahmenlehrplan, Lernfeld n“
+- Nachschlagewerk: 14 Einträge sind wieder Stoff und entfallen, bei 6 ist der Grund angepasst. Es bleiben 432
+- 20 neue feste Aufgaben, jede neue Aussage hat mindestens eine. Die Tests `subnetz` und `zahlen` führen die neuen Aussagen als „ohne
+  Lektion“ und „nicht im Trainer“, weil feste Aufgaben sie üben. Die Spickzettel der Trainer haben je eine Merkzeile dazu
+- Vor der Prüfung noch einmal nachsehen: Die Pflicht zum Datenschutzbeauftragten ab 20 Personen (§ 38 BDSG, `AP1-13-1-1-K8`) soll
+  gestrichen werden, Stand Anfang 2027 gilt sie noch
+- „Entweder oder“ gilt weiter: Alles davon ist Lernstoff, einen Zusatzteil gibt es nicht. Was eine Vermutung ist, sagt die Herkunft
+- Diese Änderungen stehen nur in `inhalt/` und in den Übungen, nicht in den Quelltexten unter `themen/`
+
 Die Aufträge und Skripte nennen Pfade der Arbeitsumgebung (`/home/claude/arbeit`).

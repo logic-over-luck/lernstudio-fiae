@@ -62,6 +62,7 @@ Erklärung:
 In 2024H waren zwei Aspekte für 4 Punkte zu beschreiben, beide Seiten zählten.
 Achte beim Kauf auf lange **Nutzungsdauer** und gutes **Recycling**: Lassen sich die Rohstoffe wiederverwerten?
 Oft reicht **Aufrüsten statt neu kaufen**: Mit mehr RAM oder einer SSD hält der PC ein paar Jahre länger durch. Altgeräte gibst du weiter oder bringst sie zur Sammelstelle, vorher die Daten sicher löschen.
+Das **ElektroG** regelt die Rücknahme alter Elektrogeräte: Sie gehören nicht in den Hausmüll, Händler und Sammelstellen nehmen sie zurück. **Refurbished** heißt: gebraucht, geprüft, aufbereitet und wieder verkauft. In der EU ist **USB-C** als Ladeanschluss Pflicht (für Handys und Tablets seit Ende 2024, für Notebooks seit 2026).
 Typischer Fehler: „Das neue Gerät ist umweltfreundlicher.“ Es fehlt, wodurch.
 
 ### K3 – 80 PLUS und EU-Energielabel (Stufe 2 Verstehen)
@@ -72,6 +73,7 @@ Ein **Gütesiegel** zeigt auf einen Blick: Dieses Gerät erfüllt festgelegte An
 - **80 PLUS** gibt es für **Netzteile**. Sie haben bei 20, 50 und 100 % Auslastung mindestens 80 % **Wirkungsgrad**: So viel von der Leistung aus der Steckdose kommt beim PC an, der Rest wird Wärme. Stufen wie Bronze, Silber und Gold stehen für noch mehr. Bei sehr kleiner Last kann es weniger sein, in 2021H waren es bei 60 W nur 76 %.
 - Das **EU-Energielabel** ist Pflicht, z. B. für Monitore, Smartphones und Tablets. Auch schlechte Geräte tragen es, erst die Klasse sagt etwas aus: **A** ist die beste, **G** die schlechteste. Für PCs und Notebooks gibt es noch keins (Stand Ende 2026).
 - **Blauer Engel** und **TCO Certified** prüfen mehr als den Strom, z. B. auch Schadstoffe.
+Nicht verwechseln: In Aufgaben zu Kosten steht TCO für „Total Cost of Ownership“, die Gesamtkosten eines Geräts über seine ganze Nutzungsdauer. Mit dem Siegel hat das nichts zu tun.
 In 2021H verglich man zwei PCs: einer ohne Zertifikat, einer mit 80 Plus Gold. Der zweite zog weniger Leistung aus dem Netz.
 Typischer Fehler: nur auf die Klasse schauen. Sie sagt, wie sparsam ein Gerät **für seine Größe** ist. Für die Stromkosten zählen die **Watt**.
 

@@ -110,6 +110,8 @@ Erklärung:
 - Ziel für Hackerangriffe
 In 2022F waren „zwei Vor- und Nachteile“ zu nennen, also **je zwei** (4 Punkte). Stichworte genügen, andere passende zählen auch.
 **Vorgabe im Text?** „Nur on-premise“ schließt jedes reine Cloud-Angebot aus, auch das mit den meisten Punkten (2024F). Schreib hin, wen du wählst **und** warum das andere ausscheidet.
+Verarbeitet ein Dienstleister personenbezogene Daten für den Betrieb (Cloud, Fernwartung), braucht es einen **Vertrag zur Auftragsverarbeitung** (Art. 28 DSGVO).
+**Public Cloud:** für viele Kunden über das Internet. **Private Cloud:** nur für einen Betrieb. **Hybrid Cloud:** beides zusammen.
 Typischer Fehler: „Die Cloud ist billiger.“ Sicher ist nur, dass am Anfang weniger zu kaufen ist. Dafür zahlt man laufend.
 
 ### K6 – Wozu man virtuelle Maschinen einsetzt (Stufe 2 Verstehen)
@@ -123,6 +125,7 @@ Eine **virtuelle Maschine (VM)** ist ein Rechner, den eine Software nachbildet. 
 - **Server besser auslasten:** Mailserver und Datenbankserver laufen getrennt auf **einem** Gerät. Stürzt eine VM ab, laufen die anderen weiter.
 Fällt der echte Rechner aus, stehen auch alle VMs darauf still.
 Nicht verwechseln: Die virtuelle Maschine von Java führt nur den Zwischencode eines Programms aus. Sie ist kein ganzer Rechner mit Betriebssystem.
+Ein **Snapshot** hält den Zustand einer virtuellen Maschine fest, damit man nach einem missglückten Update zurückkann. Er liegt auf demselben Speicher und ersetzt keine Datensicherung.
 Typischer Fehler: „Eine VM braucht keine Hardware.“ Sie teilt sich die Hardware des echten Rechners.
 
 ### K7 – SaaS, DaaS und virtueller Desktop (Stufe 2 Verstehen)
@@ -135,6 +138,7 @@ Beides läuft beim Anbieter, also **nicht on-premises**. Das brauchte man in 202
 Ein **virtueller Desktop** ist ein Arbeitsplatz, der auf einem **Server** läuft, meist in einer virtuellen Maschine. Das eigene Gerät zeigt nur das Bild und schickt Eingaben von Tastatur und Maus zurück. Der Server steht **in der Cloud** (DaaS) oder **lokal** im eigenen Haus.
 - **Passt gut** bei wechselnden Plätzen und im Homeoffice: überall derselbe Arbeitsplatz, ein einfaches Gerät (**Thin Client**) genügt, Updates werden zentral eingespielt, die Daten bleiben auf dem Server.
 - **Passt schlecht** bei wackeliger Verbindung, denn ohne Netz geht nichts. Auch Videoschnitt ist oft ungünstig, weil viele Bilddaten durchs Netz müssen.
+**IaaS** (Infrastructure as a Service): Der Anbieter stellt Rechner, Speicher und Netz, den Rest richtet der Kunde ein. **PaaS** (Platform as a Service): dazu Betriebssystem und Werkzeuge, der Kunde bringt nur sein Programm mit.
 Typischer Fehler: an die mehreren Arbeitsflächen in Windows denken. Sie heißen auch „virtuelle Desktops“, laufen aber auf dem eigenen PC.
 
 ### K8 – Das passende Kommunikationssystem (Stufe 2 Verstehen)

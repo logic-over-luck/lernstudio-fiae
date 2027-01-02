@@ -47,6 +47,7 @@ Frag bei jedem Vorfall: **Was ist mit den Daten passiert?**
 Kurz: gesehen → Vertraulichkeit, verändert → Integrität, weg → Verfügbarkeit.
 In 2023H ging es um eine verschlüsselte SSD. Vertraulichkeit hieß dort: Nur berechtigte Personen können die Daten einsehen. Integrität hieß: Eine Veränderung der Daten kann bemerkt werden.
 Ein Vorfall kann zwei Ziele verletzen. Sperrt ein Schadprogramm deine Dateien, ist es die Verfügbarkeit. Kopiert es sie auch, dazu die Vertraulichkeit.
+Weitere Schutzziele: **Authentizität** (die Nachricht stammt wirklich vom angegebenen Absender) und **Verbindlichkeit** (der Absender kann später nicht abstreiten, sie geschickt zu haben).
 Typischer Fehler: „Integrität heißt, dass man die Daten gar nicht ändern kann.“ Berechtigte dürfen das. Unbefugte und versehentliche Änderungen sollen nicht vorkommen oder wenigstens auffallen.
 
 ### K2 – Maßnahme einem Schutzziel zuordnen (Stufe 4 Beurteilen)
@@ -109,6 +110,7 @@ Beispiel: Auf einem Server laufen zwei Programme.
 - Terminplan: Vertraulichkeit normal, Verfügbarkeit hoch
 Der Server bekommt bei beiden Zielen **hoch**. Steht er im Serverraum, gilt das auch für den Raum.
 In den Prüfungen ging es bisher nur um Anwendungen. Der Katalog nennt aber alle vier Arten.
+Eine **Bedrohung** (z. B. Schadsoftware) wird erst durch eine **Schwachstelle** (z. B. ein fehlendes Update) zur **Gefährdung**.
 Typischer Fehler: einen Durchschnitt bilden oder nur einen Gesamtwert angeben. Jedes Schutzziel hat seinen eigenen Wert.
 
 ### K6 – BSI, IT-Grundschutz-Kompendium und Baustein (Stufe 2 Verstehen)
@@ -123,6 +125,7 @@ Andere richtige Aufgaben zählen auch, z. B. vor Sicherheitslücken warnen.
 Das **IT-Grundschutz-Kompendium** ist eine Sammlung des BSI mit typischen Gefährdungen und den Anforderungen, die davor schützen. So muss kein Betrieb bei null anfangen.
 Ein **Baustein** ist ein Kapitel daraus. Er enthält Gefährdungen und Anforderungen zu **einem** Gegenstand oder Thema, z. B. „Laptops“ oder „Büroarbeitsplatz“.
 So arbeitest du damit: Bestand erfassen, Schutzbedarf feststellen, passende Bausteine zuordnen (**Modellierung**), prüfen, was fehlt, und das umsetzen. Für ein Notebook im Außendienst passen „Laptops“, „Mobiler Arbeitsplatz“ und der Baustein für sein Betriebssystem.
+Beim BSI heißen die Schritte: **Strukturanalyse** (Bestand erfassen), **Schutzbedarfsfeststellung**, **Modellierung**, **IT-Grundschutz-Check** (Soll-Ist-Vergleich) und bei hohem Schutzbedarf **Risikoanalyse**. Jeder Baustein nennt **Basis-Anforderungen** (MUSS), **Standard-Anforderungen** (SOLLTE) und Anforderungen bei erhöhtem Schutzbedarf.
 Typischer Fehler: nur aus dem Text der Aufgabe abschreiben. In 2023F stand dort ein Beispiel zu Windows, gefragt waren **allgemeine** Aufgaben.
 
 ### K7 – ISMS erklären und unterstützen (Stufe 2 Verstehen)
@@ -138,6 +141,7 @@ Erklärung:
 Beispiel: Ein Betrieb legt fest, dass Bildschirme gesperrt werden, und schult alle. Nach drei Monaten zeigt ein Rundgang: Jeder vierte PC ist offen. Also kommt eine automatische Sperre dazu.
 Du unterstützt ein ISMS, wenn du die Regeln einhältst, Vorfälle und Verdacht sofort meldest, an Schulungen teilnimmst und auf Schwachstellen hinweist.
 Das Stichwort steht im Katalog, eine Aufgabe dazu gab es noch nicht.
+Die **Sicherheitsleitlinie** ist das Grundsatzpapier der Geschäftsleitung: Sie legt Ziele und Verantwortung für die Informationssicherheit fest. Einzelne **Richtlinien**, z. B. die Passwort-Richtlinie, regeln danach die Einzelheiten.
 Typischer Fehler: ein ISMS für ein Programm halten, das man installiert.
 
 ### K8 – IT-Sicherheits- und Datenschutzbeauftragter (Stufe 4 Beurteilen)
@@ -152,6 +156,7 @@ Prüffrage:
 Werden bei einem Angriff Kundendaten gestohlen, sind beide gefragt: der eine wegen des Systems, der andere wegen der Betroffenen.
 Beide beraten und überwachen. **Entscheiden und verantworten muss die Geschäftsleitung.**
 Die IT-Leitung soll nicht zugleich Datenschutzbeauftragte sein: Sie müsste sonst ihre eigene Arbeit kontrollieren (**Interessenkonflikt**).
+Einen **Datenschutzbeauftragten** muss ein Betrieb benennen, wenn in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind (§ 38 BDSG). Geplant ist, diese Pflicht zu streichen (Stand Anfang 2027). Bis das Gesetz geändert ist, gilt die Zahl 20.
 Typischer Fehler: „Beide kümmern sich um Sicherheit.“ Nenn den Unterschied: alle Informationen und Systeme gegen Daten über Personen.
 
 ## Lehrnotiz: Schutzziele, Schutzbedarf und IT-Grundschutz

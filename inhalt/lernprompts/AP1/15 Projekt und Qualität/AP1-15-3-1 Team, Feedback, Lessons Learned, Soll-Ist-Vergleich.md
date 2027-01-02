@@ -92,6 +92,7 @@ Beispiel: geplant 50 Stunden, gebraucht 54. Das sind 4 Stunden mehr, 4 ÷ 50 × 
 Kommt ein Minus heraus, war es weniger als geplant. Auch das prüfst du: Vielleicht war der Plan zu großzügig.
 **Nachfolgeauftrag:** eine **neue** Leistung, die der Kunde jetzt zusätzlich braucht, z. B. Wartungsvertrag, Schulung, Erweiterung oder Ersatz alter Geräte. Einen eigenen Fehler zu beheben ist keiner.
 Soll-Ist-Vergleich, Abweichungsanalyse und Nachfolgeaufträge stehen im Katalog, eine eigene Aufgabe dazu gab es noch nicht. Nach Ursachen zu suchen half aber in 2026H: Für zwei Reaktionen auf einen verpassten Meilenstein gab es 4 Punkte, und die Lösung (nicht amtlich) nennt zuerst die Ursachenanalyse.
+**Cross-Selling:** dem Kunden etwas Ergänzendes anbieten (zum Notebook die Dockingstation). **Upselling:** etwas Höherwertiges anbieten (das größere Servicepaket).
 Typischer Fehler: durch das Ist teilen. Maßstab ist immer der Plan.
 
 ## Lehrnotiz: Team, Feedback, Lessons Learned, Soll-Ist-Vergleich

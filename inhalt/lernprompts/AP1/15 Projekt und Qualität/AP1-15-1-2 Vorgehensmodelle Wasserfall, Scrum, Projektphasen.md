@@ -51,6 +51,7 @@ Diese sieben Schritte waren in 2022H vorgegeben:
 Der erste war schon ausgefüllt, zu den anderen sechs gehörte je ein Inhalt in Stichpunkten, 6 Punkte. Schreib eine **Tätigkeit** und nicht den Namen des Schritts mit anderen Worten.
 Beispiel, eine Bücherei führt die Ausleihe am Automaten ein: Ist = Wartezeit an der Theke messen. Soll = festlegen, dass Gäste selbst ausleihen. Prüfen = Wartezeit nach drei Monaten noch einmal messen.
 Bücher teilen oft anders ein, z. B. Initialisierung, Definition, Planung, Durchführung (Steuerung) und Abschluss. Es gilt die Einteilung in der Aufgabe.
+Das **Kick-off-Meeting** ist die Startsitzung: Alle Beteiligten erfahren Ziel, Rollen und Zeitplan.
 Typischer Fehler: Ist und Soll vertauschen. Ist = heute, Soll = künftig.
 
 ### K2 – Wasserfallmodell mit Vorteil und Nachteil (Stufe 2 Verstehen)
@@ -98,6 +99,7 @@ Beispiele:
 So begründest du: Angabe aus dem Fall + Eigenschaft des Modells. „Der Kunde kennt seine Anforderungen noch nicht genau. In Scrum kann er sie nach jedem Sprint ändern.“
 Auch Scrum hat Nachteile: Der Gesamtpreis ist anfangs schwer zu nennen, und die Abstimmung kostet Zeit.
 Der Katalog nennt beide Modelle, wählen musste man in den elf Prüfungen noch nicht.
+Zwei weitere Vorgehensmodelle: Das **V-Modell** ordnet jeder Entwurfsphase eine Testphase zu. **Kanban** zeigt alle Aufgaben auf einer Tafel (zu tun, in Arbeit, fertig) und begrenzt, wie viel gleichzeitig in Arbeit ist.
 Typischer Fehler: „Scrum ist moderner“ als Begründung. Das hat nichts mit dem Fall zu tun.
 
 ## Lehrnotiz: Vorgehensmodelle: Wasserfall, Scrum, Projektphasen

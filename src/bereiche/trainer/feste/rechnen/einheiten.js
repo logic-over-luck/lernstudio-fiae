@@ -241,4 +241,36 @@ export default [
       return { a, n, w: 2 ** n, m: 256 - 2 ** (n - 1), u: String([192, 248, 200, 252].find((x) => !maske(x))) };
     },
   },
+  {
+    id: 'r6-11',
+    art: 'fragen',
+    raum: ['AP1'],
+    sp: SP,
+    k: ['K6', 'K7'],
+    titel: 'Drei Dateien vom Kunden',
+    text: 'Ein Kunde schickt seine Daten in drei Dateien. Die Tabelle zeigt je einen Ausschnitt. Erkenne das Format und beantworte die Fragen.',
+    tabelle: {
+      kopf: ['Datei', 'Ausschnitt'],
+      zeilen: [
+        ['A', '{"kunde": 4711, "ort": "Kiel", "offen": [120.5, 38]}'],
+        ['B', 'Zeile 1: Kunde;Ort;Offen · Zeile 2: 4711;Kiel;158.50'],
+        ['C', '<kunde nr="4711"><ort>Kiel</ort></kunde>'],
+      ],
+    },
+    felder: [
+      wahl('a', 'Format von Datei A', ['CSV', 'JSON', 'XML'], 'JSON'),
+      wahl('b', 'Format von Datei B', ['CSV', 'JSON', 'XML'], 'CSV'),
+      wahl('c', 'Format von Datei C', ['CSV', 'JSON', 'XML'], 'XML'),
+      wahl('d', 'Ein Lager will seine Artikelliste als einfache Tabelle in eine Tabellenkalkulation übernehmen. Welches Format passt am besten?', ['CSV', 'JSON', 'XML'], 'CSV'),
+      wahl('e', 'Eine Bestellung mit mehreren Positionen soll in **einer** Datei stehen, jede Position mit Artikel und Menge. Welches Format kann solche verschachtelten Daten nicht abbilden?', ['CSV', 'JSON', 'XML'], 'CSV'),
+      wahl('f', 'Womit lassen sich alle drei Dateien öffnen und lesen?', ['nur mit einer Datenbank', 'mit jedem Texteditor', 'nur mit einem Browser', 'nur mit dem Programm, das sie erzeugt hat'], 'mit jedem Texteditor'),
+    ],
+    loesung: [
+      'A: geschweifte Klammern mit Paaren aus Name und Wert, eine Liste in eckigen Klammern: **JSON**.',
+      'B: eine Zeile mit Spaltennamen, darunter Werte, getrennt durch Semikolon: **CSV**.',
+      'C: Werte zwischen öffnendem und schließendem Tag: **XML**.',
+      'Eine flache Tabelle ist genau das, was **CSV** kann. Verschachtelte Daten wie eine Bestellung mit mehreren Positionen kann CSV nicht abbilden, JSON und XML schon.',
+      'Alle drei sind **Textdateien**. Jeder Texteditor zeigt sie lesbar an.',
+    ],
+  },
 ];

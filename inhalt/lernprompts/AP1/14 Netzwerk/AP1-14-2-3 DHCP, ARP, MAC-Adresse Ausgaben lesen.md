@@ -109,6 +109,7 @@ Beispiel:
 - **Anderes Gerät:** 192.168.30.1 mit b8-6a-97-2e-04-5d.
 **Der Typ:** „dynamisch“ heißt, der PC hat das Paar per ARP gelernt. „statisch“ heißt: nicht per ARP gelernt. Die Zeilen für Broadcast und Gruppen legt Windows selbst an, andere kann man von Hand eintragen. `ff-ff-ff-ff-ff-ff` ist die Broadcast-Adresse. Sie meint alle Geräte im Netz, kein einzelnes.
 **Linux:** `ip a` zeigt den eigenen Rechner. Hinter `link/ether` steht die MAC-Adresse, hinter `inet` die IPv4-Adresse. Der Abschnitt `lo` ist nur für den Rechner intern.
+**Unicast** geht an genau ein Gerät, **Multicast** an eine Gruppe, **Broadcast** an alle im Netz. IPv6 kennt kein ARP, dort findet **NDP** (Neighbor Discovery Protocol) die MAC-Adresse.
 Typischer Fehler: die MAC-Adresse aus `arp -a` dem eigenen PC geben.
 
 ### K6 – Befehle für MAC-Adresse und neue IP-Adresse (Stufe 1 Wiedergeben)
@@ -125,6 +126,20 @@ Erklärung:
 In 2024H waren ein Befehl für die MAC-Adresse und ein Beispiel für eine MAC-Adresse verlangt. Die Lösung nennt `ipconfig /all`, `ifconfig` und `getmac /v`, einer genügt.
 Typischer Fehler: nur `ipconfig` schreiben. Ohne `/all` zeigt der Befehl keine MAC-Adresse.
 
+### K7 – DHCP-Ablauf in vier Schritten (Stufe 2 Verstehen)
+Du kannst die vier Schritte beschreiben, mit denen ein Gerät seine Adresse vom DHCP-Server bekommt.
+
+Erklärung:
+Ein neues Gerät kennt weder seine Adresse noch den DHCP-Server. Deshalb **ruft es ins ganze Netz**. Dann folgen vier Nachrichten. Ihre Anfangsbuchstaben ergeben **DORA**:
+1. **Discover** (suchen): Das Gerät fragt per Broadcast: „Gibt es hier einen DHCP-Server?“
+2. **Offer** (anbieten): Der Server bietet eine freie Adresse an.
+3. **Request** (anfordern): Das Gerät sagt: „Diese Adresse möchte ich.“
+4. **Acknowledge** (bestätigen): Der Server bestätigt und schickt Maske, Gateway und DNS-Server mit.
+Die Adresse ist nur geliehen, für die **Lease-Zeit**. Nach der Hälfte dieser Zeit bittet das Gerät um Verlängerung.
+Daraus folgt zweierlei. Bekommt das Gerät auf sein Discover **keine Antwort**, gibt es sich selbst eine Adresse aus 169.254.x.x. Und weil ein Broadcast nicht über den Router geht, braucht jedes Netz einen eigenen DHCP-Server oder einen Router, der die Anfrage weiterreicht.
+Gefragt war der Ablauf in den elf Prüfungen noch nicht.
+Typischer Fehler: Offer und Request vertauschen. Erst bietet der Server an, dann fordert das Gerät an.
+
 ## Lehrnotiz: DHCP, ARP, MAC-Adresse: Ausgaben lesen
 
 **Hinweis aus dem Lernplan:** Handys, Tablets und Notebooks melden sich im WLAN heute oft mit einer zufälligen MAC-Adresse an. In der Prüfung gilt trotzdem die Antwort „vom Hersteller der Netzwerkkarte fest vergeben“.
@@ -133,9 +148,10 @@ Typischer Fehler: nur `ipconfig` schreiben. Ohne `/all` zeigt der Befehl keine M
 - Woher kommt welche Adresse: K1, K2, K3 – K3 so lange üben, bis alle drei Teile der Begründung ohne Hilfe kommen
 - Danach ist eine Pause möglich
 - ARP und das Lesen der Ausgaben: K4, K5 – zusammen an einem Paar aus `ipconfig /all` und `arp -a` mit eigenen Werten
+- Ablauf am DHCP-Server: K7, passt direkt hinter K3
 - Befehle: K6, zum Schluss
 
-**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 18 Punkte: 2022F (K1 mit 2, K2 mit 1 Punkt), 2024F (K2 mit 2, K4 mit 3, K5 mit 4 Punkten), 2024H (K3 mit 2, K6 zusammen mit K1 mit 4 Punkten).
+**Schon geprüft:** In 3 von 11 Prüfungen, zusammen 18 Punkte: 2022F (K1 mit 2, K2 mit 1 Punkt), 2024F (K2 mit 2, K4 mit 3, K5 mit 4 Punkten), 2024H (K3 mit 2, K6 zusammen mit K1 mit 4 Punkten). K7 (die vier DHCP-Nachrichten) kam noch nicht vor.
 
 **Kerngedanken:**
 - Zwei Adressen, zwei Aufgaben: Die MAC-Adresse gehört zur Netzwerkkarte und gilt für die Zustellung im eigenen Netz. Die IP-Adresse gehört zum Platz im Netz und kann wechseln.
@@ -146,6 +162,7 @@ Typischer Fehler: nur `ipconfig` schreiben. Ohne `/all` zeigt der Befehl keine M
 - Zufällige MAC-Adressen im WLAN sind Praxis, keine Prüfungsantwort. Nur erwähnen, wenn ich danach frage.
 - Hexadezimalzahlen umrechnen braucht man hier nicht. Es genügt: Ziffern 0 bis 9 und A bis F, eine Ziffer sind 4 Bit.
 - IPv6-Adressen (`fe80`) sind ein eigenes Thema, ebenso `ping`, `tracert`, `nslookup` und die Fehlersuche Schritt für Schritt.
+- K7: Discover und Request schickt das Gerät, Offer und Acknowledge der Server. Ohne Antwort auf das Discover folgt die Adresse aus 169.254.x.x (K3).
 
 **So fragt die IHK:**
 - 2022F, 2 Punkte, „beschreiben“, drei Zeilen: Ausgabe zur Netzwerkkonfiguration eines Notebooks im WLAN mit den Zeilen Beschreibung, Physische Adresse, DHCP aktiviert, Autokonfiguration und fe80-Adresse. Eine IPv4-Adresse fehlt. Gefragt ist die Herkunft der Physischen Adresse. Lösung in einem Satz: der Netzwerkkarte vom Hersteller fest zugeordnete MAC-Adresse.
@@ -155,6 +172,7 @@ Typischer Fehler: nur `ipconfig` schreiben. Ohne `/all` zeigt der Befehl keine M
 - 2024F, 4 Punkte, „zuordnen“: Skizze mit eigenem PC und weiterem PC, je ein leeres Feld für IP-Adresse und Physische Adresse. Die Werte stehen in den beiden Ausgaben. Der weitere PC hatte die Adresse mit .1 am Ende, die man sonst beim Router erwartet. Das ist für die Lösung egal.
 - 2024H, 2 Punkte, „begründen“, vier Zeilen: Ein PC soll fest eingerichtet werden, zeigt aber zuerst eine Adresse aus 169.254.x.x. Die Lösung hat drei Sätze: dynamisch vorkonfiguriert, DHCP-Server noch nicht erreichbar, Adresse selbst vergeben.
 - 2024H, 4 Punkte, „angeben“ und „nennen“: ein Konsolenbefehl, um die MAC-Adresse zu ermitteln, und ein Beispiel für eine MAC-Adresse in hexadezimaler Schreibweise. Lösung: `ipconfig /all`, `ifconfig` oder `getmac /v` und sechs Paare mit Bindestrich.
+- K7 hat keine echte Aufgabe. Denkbar: die vier Nachrichten in die richtige Reihenfolge bringen und je den Absender nennen.
 
 **Fallen:**
 - Bei 169.254.x.x nur „kein DHCP-Server“ schreiben und „auf DHCP eingestellt“ oder „selbst vergeben“ weglassen.
@@ -164,6 +182,7 @@ Typischer Fehler: nur `ipconfig` schreiben. Ohne `/all` zeigt der Befehl keine M
 - In der Skizze die MAC-Adresse aus `arp -a` beim eigenen PC eintragen.
 - Bei der MAC-Adresse nur vier Paare schreiben, weil man an die vier Blöcke der IPv4-Adresse denkt.
 - `ipconfig` ohne `/all` angeben.
+- Offer und Request vertauscht.
 
 **Antwort bewerten:**
 - Bei K3 die drei Teile einzeln abhaken und den fehlenden nachfragen.

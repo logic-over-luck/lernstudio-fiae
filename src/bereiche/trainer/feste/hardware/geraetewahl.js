@@ -459,4 +459,47 @@ export default [
       '**Tablet:** Das Fachprogramm gibt es nur für Windows. Das ist der Aspekt **Software**. Dazu kommen Ergonomie, Anschlüsse und Leistung.',
     ],
   },
+  {
+    id: 'h3-12',
+    art: 'fragen',
+    raum: RAUM,
+    sp: SP,
+    k: ['K10'],
+    titel: 'Tablet für die Werkstatthalle',
+    text: 'Eine Kfz-Werkstatt sucht ein Tablet für die Fahrzeugannahme in der Halle. Dort gibt es Staub, und beim Reinigen spritzt Wasser. Drei Geräte stehen zur Wahl.',
+    tabelle: {
+      kopf: ['Gerät', 'Schutzart', 'Kennzeichen', 'Preis'],
+      zeilen: [
+        ['A', 'IP20', 'CE', '390 €'],
+        ['B', 'IP54', 'CE und GS', '540 €'],
+        ['C', 'IP67', 'CE', '980 €'],
+      ],
+    },
+    felder: [
+      { id: 'a', label: 'Wofür steht die erste Ziffer der Schutzart?', optionen: ['Schutz gegen Wasser', 'Schutz gegen Fremdkörper und Staub', 'Schutz gegen Stöße', 'Schutz gegen Überspannung'], erwartet: 'Schutz gegen Fremdkörper und Staub' },
+      { id: 'b', label: 'Welches Gerät ist gar nicht gegen Wasser geschützt?', optionen: ['A', 'B', 'C'], erwartet: 'A' },
+      { id: 'c', label: 'Welche Geräte halten Spritzwasser aus?', optionen: ['nur A', 'nur B', 'nur C', 'B und C'], erwartet: 'B und C' },
+      { id: 'd', label: 'Welches Gerät ist das günstigste, das für die Halle genügt?', optionen: ['A', 'B', 'C'], erwartet: 'B' },
+      {
+        id: 'e',
+        label: 'Was sagt das CE-Zeichen aus, das alle drei tragen?',
+        optionen: ['Eine unabhängige Stelle hat das Gerät geprüft.', 'Der Hersteller erklärt, dass das Gerät die Vorschriften der EU erfüllt.', 'Das Gerät braucht besonders wenig Strom.', 'Das Gerät wurde in der EU gebaut.'],
+        erwartet: 'Der Hersteller erklärt, dass das Gerät die Vorschriften der EU erfüllt.',
+      },
+      {
+        id: 'f',
+        label: 'Was sagt das GS-Zeichen auf Gerät B zusätzlich aus?',
+        optionen: ['Eine unabhängige Prüfstelle hat die Sicherheit geprüft.', 'Das Gerät darf in der EU verkauft werden.', 'Das Gerät ist gegen Staub geschützt.', 'Der Hersteller gibt fünf Jahre Garantie.'],
+        erwartet: 'Eine unabhängige Prüfstelle hat die Sicherheit geprüft.',
+      },
+      { id: 'g', label: 'Gerät A und C haben kein GS-Zeichen. Dürfen sie in der EU verkauft werden?', optionen: ['Ja, das GS-Zeichen ist freiwillig.', 'Nein, ohne GS-Zeichen ist der Verkauf verboten.', 'Nur an Betriebe, nicht an Privatleute.'], erwartet: 'Ja, das GS-Zeichen ist freiwillig.' },
+    ],
+    loesung: [
+      'Die **erste Ziffer** steht für Fremdkörper und Staub, die **zweite** für Wasser.',
+      'IP20: zweite Ziffer 0, also **kein Schutz gegen Wasser**. Gerät A fällt für die Halle aus.',
+      'IP54 ist staubgeschützt und hält Spritzwasser aus. IP67 ist staubdicht und übersteht sogar kurzes Untertauchen. Beide halten Spritzwasser aus.',
+      'Für Staub und Spritzwasser genügt **Gerät B**. C kann mehr, kostet aber fast das Doppelte.',
+      '**CE** ist eine Erklärung des Herstellers und Pflicht für den Verkauf in der EU. **GS** ist freiwillig: Eine unabhängige Prüfstelle hat die Sicherheit geprüft.',
+    ],
+  },
 ];

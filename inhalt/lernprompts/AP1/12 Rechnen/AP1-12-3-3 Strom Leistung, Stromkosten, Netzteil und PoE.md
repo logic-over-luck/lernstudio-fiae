@@ -100,6 +100,7 @@ Probe: Das Ergebnis muss **größer** sein als vorher.
 - aufgenommen: 200 W ÷ 0,8 = **250 W**
 Mit diesen 250 W rechnest du die Stromkosten aus.
 In 2021H stand die Formel auf Englisch da: „Efficiency = useful power output / total power input“. Output ist, was herauskommt, Input, was hineingeht.
+Zwei Geräte hintereinander (z. B. USV und Netzteil): Wirkungsgrade malnehmen. 0,95 × 0,90 = 0,855, also 85,5 %.
 Typischer Fehler: mit 0,8 malgenommen statt geteilt.
 
 ### K5 – Netzteil auswählen (Stufe 3 Anwenden)

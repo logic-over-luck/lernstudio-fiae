@@ -49,6 +49,7 @@ Der Urheber bestimmt **grundsätzlich**, wer es kopieren, verändern und weiterg
 Beispiel: Eine Lizenz gilt für 3 Geräte. Auf dem vierten darf man das Programm nicht installieren, denn auch das ist eine Kopie. Man braucht eine weitere Lizenz.
 Schreibt ein Angestellter das Programm bei der Arbeit, darf es in der Regel der **Arbeitgeber** nutzen und verkaufen.
 Der Katalog nennt den Schutz der Urheber, eine eigene Aufgabe gab es noch nicht.
+Bilder und Texte mit einer **Creative-Commons-Lizenz** darfst du nutzen, wenn du die Bedingungen einhältst, z. B. den Urheber nennst (CC BY).
 Typischer Fehler: „Wir haben bezahlt, also gehört uns das Programm.“
 
 ### K2 – EULA, OEM-Lizenz und GNU GPL (Stufe 2 Verstehen)
@@ -72,6 +73,7 @@ Erklärung:
 Das Copyleft sorgt dafür, dass die Freiheiten auch für den nächsten Nutzer gelten.
 Beispiel: Eine Firma baut ein GPL-Programm um. Nutzt sie es nur im eigenen Haus, muss sie nichts veröffentlichen. Verkauft sie es, gilt für die Käufer wieder die GPL, und sie müssen den Quellcode bekommen können. Geld verlangen darf sie.
 In 2026H waren zwei Grundgedanken zu beschreiben (4 Punkte). Die Lösung dazu ist nicht amtlich, sie nennt genau diese zwei.
+Ohne Copyleft sind **freizügige Lizenzen** wie MIT, BSD und Apache: Man darf den Code auch in geschlossene Programme einbauen.
 Typischer Fehler: nur „frei und kostenlos“ schreiben. Kostenlos ist kein Grundgedanke der GPL, und beim Copyleft gehört „**bei Weitergabe** wieder unter der **GPL**“ dazu.
 
 ### K4 – Open Source und proprietär: Vorteile (Stufe 2 Verstehen)
@@ -85,7 +87,9 @@ In 2025F waren je zwei Vorteile zu nennen (4 Punkte). In der Lösung stehen:
 Für Open Source spricht auch: anpassbar, nicht von einem Hersteller abhängig. Schreib bei Preis, Zusammenspiel, Service und Zukunft „oft“ oder „ggf.“, denn das gilt nicht immer. Der offene Quellcode gilt bei Open Source immer.
 **Open Source heißt nicht kostenlos.** „Open“ meint den Quellcode, nicht den Preis. Geld kosten können die Software, Einrichtung, Schulung und Support. Umgekehrt ist ein Gratisprogramm ohne offenen Quellcode kein Open Source.
 Sollst du wählen, nimm den Vorteil, der zum Fall passt.
+**Freeware** kostet nichts, der Quelltext bleibt aber geheim. **Shareware** darf man eine Zeit lang kostenlos testen, dann zahlt man. **Public Domain** (gemeinfrei) hat gar keine Auflagen.
 Typischer Fehler: „sicherer“ ohne Grund. Schreib: Alle können den Quellcode auf Fehler prüfen.
+
 ### K5 – Named User oder Concurrent User (Stufe 3 Anwenden)
 Du kannst Named User und Concurrent User unterscheiden, für einen Fall das passende Modell wählen und die Zahl der Lizenzen angeben.
 
@@ -99,6 +103,7 @@ Beispiel Museum: 30 Leute nutzen das Kassenprogramm, nie mehr als 8 zur selben Z
 Eine **Volumenlizenz** ist **ein** Vertrag für viele Arbeitsplätze, je Platz meist günstiger und leichter zu verwalten.
 Lizenzarten nennt der Katalog, gefragt war dieser Unterschied noch nie.
 Typischer Fehler: bei Concurrent User alle Beschäftigten zählen.
+
 ### K6 – Urheberrecht bleibt, Nutzungsrecht wird vergeben (Stufe 2 Verstehen)
 Du kannst erklären, warum niemand das Urheberrecht an einer Software kaufen kann, und einfaches und ausschließliches Nutzungsrecht unterscheiden.
 

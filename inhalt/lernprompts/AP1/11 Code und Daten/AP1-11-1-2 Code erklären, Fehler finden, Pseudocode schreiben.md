@@ -87,6 +87,7 @@ Erläutere mit Zahlen. Beispiel: A hat 3 Werte, B hat 2, die Schleife läuft bis
 3. **Folge:** Diesen Index gibt es nicht. Das Programm bricht zur Laufzeit ab.
 Diese drei Schritte stehen auch in der nicht amtlichen Lösung zu 2026H. Wer nur schreibt „Die Arrays sind verschieden lang“, sagt nicht, was passiert.
 Ist umgekehrt B länger, bricht nichts ab. Die überzähligen Werte werden nur nie gelesen.
+Gute **Testfälle** decken drei Arten ab: einen Normalfall, die Grenzwerte (z. B. genau 18 bei `>= 18`) und einen Fehlerfall (z. B. Text statt Zahl).
 
 ### K5 – Drei Schleifenarten (Stufe 2 Verstehen)
 Du kannst zählergesteuerte, kopfgesteuerte und fußgesteuerte Schleifen unterscheiden und die passende wählen.
@@ -97,6 +98,7 @@ Zwei Fragen helfen: Steht vorher fest, wie oft? Muss es mindestens einmal laufen
 - **Kopfgesteuert** (`Solange …`, `while`): Die Bedingung wird **vor** jedem Durchlauf geprüft. Ist sie gleich am Anfang falsch, läuft die Schleife **kein einziges Mal**.
 - **Fußgesteuert** (`Wiederhole … solange …`, `do … while`): Die Bedingung wird **nach** jedem Durchlauf geprüft. Die Schleife läuft **mindestens einmal**.
 Beispiel: Eine PIN abfragen ist fußgesteuert, denn einmal fragen musst du immer. Eine Warteschlange abarbeiten ist kopfgesteuert, denn sie kann schon leer sein.
+`REPEAT … UNTIL bedingung` läuft, **bis** die Bedingung wahr ist. Das ist das Gegenteil von „solange“: `UNTIL x > 5` hört auf, sobald x größer als 5 ist.
 Typischer Fehler: Hinter `solange` steht, wann es **weitergeht**, nicht wann Schluss ist.
 
 ### K6 – Kurzen Pseudocode selbst schreiben (Stufe 3 Anwenden)
@@ -139,6 +141,25 @@ Daran siehst du die Regeln:
 - Erhöht wird ganz am Ende der eigenen Schleife, `k` also erst nach der inneren.
 Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 
+### K9 – Größten Wert im Array suchen (Stufe 3 Anwenden)
+Du kannst in Pseudocode den größten oder kleinsten Wert eines Arrays und seine Position suchen.
+
+Erklärung:
+Denk an einen Stapel Zettel mit Zahlen. Du merkst dir die erste. Kommt eine größere, merkst du dir ab jetzt diese. Genauso geht der Pseudocode, `n` ist die Zahl der Werte:
+`max = werte[0]`
+`pos = 0`
+`Für i von 1 bis n - 1`
+`    Wenn werte[i] > max dann`
+`        max = werte[i]`
+`        pos = i`
+`    Ende Wenn`
+`Ende Für`
+`Ausgabe max, pos`
+Die Schleife beginnt bei 1, denn der Wert mit Index 0 ist schon gemerkt. Suchst du den **kleinsten** Wert, wird aus `>` ein `<`.
+Beispiel `[12, 31, 9]`: Gemerkt ist 12, bei Index 1 wird daraus 31, die 9 ändert nichts. Ausgabe: 31 und 1.
+Pseudocode nennt der Katalog, diese Suche kam noch nie dran. Sie ist aber das einfachste Muster für „schreiben Sie einen Ablauf in Pseudocode“.
+Typische Fehler: mit `max = 0` beginnen. Sind alle Werte negativ, kommt 0 heraus, obwohl sie gar nicht vorkommt. Oder `pos = i` vergessen, dann stimmt die Position nicht.
+
 ## Lehrnotiz: Code erklären, Fehler finden, Pseudocode schreiben
 
 **Hinweis aus dem Lernplan:** 2022F-A4-d und 2022H-A4-b waren als Struktogramm zu lösen. Das Struktogramm ist aus dem Katalog gestrichen. Die Logik dahinter ist geblieben, du schreibst sie heute als Pseudocode.
@@ -146,10 +167,10 @@ Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 **Aufteilung:**
 - Code erklären: K1
 - Fehler: K2, K3, K4 – danach ist eine Pause möglich
-- Selbst schreiben: K5, K6, K7
+- Selbst schreiben: K5, K6, K7, K9
 - Zum Schluss ein kurzer Pseudocode zu einem neuen Fall, frei geschrieben
 
-**Schon geprüft:** In 3 von 11 Prüfungen in heutiger Form: 2021H 8 Punkte (K3), 2025H 8 Punkte (K1, K3), 2026H 3 Punkte (K4). Dazu zwei Aufgaben als Struktogramm: 2022F 9 Punkte (K7), 2022H 7 Punkte (K6). Noch nie direkt gefragt: die Fehlerarten (K2) und die Schleifenarten (K5). Beide stehen im Katalog nur als Stichwort.
+**Schon geprüft:** In 3 von 11 Prüfungen in heutiger Form: 2021H 8 Punkte (K3), 2025H 8 Punkte (K1, K3), 2026H 3 Punkte (K4). Dazu zwei Aufgaben als Struktogramm: 2022F 9 Punkte (K7), 2022H 7 Punkte (K6). Noch nie direkt gefragt: die Fehlerarten (K2), die Schleifenarten (K5) und die Suche nach dem größten Wert (K9). Zu K2 und K5 nennt der Katalog nur das Stichwort, zu K9 nur Pseudocode allgemein.
 
 **Kerngedanken:**
 - Erläutern heißt hier: die Wirkung der Zeile im Fall beschreiben. Die Schreibweise zu beschreiben bringt nichts.
@@ -159,6 +180,7 @@ Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 - `Wiederhole … bis …` gibt es auch. Dahinter steht dann, wann Schluss ist, also genau umgekehrt wie bei `solange`.
 - Startwert setzen und Liste holen darf man direkt hintereinander vertauschen, solange beides vor der Schleife steht.
 - Wie man Code durchspielt, gehört zum Thema „Code lesen: Schreibtischtest“.
+- K9: Startwert ist der erste Wert des Arrays, nicht 0. Wert und Position werden immer zusammen ersetzt.
 
 **So fragt die IHK:**
 - 2025H, 3 Punkte, „Erläutern Sie die Zeilen zwei, drei und vier“: englischer Pseudocode mit 5 Zeilen, FOR EACH, IF mit Grenze, PRINT. Je Zeile ein Satz auf drei Schreibzeilen. Die Lösung benennt das Ding aus dem Fall, die Grenze und bei der Ausgabe auch die Bedingung.
@@ -167,6 +189,7 @@ Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 - 2026H, 3 Punkte, „Erläutern Sie, welches Problem entsteht“: Zum Code des Schreibtischtests werden neue Daten übergeben, das zweite Array ist um einen Wert kürzer. Die nicht amtliche Lösung nennt beide Längen mit Indizes, den Durchlauf mit i und den Absturz zur Laufzeit.
 - 2022F, 9 Punkte für 9 Anweisungen: nummerierte Anweisungen in ein leeres Gerüst mit zwei Schleifen ineinander eintragen. Die Einrückung war am Gerüst zu sehen. Beschreibung der Funktionen und Zähler lag bei.
 - 2022H, 7 Punkte: Die ersten drei Zeilen sind vorgegeben, der Rest wird ergänzt. Übergeben wird ein Array, bei dem jeder Index eine feste Bedeutung hat; drei Funktionen sind beschrieben. Werte setzen 1, Schleife mit zwei Bedingungen 2, Start 1, Status neu abfragen 2, Zähler erhöhen 1. Die Reihenfolge in der Schleife ist egal.
+- K9 hat keine echte Aufgabe. Denkbar wie 2022H: ein Array mit Messwerten, gesucht sind größter oder kleinster Wert und seine Position, die ersten Zeilen sind vorgegeben.
 
 **Fallen:**
 - Die Zeile nur ins Deutsche übersetzt, ohne das Ding aus dem Fall zu nennen.
@@ -177,6 +200,7 @@ Prüf es mit zwei Klassen und zwei Schülern: Kommt jeder genau einmal dran?
 - ODER statt UND in der Schleifenbedingung.
 - Zähler nicht erhöht oder Status nicht neu abgefragt.
 - Den Startwert der inneren Schleife vor beide Schleifen gesetzt.
+- Bei der Suche nach dem größten Wert mit `max = 0` begonnen oder die Position nicht mitgeführt.
 
 **Antwort bewerten:**
 - Bei Erläuterungen zählt der Sinn. Die Lösungen zu 2025H sagen ausdrücklich: „Andere Formulierungen sind möglich.“

@@ -47,6 +47,7 @@ Beispiel: Dein Browser ist der Client. Er fragt nach einer Webseite. Der Webserv
 **Was bringt das?** Dateien, Konten und Programme liegen an **einer** Stelle. Alle arbeiten mit demselben Stand, und man pflegt und sichert sie nur einmal. Dafür hängen alle vom Server ab: Fällt er aus, fehlt der Dienst allen.
 **Client und Server sind Rollen, keine Gerätearten.** Gibt eine Kollegin den Drucker an ihrem PC für alle frei, ist ihr PC dafür ein Server. Holt sie ihre E-Mails ab, ist derselbe PC ein Client.
 Als Dauerlösung ist ein normaler PC trotzdem schlecht: Schaltet sie ihn aus, kann keiner mehr drucken. Deshalb nimmt man für wichtige Dienste eigene Geräte, die rund um die Uhr laufen.
+Ohne Server geht es auch: Im **Peer-to-Peer-Netz** sind alle Rechner gleichberechtigt und geben sich gegenseitig Dateien oder Drucker frei. Das passt nur für wenige Geräte.
 Typischer Fehler: „Ein Server ist ein großer Rechner im Schrank.“ Entscheidend ist, dass er einen **Dienst anbietet**.
 
 ### K2 – Server nach ihrem Dienst zuordnen (Stufe 2 Verstehen)

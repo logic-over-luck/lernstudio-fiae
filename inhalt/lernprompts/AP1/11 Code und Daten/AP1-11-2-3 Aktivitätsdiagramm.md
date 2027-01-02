@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: Aktivitätsdiagramm
 
-Ziel: Einen beschriebenen Ablauf mit Entscheidungen und gleichzeitigen Schritten als UML-Aktivitätsdiagramm zeichnen.
+Ziel: Einen beschriebenen Ablauf mit Entscheidungen und gleichzeitigen Schritten als UML-Aktivitätsdiagramm zeichnen und einen Ablauf in EPK oder BPMN lesen.
 
 Das muss ich können:
 
@@ -98,11 +98,26 @@ Beispiel: Während ein Paket gepackt wird, druckt ein zweiter Zweig nur ein Etik
 Du kannst an den Symbolen erkennen, ob ein Ablauf als EPK, in BPMN oder als Aktivitätsdiagramm dargestellt ist.
 
 Erklärung:
-Abläufe kann man auch anders darstellen. Der Katalog zeigt EPK und BPMN nur im Anhang, deshalb reicht es, sie zu **erkennen**. Schau auf die Form, die es nur dort gibt:
+Abläufe kann man auch anders darstellen. Der Katalog zeigt EPK und BPMN im Anhang. Zuerst musst du sie **erkennen**. Schau auf die Form, die es nur dort gibt:
 - **EPK** (ereignisgesteuerte Prozesskette): **Sechsecke**. Darin steht ein Ereignis, also ein Zustand, der eingetreten ist, z. B. „Gerät ist geprüft“. Dazwischen liegen Tätigkeiten in Rechtecken mit runden Ecken. Verzweigt wird an **Kreisen** mit ∧, ∨ oder XOR.
-- **BPMN** (Business Process Modeling Notation): **Rauten mit einem Zeichen darin** (X, Kreis oder Plus). Ereignisse sind Kreise, am Start mit dünnem und am Ende mit dickem Rand. Oft liegt alles in einem Rahmen mit Bahnen, dem **Pool**.
+- **BPMN** (heute „Business Process Model and Notation“, im Katalog noch „Business Process Modeling Notation“): **Rauten mit einem Zeichen darin** (X, Kreis oder Plus). Ereignisse sind Kreise, am Start mit dünnem und am Ende mit dickem Rand. Oft liegt alles in einem Rahmen mit Bahnen, dem **Pool**.
 - **Aktivitätsdiagramm:** gefüllter Startkreis, **leere** Rauten, dicke Balken.
 Typischer Fehler: auf das Rechteck mit runden Ecken schauen. Das gibt es in allen drei.
+
+### K6 – EPK und BPMN lesen: UND, ODER, XOR (Stufe 2 Verstehen)
+Du kannst einen Ablauf in einer EPK oder in BPMN lesen und sagen, welche Wege an einer Verzweigung mit UND, ODER oder XOR laufen.
+
+Erklärung:
+In den elf Prüfungen kamen EPK und BPMN noch nicht vor. Die Vorbemerkung des Katalogs nennt BPMN aber als neuere Methode. Du solltest beide **lesen und ergänzen** können.
+**EPK:** Ereignis (Sechseck) und Funktion (Rechteck mit runden Ecken) **wechseln sich ab**. Ein Ereignis ist ein Zustand: „Bestellung ist eingegangen“. Eine Funktion ist eine Tätigkeit: „Bestellung prüfen“. Die Kette beginnt und endet mit einem Ereignis. Neben einer Funktion kann stehen, wer sie ausführt (Ellipse mit Strich, die Organisationseinheit) und womit (Rechteck, z. B. ein Dokument).
+**Verzweigung:** in der EPK ein Kreis, in BPMN eine Raute, das **Gateway**.
+- **UND** (∧, in BPMN ein Plus): **alle** Wege laufen, gleichzeitig.
+- **XOR** (in BPMN ein X): **genau ein** Weg läuft.
+- **ODER** (∨, in BPMN ein Kreis in der Raute): **einer oder mehrere** Wege laufen.
+Dasselbe Zeichen führt die Wege später wieder zusammen.
+**BPMN dazu:** Der **Pool** ist der Rahmen um einen Beteiligten, z. B. eine Firma. Seine **Lanes** (Bahnen) sind Abteilungen oder Rollen. Ein Brief im Startkreis heißt: Eine Nachricht löst den Ablauf aus. Eine Uhr: ein Zeitpunkt. Durchgezogene Pfeile zeigen die Reihenfolge, gestrichelte eine Nachricht zwischen zwei Pools.
+Beispiel: Hinter „Ware prüfen“ steht XOR mit den Wegen „in Ordnung“ und „beschädigt“. Es läuft nur einer von beiden.
+Typischer Fehler: XOR und ODER gleichsetzen.
 
 ## Lehrnotiz: Aktivitätsdiagramm
 
@@ -110,21 +125,23 @@ Typischer Fehler: auf das Rechteck mit runden Ecken schauen. Das gibt es in alle
 - Zeichen für Schritte und Entscheidungen: K1
 - Gleichzeitiges: K2
 - Einen ganzen Ablauf zeichnen: K3 – danach ist eine Pause möglich
-- Nur lesen und erkennen: K4, K5, beide kurz
+- Nur lesen und erkennen: K4, K5, K6 – K6 an je einem kleinen Ablauf, den du in Worten beschreibst
 
-**Schon geprüft:** In 1 von 11 Prüfungen: 2025H 9 Punkte (K1, K2, K3). K4 und K5 waren noch nie dran. Schwimmbahnen, Ablaufende und Konnektor standen aber in der Notationshilfe von 2025H.
+**Schon geprüft:** In 1 von 11 Prüfungen: 2025H 9 Punkte (K1, K2, K3). K4, K5 und K6 waren noch nie dran. Schwimmbahnen, Ablaufende und Konnektor standen aber in der Notationshilfe von 2025H.
 
 **Kerngedanken:**
 - Raute und Balken gibt es je zweimal, zum Öffnen und zum Schließen. Was eine Entscheidung trennt, führt eine Raute zusammen. Was eine Teilung trennt, führt ein Balken zusammen. Die Notationshilfe zeigt auch Zeichen, die beides zugleich sind. Nötig sind sie nie.
 - Warum die Raute vor einer Aktion mit zwei Zugängen: Zwei Pfeile direkt in eine Aktion bedeuten in UML „auf beide warten“. Es kommt aber nur einer an.
 - Der Unterschied zum Anwendungsfalldiagramm: Dort steht, wer was tun kann. Hier steht, was nacheinander passiert.
 - Das Zeichen `[…]` heißt Bedingung. Die beiden Texte müssen nicht wörtlich Gegenteile sein, aber zusammen alles abdecken.
+- K6: EPK und BPMN muss man lesen und ergänzen, nicht frei zeichnen. Entscheidend ist, wie viele Wege hinter UND, XOR und ODER laufen.
 
 **So fragt die IHK:**
 - 2025H, 9 Punkte, „erstellen“: Ein Geschäftsprozess steht in sieben Stichpunkten. Eine Vorlage mit Startknoten, erster Aktion und einem offenen Pfeil ist vorgegeben, der Rest der Seite ist leer. Eine Notationshilfe mit allen Zeichen liegt bei.
 - Aufbau des Ablaufs: Prüfung 1 mit Entscheidung. Negativ führt zu einer Ablehnung und zum Ende. Positiv führt zu einem Vergleich mit einem Betrag. Ab diesem Betrag folgt Prüfung 2 mit Entscheidung, negativ wieder zur selben Ablehnung. Liegt der Betrag darunter oder ist Prüfung 2 positiv, laufen zwei Aktionen gleichzeitig, danach ist Schluss.
 - Bewertung: Prüfung 1 mit Entscheidung 2, Prüfung 2 mit Entscheidung 2, die beiden gleichzeitigen Aktionen je 1, Parallelisierung 1, Ablehnung 1, Endknoten 1. Der Vergleich mit dem Betrag und die Zusammenführungen sind nicht eigens genannt.
 - Schwimmbahnen, EPK und BPMN waren in keiner Prüfung gefragt.
+- K6 hat keine echte Aufgabe. Beschreib einen kleinen Ablauf in Worten (Formen und Zeichen nennen) und frag, welche Wege laufen und was ein Ereignis, ein Pool oder eine Lane ist.
 
 **Fallen:**
 - „Wird geprüft“ nur als Raute zeichnen, obwohl eine richtige Prüfung gemeint ist. Dann fehlt die Aktion.
@@ -133,6 +150,7 @@ Typischer Fehler: auf das Rechteck mit runden Ecken schauen. Das gibt es in alle
 - Einen Weg enden lassen, ohne dass er zum Endknoten führt, meist den Weg der Ablehnung.
 - Pfeilspitzen weglassen.
 - Bei Schwimmbahnen eine Aktion dem zuordnen, der betroffen ist, statt dem, der sie ausführt.
+- XOR und ODER gleichgesetzt, oder in der EPK zwei Funktionen ohne Ereignis dazwischen gelesen.
 
 **Zeichnung bewerten:**
 - Nimm das Schema von 2025H, auch für eigene Aufgaben mit zwei Prüfungen und einer Teilung.

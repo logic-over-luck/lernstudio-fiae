@@ -766,4 +766,114 @@ export default [
       return { a: boxes, b: opened, c: loose };
     },
   },
+  {
+    id: 'c1-14',
+    art: 'rechnen',
+    raum: ['AP1'],
+    sp: SP,
+    k: ['K2', 'K9'],
+    titel: 'Bonuspunkte im Schwimmverein',
+    text: 'Ein Schwimmverein vergibt nach jedem Wettkampf Bonuspunkte. Das Python-Programm rechnet sie aus den Wertungen der Schwimmer aus. Führe einen Schreibtischtest durch.',
+    code: zeilen(
+      'def bonus(punkte):',
+      '    gesamt = 0',
+      '    for p in punkte:',
+      '        if p >= 90:',
+      '            gesamt = gesamt + 3',
+      '        elif p >= 75:',
+      '            gesamt = gesamt + 1',
+      '        else:',
+      '            gesamt = gesamt - 1',
+      '    return gesamt',
+      '# Hauptprogramm',
+      'werte = [92, 75, 60, 88, 74]',
+      'print(bonus(werte))',
+      'zaehler = 0',
+      'for i in range(2, 11, 3):',
+      '    zaehler = zaehler + i',
+      'print(zaehler)',
+      'print(len(werte))',
+    ),
+    felder: [
+      { id: 'a', label: 'Ausgabe von Zeile 13', typ: 'zahl', erwartet: 3 },
+      { id: 'b', label: 'Wie oft wird Zeile 7 ausgeführt?', typ: 'zahl', erwartet: 2 },
+      { id: 'e', label: 'Welche Werte nimmt `i` in Zeile 15 nacheinander an?', optionen: ['2, 5, 8', '2, 5, 8, 11', '2, 3, 4, 5, 6, 7, 8, 9, 10', '3, 6, 9'], erwartet: '2, 5, 8' },
+      { id: 'c', label: 'Ausgabe von Zeile 17', typ: 'zahl', erwartet: 15 },
+      { id: 'd', label: 'Ausgabe von Zeile 18', typ: 'zahl', erwartet: 5 },
+    ],
+    loesung: [
+      '`for p in punkte` läuft einmal je Wert. Von `if`, `elif` und `else` läuft immer nur **ein** Zweig.',
+      '92 ist mindestens 90: + 3 → 3. 75 ist nicht mindestens 90, aber mindestens 75: + 1 → 4.',
+      '60 passt zu keiner Bedingung: − 1 → 3. 88: + 1 → 4. 74: − 1 → **3**.',
+      'Zeile 7 lief bei 75 und bei 88, also **zweimal**. Die 75 gehört dazu, denn `>=` heißt „mindestens“.',
+      '`range(2, 11, 3)` beginnt bei 2 und geht in Dreierschritten, solange der Wert unter 11 bleibt: **2, 5, 8**. Die Summe ist **15**.',
+      '`len(werte)` ist die Zahl der Elemente: **5**.',
+    ],
+    probe: () => {
+      const werte = [92, 75, 60, 88, 74];
+      let gesamt = 0;
+      let b = 0;
+      for (const p of werte) {
+        if (p >= 90) gesamt += 3;
+        else if (p >= 75) {
+          gesamt += 1;
+          b++;
+        } else gesamt -= 1;
+      }
+      const lauf = [];
+      for (let i = 2; i < 11; i += 3) lauf.push(i);
+      return { a: gesamt, b, c: lauf.reduce((n, x) => n + x, 0), d: werte.length, e: lauf.join(', ') };
+    },
+  },
+
+  {
+    id: 'c1-15',
+    art: 'rechnen',
+    raum: ['AP1'],
+    sp: SP,
+    k: ['K9'],
+    titel: 'Wann wird Papier nachbestellt?',
+    text: 'Ein Lager hat 60 Kartons Druckerpapier. Jeden Tag gehen 11 Kartons weg. Sobald höchstens 20 Kartons da sind, wird nachbestellt. Das Python-Programm zählt die Tage bis dahin. Führe einen Schreibtischtest durch.',
+    code: zeilen(
+      'bestand = 60',
+      'tage = 0',
+      'while bestand > 20:',
+      '    bestand = bestand - 11',
+      '    tage = tage + 1',
+      'print(tage)',
+      'print(bestand)',
+      'teile = []',
+      'for n in range(3):',
+      '    teile.append(n * n)',
+      'print(len(teile))',
+      'print(19 // 4)',
+    ),
+    felder: [
+      { id: 'a', label: 'Ausgabe von Zeile 6', typ: 'zahl', erwartet: 4 },
+      { id: 'b', label: 'Ausgabe von Zeile 7', typ: 'zahl', erwartet: 16 },
+      { id: 'c', label: 'Wie oft wird die Bedingung in Zeile 3 geprüft?', typ: 'zahl', erwartet: 5 },
+      { id: 'd', label: 'Was steht nach Zeile 10 in `teile`?', optionen: ['[0, 1, 4]', '[1, 4, 9]', '[0, 1, 2]', '[0, 1, 4, 9]'], erwartet: '[0, 1, 4]' },
+      { id: 'e', label: 'Ausgabe von Zeile 11', typ: 'zahl', erwartet: 3 },
+      { id: 'f', label: 'Ausgabe von Zeile 12', typ: 'zahl', erwartet: 4 },
+    ],
+    loesung: [
+      'Die `while`-Schleife läuft, solange `bestand` größer als 20 ist: 60 → 49 → 38 → 27 → 16.',
+      'Nach dem vierten Durchlauf ist `bestand` 16. Ausgabe: **4** Tage und **16** Kartons.',
+      'Die Bedingung wird **5-mal** geprüft: viermal ist sie wahr, beim fünften Mal falsch. Erst dieses letzte Prüfen beendet die Schleife.',
+      '`range(3)` liefert 0, 1 und 2. Angehängt wird jeweils `n * n`: **[0, 1, 4]**. Das sind **3** Elemente.',
+      '`19 // 4` teilt ohne Nachkommastellen: **4**. Mit `/` käme 4.75 heraus.',
+    ],
+    probe: () => {
+      let bestand = 60;
+      let tage = 0;
+      let geprueft = 0;
+      while ((geprueft++, bestand > 20)) {
+        bestand -= 11;
+        tage++;
+      }
+      const teile = [];
+      for (let n = 0; n < 3; n++) teile.push(n * n);
+      return { a: tage, b: bestand, c: geprueft, d: `[${teile.join(', ')}]`, e: teile.length, f: Math.floor(19 / 4) };
+    },
+  },
 ];

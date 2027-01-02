@@ -145,15 +145,46 @@ Hast du vorher gerechnet, nimm das Ergebnis mit hinein: „Leasing kostet 440 �
 Typischer Fehler: Vorteile aufzählen, die mit dem Fall nichts zu tun haben.
 Das kam in keiner der elf Prüfungen so dran. Der Katalog verlangt aber den Vergleich von Leasing, Kauf, Finanzierung und Pay-per-Use.
 
+### K8 – Fälligkeits- und Annuitätendarlehen (Stufe 3 Anwenden)
+Du kannst Fälligkeits-, Raten- und Annuitätendarlehen unterscheiden und ihre Zahlungen und Zinsen berechnen.
+
+Erklärung:
+Ein Darlehen kann man auf drei Arten zurückzahlen. Nimm dasselbe wie beim Ratendarlehen: 9.000 €, 4 % Zinsen im Jahr, 3 Jahre.
+- **Ratendarlehen:** Die **Tilgung** ist jedes Jahr gleich, die Zahlung sinkt. Zinsen zusammen: 720 €.
+- **Fälligkeitsdarlehen:** Getilgt wird erst **am Ende in einer Summe**. Bis dahin zahlst du nur Zinsen, jedes Jahr 9.000 € × 4 % = 360 €. Zinsen zusammen: 3 × 360 € = **1.080 €**. Im letzten Jahr sind 9.360 € fällig.
+- **Annuitätendarlehen:** Die **Zahlung** ist jedes Jahr gleich, sie heißt Annuität. Darin steckt am Anfang viel Zins und wenig Tilgung, später umgekehrt. Die Annuität steht in der Aufgabe, hier 3.243,14 €.
+So füllst du den Plan beim Annuitätendarlehen aus:
+1. `Zinsen = Restschuld × Zinssatz`: 9.000 € × 4 % = 360,00 €
+2. `Tilgung = Annuität − Zinsen`: 3.243,14 € − 360,00 € = 2.883,14 €
+3. `Neue Restschuld = Restschuld − Tilgung`: 6.116,86 €
+Jahr 2: Zinsen 244,67 €, Tilgung 2.998,47 €. Jahr 3: Zinsen 124,74 €. Zinsen zusammen: **729,41 €**.
+**Merke:** Je später du tilgst, desto mehr Zinsen zahlst du. Am teuersten ist das Fälligkeitsdarlehen, am billigsten das Ratendarlehen. Dafür ist beim Ratendarlehen die erste Zahlung am höchsten.
+Gefragt war in 2024H nur das Ratendarlehen. Der Katalog nennt allgemein Finanzierungskosten.
+Typischer Fehler: beim Annuitätendarlehen die Tilgung gleich lassen. Gleich bleibt dort die Zahlung.
+
+### K9 – Zinsen für Tage und Monate (Stufe 3 Anwenden)
+Du kannst die Zinsen für einen Zeitraum in Tagen oder Monaten berechnen.
+
+Erklärung:
+Zinssätze gelten **für ein Jahr**. Brauchst du das Geld kürzer, zahlst du nur den passenden Teil.
+`Zinsen = Betrag × Zinssatz × Tage ÷ (100 × 360)`
+Kaufleute rechnen das Jahr mit **360 Tagen** und jeden Monat mit 30 Tagen. Nennt die Aufgabe 365 Tage, nimmst du 365.
+Beispiel: 6.000 € für 45 Tage zu 8 %. 6.000 × 8 × 45 ÷ 36.000 = **60 €**.
+Probe über das Jahr: Ein ganzes Jahr kostet 480 €. 45 Tage sind ein Achtel von 360 Tagen, also 480 € ÷ 8 = 60 €.
+Für **Monate** geht es genauso: `Zinsen = Betrag × Zinssatz × Monate ÷ (100 × 12)`. 6.000 € für 3 Monate zu 8 %: 6.000 × 8 × 3 ÷ 1.200 = 120 €.
+Das brauchst du, wenn Geld nur kurz fehlt: Ein Betrieb überzieht sein Konto, bis ein Kunde zahlt. Oder er zahlt eine Rechnung erst zum Zahlungsziel statt sofort.
+Gefragt war das in den elf Prüfungen noch nicht. Der Katalog nennt Finanzierungskosten.
+Typischer Fehler: den Zins für das ganze Jahr nehmen, obwohl das Geld nur ein paar Wochen fehlt.
+
 ## Lehrnotiz: Kauf, Miete, Leasing und Kredit
 
 **Aufteilung:**
 - Leasing verstehen: K1, K2, K3 – danach ist eine Pause möglich
-- Rechnen: K4, K5
+- Rechnen: K4, K5, danach K8 und K9
 - Nur Katalog, kürzer halten: K6, K7
 - Zum Schluss ein Zahlungsplan wie in 2024H mit neuen Zahlen
 
-**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 12 Punkte (vier Aufgaben hintereinander), 2024H 17 Punkte (drei Aufgaben). Seit 2025 nicht mehr. K6 und K7 waren noch nie dran.
+**Schon geprüft:** In 2 von 11 Prüfungen, zusammen 29 Punkte: 2023F 12 Punkte (vier Aufgaben hintereinander), 2024H 17 Punkte (drei Aufgaben). Seit 2025 nicht mehr. K6, K7, K8 und K9 waren noch nie dran.
 
 **Kerngedanken:**
 - Beim Leasing kaufst du nichts, du bezahlst die Nutzung. Daraus folgt alles andere: kein Eigentum, kein großer Betrag am Anfang, am Ende eine Entscheidung.
@@ -161,11 +192,14 @@ Das kam in keiner der elf Prüfungen so dran. Der Katalog verlangt aber den Verg
 - Beim Ratendarlehen führt eine Zeile zur nächsten. Lass den Lernenden zeilenweise rechnen, nicht spaltenweise.
 - Das Annuitätendarlehen (gleiche Zahlung, wechselnde Tilgung) war nie gefragt und steht nur im Nachschlagewerk.
 - Wie ein Kaufvertrag zustande kommt und was hineingehört, gehört zum Thema über Verträge.
+- K8: Beim Annuitätendarlehen bleibt die Zahlung gleich, beim Ratendarlehen die Tilgung, beim Fälligkeitsdarlehen wird erst am Ende getilgt. Die Annuität ist vorgegeben, eine Formel dafür braucht es nicht.
+- K9: Zinsen für Tage mit 360 Tagen im Jahr rechnen, wenn die Aufgabe nichts anderes sagt.
 
 **So fragt die IHK:**
 - 2023F, vier Teilaufgaben ohne Tabelle: Eine Firma bekommt ein Angebot über viele Notebooks, wahlweise zum Gesamtpreis oder als Leasing über fünf Jahre mit Monatsrate und Kaufoption. Verlangt sind das Grundprinzip mit Eigentum und Besitz (4), der Vergleich mit Differenzbetrag (3), drei Vorteile nennen (3) und die Kaufoption erläutern (2).
 - 2024H, 7 Punkte: Ratendarlehen über 36 Monate, Nominalzins je Jahr, Tilgung in gleichen Beträgen zum Jahresende. Auszufüllen ist eine Tabelle mit drei Zeiträumen und einer Summenzeile; die Summe der Tilgung ist schon eingetragen. Zeitraum und Spaltennamen sind vorgegeben.
 - 2024H, 6 und 4 Punkte: drei Vorteile von Leasing beschreiben, zwei Möglichkeiten nach Ablauf beschreiben. Der Fall ist eine Maschine, die ersetzt werden soll. Je Punkt der Aufzählung ein ganzer Satz.
+- K8 und K9 haben keine echte Aufgabe. Denkbar wie 2024H: derselbe Zahlungsplan mit vorgegebener Annuität oder ein Vergleich der Zinsen von zwei Darlehensarten. Zu K9 ein Betrag, ein Zinssatz und eine Zahl von Tagen.
 
 **Fallen:**
 - Eigentümer und Besitzer vertauscht.
@@ -174,6 +208,8 @@ Das kam in keiner der elf Prüfungen so dran. Der Katalog verlangt aber den Verg
 - Laufzeit in Jahren mit der Monatsrate malgenommen.
 - Zinsen immer vom ursprünglichen Darlehen gerechnet.
 - Zahlung und Tilgung verwechselt oder die Summenzeile vergessen.
+- Beim Annuitätendarlehen die Tilgung gleich gelassen.
+- Für wenige Tage den Zins des ganzen Jahres genommen.
 
 **Antwort bewerten:**
 - Beim Grundprinzip müssen Nutzung, Zeit und Vertrag vorkommen, dazu Eigentümer und Besitzer mit den richtigen Personen.

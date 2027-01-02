@@ -124,6 +124,7 @@ Auf den Aufnahmen sind meist Menschen zu erkennen. Dann sind auch das **personen
 - **Aufnahmen besonders schützen**, z. B. verschlüsselt speichern und nur wenigen Berechtigten zeigen.
 - **Zulässige Speicherzeit einhalten**, danach löschen. Eine feste Stundenzahl steht nicht in der DSGVO. Die Aufsichtsbehörden nennen als Richtwert meist 72 Stunden.
 „Beschreiben“ heißt: ein ganzer Satz mit Inhalt. Nicht „Schild“, sondern: „Der Betrieb muss mit einem gut sichtbaren Schild auf die Videoüberwachung hinweisen.“
+Nicht verwechseln: Die 72 Stunden bei Videos sind ein Richtwert. Eine gesetzliche Frist von 72 Stunden gibt es an anderer Stelle: So schnell muss ein Betrieb eine Datenpanne der Aufsichtsbehörde melden.
 Typischer Fehler: glauben, mit einem Schild sei jede Kamera erlaubt. Der Betrieb braucht trotzdem einen festen Zweck und eine Rechtsgrundlage.
 
 ### K8 – Anonymisieren und Pseudonymisieren (Stufe 4 Beurteilen)

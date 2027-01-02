@@ -94,6 +94,7 @@ Der Aufruf übergibt seine Werte **der Reihe nach**: der erste Wert geht in den 
 - Gibt eine Funktion gar nichts zurück, heißt sie **Prozedur**. In C# und Java steht dann `void` davor.
 - Fehlt dir der Wert eines Namens? Er steht im Material über dem Code, z. B. als Startwert. „Im Konstruktor **initialisiert**“ heißt: Dort bekommt er seinen ersten Wert.
 **Begründen** heißt: sagen, warum genau dieser Wert kommt, z. B. in 2024H: „In der Zeile von Mitarbeiter 3 steht Raum 236 nicht, also kommt False zurück.“ Nenne die Werte aus dem Aufruf, nicht nur „kein Treffer“.
+**Deklarieren** heißt: Name und Datentyp einer Variablen festlegen. Das kommt vor dem Initialisieren. Eine **Konstante** bekommt ihren Wert einmal und darf danach nicht mehr geändert werden.
 
 ### K5 – Array und Tabelle mit Index ab 0 (Stufe 3 Anwenden)
 Du kannst Werte aus einem Array und aus einem zweidimensionalen Array lesen, wenn der Index bei 0 beginnt.
@@ -105,6 +106,7 @@ Zwei Arrays mit demselben `i` gehören zusammen: `namen[1]` und `noten[1]` meine
 Ein **zweidimensionales Array** ist eine Tabelle. `t[1][0]` heißt: **erst Zeile, dann Spalte**.
 `t = [[1, 8, 5], [2, 6, 3]]` → `t[1][0]` ist 2, `t[0][2]` ist 5.
 Bei zwei Schleifen ineinander hält die äußere eine Zeile fest, und die innere geht alle Spalten durch. Dann kommt die nächste Zeile. In 2024H stand in Spalte 0 die Nummer des Mitarbeiters, darum begann die innere Schleife bei 1. Leere Felder am Ende einer Zeile zählten nicht mit.
+Ein **Array** hat eine feste Zahl von Plätzen. Eine **Liste** kann wachsen und schrumpfen.
 Typischer Fehler: den ersten Wert mit Index 1 lesen.
 
 ### K6 – Liste von Datensätzen mit FOR EACH (Stufe 3 Anwenden)
@@ -143,15 +145,37 @@ Steht hinter `if (…)` keine Klammer `{`, gehört nur die **eine** nächste Anw
 In C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und wird nicht ausgeführt. In Python beginnt ein Kommentar mit `#`. Dort ist `//` eine Division ohne Nachkommastellen: `17 // 5` ist 3.
 **Zur Sicherheit** (musstest du bisher in keiner Prüfung auswerten, kann aber in jedem Code stehen): `!=` heißt ungleich, `!` nicht, `x += 3` ist kurz für `x = x + 3`, und `%` gibt den Rest einer Division: `17 % 5` ist 2. `switch (x)` vergleicht `x` mit mehreren Werten. Weiter geht es bei dem `case`, der passt, bis zum `break`. Passt keiner, läuft `default`.
 
+### K9 – Python-Schleifen: for, range, while, elif (Stufe 3 Anwenden)
+Du kannst Python-Code mit `for`, `range`, `while` und `elif` Zeile für Zeile durchspielen.
+
+Erklärung:
+Python kam in 2025F dran, damals ohne Schleife. Kommt eine, liest du sie so:
+- `for x in liste:` → ein Durchlauf je Element. `x` ist zuerst das erste Element, dann das zweite und so weiter.
+- `for i in range(5):` → i läuft von 0 bis 4. Die 5 selbst ist **nicht** dabei.
+- `range(2, 6)` → 2, 3, 4, 5. `range(0, 10, 2)` → 0, 2, 4, 6, 8, also in Zweierschritten.
+- `while x > 0:` → läuft, solange die Bedingung wahr ist.
+- `if … elif … else:` → `elif` heißt „sonst, wenn“. Es läuft nur der **erste** Zweig, dessen Bedingung stimmt.
+- `and`, `or`, `not` → UND, ODER, NICHT als Wörter. `True` und `False` heißen wahr und falsch.
+- `len(liste)` → Zahl der Elemente. `liste.append(7)` hängt die 7 hinten an.
+- `7 / 2` ergibt immer eine Kommazahl, hier 3.5. Ohne Nachkommastellen teilt `//`.
+Jede Kopfzeile endet mit einem Doppelpunkt. Was danach **eingerückt** ist, gehört dazu. Die erste Zeile, die wieder weiter links steht, läuft erst nach der Schleife.
+Beispiel:
+`summe = 0`
+`for i in range(1, 4):`
+`    summe = summe + i`
+`print(summe)`
+i ist nacheinander 1, 2 und 3. Ausgabe: **6**.
+Typischer Fehler: bei `range(1, 4)` die 4 mitzählen. Dann käme 10 heraus.
+
 ## Lehrnotiz: Code lesen: Schreibtischtest
 
 **Aufteilung:**
 - Methode und Verzweigung: K1, K2, K3
 - Funktion und Daten: K4, K5, K6 – danach ist eine Pause möglich
-- Rechnen und Schreibweisen: K7, K8
+- Rechnen und Schreibweisen: K7, K8, K9
 - Zum Schluss eine ganze Aufgabe wie 2026F oder 2026H mit neuem Fall
 
-**Schon geprüft:** In 5 von 11 Prüfungen, seit 2024H jedes Mal: 2024H 6 Punkte, 2025F 14 Punkte (zwei Aufgaben), 2025H 2 Punkte, 2026F 10 Punkte, 2026H 6 Punkte. Zusammen 32 Punkte seit 2025, mehr als jedes andere Thema. Alle Aussagen kamen vor. Noch nie dabei waren diese Teile: ODER, `Solange`, das Wort Prozedur, `//` als Division in Python und die Zeile „Zur Sicherheit“ in K8.
+**Schon geprüft:** In 5 von 11 Prüfungen, seit 2024H jedes Mal: 2024H 6 Punkte, 2025F 14 Punkte (zwei Aufgaben), 2025H 2 Punkte, 2026F 10 Punkte, 2026H 6 Punkte. Zusammen 32 Punkte seit 2025, mehr als jedes andere Thema. Alle Aussagen kamen vor. Noch nie dabei waren diese Teile: ODER, `Solange`, das Wort Prozedur, `//` als Division in Python und die Zeile „Zur Sicherheit“ in K8. K9 (Python-Schleifen) kam noch nicht vor: Der einzige Python-Code der elf Prüfungen (2025F) hatte keine Schleife.
 
 **Kerngedanken:**
 - Es zählt, was dasteht. Wer rät, was der Code wohl soll, übersieht den Grenzfall.
@@ -161,6 +185,7 @@ In C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und w
 - `p["gewicht"]` und `p.gewicht` sind im Pseudocode gleichwertig. In echtem Python geht bei einem Dictionary nur die Klammer; das ist für die AP1 nicht wichtig.
 - Schleifenarten, Fehlerarten und die Frage, bei welchen Daten ein Code abbricht, gehören zum Thema „Code erklären, Fehler finden, Pseudocode schreiben“.
 - Mussten bisher in keiner der elf Prüfungen ausgewertet werden: Modulo `%`, ungleich, NICHT, Kurzformen wie `+=`, `switch` und UND vor ODER in einer Bedingung. Dazu stehen in K8 und K3 nur ein, zwei Sätze, mehr als eine kurze Aufgabe braucht es nicht. `range` in Python steht nur im Nachschlagewerk.
+- K9: In Python hört `range(a, b)` vor b auf, und nur die Einrückung zeigt, was zur Schleife gehört. Mehr Python als in K8 und K9 braucht es nicht.
 
 **So fragt die IHK:**
 - Operatoren: berechnen, angeben, ermitteln und begründen, Schreibtischtest durchführen. Der Code ist immer abgedruckt, die Werte auch. Verlangt ist fast immer nur das Ergebnis.
@@ -170,6 +195,7 @@ In C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und w
 - 2025H, 2 Punkte: englischer Pseudocode, 5 Zeilen, FOR EACH mit einem IF, vier Datensätze, einer genau auf der Grenze. Gesucht ist die Ausgabe, hier genau eine Zeile.
 - 2026F, 10 Punkte: englischer Pseudocode, rund 25 Zeilen, vier Startwerte in einem eigenen Kasten, drei Datensätze. Je Datensatz Fehlerzweig, Grundpreis nach Grenze, Zuschlag nach Wahrheitswert; nach der Schleife Rabatt ab einer Summe. Je Einzelpreis 2 Punkte, Gesamtpreis 4 Punkte.
 - 2026H, 6 Punkte: C#-artiger Code, zwei gleich lange Arrays (Zahlen und Wahrheitswerte), Ganzzahldivision, `if` ohne Klammern, Summe. Gesucht ist nur die ausgegebene Zahl. Dazu gab es eine kleine Übersetzung der englischen Namen. Dafür gibt es keine amtliche Lösung.
+- K9 hat keine echte Aufgabe. Stell eine wie 2025F, aber mit Schleife: 10 bis 15 Zeilen Python mit `for`, `range` und `if`/`elif`, dazu ein Aufruf mit Werten. Gefragt sind Rückgabewert oder Ausgabe.
 
 **Fallen:**
 - Genau auf der Grenze falsch entschieden (`<` wie `<=` gelesen).
@@ -180,6 +206,7 @@ In C-artigem Code und in Pseudocode ist Text hinter `//` ein **Kommentar** und w
 - Nach einem `return` weitergerechnet.
 - Zeile und Spalte vertauscht oder den ersten Wert mit Index 1 gelesen.
 - Bei Ausgaben auch die Datensätze aufgeschrieben, die nicht zutreffen.
+- Bei `range(1, 4)` die 4 mitgezählt, oder nach einem passenden `elif` noch einen zweiten Zweig ausgeführt.
 
 **Antwort bewerten:**
 - Ein Ergebnis ist richtig oder falsch. Verlange trotzdem die Variablentabelle, denn nur dort findet man den Fehler. Vermutung: Für einen richtigen Weg mit einem Rechenfehler kann es Teilpunkte geben; keine der Lösungen sagt das.

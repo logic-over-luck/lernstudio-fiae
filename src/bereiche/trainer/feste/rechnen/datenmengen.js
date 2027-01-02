@@ -289,4 +289,32 @@ export default [
       return { b, u: runde(u, 2), k: runde(u * 0.1, 2) };
     },
   },
+  {
+    id: 'r5-12',
+    art: 'rechnen',
+    raum: ['AP1'],
+    sp: SP,
+    k: ['K9'],
+    titel: 'Mitschnitt einer Besprechung',
+    text: 'Ein Ingenieurbüro schneidet seine Besprechungen mit. Aufgenommen wird **in Mono** mit einer Abtastrate von 22,05 kHz und 16 Bit je Messwert, ohne Komprimierung. Eine Besprechung dauert 45 Minuten.',
+    felder: [
+      zahl('s', 'Dauer in Sekunden', 2700),
+      zahl('b', 'Datenmenge in Bit', 952560000),
+      zahl('y', 'Datenmenge in Byte', 119070000),
+      zahl('m', 'Datenmenge in MiB', 113.55, 2, 'MiB'),
+      wahl('w', 'Künftig wird in Stereo aufgenommen, alles andere bleibt gleich. Wie ändert sich die Datenmenge?', ['Sie bleibt gleich.', 'Sie verdoppelt sich.', 'Sie vervierfacht sich.', 'Sie halbiert sich.'], 'Sie verdoppelt sich.'),
+    ],
+    loesung: [
+      'Dauer: 45 × 60 = **2.700 s**. Abtastrate: 22,05 kHz = 22.050 Messwerte je Sekunde.',
+      'Bit: 22.050 × 16 × 1 × 2.700 = **952.560.000 Bit**. Mono ist ein Kanal.',
+      'Byte: 952.560.000 ÷ 8 = **119.070.000 Byte**.',
+      'MiB: 119.070.000 ÷ 1.024 ÷ 1.024 = **113,55 MiB**.',
+      'Stereo hat zwei Kanäle statt einem. Die Datenmenge **verdoppelt sich**.',
+    ],
+    probe: () => {
+      const s = 45 * 60;
+      const b = 22050 * 16 * 1 * s;
+      return { s, b, y: b / 8, m: runde(b / 8 / Ki / Ki, 2) };
+    },
+  },
 ];

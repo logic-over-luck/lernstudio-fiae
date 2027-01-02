@@ -45,15 +45,6 @@
     "grund": "Ein Aufschlag in Prozent und die Python-Division mit // kamen in keiner Code-Aufgabe der elf Prüfungen vor."
   },
   {
-    "id": "AP1-8-2-3-K8",
-    "raum": "AP1",
-    "titel": "Python-Code im Schreibtischtest",
-    "text": "**Python** liest sich fast wie Pseudocode:\n- `def name(parameter):` beginnt eine Funktion. **Blöcke** erkennst du nur an der **Einrückung**, es gibt kein `{ }` und kein ENDE.\n- `for x in liste:` – x nimmt nacheinander jedes Element an. `for i in range(n):` zählt von **0 bis n − 1**, `range(1, 4)` liefert 1, 2, 3.\n- `return a, b` gibt mehrere Werte zusammen als **Tupel** `(a, b)` zurück.\n- **Division:** `/` liefert immer eine Kommazahl (`7 / 2` = 3.5), `//` ganzzahlig (`7 // 2` = 3), `%` den Rest (`7 % 2` = 1).\n- `True`/`False`, `and`/`or`/`not` sind die Wahrheitswerte und logischen Operatoren.",
-    "thema": "AP1-11-1-1",
-    "aus": "Schreibtischtest",
-    "grund": "range, // und % kamen im einzigen Python-Code der elf Prüfungen nicht vor."
-  },
-  {
     "id": "AP1-8-2-3-K9",
     "raum": "AP1",
     "titel": "Englischer Pseudocode im Schreibtischtest",
@@ -351,31 +342,13 @@
     "grund": "Die Generalisierung zwischen Anwendungsfällen war in keiner der drei Aufgaben zu zeichnen, nur die zwischen Akteuren."
   },
   {
-    "id": "AP1-8-4-4-K1",
-    "raum": "AP1",
-    "titel": "Sinnbilder der EPK",
-    "text": "**EPK** (ereignisgesteuerte Prozesskette):\n- **Ereignis:** **Sechseck** – ein Zustand, z. B. „Bestellung ist eingegangen“.\n- **Funktion:** **Rechteck mit abgerundeten Ecken** – eine Tätigkeit, z. B. „Bestellung prüfen“.\n- **Organisationseinheit:** **Ellipse mit senkrechtem Strich** links – wer die Funktion ausführt.\n- **(Informations-)Objekt:** **Rechteck** – z. B. ein Dokument oder eine Datenbank.\n**Konnektoren** (Kreise):\n- **Und** (∧): alle Zweige\n- **Exklusives Oder** (XOR): genau ein Zweig\n- **Offenes Oder** (∨): mindestens einer, auch mehrere\nEin Konnektor teilt den Ablauf oder führt ihn wieder zusammen; den Wechsel von Ereignis und Funktion unterbricht er nicht. Nach einem Ereignis darf nur mit Und geteilt werden, nicht mit XOR oder Oder – ein Ereignis entscheidet nichts.\n**Verbindungen:**\n- **Kontrollfluss** (Pfeil): Reihenfolge von Ereignissen, Funktionen und Konnektoren\n- **Informations-** bzw. **Materialfluss** (im Katalog-Anhang zwei gegenläufige Pfeile zwischen Funktion und Objekt): Daten lesen/schreiben bzw. Material verbrauchen\n- **Zuordnung** (Linie): welche Organisationseinheit oder welches Objekt zur Funktion gehört",
-    "thema": "AP1-11-2-3",
-    "aus": "Prozessdarstellungen lesen: EPK und BPMN",
-    "grund": "War in keiner der elf Prüfungen gefragt. Der Katalog zeigt die EPK nur als Symboltabelle im Anhang, deshalb reicht Erkennen."
-  },
-  {
-    "id": "AP1-8-4-4-K2",
-    "raum": "AP1",
-    "titel": "Grundregel der EPK",
-    "text": "- **Ereignisse und Funktionen wechseln sich ab:** Auf ein Ereignis folgt eine Funktion, auf eine Funktion ein Ereignis.\n- Der Ablauf **beginnt und endet mit einem Ereignis**.\nBeispiel: „Bestellung ist eingegangen“ (Ereignis) → „Bestellung prüfen“ (Funktion) → „Bestellung ist geprüft“ (Ereignis).",
-    "thema": "AP1-11-2-3",
-    "aus": "Prozessdarstellungen lesen: EPK und BPMN",
-    "grund": "War in keiner der elf Prüfungen gefragt. Zum Erkennen einer EPK brauchst du die Regel nicht."
-  },
-  {
     "id": "AP1-8-4-4-K3",
     "raum": "AP1",
     "titel": "Sinnbilder der BPM-Notation",
     "text": "**BPMN** (Business Process Model and Notation):\n- **Aufgabe:** Rechteck mit abgerundeten Ecken.\n- **Startereignis:** Kreis mit dünnem Rand; **Zwischenereignis:** doppelter Rand; **Endereignis:** dicker Rand.\n- **Ereignistypen** im Kreis: **Briefumschlag** = Nachricht (Message), **Uhr** = Zeit (Timer), **Blitz** = Fehler (Exception).\n- **Datenobjekt:** Dokument-Rechteck mit umgeknickter Ecke – Daten, die eine Aufgabe liest oder erzeugt.\n- **Sequenzfluss:** durchgezogene Linie mit ausgefüllter Spitze – Reihenfolge innerhalb eines Pools.\n- **Nachrichtenfluss:** gestrichelt, **kleiner offener Kreis am Anfang**, offene Spitze – zwischen Pools.\n- **Gateways** (Rauten): **exklusiv** (× oder leer) – genau ein Weg; **inklusiv** (○) – ein oder mehrere; **parallel** (+) – alle gleichzeitig.\n- **Pool:** Rahmen für einen Beteiligten (z. B. ein Unternehmen); **Lane:** Bahn darin für eine Rolle oder Abteilung.",
     "thema": "AP1-11-2-3",
     "aus": "Prozessdarstellungen lesen: EPK und BPMN",
-    "grund": "War in keiner der elf Prüfungen gefragt. Der Katalog zeigt BPMN nur als Symbolübersicht im Anhang, deshalb reicht Erkennen."
+    "grund": "Gateways, Pool, Lanes und die Ereignisse mit Brief und Uhr stehen jetzt im Stoff. Datenobjekt, Zwischenereignis und Fehler-Ereignis waren in keiner der elf Prüfungen gefragt."
   },
   {
     "id": "AP1-8-4-4-K4",
@@ -519,7 +492,7 @@
     "text": "Kostenrechnung im Betrieb: Abschreibung, Deckungsbeitrag, Betriebsabrechnungsbogen, Zuschlagskalkulation.",
     "thema": "AP1-12-1-1",
     "aus": "Kostenarten: Anschaffung, Betrieb, Lizenz, Finanzierung, fix und variabel",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+    "grund": "Die Zuschlagskalkulation steht jetzt im Stoff. Abschreibung, Deckungsbeitrag und Betriebsabrechnungsbogen waren schon bisher freiwillig (Kür) und kamen in keiner der elf Prüfungen vor."
   },
   {
     "id": "AP1-3-1-1-Z2",
@@ -528,7 +501,7 @@
     "text": "Einzelkosten lassen sich einem Auftrag direkt zurechnen (Material, Projektstunden), Gemeinkosten wie Miete oder Verwaltung nur pauschal über einen Zuschlagssatz. In der Zuschlagskalkulation ergeben Material- und Fertigungskosten die Herstellkosten, mit den Zuschlägen für Verwaltung und Vertrieb die Selbstkosten.",
     "thema": "AP1-12-1-1",
     "aus": "Kostenarten: Anschaffung, Betrieb, Lizenz, Finanzierung, fix und variabel",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+    "grund": "Einzelkosten, Gemeinkosten und Selbstkosten stehen jetzt im Stoff. Herstellkosten und getrennte Zuschläge für Verwaltung und Vertrieb waren schon bisher freiwillig (Kür) und kamen in keiner der elf Prüfungen vor."
   },
   {
     "id": "AP1-3-1-2-K2",
@@ -576,22 +549,13 @@
     "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
   },
   {
-    "id": "AP1-3-1-3-K14",
-    "raum": "AP1",
-    "titel": "Vorwärtskalkulation bis zum Barverkaufspreis",
-    "text": "Angebotspreis vom Bezugspreis aus (Vorwärtskalkulation im Handel): Bezugspreis (Einkaufspreis nach Nachlässen plus Bezugskosten) plus Zuschlag für Handlungskosten ergibt die Selbstkosten, plus Gewinnzuschlag den Barverkaufspreis (netto); ohne Kundenskonto und -rabatt kommt darauf die Umsatzsteuer, sonst erst auf den Listenverkaufspreis netto.",
-    "thema": "AP1-12-1-1",
-    "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
-    "grund": "Die Handelskalkulation war in keiner der elf Prüfungen verlangt. Der AP1-Teil des Katalogs nennt nur allgemein Vor- und Nachkalkulation."
-  },
-  {
     "id": "AP1-3-1-3-K15",
     "raum": "AP1",
     "titel": "Stundenverrechnungssatz netto und brutto berechnen",
     "text": "Ein Dienstleister muss mit jeder **verkauften Stunde** auch die Zeit bezahlen, die er nicht verkaufen kann.\n- `Selbstkosten = Bruttolöhne + Arbeitgeberanteil + Gemeinkosten` (Gemeinkosten: Kosten des Betriebs, die zu keinem einzelnen Auftrag gehören, z. B. Miete, Verwaltung, Versicherungen)\n- `Selbstkostensatz = Selbstkosten ÷ abrechenbare Stunden`\n- `Netto-Stundensatz = Selbstkostensatz × (1 + Gewinnzuschlag)`\n- `Brutto-Stundensatz = Netto-Stundensatz × 1,19` (19 % Umsatzsteuer)\n**Abrechenbar** sind nur Stunden, die ein Kunde bezahlt. Urlaub, Krankheit und Feiertage fallen heraus, aber auch Akquise, Angebote schreiben, Rüst-, Warte- und Verteilzeiten – von gut 2.000 bezahlten Stunden im Jahr bleiben oft nur rund 1.500.\nBeispiel: 72.000 € Selbstkosten im Jahr ÷ 1.600 abrechenbare Stunden = 45 € Selbstkostensatz; mit 20 % Gewinnzuschlag 54 € netto je Stunde; mit 19 % Umsatzsteuer 54 € × 1,19 = **64,26 € brutto**.",
     "thema": "AP1-12-1-1",
     "aus": "Machbarkeit mit Budgetvorgabe, Vor- und Nachkalkulation",
-    "grund": "Den Stundensatz aus Jahreskosten und Stunden rechnest du in K8. Gewinnzuschlag und abrechenbare Stunden waren in keiner der elf Prüfungen verlangt."
+    "grund": "Den Stundensatz aus Jahreskosten und Stunden rechnest du im Stoff zu den Kosten, den Gewinnzuschlag beim Verkaufspreis. Abrechenbare Stunden waren in keiner der elf Prüfungen verlangt."
   },
   {
     "id": "AP1-3-2-4-K5",
@@ -646,15 +610,6 @@
     "thema": "AP1-12-1-2",
     "aus": "Kostenvergleich rechnen: Kauf, Leasing, Finanzierung, Pay-per-Use",
     "grund": "Die Auswahl steht in K7, der Kreditspielraum als Vorteil von Leasing in K2. Bilanz und Abschreibung im Vergleich waren in keiner der elf Prüfungen verlangt."
-  },
-  {
-    "id": "AP1-3-2-1-K9",
-    "raum": "AP1",
-    "titel": "Fälligkeits-, Raten- und Annuitätendarlehen",
-    "text": "Die Darlehensarten unterscheiden sich darin, **wann** getilgt wird:\n- **Fälligkeitsdarlehen:** jedes Jahr nur Zinsen, die ganze Summe am Ende der Laufzeit.\n- **Ratendarlehen:** jedes Jahr gleiche Tilgung; weil die Restschuld sinkt, sinken Zinsen und Rate.\n- **Annuitätendarlehen:** jedes Jahr gleiche Rate (Annuität); der Zinsanteil sinkt, der Tilgungsanteil steigt.\nBeispiel: 12.000 €, 5 % Zinsen, 3 Jahre – Zinsen insgesamt: Fälligkeitsdarlehen 1.800 €, Annuitätendarlehen rund 1.220 €, Ratendarlehen 1.200 €.\nJe länger die Schuld stehen bleibt, desto teurer wird es. Dafür ist die gleichbleibende Rate beim Annuitätendarlehen gut planbar.",
-    "thema": "AP1-12-1-2",
-    "aus": "Kostenvergleich rechnen: Kauf, Leasing, Finanzierung, Pay-per-Use",
-    "grund": "Gefragt war nur das Ratendarlehen (K5). Fälligkeits- und Annuitätendarlehen kamen in keiner der elf Prüfungen vor und stehen nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-3-2-1-Z1",
@@ -844,15 +799,6 @@
     "thema": "AP1-12-3-2",
     "aus": "Datenmengen und Speicherbedarf berechnen",
     "grund": "War in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs."
-  },
-  {
-    "id": "AP1-4-2-2-K11",
-    "raum": "AP1",
-    "titel": "Speicherbedarf einer Audioaufnahme",
-    "text": "Beim **Sampling** wird die Schallwelle in festen Abständen gemessen und jeder Messwert als Zahl gespeichert.\n- **Abtastrate:** Messungen je Sekunde (CD: 44.100 Hz)\n- **Abtasttiefe:** Bit je Messwert (CD: 16 Bit = 65.536 Stufen)\n- **Kanäle:** mono 1, stereo 2, 5.1 sechs\nRechnung für 1 Minute CD-Qualität:\n`44.100 · 16 Bit · 2 · 60 s = 84.672.000 Bit = 10.584.000 Byte ≈ 10,09 MiB`\nAchte auf die Einheiten: Bit durch 8 ergibt Byte, Datenmengen in KiB/MiB mit Binärpräfix.",
-    "thema": "AP1-12-3-2",
-    "aus": "Datenmengen und Speicherbedarf berechnen",
-    "grund": "Audio kam in keiner der elf Prüfungen vor; der Katalog nennt nur digitalisierte Dokumente, Videos usw."
   },
   {
     "id": "AP1-4-2-2-Z1",
@@ -1539,15 +1485,6 @@
     "grund": "FTP und SFTP stehen in K2. NTP und LDAP waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
   },
   {
-    "id": "AP1-6-1-2-Z1",
-    "raum": "AP1",
-    "titel": "Häufige Standardports zum Merken",
-    "text": "Häufige Standardports zum Merken: 22 SSH, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS – hilfreich, wenn eine Aufgabe einmal keine Porttabelle vorgibt.",
-    "thema": "AP1-14-1-1",
-    "aus": "Protokolle und ihre Aufgaben",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
     "id": "AP1-6-1-3-K11",
     "raum": "AP1",
     "titel": "Hub als Vorläufer des Switches",
@@ -1809,15 +1746,6 @@
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
   },
   {
-    "id": "AP1-6-2-2-K7",
-    "raum": "AP1",
-    "titel": "Aufteilung in gleich große Teilnetze",
-    "text": "Für **2ⁿ** gleich große Teilnetze addierst du **n Bits** zum Präfix.\nBeispiel: 192.168.1.0/24 in **4** Teilnetze → 2² → +2 Bits → **/26**, Blockgröße 64:\n- .0 bis .63 (Broadcast .63)\n- .64 bis .127 (Broadcast .127)\n- .128 bis .191 (Broadcast .191)\n- .192 bis .255 (Broadcast .255)\nIn 8 Teilnetze → +3 Bits → /27, Blockgröße 32.",
-    "thema": "AP1-14-2-1",
-    "aus": "IPv4-Subnetting: Netzadresse, Broadcastadresse und Hostbereich",
-    "grund": "Ein IPv4-Netz aufteilen war in keiner der elf Prüfungen verlangt und steht nicht im AP1-Teil des Katalogs. Üben kannst du es trotzdem im Trainer „Subnetze“."
-  },
-  {
     "id": "AP1-6-2-2-Z1",
     "raum": "AP1",
     "titel": "Unicast, Multicast, Broadcast und Anycast",
@@ -1825,15 +1753,6 @@
     "thema": "AP1-14-2-1",
     "aus": "IPv4-Subnetting: Netzadresse, Broadcastadresse und Hostbereich",
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
-    "id": "AP1-6-2-3-K7",
-    "raum": "AP1",
-    "titel": "IPv6-Gegenstücke zu IPv4-Adressarten",
-    "text": "- **Loopback:** ::1 statt 127.0.0.1\n- **Verbindungslokal:** fe80::/10 statt 169.254.0.0/16 (dem Bereich, aus dem sich ein IPv4-Gerät ohne DHCP-Server selbst eine Adresse gibt)\n- **Unique Local** (wie privat): fc00::/7 statt 10.x, 172.16.x, 192.168.x\n- **Global Unicast** (öffentlich): 2000::/3 statt öffentlicher IPv4-Adressen\nErkennungstipp: Beginnt eine Adresse mit 2 oder 3, ist sie global; mit fe80 lokal; mit fc oder fd Unique Local.",
-    "thema": "AP1-14-2-2",
-    "aus": "IPv6-Adressen lesen und schreiben",
-    "grund": "Link-Local, Loopback und globale Adressen stehen in K6. Die übrigen Bereiche waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-6-2-3-Z1",
@@ -1876,15 +1795,6 @@
     "raum": "AP1",
     "titel": "Interface-ID nach EUI-64",
     "text": "Interface-ID nach EUI-64 aus der MAC-Adresse bilden: ff:fe in der Mitte einfügen, 7. Bit kippen.",
-    "thema": "AP1-14-2-2",
-    "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
-    "id": "AP1-6-2-5-Z3",
-    "raum": "AP1",
-    "titel": "IPv6-Multicast-Adressen ff02::1 und ff02::2",
-    "text": "Multicast-Adressen: Bereich ff00::/8, ff02::1 alle Knoten, ff02::2 alle Router.",
     "thema": "AP1-14-2-2",
     "aus": "IPv6 im Netz: Präfixe aufteilen, Adressen vergeben, mit IPv4 kombinieren",
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
@@ -2526,7 +2436,7 @@
     "text": "Ist der Fertigstellungstermin vorgegeben, rechnest du **rückwärts**:\n- Den SEZ des letzten Vorgangs auf den Endtermin setzen, dann wie gewohnt `SAZ = SEZ − Dauer`; bei mehreren Nachfolgern zählt der kleinste SAZ.\n- Der SAZ des ersten Vorgangs ist der **späteste Starttermin**. Liegt er nach dem geplanten Start, bleibt entsprechend Spielraum bis zum Termin.\n- Wird ein Wert negativ, reicht die Zeit nicht: Ein **negativer Puffer** zeigt, um wie viele Tage der Termin ohne Maßnahmen verfehlt wird.\nZum Schluss rechnest du Arbeitstage in **Kalenderdaten** um: Wochenenden und Feiertage zählen nicht mit.\nBeispiel: 12 Arbeitstage, fertig am Freitag, 20.11. → zurückzählen: 16.–20.11. (5), 9.–13.11. (5), 6. und 5.11. (2) → spätester Beginn **Donnerstag, 5.11.**",
     "thema": "AP1-15-2-2",
     "aus": "Meilensteine, Termintreue und Reaktion auf Terminprobleme",
-    "grund": "Wie du den spätesten Start findest, steht kurz in K3. Der ausführliche Weg über SEZ und SAZ und der negative Puffer waren in keiner der elf Prüfungen verlangt, der Katalog nennt nur „fristgerechte Terminierung“."
+    "grund": "Das Zurückzählen mit Datum und Wochenenden steht jetzt im Stoff. Der ausführliche Weg über SEZ und SAZ und der negative Puffer waren in keiner der elf Prüfungen verlangt."
   },
   {
     "id": "AP1-1-2-3-Z1",
@@ -3309,22 +3219,13 @@
     "text": "Verbale, paraverbale und nonverbale Kommunikation; Eisbergmodell; Konfliktgespräche deeskalieren.",
     "thema": "AP1-18-1-2",
     "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
+    "grund": "Die Deeskalation steht jetzt im Stoff. Eisbergmodell und die Ebenen verbal, paraverbal und nonverbal waren schon bisher freiwillig (Kür) und kamen in keiner der elf Prüfungen vor."
   },
   {
     "id": "AP1-2-2-3-Z2",
     "raum": "AP1",
     "titel": "Beziehungs- und Sachebene in Besprechungen",
     "text": "In Besprechungen auf beide Ebenen achten: auf der Beziehungsebene für eine gute Atmosphäre sorgen und Kritik sachlich halten, auf der Sachebene Ziel, Ablauf und Spielregeln vorab klären und alle gleich informieren.",
-    "thema": "AP1-18-1-2",
-    "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
-    "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
-    "id": "AP1-2-2-3-Z3",
-    "raum": "AP1",
-    "titel": "Beschwerden und schwierige Gesprächspartner",
-    "text": "Bei Beschwerden und schwierigen Gesprächspartnern ruhig und respektvoll bleiben, ausreden lassen, das Anliegen ernst nehmen, Fehler zugeben und freundlich Grenzen setzen; je nach Typ anders reagieren, etwa Vielredner mit geschlossenen Fragen lenken und Zurückhaltende gezielt einbeziehen. Das Ergebnis einer Reklamation fasst man am Ende zusammen und bestätigt es per E-Mail.",
     "thema": "AP1-18-1-2",
     "aus": "Kundenkommunikation und Kommunikationsmodelle: 4-Ohren-Modell, Sender-Empfänger-Modell",
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
@@ -3508,15 +3409,6 @@
     "thema": "AP1-18-2-1",
     "aus": "Veränderungsprozesse: Schritte, Chancen und Einbeziehung der Mitarbeiter",
     "grund": "War schon bisher freiwillig (Kür) und kam in keiner der elf Prüfungen vor."
-  },
-  {
-    "id": "AP1-2-5-3-K5",
-    "raum": "AP1",
-    "titel": "Stufenweise Einführung und Piloteinführung",
-    "text": "Vier Wege, ein neues System einzuführen:\n- **Direkt (Sofortumstellung):** Stichtag, alles auf einmal – schnell, aber riskant.\n- **Parallel:** Alt und Neu laufen eine Zeit lang nebeneinander – sicher, aber doppelter Aufwand.\n- **Stufenweise:** ein Bereich oder Modul nach dem anderen, z. B. erst die Buchhaltung, dann das Lager. Fehler treffen nur den aktuellen Teil; dafür dauert die Einführung länger, und alte und neue Teile müssen zeitweise zusammenarbeiten.\n- **Pilot- oder Probeeinführung:** Erst eine kleine Gruppe, z. B. eine Filiale, nutzt das neue System, alle anderen arbeiten noch mit dem alten. Ihre Erfahrungen fließen ein, bevor alle umgestellt werden. Fehler treffen nur diese Gruppe, dafür dauert die Einführung länger.\nBeispiel: Ein neues Ticketsystem startet zuerst im Support einer Niederlassung, nach vier Wochen folgen die übrigen Standorte.",
-    "thema": "AP1-18-2-1",
-    "aus": "Umstellung einführen: Sofortumstellung oder Parallelbetrieb",
-    "grund": "In 2026F war nur die Sofortumstellung gegen den Parallelbetrieb gefragt. Stufenweise Einführung und Piloteinführung waren nie verlangt und stehen nicht im AP1-Teil des Katalogs."
   },
   {
     "id": "AP1-2-5-3-Z1",
@@ -3978,15 +3870,6 @@
     "grund": "Englische Kommentare und die Vergleiche -gt, -lt und -eq stehen im Thema „Kommandozeile“. Die Zeichen -ne, -le und -ge standen in 2021H in der Anleitung dabei, auswendig musste man sie nicht wissen."
   },
   {
-    "id": "AP1-2-3-1-K3",
-    "raum": "AP1",
-    "titel": "Englische Fachbegriffe aus Technik und Geschäft",
-    "text": "**Sicherheit**\n- **vulnerability:** Schwachstelle, **unauthorized access:** unbefugter Zugriff\n- **firewall:** filtert Netzverkehr nach Regeln, **encryption:** Verschlüsselung\n- **update / patch:** Aktualisierung / Fehlerkorrektur, **backup:** Datensicherung\n- **threat / malware:** Bedrohung / Schadsoftware\n**Hardware, Netz und Datenblatt**\n- **power supply:** Netzteil, **hard drive:** Festplatte, **motherboard:** Hauptplatine\n- **wired / wireless:** kabelgebunden / kabellos, **bandwidth:** Bandbreite\n- **power consumption:** Leistungsaufnahme, **default:** Voreinstellung, **ingress protection:** Schutzart gegen Staub und Wasser, **operating temperature:** Betriebstemperatur\n**Daten und Betrieb**\n- **record:** Datensatz, **unique identifier:** eindeutiges Kennzeichen\n- **primary key / foreign key:** Primärschlüssel / Fremdschlüssel, **query:** Abfrage\n- **downtime:** Ausfallzeit, **redundancy:** Redundanz, **resilience:** Widerstandsfähigkeit\n**Geschäft**\n- **pricing model:** Preismodell, **subscription:** Abonnement\n- **restructure:** umstrukturieren, **subsequent:** nachfolgend",
-    "thema": "AP1-19-1-3",
-    "aus": "Englische Fachtexte verstehen",
-    "grund": "In K4 stehen nur Wörter, die in einer der elf Prüfungen vorkamen. Power supply, hard drive, encryption, bandwidth, subscription, ingress protection und operating temperature kamen dort nicht vor und stehen auch nicht im AP1-Teil des Katalogs."
-  },
-  {
     "id": "AP1-2-3-1-K6",
     "raum": "AP1",
     "titel": "Englisches Datenblatt: Angaben für die Situation",
@@ -3994,15 +3877,6 @@
     "thema": "AP1-19-1-3",
     "aus": "Englische Fachtexte verstehen",
     "grund": "Wie du eine Angabe mit dem Fall vergleichst, steht in K3. Schutzart (IP65) und Betriebstemperatur waren in keiner der elf Prüfungen verlangt und stehen nicht im AP1-Teil des Katalogs."
-  },
-  {
-    "id": "AP1-11-1-2-K8",
-    "raum": "AP1",
-    "titel": "Größten Wert im Array suchen",
-    "text": "Denk an einen Stapel Zettel mit Zahlen. Du merkst dir die erste. Kommt eine größere, merkst du dir ab jetzt diese. Genauso geht der Pseudocode, `n` ist die Zahl der Werte:\n`max = werte[0]`\n`pos = 0`\n`Für i von 1 bis n - 1`\n`    Wenn werte[i] > max dann`\n`        max = werte[i]`\n`        pos = i`\n`    Ende Wenn`\n`Ende Für`\n`Ausgabe max, pos`\nDie Schleife beginnt bei 1, denn der Wert mit Index 0 ist schon gemerkt. Suchst du den **kleinsten** Wert, wird aus `>` ein `<`.\nBeispiel `[12, 31, 9]`: Gemerkt ist 12, bei Index 1 wird daraus 31, die 9 ändert nichts. Ausgabe: 31 und 1.\nTypische Fehler: mit `max = 0` beginnen. Sind alle Werte negativ, kommt 0 heraus, obwohl sie gar nicht vorkommt. Oder `pos = i` vergessen, dann stimmt die Position nicht.",
-    "thema": "AP1-11-1-2",
-    "aus": "Code erklären, Fehler finden, Pseudocode schreiben",
-    "grund": "War in keiner der elf Prüfungen verlangt. Einfache Suchverfahren nennt der Katalog erst bei Teil 2."
   },
   {
     "id": "AP1-13-2-3-Z1",

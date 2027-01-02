@@ -46,6 +46,7 @@ Erklärung:
 - **Grafikkarte:** berechnet das Bild und gibt es an den Monitor aus. Viele Prozessoren können das auch selbst, das heißt integrierte Grafik.
 - **Netzteil:** wandelt die Wechselspannung aus der Steckdose (230 V) in kleine Gleichspannungen für die Bauteile um.
 Geräte außen herum, z. B. Tastatur, Monitor und Drucker, heißen **Peripheriegeräte**.
+Der **Formfaktor** (ATX, Micro-ATX, Mini-ITX) legt Maße und Befestigung des Mainboards fest. Mainboard und Gehäuse müssen zusammenpassen. **EVA-Prinzip:** Eingabe (Tastatur, Scanner), Verarbeitung (Prozessor), Ausgabe (Monitor, Drucker). Ein Touchscreen ist Ein- und Ausgabegerät zugleich.
 Typischer Fehler: beim RAM nur „speichert Daten“ schreiben. Das macht auch eine SSD. Entscheidend ist: für **laufende** Programme.
 
 ### K2 – Kerne, logische Prozessoren, Takt und Cache (Stufe 2 Verstehen)
@@ -57,6 +58,7 @@ Erklärung:
 - **Takt** in GHz: wie viele Milliarden Takte ein Kern je Sekunde schafft.
 - **Cache:** ein **schneller Zwischenspeicher** für oft gebrauchte Daten. Er spart Zugriffe auf ein **langsameres** Speichermedium, hier den Arbeitsspeicher. L1 ist klein und am schnellsten, L3 groß und am langsamsten.
 In 2022F gab es für logische Prozessoren und Cache je 2 Punkte. Schreib immer beides: was es ist **und** was es bringt.
+**TDP** im Datenblatt einer CPU ist die Wärme in Watt, die der Kühler abführen muss. Neue Prozessoren haben oft eine **NPU**, einen sparsamen Zusatzchip für KI-Aufgaben („KI-PC“).
 Typischer Fehler: Prozessoren nur nach GHz vergleichen. Kerne, Cache und Bauart zählen auch.
 
 ### K3 – Passenden Speicherriegel wählen (Stufe 4 Beurteilen)
@@ -85,6 +87,7 @@ So begründest du es:
 - **Zu wenig RAM** bremst: Das Betriebssystem lagert Daten auf den viel langsameren Datenträger aus. Mehr RAM behebt das. Eine SSD macht nur das Auslagern schneller.
 - Eine **eigene Grafikkarte** hat eigenen Speicher und viel mehr Leistung für 3D und Video. Die integrierte Grafik nutzt den Arbeitsspeicher mit.
 Das **schwächste Teil bremst** den ganzen PC. Gib das Geld dort aus.
+Eine **dedizierte Grafikkarte** steckt im PCIe-x16-Steckplatz, hat einen eigenen Grafikprozessor und eigenen Speicher (VRAM) und braucht oft einen eigenen Stromanschluss vom Netzteil. Kenngrößen: Grafikspeicher in GB, Anschlüsse, Leistungsaufnahme.
 Typischer Fehler: immer das Stärkste empfehlen. Die Begründung braucht eine Angabe aus dem Fall.
 
 ### K5 – Vor dem Öffnen: Strom trennen, ESD-Schutz (Stufe 2 Verstehen)
@@ -141,6 +144,7 @@ Fehlt die Hälfte, wird vielleicht ein Riegel nicht erkannt: Er sitzt locker, er
 3. **Gegenprobe:** die Riegel tauschen und **im selben Steckplatz** noch einmal starten.
 4. Laufen dort beide, prüfst du mit einem davon den **anderen Steckplatz**.
 In 2026H gab es für beides je 2 Punkte, eine amtliche Lösung fehlt. Gefragt waren zwei **weitere** Wege, eine Benchmark-Software stand schon in der Aufgabe.
+Beim Einschalten prüft der PC sich selbst (**POST**). Findet er einen Fehler, meldet er ihn mit Pieptönen oder Lämpchen auf dem Mainboard. **Benchmark-Software** misst die Leistung mit einer festen Testaufgabe und macht Geräte vergleichbar.
 Typischer Fehler: Riegel und Steckplatz zugleich wechseln. Dann weißt du nicht, woran es lag.
 
 ## Lehrnotiz: Prozessor, Arbeitsspeicher und Mainboard: auswählen, einbauen, Fehler finden

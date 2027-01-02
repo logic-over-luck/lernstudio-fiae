@@ -58,6 +58,7 @@ Diese Probleme nennt die Lösung zu 2025F, eins genügt:
 - Das Ändern kostet mehr Zeit.
 - Beim Einfügen, Ändern oder Löschen gibt es **ungewollte Nebeneffekte**. Löschst du die einzige Reparatur eines Kunden, ist auch seine Telefonnummer weg.
 Beschreiben heißt: Ursache **und** Folge. Also nicht nur „Inkonsistenz“ hinschreiben, sondern wie sie entsteht.
+Die drei Nebeneffekte heißen **Einfüge-, Änderungs- und Löschanomalie**. **Stammdaten** ändern sich selten (Kunde, Artikel), **Bewegungsdaten** entstehen mit jedem Vorgang (Bestellung, Rechnung).
 Typischer Fehler: „Redundanz heißt, die Daten sind falsch.“ Zuerst sind sie nur doppelt. Falsch werden sie erst, wenn jemand eine Stelle vergisst.
 
 ### K3 – Vorteil verknüpfter Tabellen (Stufe 2 Verstehen)
@@ -102,6 +103,7 @@ Es geht vom Groben zum Genauen, wie beim Hausbau: erst Wünsche, dann Skizze, da
 Merkhilfe für die Mitte: **K-L-V-P**, also Konzept, Logik, Verteilung, Physik.
 Das kam einmal dran (2023H, 3 Punkte, je Feld ein halber), noch nach dem alten Katalog. Ob es wiederkommt, ist unsicher.
 Typischer Fehler: logisch vor konzeptionell setzen. Erst das Bild, dann die Tabellen.
+
 ### K6 – n:m mit einer Zwischentabelle auflösen (Stufe 3 Anwenden)
 Du kannst eine n:m-Beziehung mit einer Zwischentabelle in Tabellen umsetzen und die Schlüssel dazu angeben.
 

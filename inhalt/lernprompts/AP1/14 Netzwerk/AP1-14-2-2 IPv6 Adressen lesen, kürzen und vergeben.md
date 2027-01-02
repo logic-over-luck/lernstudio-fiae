@@ -32,7 +32,7 @@ Antworte auf Deutsch.
 
 ## Stoff: IPv6: Adressen lesen, kürzen und vergeben
 
-Ziel: IPv6-Adressen ausschreiben, kürzen und zerlegen, Geräten in einem Netz Adressen geben, fe80 und ::1 erklären und IPv6 mit IPv4 vergleichen.
+Ziel: IPv6-Adressen ausschreiben, kürzen und zerlegen, Geräten in einem Netz Adressen geben, fe80, fd, ff und ::1 erklären und IPv6 mit IPv4 vergleichen.
 
 Das muss ich können:
 
@@ -157,6 +157,21 @@ Typische Fehler:
 - Nur das Stichwort „Dual Stack“ hinschreiben.
 - Behaupten, der Tunnel übersetze IPv6 in IPv4. Er verpackt das Paket nur, es bleibt unverändert.
 
+### K9 – Unique-Local- und Multicast-Adressen (Stufe 2 Verstehen)
+Du kannst am Anfang einer IPv6-Adresse erkennen, ob sie global, link-lokal, eine Unique-Local-Adresse oder eine Multicast-Adresse ist.
+
+Erklärung:
+Bei IPv6 verrät der Anfang die Art der Adresse:
+- **2 oder 3 am Anfang** → **globale Adresse**, weltweit gültig und im Internet erreichbar.
+- **fe80** → **Link-Local**, gilt nur im eigenen Netz.
+- **fd** → **Unique-Local-Adresse** (ULA), genauer der Bereich fc00::/7. Sie gilt nur **innerhalb der Firma** und wird im Internet nicht weitergeleitet. Das entspricht den privaten Adressen bei IPv4. Anders als Link-Local kommt sie über die Router der Firma in andere Teilnetze.
+- **ff** → **Multicast**. Die Nachricht geht an eine **Gruppe** von Geräten. `ff02::1` erreicht alle Geräte im eigenen Netz, `ff02::2` alle Router dort.
+- **::1** → Loopback, das Gerät selbst.
+IPv6 kennt **keinen Broadcast**. Was bei IPv4 an alle geht, läuft hier über Multicast.
+Beispiel: `fd12:3456:789a:1::20` beginnt mit fd, ist also eine Unique-Local-Adresse. Ein Drucker mit dieser Adresse ist in der ganzen Firma erreichbar, aus dem Internet nicht.
+Gefragt waren in den elf Prüfungen nur Link-Local, Loopback und globale Adressen.
+Typischer Fehler: fe80 und fd verwechseln. fe80 bleibt im eigenen Netz, fd in der eigenen Firma.
+
 ## Lehrnotiz: IPv6: Adressen lesen, kürzen und vergeben
 
 **Hinweis aus dem Lernplan:** Im Lehrbuch stimmt zweierlei nicht. Der IPv6-Grundkopf hat zwar fest 40 Byte, dahinter können aber Erweiterungsheader folgen. Und ::ffff:10.0.1.1 heißt hexadezimal ::ffff:a00:101, nicht ::ffff:a011.
@@ -164,11 +179,11 @@ Typische Fehler:
 **Aufteilung:**
 - Lesen und schreiben: K1, K2 – K2 so lange, bis drei verschiedene Adressen fehlerfrei ausgeschrieben sind
 - Zerlegen: K3, K4 – danach ist eine Pause möglich
-- Im Netz: K5, K6
+- Im Netz: K5, K6, K9
 - In Sätzen erklären: K7, K8
 - Zum Schluss eine Konsolenausgabe mit fe80-Adresse und ein kleiner Netzplan mit Router, Switch und zwei Geräten, an denen ich alles übe
 
-**Schon geprüft:** In 4 von 11 Prüfungen, zusammen 30 Punkte: 2022F 2 (K6), 2022H 16 (K7 2, K3 4, K4 2, K5 6, K6 2), 2024F 5 (K1, K2, K3), 2026F 7 (K7 4, K8 3). Dazu in 2022H 2 Punkte für zwei ping-Befehle, die zum Thema Netzwerkfehler gehören. Alle Aussagen kamen vor.
+**Schon geprüft:** In 4 von 11 Prüfungen, zusammen 30 Punkte: 2022F 2 (K6), 2022H 16 (K7 2, K3 4, K4 2, K5 6, K6 2), 2024F 5 (K1, K2, K3), 2026F 7 (K7 4, K8 3). Dazu in 2022H 2 Punkte für zwei ping-Befehle, die zum Thema Netzwerkfehler gehören. Alle Aussagen außer K9 (Unique Local, Multicast) kamen vor.
 
 **Kerngedanken:**
 - Eine Hexadezimalziffer sind 4 Bit. Daraus folgt alles Zählen: ein Block 16 Bit, vier Blöcke 64, acht Blöcke 128. Mehr Hexadezimal braucht dieses Thema nicht. Umrechnen in Dezimalzahlen kam nie vor.
@@ -179,6 +194,7 @@ Typische Fehler:
 - „Schnellere Übertragung durch schlankeren Header“ steht so in der Lösung zu 2026F. Genau genommen ist der Grundkopf sogar länger als bei IPv4 (40 statt 20 Byte), aber einfacher aufgebaut, deshalb haben die Router weniger Arbeit.
 - IPsec gibt es auch für IPv4. In der Lösung zu 2022H steht „verbesserte Integration“, so gebe ich es wieder.
 - Bei SLAAC liefert der Router nur das Präfix, die Adresse bildet das Gerät selbst. Der Ablauf im Einzelnen gehört nicht hierher, ebenso die Bildung aus der MAC-Adresse.
+- K9: fd bleibt in der Firma, fe80 im eigenen Netz, ff geht an eine Gruppe. Einen Broadcast gibt es bei IPv6 nicht.
 
 **So fragt die IHK:**
 - 2022F, 2 Punkte, „beschreiben“, drei Zeilen: Konsolenausgabe eines Rechners ohne Netzwerkzugriff, darin eine verbindungslokale IPv6-Adresse. Gefragt ist die Herkunft dieser Adresse. Lösung: link-lokal, vom Rechner unabhängig vom Netz selbst zugewiesen.
@@ -186,6 +202,7 @@ Typische Fehler:
 - 2024F, 5 Punkte, „nennen“: Bildschirmausgabe mit einer fe80-Adresse ohne Präfixlänge. Vier Antwortbereiche: Länge in Bit (1), ungekürzte Darstellung (2), Präfixlänge (1), Interface-Identifier (1).
 - 2026F, 4 Punkte, „beschreiben“, sechs Zeilen: zwei Unterschiede zwischen den Protokollen IPv4 und IPv6. Die Lösung nennt Adresslänge, Adressraum, Schreibweise, automatische Konfiguration mit SLAAC und den schlankeren Header, andere sind möglich.
 - 2026F, 3 Punkte, „erläutern“, fünf Zeilen: eine Möglichkeit, IPv4 und IPv6 kombiniert zu betreiben. Lösung: Dual Stack oder Tunneling, je mit Erklärung.
+- K9 hat keine echte Aufgabe. Denkbar: vier oder fünf Adressen ihrer Art zuordnen und sagen, welche aus dem Internet erreichbar ist.
 
 **Fallen:**
 - Beim Ausschreiben die sichtbaren Blöcke nicht zählen und zu viele oder zu wenige Nullblöcke einsetzen.
@@ -197,6 +214,7 @@ Typische Fehler:
 - Endgeräte und Netzwerkgeräte durcheinander nummerieren, obwohl die Aufgabe Trennung verlangt.
 - Bei fe80 nur „automatisch vergeben“ schreiben, ohne die Adressart zu nennen, wenn danach gefragt ist.
 - Beim Vergleich nur eine Seite nennen.
+- fe80 und fd verwechselt.
 
 **Antwort bewerten:**
 - Ausgeschriebene Adressen Block für Block vergleichen. Ein falscher Block kostet nicht alles: Zeig mir, welcher es ist.

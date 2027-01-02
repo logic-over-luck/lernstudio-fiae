@@ -72,6 +72,7 @@ Es gilt **erst Quelle, dann Ziel**:
 - `mv plan.txt alt.txt` benennt um.
 Unter Linux brauchen `cp` und `rm` für einen **Ordner** die Option `-r`: `cp -r fotos /backup`, `rm -r fotos`. `mv` verschiebt Ordner ohne `-r`.
 Zeichne die Ordner auf und ändere die Zeichnung nach jeder Zeile. So sagst du das Ergebnis sicher vorher.
+`pwd` zeigt unter Linux den aktuellen Ordner. `cat datei` (Windows: `type datei`) zeigt den Inhalt einer Textdatei. Hilfe zu einem Befehl: `man befehl` oder `befehl --help` (Linux), `befehl /?` (Windows).
 Typischer Fehler: nach `cd` im alten Ordner weiterdenken. Und: Was `rm` oder `del` löscht, liegt nicht im Papierkorb.
 
 ### K3 – chmod-Zahl lesen und bilden (Stufe 3 Anwenden)

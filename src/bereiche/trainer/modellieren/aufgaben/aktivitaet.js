@@ -750,6 +750,54 @@ export const aufgaben = [
 
   // ---------- Zeichnen ----------
   {
+    id: 'ak-q5',
+    art: 'fragen',
+    raum: ['AP1'],
+    sp: 'AP1-11-2-3',
+    k: ['K6'],
+    titel: 'Fahrradladen: EPK und BPMN lesen',
+    text: 'Ein Fahrradladen hat drei Abläufe aufgezeichnet. Die Tabelle beschreibt, was du in jedem Diagramm siehst. Lies die Abläufe und beantworte die Fragen.',
+    tabelle: {
+      kopf: ['Diagramm', 'Das siehst du'],
+      zeilen: [
+        ['A (EPK)', 'Sechseck „Rad ist abgegeben", dann Rechteck mit runden Ecken „Rad prüfen", dann ein Kreis mit XOR, danach zwei Sechsecke „Reparatur lohnt sich" und „Reparatur lohnt sich nicht"'],
+        ['B (EPK)', 'Sechseck „Auftrag ist fertig", dann ein Kreis mit ∧, danach zwei Rechtecke mit runden Ecken „Rechnung schreiben" und „Kunden anrufen"'],
+        ['C (BPMN)', 'großer Rahmen „Fahrradladen" mit den Bahnen „Annahme" und „Werkstatt". In der Bahn „Annahme": Kreis mit Briefumschlag, dann „Anfrage lesen", dann eine Raute mit einem Kreis darin, danach „Angebot schreiben" und „Termin vorschlagen"'],
+      ],
+    },
+    felder: [
+      { id: 'a', label: 'Diagramm A: Wie viele der beiden Ereignisse hinter dem XOR treten ein?', optionen: ['keines', 'genau eines', 'immer beide', 'eines oder beide'], erwartet: 'genau eines' },
+      {
+        id: 'b',
+        label: 'Diagramm B: Was geschieht hinter dem Kreis mit ∧?',
+        optionen: ['Nur eine der beiden Tätigkeiten wird ausgeführt.', 'Beide Tätigkeiten werden ausgeführt.', 'Mindestens eine wird ausgeführt, vielleicht beide.', 'Der Ablauf endet dort.'],
+        erwartet: 'Beide Tätigkeiten werden ausgeführt.',
+      },
+      {
+        id: 'c',
+        label: 'Jemand will in Diagramm A hinter „Rad prüfen" gleich die Tätigkeit „Rad reparieren" zeichnen, ohne Sechseck dazwischen. Geht das?',
+        optionen: ['Ja, Ereignisse darf man weglassen.', 'Nein, Ereignis und Funktion wechseln sich ab.', 'Ja, in einer EPK stehen nur Tätigkeiten.', 'Nein, nach einer Funktion endet die EPK.'],
+        erwartet: 'Nein, Ereignis und Funktion wechseln sich ab.',
+      },
+      {
+        id: 'd',
+        label: 'Diagramm C: Was bedeutet der Briefumschlag im ersten Kreis?',
+        optionen: ['Der Ablauf endet mit einer Nachricht.', 'Eine eingehende Nachricht löst den Ablauf aus.', 'Der Ablauf beginnt zu einer festen Uhrzeit.', 'Hier wird eine Datei gespeichert.'],
+        erwartet: 'Eine eingehende Nachricht löst den Ablauf aus.',
+      },
+      { id: 'e', label: 'Diagramm C: Welche der beiden Wege hinter der Raute mit dem Kreis laufen?', optionen: ['genau einer', 'immer beide', 'einer oder beide', 'keiner'], erwartet: 'einer oder beide' },
+      { id: 'f', label: 'Diagramm C: Was sind „Annahme" und „Werkstatt"?', optionen: ['zwei Pools', 'zwei Lanes im selben Pool', 'zwei Gateways', 'zwei Ereignisse'], erwartet: 'zwei Lanes im selben Pool' },
+    ],
+    loesung: [
+      '(a) **XOR** heißt: genau ein Weg. Die Reparatur lohnt sich, oder sie lohnt sich nicht.',
+      '(b) **∧** ist das UND: Alle Wege laufen, hier also beide Tätigkeiten.',
+      '(c) In der EPK **wechseln sich Ereignis und Funktion ab**. Zwischen zwei Tätigkeiten steht immer ein Sechseck mit dem Zustand, der erreicht ist.',
+      '(d) Ein Brief im Startkreis heißt: Eine **Nachricht** löst den Ablauf aus. Eine Uhr stünde für einen Zeitpunkt.',
+      '(e) Die Raute mit dem Kreis ist das **ODER**: einer oder mehrere Wege. Das X stünde für genau einen, das Plus für alle.',
+      '(f) Der große Rahmen ist der **Pool**, die Bahnen darin sind **Lanes**.',
+    ],
+  },
+  {
     id: 'ak-z1',
     art: 'zeichnen',
     raum: ['AP1', 'AP2'],

@@ -68,6 +68,7 @@ Beispiel über 3 Jahre: 4 Tablets zu 300 € und eine Softwarelizenz für 90 €
 - einmalig: 4 × 300 € = 1.200 €
 - laufend: 3 × 90 € = 270 €
 - netto: **1.470 €**, brutto: 1.470 € × 1,19 = **1.749,30 €**
+Alle Kosten über die ganze Nutzungsdauer (Anschaffung, Betrieb, Wartung, Entsorgung) heißen **TCO** (Total Cost of Ownership). Achtung: „TCO Certified“ ist etwas anderes, ein Umweltsiegel.
 Typischer Fehler: alles mal 3 genommen. In 2024H fiel nur die Lizenz fünfmal an, alles andere einmal.
 Im Katalog stehen dazu diese Wörter: **Anschaffungskosten** (Kaufpreis samt Lieferung und Einrichtung), **Betriebskosten** (Strom, Wartung, Verbrauch), **Lizenzkosten** und **Finanzierungskosten** (Zinsen). Weil die laufenden Kosten zählen, ist das Gerät mit dem kleinsten Kaufpreis nicht immer das günstigste.
 
@@ -127,6 +128,7 @@ Erklärung:
 - Er kennt bewährte Methoden und Normen und schätzt Risiken besser ein.
 Merkhilfe für die Nachteile: **W-A-A-D** = Wissen, Abhängigkeit, Abstimmung, Datenschutz.
 Bei „nennen“ reicht ein klares Stichwort. Achte auf die gefragte Seite: 2024H wollte zwei Gründe **dagegen**, 2022H insgesamt fünf Vor- und Nachteile eines externen Beraters.
+Die Frage „selbst machen oder einkaufen“ heißt **Make-or-Buy**. Gibt ein Betrieb eine Aufgabe dauerhaft an eine fremde Firma, heißt das **Outsourcing**.
 
 ### K7 – Ab wann es sich lohnt (Stufe 3 Anwenden)
 Du kannst berechnen, nach wie vielen Monaten sich Mehrkosten gelohnt haben und ab welcher Menge eine Variante günstiger ist.
@@ -141,6 +143,7 @@ Beispiel über 4 Jahre: Eine eigene App kostet 20.000 € und 2.500 € Wartung 
 - 30.000 ÷ 120 = 250
 Bei 250 Nutzern kosten beide gleich viel. **Ab 251** ist die eigene App günstiger. In 2022F nennt die Lösung nur den Gleichstand („Ab 4.020 Lizenzen“). Schreib am besten beides hin. Geht die Teilung nicht auf, rundest du auf: Bei 250,8 lohnt es sich ab 251.
 Sind Entwicklung und Wartung in Stunden angegeben, rechnest du sie erst mit dem Stundensatz in Euro um.
+**ROI** (Return on Investment) = Gewinn ÷ eingesetztes Kapital × 100. Beispiel: 2.000 € Gewinn bei 10.000 € Einsatz sind 20 %.
 Typischer Fehler: Die Wartung gilt pro Jahr, wurde aber nur einmal gezählt.
 
 ### K8 – Echter Stundensatz und Preis, der alle Kosten deckt (Stufe 3 Anwenden)

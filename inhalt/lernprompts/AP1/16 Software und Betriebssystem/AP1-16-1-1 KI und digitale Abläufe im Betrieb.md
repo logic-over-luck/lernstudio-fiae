@@ -70,6 +70,7 @@ Das kann sie in einem Ablauf tun:
 Schreib zu jedem Schritt: **Was bekommt die KI, und was liefert sie?** Beispiel aus einer Kfz-Werkstatt: „Die KI liest aus der E-Mail Kennzeichen und Problem aus und legt damit den Auftrag an.“
 Auch wenn ein Fachmann berät, darf KI vorarbeiten, z. B. ähnliche Fälle suchen. **Entscheiden, freigeben und unterschreiben** bleibt beim Menschen, denn dafür muss jemand geradestehen.
 In 2025F waren drei von fünf Schritten einer Kanzlei zu wählen, zusammen 6 Punkte.
+Ein **neuronales Netz** lernt in vielen Schichten (Deep Learning). **Generative KI** erzeugt daraus Neues: Texte, Bilder, Code.
 Typischer Fehler: nur „hier kann KI helfen“ schreiben, ohne zu sagen, was sie tut.
 
 ### K3 – Kamera oder Scanner unterstützt den Ablauf (Stufe 2 Verstehen)
@@ -142,6 +143,7 @@ Bei einem Chatbot müssen Kunden außerdem erkennen können, dass sie mit einer 
 **Einrichten:** Der Betrieb besorgt Zugänge mit Vertrag, statt dass jeder ein privates, kostenloses Konto nutzt. Dann stellst du ein, dass Eingaben nicht zum Training der KI dienen.
 **Begründen:** Nimm Punkte aus dem Fall. „Angebot B ist teurer, verarbeitet unsere Kundendaten aber nur mit Vertrag. Deshalb wähle ich B.“
 Das Angebot in 2025F enthielt neben dem Preis je Nutzer auch eine Pflichtschulung im Jahr. Dort war zu rechnen.
+Die KI-Verordnung der EU ordnet KI nach Risiko: **verboten** (unannehmbares Risiko), **Hochrisiko** (strenge Auflagen, z. B. Auswahl von Bewerbern), **begrenztes Risiko** (Hinweispflicht, z. B. Chatbot), **minimales Risiko** (keine Auflagen).
 Typischer Fehler: nur auf den Preis der Lizenz schauen.
 
 ## Lehrnotiz: KI und digitale Abläufe im Betrieb

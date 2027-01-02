@@ -50,8 +50,9 @@ test('Themen: Kompetenzen der Stichpunkte sind abgedeckt', () => {
   const spIds = [...new Set(modi.flatMap((m) => m.sp))].filter((id) => koennenVon(id).length);
   const abgedeckt = new Set(THEMEN.flatMap((t) => t.koennen));
   // Reines Wissen bleibt dem Lernplan überlassen: Textdatei/Binärdatei, Befehlszeile außer chmod.
-  // Video-Datenrate und PoE übt der Trainer „Rechnen wie in der Prüfung“ (feste/rechnen/).
-  const nichtImTrainer = new Set(['AP1-12-3-1-K6', 'AP1-12-3-2-K3', 'AP1-12-3-3-K6', 'AP1-16-2-3-K1', 'AP1-16-2-3-K2', 'AP1-16-2-3-K4']);
+  // Seit 01.01.2027 dazu: CSV, XML und JSON erkennen (AP1-12-3-1-K7).
+  // Video-Datenrate, PoE und die Tonaufnahme (AP1-12-3-2-K9) übt der Trainer „Rechnen wie in der Prüfung“ (feste/rechnen/).
+  const nichtImTrainer = new Set(['AP1-12-3-1-K6', 'AP1-12-3-1-K7', 'AP1-12-3-2-K3', 'AP1-12-3-2-K9', 'AP1-12-3-3-K6', 'AP1-16-2-3-K1', 'AP1-16-2-3-K2', 'AP1-16-2-3-K4']);
   for (const id of spIds) {
     for (const k of koennenVon(id)) {
       if (nichtImTrainer.has(k)) continue;

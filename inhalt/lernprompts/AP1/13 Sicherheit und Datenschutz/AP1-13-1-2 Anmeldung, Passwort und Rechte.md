@@ -74,6 +74,7 @@ Erklärung:
 - **Biometrie** (Fingerabdruck, Gesicht, Stimme). Vorteil: schnell und an die Person gebunden. Risiko: Der Sensor arbeitet unsicher, z. B. bei Schmutz.
 In 2025H war der Fingerabdruck vorgegeben. Vorteil und Risiko von Passwort und Chipkarte waren zu ergänzen.
 **Zwei-Faktor-Authentifizierung:** zwei Nachweise aus **verschiedenen** Arten, z. B. Bankkarte (Besitz) und PIN (Wissen). Wer nur einen davon stiehlt, kommt nicht hinein.
+Ein **Passkey** ersetzt das Passwort durch ein Schlüsselpaar: Der private Schlüssel bleibt auf dem Gerät und wird mit Fingerabdruck oder PIN freigegeben. Phishing läuft ins Leere, weil es kein Passwort zum Abfangen gibt.
 Typischer Fehler: Passwort plus Sicherheitsfrage für zwei Faktoren halten. Beides ist Wissen, also nur einer.
 
 ### K4 – Nur die nötigen Rechte vergeben (Stufe 4 Beurteilen)
